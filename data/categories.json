@@ -1,0 +1,987 @@
+{
+ "name": "FR SPORT Parts Taxonomy",
+ "version": "2026.12.01",
+ "license": "MIT",
+ "homepage": "https://taxonomy.frsport.com",
+ "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+ "term_count": 4025,
+ "category_count": 139,
+ "shopify_taxonomy_version": "2026-08",
+ "google_taxonomy_version": "2021-09-21",
+ "google_mapping_source": "Shopify/product-taxonomy MIT Shopify-to-Google crosswalk",
+ "categories": [
+  {
+   "id": "FRS-C-0001",
+   "level": 1,
+   "name": "Intakes",
+   "parent_id": null,
+   "description": "First-class performance and replacement air intake systems, silicone hoses, manifolds, and throttle bodies."
+  },
+  {
+   "id": "FRS-C-0002",
+   "level": 2,
+   "name": "Cold Air Intakes",
+   "parent_id": "FRS-C-0001",
+   "description": "Complete cold air intake kits routing cooler outside air, including HPS, AFE, Injen, and K&N systems."
+  },
+  {
+   "id": "FRS-C-0003",
+   "level": 2,
+   "name": "Short Ram Intakes",
+   "parent_id": "FRS-C-0001",
+   "description": "Compact engine-bay short ram intake kits and heat-shielded open-element intake assemblies."
+  },
+  {
+   "id": "FRS-C-0004",
+   "level": 2,
+   "name": "Intake Tubes & Silicone Hoses",
+   "parent_id": "FRS-C-0001",
+   "description": "Silicone post-MAF intake hoses, aluminum intake pipes, OE replacement air intake boots, elbows, and couplers."
+  },
+  {
+   "id": "FRS-C-0005",
+   "level": 2,
+   "name": "Intake Manifolds & Plenums",
+   "parent_id": "FRS-C-0001",
+   "description": "Sheet-metal, cast performance, and OE replacement intake manifolds, plenums, runners, and thermal spacers."
+  },
+  {
+   "id": "FRS-C-0006",
+   "level": 2,
+   "name": "Throttle Bodies & Spacers",
+   "parent_id": "FRS-C-0001",
+   "description": "Big-bore electronic and cable throttle bodies, individual throttle bodies, throttle spacers, and rebuild parts."
+  },
+  {
+   "id": "FRS-C-0007",
+   "level": 2,
+   "name": "Air Boxes, Scoops & MAF Housings",
+   "parent_id": "FRS-C-0001",
+   "description": "Enclosed performance and OE air boxes, ram air scoops, ducts, velocity stacks, and MAF sensor housings."
+  },
+  {
+   "id": "FRS-C-0008",
+   "level": 1,
+   "name": "Forced Induction",
+   "parent_id": null,
+   "description": "Dedicated boost family for turbocharging, supercharging, charge cooling, and boost management."
+  },
+  {
+   "id": "FRS-C-0009",
+   "level": 2,
+   "name": "Turbo Kits",
+   "parent_id": "FRS-C-0008",
+   "description": "Vehicle-specific bolt-on turbo kits, universal turbochargers, CHRA cartridges, and compressor/turbine housings."
+  },
+  {
+   "id": "FRS-C-0010",
+   "level": 2,
+   "name": "Supercharger Kits",
+   "parent_id": "FRS-C-0008",
+   "description": "Roots, twin-screw, and centrifugal supercharger kits, upgrade pulleys, snout rebuilds, and drive hardware."
+  },
+  {
+   "id": "FRS-C-0011",
+   "level": 2,
+   "name": "Intercoolers & Charge Piping",
+   "parent_id": "FRS-C-0008",
+   "description": "Front-mount and top-mount intercooler kits, air-to-water cores, charge pipes, T-bolt clamps, and silicone couplers."
+  },
+  {
+   "id": "FRS-C-0012",
+   "level": 2,
+   "name": "Blow Off Valves",
+   "parent_id": "FRS-C-0008",
+   "description": "Atmospheric blow off valves, recirculating diverter/bypass valves, springs, and weld-on/bolt-on flanges."
+  },
+  {
+   "id": "FRS-C-0013",
+   "level": 2,
+   "name": "Wastegates & Boost Control",
+   "parent_id": "FRS-C-0008",
+   "description": "External and internal wastegates, wastegate actuators, springs, and manual or electronic boost controllers."
+  },
+  {
+   "id": "FRS-C-0014",
+   "level": 2,
+   "name": "Turbo Manifolds, Lines & Hardware",
+   "parent_id": "FRS-C-0008",
+   "description": "Tubular and cast turbo manifolds, oil/coolant feed and return lines, turbo blankets, v-bands, and turbo gaskets."
+  },
+  {
+   "id": "FRS-C-0015",
+   "level": 1,
+   "name": "Exhaust",
+   "parent_id": null,
+   "description": "Performance exhaust upgrades, manifolds, emissions components, and replacement exhaust hardware."
+  },
+  {
+   "id": "FRS-C-0016",
+   "level": 2,
+   "name": "Cat-Back & Axle-Back Exhausts",
+   "parent_id": "FRS-C-0015",
+   "description": "Complete bolt-on cat-back, header-back, and axle-back performance and OE-style exhaust systems."
+  },
+  {
+   "id": "FRS-C-0017",
+   "level": 2,
+   "name": "Headers & Exhaust Manifolds",
+   "parent_id": "FRS-C-0015",
+   "description": "Long-tube and shorty tubular headers, equal/unequal-length headers, and OE replacement exhaust manifolds."
+  },
+  {
+   "id": "FRS-C-0018",
+   "level": 2,
+   "name": "Downpipes & Mid-Pipes",
+   "parent_id": "FRS-C-0015",
+   "description": "Turbo downpipes, front pipes, overpipes, y-pipes, x-pipes, and mid-pipes."
+  },
+  {
+   "id": "FRS-C-0019",
+   "level": 2,
+   "name": "Mufflers, Resonators & Tips",
+   "parent_id": "FRS-C-0015",
+   "description": "Universal and direct-fit mufflers, resonators, exhaust cutouts, blast pipes, and exhaust tips."
+  },
+  {
+   "id": "FRS-C-0020",
+   "level": 2,
+   "name": "Catalytic Converters & Emissions",
+   "parent_id": "FRS-C-0015",
+   "description": "High-flow and EPA/CARB replacement catalytic converters, EGR valves, secondary air pumps, and EVAP components."
+  },
+  {
+   "id": "FRS-C-0021",
+   "level": 2,
+   "name": "Exhaust Gaskets, Clamps & Hangers",
+   "parent_id": "FRS-C-0015",
+   "description": "Header and manifold gaskets, collector rings, polyurethane hangers, exhaust clamps, studs, and heat wrap."
+  },
+  {
+   "id": "FRS-C-0022",
+   "level": 1,
+   "name": "Tuning & Gauges",
+   "parent_id": null,
+   "description": "Engine calibration, ECU management, driver gauges, digital displays, and wideband telemetry."
+  },
+  {
+   "id": "FRS-C-0023",
+   "level": 2,
+   "name": "ECU Tuners",
+   "parent_id": "FRS-C-0022",
+   "description": "Handheld flash tuners, OBD tuning interfaces, and tuning licenses such as Cobb Accessport systems."
+  },
+  {
+   "id": "FRS-C-0024",
+   "level": 2,
+   "name": "Piggyback Tuners",
+   "parent_id": "FRS-C-0022",
+   "description": "Plug-and-play inline boost/fuel piggyback modules, throttle controllers, and speed/rev calibration boxes."
+  },
+  {
+   "id": "FRS-C-0025",
+   "level": 2,
+   "name": "Standalone ECUs & Harnesses",
+   "parent_id": "FRS-C-0022",
+   "description": "Motorsport standalone engine management systems, plug-in adapter harnesses, tuck harnesses, and PDMs."
+  },
+  {
+   "id": "FRS-C-0026",
+   "level": 2,
+   "name": "Gauges & Pods",
+   "parent_id": "FRS-C-0022",
+   "description": "Analog and digital boost, AFR, oil pressure/temp, water temp, and EGT gauges plus pillar, vent, and dash pods."
+  },
+  {
+   "id": "FRS-C-0027",
+   "level": 2,
+   "name": "Digital Dashes & Data Loggers",
+   "parent_id": "FRS-C-0022",
+   "description": "Programmable racing dashes, OBD multi-displays, GPS lap timers, shift lights, and motorsport data loggers."
+  },
+  {
+   "id": "FRS-C-0028",
+   "level": 2,
+   "name": "Wideband & Tuning Sensors",
+   "parent_id": "FRS-C-0022",
+   "description": "Wideband O2 controller kits, high-bar MAP sensors, ethanol content sensors, and pressure/temp gauge senders."
+  },
+  {
+   "id": "FRS-C-0029",
+   "level": 1,
+   "name": "Fuel System",
+   "parent_id": null,
+   "description": "High-horsepower fuel upgrades alongside OE replacement fuel delivery components."
+  },
+  {
+   "id": "FRS-C-0030",
+   "level": 2,
+   "name": "Fuel Upgrade & Flex Fuel Kits",
+   "parent_id": "FRS-C-0029",
+   "description": "Complete return-style fuel system packages, E85 flex-fuel conversion kits, and water-methanol injection kits."
+  },
+  {
+   "id": "FRS-C-0031",
+   "level": 2,
+   "name": "Fuel Injectors",
+   "parent_id": "FRS-C-0029",
+   "description": "High-flow port and direct fuel injectors, matched injector sets, OE replacement injectors, and plug adapters."
+  },
+  {
+   "id": "FRS-C-0032",
+   "level": 2,
+   "name": "Fuel Pumps & Surge Tanks",
+   "parent_id": "FRS-C-0029",
+   "description": "High-flow in-tank and inline fuel pumps, surge tanks, billet hangers, high-pressure DI pumps, and OE modules."
+  },
+  {
+   "id": "FRS-C-0033",
+   "level": 2,
+   "name": "Fuel Rails & Regulators",
+   "parent_id": "FRS-C-0029",
+   "description": "Billet fuel rails, adjustable fuel pressure regulators, fuel pulse dampers, and OE rails/regulators."
+  },
+  {
+   "id": "FRS-C-0034",
+   "level": 2,
+   "name": "Fuel Tanks, Lines & Fittings",
+   "parent_id": "FRS-C-0029",
+   "description": "Racing fuel cells, OE replacement fuel tanks, filler necks, PTFE braided lines, and AN plumbing fittings."
+  },
+  {
+   "id": "FRS-C-0035",
+   "level": 2,
+   "name": "Carburetors & Rebuild Kits",
+   "parent_id": "FRS-C-0029",
+   "description": "Performance and replacement carburetors, throttle-body fuel injection conversions, jets, floats, and rebuild kits."
+  },
+  {
+   "id": "FRS-C-0036",
+   "level": 1,
+   "name": "Engine",
+   "parent_id": null,
+   "description": "Forged internal upgrades, valvetrain, gasket sets, belt/timing service, lubrication, and engine mounts."
+  },
+  {
+   "id": "FRS-C-0037",
+   "level": 2,
+   "name": "Pistons, Rods & Bearings",
+   "parent_id": "FRS-C-0036",
+   "description": "Forged and OE pistons, piston rings, connecting rods, crankshafts, and main, rod, and thrust bearings."
+  },
+  {
+   "id": "FRS-C-0038",
+   "level": 2,
+   "name": "Camshafts, Valves & Cylinder Heads",
+   "parent_id": "FRS-C-0036",
+   "description": "Performance and OE camshafts, valves, dual/beehive springs, titanium retainers, lifters, rockers, and bare/loaded heads."
+  },
+  {
+   "id": "FRS-C-0039",
+   "level": 2,
+   "name": "Gaskets & Seals",
+   "parent_id": "FRS-C-0036",
+   "description": "Complete engine gasket sets, MLS head gaskets, valve cover gaskets, oil pan gaskets, crank/cam seals, and head studs."
+  },
+  {
+   "id": "FRS-C-0040",
+   "level": 2,
+   "name": "Timing & Accessory Belts",
+   "parent_id": "FRS-C-0036",
+   "description": "Timing belt and timing chain kits, tensioners, cam gears, serpentine belts, lightweight pulleys, and harmonic balancers."
+  },
+  {
+   "id": "FRS-C-0041",
+   "level": 2,
+   "name": "Oil Systems & Catch Cans",
+   "parent_id": "FRS-C-0036",
+   "description": "High-volume and OE oil pumps, baffled oil pans, pickup tubes, air-oil separators/catch cans, and VVT solenoids."
+  },
+  {
+   "id": "FRS-C-0042",
+   "level": 2,
+   "name": "Engine Mounts, Blocks & Covers",
+   "parent_id": "FRS-C-0036",
+   "description": "Polyurethane, solid, and OE motor mounts, short/long blocks, valve covers, breather caps, and engine dress-up hardware."
+  },
+  {
+   "id": "FRS-C-0043",
+   "level": 1,
+   "name": "Cooling & AC",
+   "parent_id": null,
+   "description": "Unified thermal family covering engine/fluid cooling upgrades and OE air conditioning and heating service parts."
+  },
+  {
+   "id": "FRS-C-0044",
+   "level": 2,
+   "name": "Radiators & Fans",
+   "parent_id": "FRS-C-0043",
+   "description": "Performance aluminum radiators (including Mishimoto), OE replacement radiators, slim electric fans, shrouds, and fan clutches."
+  },
+  {
+   "id": "FRS-C-0045",
+   "level": 2,
+   "name": "Coolant Hoses & Pipes",
+   "parent_id": "FRS-C-0043",
+   "description": "Silicone radiator and heater hose kits (including HPS), molded OE coolant hoses, water necks, and hose clamps."
+  },
+  {
+   "id": "FRS-C-0046",
+   "level": 2,
+   "name": "Water Pumps & Thermostats",
+   "parent_id": "FRS-C-0043",
+   "description": "Mechanical and electric water pumps, low-temp racing and OE thermostats, thermostat housings, and gaskets."
+  },
+  {
+   "id": "FRS-C-0047",
+   "level": 2,
+   "name": "Oil & Transmission Coolers",
+   "parent_id": "FRS-C-0043",
+   "description": "Engine oil cooler kits, thermostatic sandwich plates, transmission coolers, and power steering coolers."
+  },
+  {
+   "id": "FRS-C-0048",
+   "level": 2,
+   "name": "AC Condensers & Compressors",
+   "parent_id": "FRS-C-0043",
+   "description": "Replacement AC condensers, compressors, clutches, evaporators, receiver driers, expansion valves, and AC lines."
+  },
+  {
+   "id": "FRS-C-0049",
+   "level": 2,
+   "name": "Heaters, Blowers & Coolant Tanks",
+   "parent_id": "FRS-C-0043",
+   "description": "Heater cores, HVAC blower motors and resistors, blend door actuators, aluminum/OE coolant expansion tanks, and radiator caps."
+  },
+  {
+   "id": "FRS-C-0050",
+   "level": 1,
+   "name": "Drivetrain",
+   "parent_id": null,
+   "description": "Consolidates clutches, differentials, shifters, axles, transmissions, and transfer cases into one shopper family."
+  },
+  {
+   "id": "FRS-C-0051",
+   "level": 2,
+   "name": "Clutch Kits & Flywheels",
+   "parent_id": "FRS-C-0050",
+   "description": "Single and multi-disc performance clutch kits (including XClutch), OE clutch kits, clutch discs, flywheels, and clutch hydraulics."
+  },
+  {
+   "id": "FRS-C-0052",
+   "level": 2,
+   "name": "Limited Slip Differentials",
+   "parent_id": "FRS-C-0050",
+   "description": "Helical, clutch-plate 1.5/2-way, and locking limited slip differentials, spools, and LSD rebuild kits."
+  },
+  {
+   "id": "FRS-C-0053",
+   "level": 2,
+   "name": "Short Shifters & Bushings",
+   "parent_id": "FRS-C-0050",
+   "description": "Short-throw shifters, chassis-mounted shifters, shift cables, selector rods, and solid/polyurethane shifter bushings."
+  },
+  {
+   "id": "FRS-C-0054",
+   "level": 2,
+   "name": "Axles, CV Joints & Driveshafts",
+   "parent_id": "FRS-C-0050",
+   "description": "Heavy-duty motorsport and OE CV axle assemblies, one-piece carbon/aluminum driveshafts, center bearings, U-joints, and boots."
+  },
+  {
+   "id": "FRS-C-0055",
+   "level": 2,
+   "name": "Transmissions & Transfer Cases",
+   "parent_id": "FRS-C-0050",
+   "description": "Manual and automatic transmissions, gearsets, synchros, torque converters, valve bodies, transmission mounts, and transfer cases."
+  },
+  {
+   "id": "FRS-C-0056",
+   "level": 2,
+   "name": "Ring & Pinions & Diff Mounts",
+   "parent_id": "FRS-C-0050",
+   "description": "Final drive ring and pinion gear sets, finned high-capacity differential covers, diff braces, mounts, and axle seals."
+  },
+  {
+   "id": "FRS-C-0057",
+   "level": 1,
+   "name": "Suspension & Steering",
+   "parent_id": null,
+   "description": "Leads with performance handling upgrades (coilovers, springs, sway bars, angle kits) alongside OE suspension and steering service parts."
+  },
+  {
+   "id": "FRS-C-0058",
+   "level": 2,
+   "name": "Coilovers",
+   "parent_id": "FRS-C-0057",
+   "description": "Street, track, drift, and competition adjustable coilover suspension kits, coilover sleeves, and linear racing springs."
+  },
+  {
+   "id": "FRS-C-0059",
+   "level": 2,
+   "name": "Lowering Springs",
+   "parent_id": "FRS-C-0057",
+   "description": "Progressive and linear sport lowering spring sets matched for street and track handling."
+  },
+  {
+   "id": "FRS-C-0060",
+   "level": 2,
+   "name": "Sway Bars & Chassis Braces",
+   "parent_id": "FRS-C-0057",
+   "description": "Adjustable front and rear sway bars, spherical/HD end links, strut tower bars, subframe collars, and underbody braces."
+  },
+  {
+   "id": "FRS-C-0061",
+   "level": 2,
+   "name": "Control Arms & Camber Kits",
+   "parent_id": "FRS-C-0057",
+   "description": "Adjustable camber, toe, and traction arms, OE replacement control arms, camber bolts, and ball joints."
+  },
+  {
+   "id": "FRS-C-0062",
+   "level": 2,
+   "name": "Shocks, Struts & Mounts",
+   "parent_id": "FRS-C-0057",
+   "description": "Performance dampers, OE replacement shocks and loaded struts, camber plates, strut mounts, and coil spring seats."
+  },
+  {
+   "id": "FRS-C-0063",
+   "level": 2,
+   "name": "Bushings, Air Ride & Hardware",
+   "parent_id": "FRS-C-0057",
+   "description": "Polyurethane, spherical, and rubber suspension bushings, air ride struts/management, leaf springs, and bump stops."
+  },
+  {
+   "id": "FRS-C-0064",
+   "level": 2,
+   "name": "Wheel Hubs, Bearings & Knuckles",
+   "parent_id": "FRS-C-0057",
+   "description": "Wheel hub and bearing assemblies, press-in bearings, steering knuckles, and spindles."
+  },
+  {
+   "id": "FRS-C-0065",
+   "level": 2,
+   "name": "Steering Racks, Tie Rods & Pumps",
+   "parent_id": "FRS-C-0057",
+   "description": "Hydraulic and electric steering racks, gearboxes, inner/outer tie rods, power steering pumps, reservoirs, and hoses."
+  },
+  {
+   "id": "FRS-C-0066",
+   "level": 2,
+   "name": "Drift Angle Kits & Steering Shafts",
+   "parent_id": "FRS-C-0057",
+   "description": "High-angle drift lock kits, roll-center and bump-steer adjusters, rack spacers, steering columns, and intermediate shafts."
+  },
+  {
+   "id": "FRS-C-0067",
+   "level": 1,
+   "name": "Brakes",
+   "parent_id": null,
+   "description": "Track-ready big brake upgrades and performance friction alongside full OE replacement brake service parts."
+  },
+  {
+   "id": "FRS-C-0068",
+   "level": 2,
+   "name": "Big Brake Kits",
+   "parent_id": "FRS-C-0067",
+   "description": "Front and rear multi-piston big brake kits (including Wilwood), two-piece rotor assemblies, and caliper conversion brackets."
+  },
+  {
+   "id": "FRS-C-0069",
+   "level": 2,
+   "name": "Brake Pads",
+   "parent_id": "FRS-C-0067",
+   "description": "Track/motorsport compounds, spirited street pads, and low-dust ceramic/semi-metallic OE replacement pads."
+  },
+  {
+   "id": "FRS-C-0070",
+   "level": 2,
+   "name": "Brake Rotors",
+   "parent_id": "FRS-C-0067",
+   "description": "Slotted, drilled, two-piece replacement rings, and coated blank OE replacement brake rotors."
+  },
+  {
+   "id": "FRS-C-0071",
+   "level": 2,
+   "name": "Calipers & Hardware",
+   "parent_id": "FRS-C-0067",
+   "description": "Remanufactured and new OE calipers, caliper rebuild seals, pistons, guide pins, clips, and brake wear sensors."
+  },
+  {
+   "id": "FRS-C-0072",
+   "level": 2,
+   "name": "Brake Lines, Cylinders & Handbrakes",
+   "parent_id": "FRS-C-0067",
+   "description": "Stainless braided brake lines, OE hoses, master cylinders, brake boosters, pedal bias/proportioning valves, and hydraulic handbrakes."
+  },
+  {
+   "id": "FRS-C-0073",
+   "level": 2,
+   "name": "Drums, Shoes & Parking Brake",
+   "parent_id": "FRS-C-0067",
+   "description": "Brake drums, drum brake shoes, wheel cylinders, parking brake shoe kits, and emergency brake cables."
+  },
+  {
+   "id": "FRS-C-0074",
+   "level": 1,
+   "name": "Wheels & Tires",
+   "parent_id": null,
+   "description": "Aftermarket and OE wheels, performance/street/trail tires, spacers, and mounting hardware."
+  },
+  {
+   "id": "FRS-C-0075",
+   "level": 2,
+   "name": "Wheels & Rims",
+   "parent_id": "FRS-C-0074",
+   "description": "Forged, flow-formed, and cast aftermarket wheels plus OE-spec alloy and steel replacement wheels."
+  },
+  {
+   "id": "FRS-C-0076",
+   "level": 2,
+   "name": "Tires",
+   "parent_id": "FRS-C-0074",
+   "description": "200TW track/autocross, summer performance, all-season, touring, winter, and all-terrain/mud-terrain tires."
+  },
+  {
+   "id": "FRS-C-0077",
+   "level": 2,
+   "name": "Wheel Spacers & Adapters",
+   "parent_id": "FRS-C-0074",
+   "description": "Hub-centric slip-on and bolt-on wheel spacers and bolt-pattern conversion adapters."
+  },
+  {
+   "id": "FRS-C-0078",
+   "level": 2,
+   "name": "Lug Nuts, Locks & Wheel Studs",
+   "parent_id": "FRS-C-0074",
+   "description": "Forged steel, aluminum, and titanium lug nuts, wheel locks, lug bolts, and extended ARP/racing wheel studs."
+  },
+  {
+   "id": "FRS-C-0079",
+   "level": 2,
+   "name": "TPMS, Hub Rings & Valve Stems",
+   "parent_id": "FRS-C-0074",
+   "description": "TPMS sensors and service kits, aluminum/poly hub-centric rings, metal valve stems, and center caps."
+  },
+  {
+   "id": "FRS-C-0080",
+   "level": 1,
+   "name": "Aero & Body",
+   "parent_id": null,
+   "description": "Puts aerodynamic styling and carbon exterior upgrades on equal footing with collision and OE body replacement parts."
+  },
+  {
+   "id": "FRS-C-0081",
+   "level": 2,
+   "name": "Wings & Spoilers",
+   "parent_id": "FRS-C-0080",
+   "description": "Chassis- and trunk-mounted GT wings, duckbill trunk spoilers, roof spoilers, gurney flaps, and uprights."
+  },
+  {
+   "id": "FRS-C-0082",
+   "level": 2,
+   "name": "Front Lips, Splitters & Diffusers",
+   "parent_id": "FRS-C-0080",
+   "description": "Front chin spoilers, aero splitters, support rods, dive planes/canards, side skirts, rear diffusers, and flat undertrays."
+  },
+  {
+   "id": "FRS-C-0083",
+   "level": 2,
+   "name": "Widebody & Fender Flares",
+   "parent_id": "FRS-C-0080",
+   "description": "Complete widebody aero kits, bolt-on and molded overfenders, fender flares, and aero fender vents."
+  },
+  {
+   "id": "FRS-C-0084",
+   "level": 2,
+   "name": "Hoods, Trunks & Carbon Panels",
+   "parent_id": "FRS-C-0080",
+   "description": "Vented carbon fiber and fiberglass hoods, OE replacement hoods, trunk lids, hatches, carbon roofs, and hood pins."
+  },
+  {
+   "id": "FRS-C-0085",
+   "level": 2,
+   "name": "Bumpers, Grilles & Supports",
+   "parent_id": "FRS-C-0080",
+   "description": "Aftermarket and OE bumper covers, mesh/sport grilles, impact absorbers, crash bars, and radiator supports."
+  },
+  {
+   "id": "FRS-C-0086",
+   "level": 2,
+   "name": "Fenders, Doors & Mirrors",
+   "parent_id": "FRS-C-0080",
+   "description": "Replacement front fenders, fender liners, door shells, aero and OE side mirrors, quarter panels, and bed/tonneau parts."
+  },
+  {
+   "id": "FRS-C-0087",
+   "level": 2,
+   "name": "Door Locks, Latches & Regulators",
+   "parent_id": "FRS-C-0080",
+   "description": "Door lock actuators, window regulators and motors, exterior/interior door handles, hood/trunk latches, and lift supports."
+  },
+  {
+   "id": "FRS-C-0088",
+   "level": 2,
+   "name": "Wipers, Glass & Trim",
+   "parent_id": "FRS-C-0080",
+   "description": "Wiper blades, wiper motors/linkages, washer reservoirs/pumps, auto glass, weatherstripping, moldings, emblems, and tow hooks."
+  },
+  {
+   "id": "FRS-C-0089",
+   "level": 1,
+   "name": "Lighting",
+   "parent_id": null,
+   "description": "Standalone lighting family for aftermarket restyling, visibility upgrades, off-road LEDs, and OE lamp replacement."
+  },
+  {
+   "id": "FRS-C-0090",
+   "level": 2,
+   "name": "Headlights",
+   "parent_id": "FRS-C-0089",
+   "description": "Projector, LED, and sequential aftermarket headlight assemblies, OE replacement headlamps, and leveling motors."
+  },
+  {
+   "id": "FRS-C-0091",
+   "level": 2,
+   "name": "Tail Lights & Markers",
+   "parent_id": "FRS-C-0089",
+   "description": "LED and clear/smoked aftermarket tail lights, OE tail lamps, third brake lights, side markers, and turn signals."
+  },
+  {
+   "id": "FRS-C-0092",
+   "level": 2,
+   "name": "Fog & Driving Lights",
+   "parent_id": "FRS-C-0089",
+   "description": "Yellow/clear LED and halogen fog light kits, OE replacement fog lamps, brackets, and bumper bezels."
+  },
+  {
+   "id": "FRS-C-0093",
+   "level": 2,
+   "name": "LED, HID & Replacement Bulbs",
+   "parent_id": "FRS-C-0089",
+   "description": "High-output LED bulbs, HID conversion kits/ballasts, OE xenon/halogen bulbs, and interior/license bulbs."
+  },
+  {
+   "id": "FRS-C-0094",
+   "level": 2,
+   "name": "Light Bars & Off-Road Pods",
+   "parent_id": "FRS-C-0089",
+   "description": "Roof and bumper LED light bars, ditch/pod lights, rock lights, A-pillar mounts, and auxiliary relay harnesses."
+  },
+  {
+   "id": "FRS-C-0095",
+   "level": 1,
+   "name": "Interior",
+   "parent_id": null,
+   "description": "Motorsport cockpit ergonomics, safety equipment, and OE cabin replacement parts."
+  },
+  {
+   "id": "FRS-C-0096",
+   "level": 2,
+   "name": "Seats, Brackets & Covers",
+   "parent_id": "FRS-C-0095",
+   "description": "FIA fixed-back bucket seats, sport recliners, low-mount seat brackets, sliders, side mounts, and seat covers/motors."
+  },
+  {
+   "id": "FRS-C-0097",
+   "level": 2,
+   "name": "Harnesses, Roll Bars & Safety",
+   "parent_id": "FRS-C-0095",
+   "description": "4/5/6-point racing harnesses, harness bars, bolt-in/weld-in roll bars, fire suppression, window nets, and OE seat belts."
+  },
+  {
+   "id": "FRS-C-0098",
+   "level": 2,
+   "name": "Steering Wheels & Quick Releases",
+   "parent_id": "FRS-C-0095",
+   "description": "Deep-dish and flat motorsport steering wheels, short boss hubs, quick-release hubs, horn buttons, and clock springs."
+  },
+  {
+   "id": "FRS-C-0099",
+   "level": 2,
+   "name": "Shift Knobs, Pedals & Boots",
+   "parent_id": "FRS-C-0095",
+   "description": "Weighted shift knobs, grip pedal covers, floor-mount pedal boxes, shift/handbrake boots, and e-brake drift buttons."
+  },
+  {
+   "id": "FRS-C-0100",
+   "level": 2,
+   "name": "Dash, Consoles & Interior Trim",
+   "parent_id": "FRS-C-0095",
+   "description": "Dash panels, center consoles, glove boxes, sun visors, headliners, door panels, and interior clips/trim."
+  },
+  {
+   "id": "FRS-C-0101",
+   "level": 2,
+   "name": "Floor Mats, Liners & Deadening",
+   "parent_id": "FRS-C-0095",
+   "description": "Molded all-weather floor liners, custom carpet mats, cargo trays, replacement carpet, and sound/heat deadening."
+  },
+  {
+   "id": "FRS-C-0102",
+   "level": 1,
+   "name": "Electrical & Ignition",
+   "parent_id": null,
+   "description": "Ignition, charging and starting, OE sensors, switches, and vehicle wiring in one place."
+  },
+  {
+   "id": "FRS-C-0103",
+   "level": 2,
+   "name": "Spark Plugs, Coils & Ignition",
+   "parent_id": "FRS-C-0102",
+   "description": "Iridium, ruthenium, and racing spark plugs, high-output and OE ignition coils, plug wires, distributors, and igniters."
+  },
+  {
+   "id": "FRS-C-0104",
+   "level": 2,
+   "name": "Batteries, Starters & Alternators",
+   "parent_id": "FRS-C-0102",
+   "description": "Lightweight lithium, AGM, and OE batteries, battery relocation/tie-downs, high-amp and OE alternators, and starters."
+  },
+  {
+   "id": "FRS-C-0105",
+   "level": 2,
+   "name": "OE Sensors & Sending Units",
+   "parent_id": "FRS-C-0102",
+   "description": "Factory replacement O2, MAF, MAP, crank/cam position, knock, coolant temp, oil pressure, and ABS wheel speed sensors."
+  },
+  {
+   "id": "FRS-C-0106",
+   "level": 2,
+   "name": "Switches, Relays & Control Modules",
+   "parent_id": "FRS-C-0102",
+   "description": "Column, power window, and ignition switches, relays, fuse blocks, body control modules, and remanufactured OE ECUs."
+  },
+  {
+   "id": "FRS-C-0107",
+   "level": 2,
+   "name": "Wiring, Fuses, Horns & Audio",
+   "parent_id": "FRS-C-0102",
+   "description": "Connector pigtails, terminals, heat shrink, grounding kits, twin-tone horns, keyless entry/alarms, cameras, and car audio."
+  },
+  {
+   "id": "FRS-C-0108",
+   "level": 1,
+   "name": "Filters & Fluids",
+   "parent_id": null,
+   "description": "Routine service consumables and racing lubricants grouped the way DIY and track shoppers buy maintenance items."
+  },
+  {
+   "id": "FRS-C-0109",
+   "level": 2,
+   "name": "Oil Filters",
+   "parent_id": "FRS-C-0108",
+   "description": "High-efficiency spin-on and cartridge oil filters, oil filter housings/caps, and magnetic drain plugs."
+  },
+  {
+   "id": "FRS-C-0110",
+   "level": 2,
+   "name": "Air & Cabin Filters",
+   "parent_id": "FRS-C-0108",
+   "description": "Washable high-flow panel and universal cone air filters, filter cleaning/oil kits, and OE paper engine and cabin air filters."
+  },
+  {
+   "id": "FRS-C-0111",
+   "level": 2,
+   "name": "Fuel & Transmission Filters",
+   "parent_id": "FRS-C-0108",
+   "description": "Inline cleanable micron fuel filters, OE fuel filters/strainers, and automatic transmission filter service kits."
+  },
+  {
+   "id": "FRS-C-0112",
+   "level": 2,
+   "name": "Motor Oil & Lubricants",
+   "parent_id": "FRS-C-0108",
+   "description": "Full-synthetic ester racing oils, high-zinc flat-tappet oils, OE-viscosity motor oils, break-in oils, and assembly lubes."
+  },
+  {
+   "id": "FRS-C-0113",
+   "level": 2,
+   "name": "Gear, Diff & Transmission Fluids",
+   "parent_id": "FRS-C-0108",
+   "description": "Manual transmission synchromesh fluids, LSD gear oils, friction modifiers, ATF, DCT/CVT fluids, and transfer case oils."
+  },
+  {
+   "id": "FRS-C-0114",
+   "level": 2,
+   "name": "Brake Fluid, Coolant & Shop Supplies",
+   "parent_id": "FRS-C-0108",
+   "description": "High-temp DOT 4/5.1 racing and OE brake/clutch fluids, power steering fluid, coolant, additives, cleaners, sealants, and service tools."
+  },
+  {
+   "id": "FRS-C-0115",
+   "level": 1,
+   "name": "Off-Road & Overland",
+   "parent_id": null,
+   "description": "Dedicated 4x4 trail, clearance, armor, recovery, and overland expedition parts."
+  },
+  {
+   "id": "FRS-C-0116",
+   "level": 2,
+   "name": "Lift Kits & Off-Road Suspension",
+   "parent_id": "FRS-C-0115",
+   "description": "Complete suspension lift kits, leveling kits, long-travel arms, bypass/reservoir off-road shocks, and steering stabilizers."
+  },
+  {
+   "id": "FRS-C-0117",
+   "level": 2,
+   "name": "Off-Road Bumpers, Armor & Skids",
+   "parent_id": "FRS-C-0115",
+   "description": "Steel/aluminum winch bumpers, rock sliders, underbody skid plates, differential armor, and chase/bed cages."
+  },
+  {
+   "id": "FRS-C-0118",
+   "level": 2,
+   "name": "Winches & Recovery Gear",
+   "parent_id": "FRS-C-0115",
+   "description": "Synthetic-rope and cable winches, kinetic recovery ropes, tow straps, soft/hard shackles, traction boards, and off-road jacks."
+  },
+  {
+   "id": "FRS-C-0119",
+   "level": 2,
+   "name": "Roof Racks, Tents & Awnings",
+   "parent_id": "FRS-C-0115",
+   "description": "Modular platform roof racks, overland bed racks, hardshell/softshell rooftop tents, and vehicle awnings."
+  },
+  {
+   "id": "FRS-C-0120",
+   "level": 2,
+   "name": "Overland Storage, Snorkels & Camp Gear",
+   "parent_id": "FRS-C-0115",
+   "description": "Raised trail snorkels, diff breathers, cargo drawer systems, fuel/water containers, 12V fridges, trailer hitches, and camp gear."
+  },
+  {
+   "id": "FRS-C-0121",
+   "level": 1,
+   "name": "Powersports",
+   "parent_id": null,
+   "description": "Performance upgrades and replacement parts for UTVs, ATVs, motorcycles, dirt bikes, and snowmobiles."
+  },
+  {
+   "id": "FRS-C-0122",
+   "level": 2,
+   "name": "UTV & ATV Performance",
+   "parent_id": "FRS-C-0121",
+   "description": "Side-by-side and quad exhausts, intakes, turbo/ECU upgrades, CVT clutch kits, heavy-duty axles, and roll cages."
+  },
+  {
+   "id": "FRS-C-0123",
+   "level": 2,
+   "name": "Motorcycle & Dirt Bike Performance",
+   "parent_id": "FRS-C-0121",
+   "description": "Slip-on and full motorcycle exhausts, fuel controllers, quickshifters, rearsets, levers, chains, and sprockets."
+  },
+  {
+   "id": "FRS-C-0124",
+   "level": 2,
+   "name": "Powersports Suspension, Wheels & Tires",
+   "parent_id": "FRS-C-0121",
+   "description": "UTV long-travel and moto suspension components, beadlock ATV/UTV wheels, street moto tires, and sand/trail tires."
+  },
+  {
+   "id": "FRS-C-0125",
+   "level": 2,
+   "name": "Powersports Engine, Brakes & Service",
+   "parent_id": "FRS-C-0121",
+   "description": "Top-end piston/cylinder kits, gaskets, valves, CVT belts, moto/UTV brake pads and rotors, batteries, and filters."
+  },
+  {
+   "id": "FRS-C-0126",
+   "level": 2,
+   "name": "Controls, Body & Trail Accessories",
+   "parent_id": "FRS-C-0121",
+   "description": "Handlebars, grips, handguards, plastics, windshields, doors, roofs, seats, mirrors, UTV winches, and luggage."
+  },
+  {
+   "id": "FRS-C-0127",
+   "level": 1,
+   "name": "Bicycles & Cycling",
+   "parent_id": null,
+   "description": "Covers road, gravel, MTB, BMX, and e-bike performance upgrades alongside everyday replacement bicycle parts."
+  },
+  {
+   "id": "FRS-C-0128",
+   "level": 2,
+   "name": "Bike Drivetrain & Groupsets",
+   "parent_id": "FRS-C-0127",
+   "description": "Electronic and mechanical derailleurs, shifters, cassettes, chains, cranksets, chainrings, power meters, and bottom brackets."
+  },
+  {
+   "id": "FRS-C-0129",
+   "level": 2,
+   "name": "Bike Brakes, Rotors & Pads",
+   "parent_id": "FRS-C-0127",
+   "description": "Hydraulic and mechanical disc brakes, rim calipers, brake levers, Centerlock/6-bolt rotors, pads, and bleed kits."
+  },
+  {
+   "id": "FRS-C-0130",
+   "level": 2,
+   "name": "Bike Forks, Shocks & Dropper Posts",
+   "parent_id": "FRS-C-0127",
+   "description": "MTB suspension forks, rear air and coil shocks, carbon rigid forks, dropper seatposts, remotes, and wiper/seal kits."
+  },
+  {
+   "id": "FRS-C-0131",
+   "level": 2,
+   "name": "Bike Wheels, Tires & Tubeless",
+   "parent_id": "FRS-C-0127",
+   "description": "Carbon and alloy road/gravel/MTB wheelsets, hubs, spokes, folding and wire-bead tires, inner tubes, and tubeless sealant/valves."
+  },
+  {
+   "id": "FRS-C-0132",
+   "level": 2,
+   "name": "Cockpit, Saddles, Pedals & Frames",
+   "parent_id": "FRS-C-0127",
+   "description": "Carbon/alloy handlebars, stems, headsets, grips, bar tape, saddles, clipless and flat pedals, and bicycle framesets."
+  },
+  {
+   "id": "FRS-C-0133",
+   "level": 2,
+   "name": "E-Bike Parts, Bike Racks & Care",
+   "parent_id": "FRS-C-0127",
+   "description": "E-bike motors/mounts/chargers, hitch and roof bike racks, GPS cycling computers, bike lights, chain lubes, and bike tools."
+  },
+  {
+   "id": "FRS-C-0134",
+   "level": 1,
+   "name": "Marine",
+   "parent_id": null,
+   "description": "Replacement and upgrade parts for outboard, sterndrive, inboard boats, and personal watercraft."
+  },
+  {
+   "id": "FRS-C-0135",
+   "level": 2,
+   "name": "Outboard & Sterndrive Engine Parts",
+   "parent_id": "FRS-C-0134",
+   "description": "Water pump impellers, marine gasket sets, carb/EFI parts, marine starters/alternators, ignition parts, and sacrificial anodes."
+  },
+  {
+   "id": "FRS-C-0136",
+   "level": 2,
+   "name": "Propellers, Steering & Trim",
+   "parent_id": "FRS-C-0134",
+   "description": "Stainless steel and aluminum propellers, hub kits, hydraulic and rotary helm steering, control cables, and trim tabs/motors."
+  },
+  {
+   "id": "FRS-C-0137",
+   "level": 2,
+   "name": "Bilge, Plumbing & Marine Fuel",
+   "parent_id": "FRS-C-0134",
+   "description": "Bilge, washdown, and livewell pumps, fuel-water separators, marine fuel tanks/lines, thru-hull fittings, and marine sanitation."
+  },
+  {
+   "id": "FRS-C-0138",
+   "level": 2,
+   "name": "Marine Electrical, Lights & Gauges",
+   "parent_id": "FRS-C-0134",
+   "description": "Marine battery switches, onboard chargers, navigation and underwater LED lights, marine gauges, sonar, VHF, and marine audio."
+  },
+  {
+   "id": "FRS-C-0139",
+   "level": 2,
+   "name": "Anchoring, Docking & Deck Hardware",
+   "parent_id": "FRS-C-0134",
+   "description": "Anchors, windlasses, dock lines, fenders, cleats, boarding ladders, boat seats, bimini/boat covers, and boat trailer parts."
+  }
+ ]
+}
