@@ -12,9 +12,9 @@ review-once (box) ── queue → research agent → 3-model panel → comment 
 maintainer ── reviews PR, CI runs scripts/validate.py ── merges ── builds and deploys (manual)
 ```
 
-## 1. The website part (`contrib/worker`, `contrib/site`)
+## 1. The website part (`contrib/worker`, `contrib/widget`)
 
-- **Button.** `contrib/site/suggest.js` adds "Suggest a change" to the header and a "Suggest a change / report an issue" button to every term page. `contrib/site/inject.py` (run by `scripts/build_site.py`) copies it to `site/suggest.js`, creates `site/suggest/index.html` and adds one script tag to each page. If the markup of the site changes, only this widget needs a look.
+- **Button.** `contrib/widget/suggest.js` adds "Suggest a change" to the header and a "Suggest a change / report an issue" button to every term page. `contrib/widget/inject.py` (run by `scripts/build_site.py`) copies it to `site/suggest.js`, creates `site/suggest/index.html` and adds one script tag to each page. If the markup of the site changes, only this widget needs a look.
 - **Form.** Type (new term, rename, synonym, mapping fix, move, other), term id, the proposal, a source link, and an email.
 - **Email check.** The visitor asks for a 6-digit code, sent by Resend from `no-reply@frsport.com`. The code lasts 10 minutes and 5 tries. A verified visitor gets a 30-day session cookie (HttpOnly). Verified emails are stored only in the Worker's D1 database (`verified_emails`). The email is never shown publicly and never sent to GitHub. GitHub shows only a hashed reference such as `u_3fa91c02be`.
 - **Limits.** Per email: 5 proposals a day and 5 codes an hour. Per IP (hashed): 10 proposals and 20 codes a day. Global: 200 proposals a day. Cloudflare Turnstile guards the code request. A hidden honeypot field catches simple bots. Text that names licensed catalogs is refused.
@@ -86,7 +86,7 @@ The Claude slot of the panel uses `claude-pool`. If every Claude login has expir
 1. Copy `contrib/` to the new repo. Replace `contrib/review/rubric.md` with that project's rules and `AGENTS.md` with its rules.
 2. Edit `contrib/review/config.json`: `project`, `repo`, `maintainers`, `data_files`, `validate_cmd`, model slots.
 3. Edit `contrib/worker/wrangler.jsonc`: Worker names, `REPO`, `FROM_EMAIL`, D1 names. Create a new D1 database and new secrets named `FRSPORT_<PROJECT>_...`. Create a new Turnstile widget.
-4. Edit `contrib/review/apply_change.py` for the project's data format (the ops), and `contrib/site/inject.py` if the site layout differs.
+4. Edit `contrib/review/apply_change.py` for the project's data format (the ops), and `contrib/widget/inject.py` if the site layout differs.
 5. Create the labels `proposal`, `panel:approved`, `panel:rejected`, `panel:needs-info`, `panel:error`, `panel:recheck` (`apply_outbox.py` creates them on first use).
 6. The Codex permission profiles in `contrib/review/codex-profiles/` go into each `CODEX_HOME` as `taxreview.config.toml` and `taxreview-off.config.toml`.
 

@@ -126,6 +126,6 @@ w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://
 print('pages', len(urls), 'files', sum(1 for _ in OUT.rglob('*') if _.is_file()))
 
 # Optional contribution widget (see docs/CONTRIBUTIONS.md). No-op when contrib/ is absent.
-_inject = ROOT / 'contrib' / 'site' / 'inject.py'
+_inject = ROOT / 'contrib' / 'widget' / 'inject.py'
 if _inject.exists():
     import runpy; runpy.run_path(str(_inject))

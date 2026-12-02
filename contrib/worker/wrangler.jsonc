@@ -1,6 +1,6 @@
 {
   // Contribution gateway + static site. Top level = PREVIEW Worker (workers.dev).
-  // Build the site first: python3 scripts/build_site.py (it also runs contrib/site/inject.py).
+  // Build the site first: python3 scripts/build_site.py (it also runs contrib/widget/inject.py).
   // Deploy preview: npx wrangler@4 deploy --config contrib/worker/wrangler.jsonc
   // LIVE (maintainer only, after review): see docs/CONTRIBUTIONS.md "Promote to live".
   "name": "frsport-taxonomy-preview",
