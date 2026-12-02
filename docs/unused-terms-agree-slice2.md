@@ -38,3 +38,22 @@ Clear filing mistakes from this slice were corrected before asking to put it liv
 Active terms after these fixes: 6,441 (6,543 records including redirects). Borderline position cases (hatch already being rear; "Upper Engine" as a product phrase) are left for a later Astra review.
 
 Also in this change: "HPS Cold Air Intake" and "HPS Short Ram Intake" stay searchable on FRS-T-0001 and FRS-T-0002, but are tagged as brand names (`brand:HPS`) rather than general synonyms.
+
+
+## Near-duplicate merges (2 December 2026)
+
+After this slice was rebased onto the live dedupe (PR #25), 11 more slice-2-only duplicates were merged into existing terms. The older id and the common shopper name were kept; the other id redirects.
+
+- FRS-T-5640 Dpf Pressure Sensor Line → FRS-T-3991 DPF Pressure Sensor Lines
+- FRS-T-6535 Headlight Wiper Motors → FRS-T-4206 Headlight Wiper Motor
+- FRS-T-6387 Transmission Control Valve Springs → FRS-T-1108 Transmission Valve Body Springs
+- FRS-T-5500 Wiring Harness Clips and Mounting Hardware → FRS-T-3641 Wiring Harness Clips
+- FRS-T-5714 Wiring Harness Retainer Clips → FRS-T-3641 Wiring Harness Clips
+- FRS-T-6388 Transmission Valve Bore Plugs → FRS-T-3646 Valve Body End Plugs
+- FRS-T-5659 Timing Gear and Chain Idler Bearings → FRS-T-4006 Timing Idler Gear Bearings
+- FRS-T-5766 Parking and Backup Cameras → FRS-T-4061 Backup Camera
+- FRS-T-5974 Power Steering Assist Control Valves → FRS-T-4262 Power Steering Control Valve
+- FRS-T-5616 Secondary Air Pump Mount Bushings → FRS-T-5611 (renamed from Smog Pump Vibration Isolators)
+- FRS-T-6437 Differential Repair Sleeves → FRS-T-6395 Differential Seal Repair Sleeves
+
+Active terms after these merges: 6,389 (6,543 records including redirects). PR #24 is still not merged.

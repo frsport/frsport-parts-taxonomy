@@ -35520,7 +35520,12 @@
         "Transmission control valve spring",
         "Valve body return spring",
         "Converter clutch control spring",
-        "Torque signal damper spring"
+        "Torque signal damper spring",
+        "Transmission Control Valve Springs",
+        "valve body spring",
+        "accumulator valve spring",
+        "clutch exhaust valve spring",
+        "valve bias spring"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -116909,7 +116914,24 @@
         "wire loom clip",
         "wiring harness holder",
         "wire harness retaining clip",
-        "wiper harness clip"
+        "wiper harness clip",
+        "Wiring Harness Clips and Mounting Hardware",
+        "Wire Routing Clamps",
+        "Harness Bracket Bolts",
+        "Wiring Loom Fasteners",
+        "Wiring Harness Retainers",
+        "Harness Clip Mounting Nuts",
+        "Wire Routing Clips",
+        "Harness mounting nuts",
+        "Harness retainer bolts",
+        "Loom clamp bolts",
+        "Wire Holders",
+        "Cable Clips",
+        "Wire Retaining Clips",
+        "Wiring Harness Retainer Clips",
+        "Engine harness clips",
+        "Wiring loom retainers",
+        "Harness routing clips"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -117082,7 +117104,11 @@
         "Transmission valve bore plug",
         "Valve body bore plug",
         "Shift valve end plug",
-        "Valve body end cap"
+        "Valve body end cap",
+        "Transmission Valve Bore Plugs",
+        "accumulator valve plug",
+        "clutch regulator end plug",
+        "clutch piston exhaust valve plug"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -128169,7 +128195,10 @@
       "synonyms": [
         "DPF Pressure Sensor Pipes & Lines",
         "DPF Differential Pressure Tube",
-        "DPF Delta-P Sensor Hose & Tube"
+        "DPF Delta-P Sensor Hose & Tube",
+        "Dpf Pressure Sensor Line",
+        "Particulate Filter Pressure Pipe",
+        "DPF Pressure Sensing Tube"
       ],
       "category": {
         "id": "FRS-C-0015",
@@ -128652,7 +128681,11 @@
         "Camshaft & Timing Idler Gear Bearings",
         "Camshaft Idler Gear Bearing",
         "Timing Idler Gear Needle Bearing",
-        "Cam Gear Idler Bushing & Bearing"
+        "Cam Gear Idler Bushing & Bearing",
+        "Timing Gear and Chain Idler Bearings",
+        "Timing idler gear bearing",
+        "Timing chain idler sprocket bearing",
+        "Engine idler gear bearing"
       ],
       "category": {
         "id": "FRS-C-0036",
@@ -130031,7 +130064,12 @@
       "name": "Backup Camera",
       "definition": "A Backup Camera is the part shoppers and mechanics know by that name, filed under Audio, Video & Navigation, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Parking Assist Camera"
+        "Parking Assist Camera",
+        "Parking and Backup Cameras",
+        "Rear View Camera",
+        "Reverse Camera",
+        "Backup Camera Kit",
+        "Backup Camera and Mirror Monitor Kit"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -130044,7 +130082,8 @@
       "vehicle_types": [
         "car",
         "light_truck",
-        "hd_truck"
+        "hd_truck",
+        "rv"
       ]
     },
     {
@@ -132748,7 +132787,11 @@
       "name": "Headlight Wiper Motor",
       "definition": "A Headlight Wiper Motor is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Headlight Wiper Motor Only"
+        "Headlight Wiper Motor Only",
+        "Headlight Wiper Motors",
+        "Headlamp Wiper Motor",
+        "Headlight Wiper Drive Motor",
+        "Headlight Wiper Motor Assembly"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -133742,7 +133785,11 @@
       "id": "FRS-T-4262",
       "name": "Power Steering Control Valve",
       "definition": "A Power Steering Control Valve is the part shoppers and mechanics know by that name, filed under Steering Gear & Linkage, excluding related hardware and assemblies sold separately.",
-      "synonyms": [],
+      "synonyms": [
+        "Power Steering Assist Control Valves",
+        "steering ram control valve",
+        "hydraulic steering directional valve"
+      ],
       "category": {
         "id": "FRS-C-0057",
         "name": "Suspension & Steering"
@@ -160636,7 +160683,6 @@
     {
       "id": "FRS-T-5500",
       "name": "Wiring Harness Clips and Mounting Hardware",
-      "definition": "A Wiring Harness Clips and Mounting Hardware is the wiring or connector used for that circuit, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Wire Loom Clips",
         "Harness Retainers",
@@ -160655,23 +160701,7 @@
         "Wiring Harness Clips",
         "Wire Retaining Clips"
       ],
-      "category": {
-        "id": "FRS-C-0102",
-        "name": "Electrical & Electronics"
-      },
-      "subcategory": {
-        "id": "FRS-C-0107",
-        "name": "Wiring & Connectors"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck",
-        "motorcycle",
-        "atv_utv",
-        "marine",
-        "rv"
-      ]
+      "merged_into": "FRS-T-3641"
     },
     {
       "id": "FRS-T-5501",
@@ -163257,12 +163287,16 @@
     },
     {
       "id": "FRS-T-5611",
-      "name": "Smog Pump Vibration Isolators",
+      "name": "Secondary Air Pump Mount Bushings",
       "definition": "A Smog Pump Vibration Isolators is the unit that moves fluid or air in that system, excluding related hardware and assemblies sold separately.",
       "synonyms": [
+        "Smog Pump Vibration Isolators",
         "Secondary air pump mount bushing",
         "Air injection pump rubber isolator",
-        "Smog pump mounting insulator"
+        "Smog pump mounting insulator",
+        "Smog Pump Mount Bushing",
+        "Air Injection Pump Isolator",
+        "Secondary Air Pump Bracket Bushing"
       ],
       "category": {
         "id": "FRS-C-0015",
@@ -163370,24 +163404,12 @@
     {
       "id": "FRS-T-5616",
       "name": "Secondary Air Pump Mount Bushings",
-      "definition": "A Secondary Air Pump Mount Bushings is the unit that moves fluid or air in that system, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Smog Pump Mount Bushing",
         "Air Injection Pump Isolator",
         "Secondary Air Pump Bracket Bushing"
       ],
-      "category": {
-        "id": "FRS-C-0015",
-        "name": "Exhaust & Emissions"
-      },
-      "subcategory": {
-        "id": "FRS-C-0020",
-        "name": "Catalytic Converters & Emissions"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ]
+      "merged_into": "FRS-T-5611"
     },
     {
       "id": "FRS-T-5617",
@@ -163934,26 +163956,12 @@
     {
       "id": "FRS-T-5640",
       "name": "Dpf Pressure Sensor Line",
-      "definition": "A Dpf Pressure Sensor Line senses or controls that circuit on the vehicle, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "DPF Differential Pressure Tube",
         "Particulate Filter Pressure Pipe",
         "DPF Pressure Sensing Tube"
       ],
-      "category": {
-        "id": "FRS-C-0015",
-        "name": "Exhaust & Emissions"
-      },
-      "subcategory": {
-        "id": "FRS-C-0020",
-        "name": "Catalytic Converters & Emissions"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck",
-        "rv"
-      ]
+      "merged_into": "FRS-T-3991"
     },
     {
       "id": "FRS-T-5641",
@@ -164372,25 +164380,12 @@
     {
       "id": "FRS-T-5659",
       "name": "Timing Gear and Chain Idler Bearings",
-      "definition": "A Timing Gear and Chain Idler Bearings is the part shoppers and mechanics know by that name, filed under Timing & Belt Drive, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Timing idler gear bearing",
         "Timing chain idler sprocket bearing",
         "Engine idler gear bearing"
       ],
-      "category": {
-        "id": "FRS-C-0036",
-        "name": "Engine"
-      },
-      "subcategory": {
-        "id": "FRS-C-0040",
-        "name": "Timing & Belt Drive"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4006"
     },
     {
       "id": "FRS-T-5660",
@@ -165632,29 +165627,13 @@
     {
       "id": "FRS-T-5714",
       "name": "Wiring Harness Retainer Clips",
-      "definition": "A Wiring Harness Retainer Clips is the wiring or connector used for that circuit, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Wire loom clips",
         "Engine harness clips",
         "Wiring loom retainers",
         "Harness routing clips"
       ],
-      "category": {
-        "id": "FRS-C-0102",
-        "name": "Electrical & Electronics"
-      },
-      "subcategory": {
-        "id": "FRS-C-0107",
-        "name": "Wiring & Connectors"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck",
-        "motorcycle",
-        "atv_utv",
-        "rv"
-      ]
+      "merged_into": "FRS-T-3641"
     },
     {
       "id": "FRS-T-5715",
@@ -166828,7 +166807,6 @@
     {
       "id": "FRS-T-5766",
       "name": "Parking and Backup Cameras",
-      "definition": "A Parking and Backup Cameras is the part shoppers and mechanics know by that name, filed under Audio, Video & Navigation, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Rear View Camera",
         "Reverse Camera",
@@ -166836,20 +166814,7 @@
         "Backup Camera Kit",
         "Backup Camera and Mirror Monitor Kit"
       ],
-      "category": {
-        "id": "FRS-C-0102",
-        "name": "Electrical & Electronics"
-      },
-      "subcategory": {
-        "id": "FRS-C-0142",
-        "name": "Audio, Video & Navigation"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck",
-        "rv"
-      ]
+      "merged_into": "FRS-T-4061"
     },
     {
       "id": "FRS-T-5767",
@@ -171756,25 +171721,12 @@
     {
       "id": "FRS-T-5974",
       "name": "Power Steering Assist Control Valves",
-      "definition": "A Power Steering Assist Control Valves is the part shoppers and mechanics know by that name, filed under Steering Gear & Linkage, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "power steering control valve",
         "steering ram control valve",
         "hydraulic steering directional valve"
       ],
-      "category": {
-        "id": "FRS-C-0057",
-        "name": "Suspension & Steering"
-      },
-      "subcategory": {
-        "id": "FRS-C-0065",
-        "name": "Steering Gear & Linkage"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4262"
     },
     {
       "id": "FRS-T-5975",
@@ -182244,48 +182196,24 @@
     {
       "id": "FRS-T-6387",
       "name": "Transmission Control Valve Springs",
-      "definition": "A Transmission Control Valve Springs is the part shoppers and mechanics know by that name, filed under Transmissions & Transfer Cases, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "valve body spring",
         "accumulator valve spring",
         "clutch exhaust valve spring",
         "valve bias spring"
       ],
-      "category": {
-        "id": "FRS-C-0050",
-        "name": "Drivetrain"
-      },
-      "subcategory": {
-        "id": "FRS-C-0055",
-        "name": "Transmissions & Transfer Cases"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ]
+      "merged_into": "FRS-T-1108"
     },
     {
       "id": "FRS-T-6388",
       "name": "Transmission Valve Bore Plugs",
-      "definition": "A Transmission Valve Bore Plugs is the part shoppers and mechanics know by that name, filed under Transmissions & Transfer Cases, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "valve body end plug",
         "accumulator valve plug",
         "clutch regulator end plug",
         "clutch piston exhaust valve plug"
       ],
-      "category": {
-        "id": "FRS-C-0050",
-        "name": "Drivetrain"
-      },
-      "subcategory": {
-        "id": "FRS-C-0055",
-        "name": "Transmissions & Transfer Cases"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ]
+      "merged_into": "FRS-T-3646"
     },
     {
       "id": "FRS-T-6389",
@@ -182428,7 +182356,10 @@
       "synonyms": [
         "differential shaft repair sleeve",
         "diff seal wear sleeve",
-        "final drive seal repair sleeve"
+        "final drive seal repair sleeve",
+        "Differential Repair Sleeves",
+        "Transaxle differential repair sleeve",
+        "Differential seal repair sleeve"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -183370,24 +183301,12 @@
     {
       "id": "FRS-T-6437",
       "name": "Differential Repair Sleeves",
-      "definition": "A Differential Repair Sleeves is the part shoppers and mechanics know by that name, filed under Differentials & Gears, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Transaxle differential repair sleeve",
         "Diff seal wear sleeve",
         "Differential seal repair sleeve"
       ],
-      "category": {
-        "id": "FRS-C-0050",
-        "name": "Drivetrain"
-      },
-      "subcategory": {
-        "id": "FRS-C-0052",
-        "name": "Differentials & Gears"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ]
+      "merged_into": "FRS-T-6395"
     },
     {
       "id": "FRS-T-6438",
@@ -185611,24 +185530,12 @@
     {
       "id": "FRS-T-6535",
       "name": "Headlight Wiper Motors",
-      "definition": "A Headlight Wiper Motors is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Headlamp Wiper Motor",
         "Headlight Wiper Drive Motor",
         "Headlight Wiper Motor Assembly"
       ],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ]
+      "merged_into": "FRS-T-4206"
     },
     {
       "id": "FRS-T-6536",
