@@ -19,7 +19,7 @@ base = SITE / 'about' / 'index.html'
 if base.exists():
     h = base.read_text()
     h = re.sub(r'<title>.*?</title>', '<title>Suggest a change | FR SPORT Parts Taxonomy</title>', h, count=1, flags=re.S)
-    h, n = re.subn(r'<main class="w">.*?</main>', lambda m: '<main class="w">' + MAIN + '</main>', h, count=1, flags=re.S)
+    h, n = re.subn(r'<main\b[^>]*>.*?</main>', lambda m: '<main id="main-content" tabindex="-1" class="w">' + MAIN + '</main>', h, count=1, flags=re.S)
     if n == 0:
         h = None
 else:

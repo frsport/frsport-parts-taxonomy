@@ -62,7 +62,7 @@ def site_frame(version):
                 site_footer(version), '<link rel="stylesheet" href="/assets/content.css">')
     header = f'''<a class="skip-link" href="#node-detail">Skip to details</a>
 <header class="site-header"><div class="header-inner">
-<a class="brand" href="/">FR SPORT <span>Parts Taxonomy</span></a>
+<a class="brand" href="/"><img class="fr-logo" src="/assets/frsport_rect_logo.svg" width="198" height="27" alt="FR SPORT"><span>Parts Taxonomy</span></a>
 <nav aria-label="Site"><a href="/explorer/" aria-current="location">Explorer</a><a href="/about/">About</a></nav>
 <span class="release">Release {escape(version)}</span></div></header>'''
     return header, '', ''
@@ -73,6 +73,11 @@ def shell(title, description, frame, detail, root_links):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | FR SPORT Parts Taxonomy</title><meta name="description" content="{escape(description)}">
+<link rel="icon" href="/assets/thumbnailSq2.png" type="image/png" sizes="200x200">
+<link rel="apple-touch-icon" href="/assets/thumbnailSq2.png">
+<meta property="og:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
+<meta property="og:image:width" content="200"><meta property="og:image:height" content="200">
+<meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
 <link rel="stylesheet" href="/explorer/explorer.css">{frame_style}<script defer src="/explorer/explorer.js"></script></head>
 <body>{header}
 <div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">

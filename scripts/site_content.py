@@ -16,8 +16,12 @@ GUIDES = {
 }
 
 
+# Official FR SPORT marks from the frsport.com header / Shopify Files.
+# Header wordmark: cdn/shop/files/frsport_rect_logo.svg?v=1766029801
+# Square mark used as the frsport.com favicon and og:image: thumbnailSq2_229647c7-5ad8-43cc-8e1c-bf6aec3725fd.png?v=1625176618
 def wordmark():
-    return '<span class="wordmark"><i aria-hidden="true"></i>FR SPORT</span>'
+    return ('<img class="fr-logo" src="/assets/frsport_rect_logo.svg" width="198" height="27" '
+            'alt="FR SPORT">')
 
 
 def site_header(active="", skip_target="main-content", browse_url="/#categories"):
@@ -48,6 +52,11 @@ def layout(title, body, desc, *, version, active="", main_class="w", browse_url=
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(desc or title)}">
 <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/content.css">
+<link rel="icon" href="/assets/thumbnailSq2.png" type="image/png" sizes="200x200">
+<link rel="apple-touch-icon" href="/assets/thumbnailSq2.png">
+<meta property="og:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
+<meta property="og:image:width" content="200"><meta property="og:image:height" content="200">
+<meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
 </head><body>
 {site_header(active, browse_url=browse_url)}
 <main id="main-content" tabindex="-1" class="{main_class}">{body}</main>

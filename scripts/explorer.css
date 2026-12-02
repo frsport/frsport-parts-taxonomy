@@ -75,13 +75,7 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; }
   line-height: 1.2;
   text-decoration: none;
 }
-.brand::before {
-  content: "";
-  width: .45em;
-  height: .78em;
-  border-inline: .14em solid #fa575b;
-  transform: skewX(-16deg);
-}
+.brand .fr-logo { height: 1.7rem; width: auto; }
 .brand span {
   padding-left: .8rem;
   margin-left: .12rem;
