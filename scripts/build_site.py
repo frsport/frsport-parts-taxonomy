@@ -124,3 +124,8 @@ w('robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://taxonomy.frsport.com/
 urls = ['', 'search/', 'about/'] + [f'c/{c["id"]}/' for c in cats] + [f't/{t["id"]}/' for t in terms]
 w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://taxonomy.frsport.com/{u}</loc></url>' for u in urls) + '</urlset>\n')
 print('pages', len(urls), 'files', sum(1 for _ in OUT.rglob('*') if _.is_file()))
+
+# Optional contribution widget (see docs/CONTRIBUTIONS.md). No-op when contrib/ is absent.
+_inject = ROOT / 'contrib' / 'site' / 'inject.py'
+if _inject.exists():
+    import runpy; runpy.run_path(str(_inject))
