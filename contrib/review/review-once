@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# review-once: process anything new in the contribution queue, then exit. Safe to run often (it skips finished items).
+# Run on the box:  bash contrib/review/review-once            (dry check: add --dry-run)
+# Env: TAXONOMY_WORKER_URL = site Worker base URL (for the queue step). TAXONOMY_REVIEW_STATE = state dir.
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$HERE/review_once.py" "$@"

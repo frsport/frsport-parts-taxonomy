@@ -1,0 +1,14 @@
+{
+  // taxonomy.frsport.com: static assets only (no Worker script). Build first: python3 scripts/build_site.py
+  "name": "frsport-taxonomy",
+  "compatibility_date": "2026-11-01",
+  "account_id": "648186603671b24f10fe4b90e98c2d82",
+  "assets": {
+    "directory": "./site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "taxonomy.frsport.com", "custom_domain": true }]
+}

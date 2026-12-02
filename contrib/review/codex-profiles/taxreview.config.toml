@@ -1,0 +1,24 @@
+# Permission profile for the taxonomy review panel (read-only research): write only the scratch cwd, deny credential dirs.
+# Install: cp to $CODEX_HOME/taxreview.config.toml for each Codex account. Use with: codex exec -p taxreview
+default_permissions = "taxreview"
+[permissions.taxreview]
+description = "Taxonomy review: scratch cwd only, deny credentials, network=true"
+extends = ":workspace"
+[permissions.taxreview.network]
+enabled = true
+[permissions.taxreview.filesystem]
+"/home/box/.codex" = "deny"
+"/home/box/.codex-2" = "deny"
+"/home/box/.codex-3" = "deny"
+"/home/box/.ssh" = "deny"
+"/home/box/.config" = "deny"
+"/home/box/.claude" = "deny"
+"/home/box/.claude-dn" = "deny"
+"/home/box/.claude-grip" = "deny"
+"/home/box/.claude-sales" = "deny"
+"/home/box/.claude-dn-team" = "deny"
+"/home/box/.gemini" = "deny"
+"/home/box/google-cloud-sdk" = "deny"
+"/cursor" = "deny"
+"/workspace/*tok*" = "deny"
+"/workspace/shopify-auth" = "deny"

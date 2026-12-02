@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""Validate data/terms.json and data/categories.json. Exit 1 on any error. No network."""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+VT = {'car', 'light_truck', 'hd_truck', 'motorcycle', 'scooter', 'atv_utv',
+      'snowmobile', 'pwc', 'marine', 'rv', 'bicycle_ebike'}
+POSITIONS = {'Front', 'Rear', 'Left', 'Right', 'Upper', 'Lower', 'Inner', 'Outer'}
+TERM_KEYS = {'id', 'name', 'definition', 'synonyms', 'category', 'subcategory', 'vehicle_types'}
+CAT_KEYS = {'id', 'level', 'name', 'parent_id', 'description'}
+BANNED = re.compile(r'pies|pcdb|aces|vcdb|padb|autocare|auto_care', re.I)
+ROOT_KEYS = {'name', 'version', 'license', 'homepage', 'repository', 'term_count', 'category_count',
+             'shopify_taxonomy_version', 'google_taxonomy_version', 'google_mapping_source'}
+
+
+def has_text(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def normalized(value):
+    return value.strip().casefold()
+
+
+def check_fields(record, required, path, errors, optional=()):
+    missing = required - record.keys()
+    extra = record.keys() - required - set(optional)
+    if missing:
+        errors.append(f'{path}: missing fields {sorted(missing)}')
+    if extra:
+        errors.append(f'{path}: unexpected fields {sorted(extra)}')
+
+
+def walk_keys(value, path, errors):
+    if isinstance(value, dict):
+        for key, item in value.items():
+            if BANNED.search(key):
+                errors.append(f'{path}.{key}: licensed-data field name')
+            walk_keys(item, f'{path}.{key}', errors)
+    elif isinstance(value, list):
+        for index, item in enumerate(value):
+            walk_keys(item, f'{path}[{index}]', errors)
+
+
+def records_by_id(root, key, prefix, errors):
+    if not isinstance(root, dict):
+        errors.append(f'{key}.json: expected an object')
+        return {}
+    check_fields(root, ROOT_KEYS | {key}, f'{key}.json', errors)
+    walk_keys(root, f'{key}.json', errors)
+    for field in ROOT_KEYS:
+        if field in {'term_count', 'category_count'}:
+            if type(root.get(field)) is not int:
+                errors.append(f'{key}.json: {field} must be an integer')
+        elif not has_text(root.get(field)):
+            errors.append(f'{key}.json: {field} must be a nonempty string')
+    if root.get('repository') != 'https://github.com/frsport/frsport-parts-taxonomy':
+        errors.append(f'{key}.json: repository URL changed')
+
+    rows = root.get(key)
+    records = {}
+    if not isinstance(rows, list):
+        errors.append(f'{key}.json: {key} must be an array')
+        return records
+    for index, row in enumerate(rows):
+        if not isinstance(row, dict):
+            errors.append(f'{key}[{index}]: expected an object')
+            continue
+        rid = row.get('id')
+        if not isinstance(rid, str) or not re.fullmatch(prefix + r'[0-9]{4,}', rid):
+            errors.append(f'{key}[{index}]: invalid id')
+            continue
+        if rid in records:
+            errors.append(f'{key}[{index}]: duplicate id {rid}')
+            continue
+        if not has_text(row.get('name')):
+            errors.append(f'{rid}: name must be a nonempty string')
+        records[rid] = row
+    for number in range(1, len(rows) + 1):
+        rid = f'{prefix}{number:04d}'
+        if rid not in records:
+            errors.append(f'{key}.json: missing sequential id {rid}')
+    return records
+
+
+def check_redirect(row, records, fields, errors):
+    rid = row['id']
+    check_fields(row, fields, rid, errors)
+    target_id = row['merged_into']
+    if not isinstance(target_id, str) or target_id not in records:
+        errors.append(f'{rid}: merged_into must reference an existing id of the same kind')
+        return
+    target = records[target_id]
+    if 'merged_into' in target:
+        errors.append(f'{rid}: merged_into must point directly to an active record')
+        return
+    return target
+
+
+def check_categories(cats, errors):
+    names = {}
+    for cid, row in cats.items():
+        if 'merged_into' in row:
+            check_redirect(row, cats, {'id', 'name', 'merged_into'}, errors)
+            continue
+        check_fields(row, CAT_KEYS, cid, errors)
+        if not has_text(row.get('description')):
+            errors.append(f'{cid}: description must be a nonempty string')
+        level = row.get('level')
+        parent = row.get('parent_id')
+        if type(level) is not int or level not in (1, 2):
+            errors.append(f'{cid}: level must be 1 or 2')
+        elif level == 1 and parent is not None:
+            errors.append(f'{cid}: a top category must have a null parent_id')
+        elif level == 2:
+            parent_row = cats.get(parent, {}) if isinstance(parent, str) else {}
+            if parent_row.get('level') != 1 or 'merged_into' in parent_row:
+                errors.append(f'{cid}: subcategory must have an active top category as its parent')
+        if has_text(row.get('name')) and (parent is None or isinstance(parent, str)):
+            key = (parent, normalized(row['name']))
+            if key in names:
+                errors.append(f'{cid}: duplicate sibling name with {names[key]}')
+            names[key] = cid
+
+
+def text_list(row, key, path, errors):
+    values = row.get(key)
+    if not isinstance(values, list) or not all(has_text(value) for value in values):
+        errors.append(f'{path}: {key} must be an array of nonempty strings')
+        return []
+    if len({normalized(value) for value in values}) != len(values):
+        errors.append(f'{path}: duplicate {key}')
+    return values
+
+
+def check_term_path(row, cats, errors):
+    refs = {}
+    for level, key in enumerate(('category', 'subcategory'), start=1):
+        ref = row.get(key)
+        if not isinstance(ref, dict) or set(ref) != {'id', 'name'} or not has_text(ref.get('id')):
+            errors.append(f'{row["id"]}: {key} requires an id and name')
+            continue
+        node = cats.get(ref['id'], {})
+        if node.get('level') != level or 'merged_into' in node or node.get('name') != ref['name']:
+            errors.append(f'{row["id"]}: {key} must match an active level {level} id and name')
+            continue
+        refs[key] = node
+    if len(refs) == 2 and refs['subcategory'].get('parent_id') != refs['category']['id']:
+        errors.append(f'{row["id"]}: subcategory belongs to a different category')
+
+
+def check_attributes(row, errors):
+    attrs = row['attributes']
+    tid = row['id']
+    if not isinstance(attrs, dict) or set(attrs) != {'position'}:
+        errors.append(f'{tid}: attributes must contain exactly position')
+        return
+    positions = text_list(attrs, 'position', f'{tid}.attributes', errors)
+    if not positions or set(positions) - POSITIONS:
+        errors.append(f'{tid}: position must contain one or more supported position values')
+
+
+def check_links(row, errors):
+    for key, fields in (('shopify', {'id', 'gid', 'path'}), ('google', {'id', 'path'})):
+        if key not in row:
+            continue
+        link = row[key]
+        if not isinstance(link, dict) or set(link) != fields or not all(has_text(v) for v in link.values()):
+            errors.append(f'{row["id"]}: {key} requires nonempty string fields {sorted(fields)}')
+            continue
+        if key == 'shopify' and link['gid'] != f'gid://shopify/TaxonomyCategory/{link["id"]}':
+            errors.append(f'{row["id"]}: Shopify gid must match its id')
+        if key == 'google' and 'shopify' not in row:
+            errors.append(f'{row["id"]}: Google link requires a Shopify link')
+
+
+def check_terms(terms, cats, errors):
+    names = {}
+    for tid, row in terms.items():
+        synonyms = text_list(row, 'synonyms', tid, errors)
+        name = normalized(row['name']) if has_text(row.get('name')) else ''
+        if name in {normalized(s) for s in synonyms}:
+            errors.append(f'{tid}: synonyms repeat the name')
+        if 'merged_into' in row:
+            target = check_redirect(row, terms, {'id', 'name', 'synonyms', 'merged_into'}, errors)
+            if target:
+                aliases = target.get('synonyms')
+                if isinstance(aliases, list):
+                    labels = [target.get('name'), *aliases]
+                    if name not in {normalized(label) for label in labels if has_text(label)}:
+                        errors.append(f'{tid}: canonical term must preserve the old name')
+            continue
+        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes'})
+        if name in names:
+            errors.append(f'{tid}: duplicate canonical name with {names[name]}')
+        names[name] = tid
+        if not has_text(row.get('definition')):
+            errors.append(f'{tid}: definition must be a nonempty string')
+        check_term_path(row, cats, errors)
+        unknown = set(text_list(row, 'vehicle_types', tid, errors)) - VT
+        if unknown:
+            errors.append(f'{tid}: unknown vehicle types {sorted(unknown)}')
+        if 'attributes' in row:
+            check_attributes(row, errors)
+        check_links(row, errors)
+
+
+def validate(terms_root, cats_root):
+    errors = []
+    terms = records_by_id(terms_root, 'terms', 'FRS-T-', errors)
+    cats = records_by_id(cats_root, 'categories', 'FRS-C-', errors)
+    for root in (terms_root, cats_root):
+        if isinstance(root, dict):
+            for field, count in [('term_count', len(terms)), ('category_count', len(cats))]:
+                if root.get(field) != count:
+                    errors.append(f'{field} must equal {count} including redirects')
+    check_categories(cats, errors)
+    check_terms(terms, cats, errors)
+    return errors
+
+
+if __name__ == '__main__':
+    terms_root = json.loads((ROOT / 'data/terms.json').read_text(encoding='utf-8'))
+    cats_root = json.loads((ROOT / 'data/categories.json').read_text(encoding='utf-8'))
+    errors = validate(terms_root, cats_root)
+    for error in errors[:200]:
+        print('ERROR', error)
+    term_count = len(terms_root['terms']) if isinstance(terms_root, dict) and isinstance(terms_root.get('terms'), list) else 0
+    category_count = len(cats_root['categories']) if isinstance(cats_root, dict) and isinstance(cats_root.get('categories'), list) else 0
+    print(f'{term_count} terms, {category_count} categories, {len(errors)} errors')
+    sys.exit(1 if errors else 0)
