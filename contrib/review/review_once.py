@@ -10,7 +10,7 @@ GitHub writes go through the outbox (JSON actions) and are applied with `apply_o
 GITHUB_TOKEN is available the outbox is applied at the end of the run; otherwise run apply_outbox.py on a machine with gh.
 Usage: review_once.py [--dry-run] [--only N] [--max-items N] [--no-apply] [--no-queue]
 """
-import argparse, base64, concurrent.futures as cf, difflib, fcntl, hashlib, html, ipaddress, json, os, pathlib, re, shutil, socket, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
+import argparse, threading, base64, concurrent.futures as cf, difflib, fcntl, hashlib, html, ipaddress, json, os, pathlib, re, shutil, socket, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
 CFG = json.load(open(HERE / 'config.json'))
@@ -37,8 +37,11 @@ def jload(p, d):
 def jsave(p, o):
     p.parent.mkdir(parents=True, exist_ok=True); tmp = p.with_suffix('.tmp'); tmp.write_text(json.dumps(o, indent=1, sort_keys=True)); tmp.replace(p)
 
+_LOCK = threading.Lock()
 def spend_call():
     """Daily model-call budget. Returns False when the cap is used up."""
+    with _LOCK: return _spend()
+def _spend():
     f = STATE / 'usage.json'; u = jload(f, {}); d = time.strftime('%F')
     if u.get('day') != d: u = {'day': d, 'calls': 0}
     if u['calls'] >= CAPS['max_model_calls_per_day']: return False
@@ -111,15 +114,23 @@ def neighbors(repo, text, term_id):
 
 # ---------------------------------------------------------------- model calls
 def extract_json(text):
-    best = None
-    for m in re.finditer(r'\{', text):
-        depth = 0
-        for j in range(m.start(), len(text)):
-            depth += text[j] == '{'; depth -= text[j] == '}'
+    """Return the outermost (largest) JSON object found in the text."""
+    best, best_len = None, 0
+    i = 0
+    while i < len(text):
+        if text[i] == '{':
+            depth, j = 0, i
+            while j < len(text):
+                depth += text[j] == '{'; depth -= text[j] == '}'
+                if depth == 0: break
+                j += 1
             if depth == 0:
-                try: best = json.loads(text[m.start():j + 1])
+                try:
+                    o = json.loads(text[i:j + 1])
+                    if isinstance(o, dict) and j + 1 - i > best_len: best, best_len = o, j + 1 - i
+                    i = j + 1; continue
                 except Exception: pass
-                break
+        i += 1
     return best
 
 def run_model(m, prompt, run_dir, network=False):
@@ -143,7 +154,8 @@ def run_model(m, prompt, run_dir, network=False):
     low = (p.stderr + p.stdout)[-2000:].lower()
     if not text.strip() or p.returncode != 0 and not extract_json(text):
         why = 'usage limit' if any(k in low for k in ('usage limit', 'rate limit', '429', 'resting', 'at 90%')) else f'exit {p.returncode}'
-        return None, why
+        tail = re.sub(r'\s+', ' ', (p.stderr or p.stdout)[-160:]).strip()
+        return None, f'{why}: {tail}' if tail else why
     j = extract_json(text)
     return (j, None) if j else (None, 'no JSON in reply')
 
@@ -153,6 +165,7 @@ def call_with_fallback(m, prompt, run_dir, network=False):
         log(f"  {m['name']} failed ({err}); fallback {CFG['fallback_cli']}")
         alt = dict(m, cli=CFG['fallback_cli'], model=m.get('model') or CFG['research']['model'])
         j, err = run_model(alt, prompt, run_dir, network)
+        if j is not None: j['_via'] = alt['cli']
     return j, err
 
 # ---------------------------------------------------------------- prompts
@@ -248,7 +261,8 @@ def review_item(item, run_dir, repo, rules, state):
             m = futs[fu]
             try: j, e = fu.result()
             except Exception as ex_: j, e = None, str(ex_)
-            results[m['name']] = j if j and j.get('vote') in ('approve', 'reject', 'needs_info') else {'error': e or 'bad vote'}
+            label = m['name'] + (f" (via {j['_via']})" if j and j.get('_via') else '')
+            results[label] = j if j and j.get('vote') in ('approve', 'reject', 'needs_info') else {'error': e or 'bad vote'}
     valid = {k: v for k, v in results.items() if 'vote' in v}
     log(f"  votes: " + ', '.join(f"{k}={v.get('vote', 'ERR')}" for k, v in results.items()))
     if len(valid) < 2: return {'error': 'fewer than 2 valid panel votes: ' + '; '.join(f"{k}: {v.get('error')}" for k, v in results.items() if 'error' in v)}
@@ -338,6 +352,8 @@ def sync_queue():
         m = re.search(r'#(\d+) (https\S+)', r.read_text()) if r.exists() else None
         handled[a['proposal_id']] = (int(m.group(1)), m.group(2)) if m else None
     for p in q['proposals']:
+        if p['id'] in existing:
+            it = existing[p['id']]; worker_call('/api/admin/filed', 'POST', {'id': p['id'], 'issue_number': it['number'], 'issue_url': it['html_url']}); log(f"queue: {p['id']} already filed as #{it['number']}"); continue
         if p['id'] in handled:
             h = handled[p['id']]
             if h: worker_call('/api/admin/filed', 'POST', {'id': p['id'], 'issue_number': h[0], 'issue_url': h[1]}); log(f"queue: {p['id']} filed as #{h[0]}")
@@ -374,8 +390,12 @@ def discover(args):
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--only', type=int); ap.add_argument('--max-items', type=int)
-    ap.add_argument('--no-apply', action='store_true'); ap.add_argument('--no-queue', action='store_true'); args = ap.parse_args()
+    ap.add_argument('--no-apply', action='store_true'); ap.add_argument('--no-queue', action='store_true'); ap.add_argument('--clear-outbox', action='store_true', help='delete pending outbox files (use after applying them on another machine)'); args = ap.parse_args()
     STATE.mkdir(parents=True, exist_ok=True)
+    if args.clear_outbox:
+        n = 0
+        for f in OUTBOX.glob('*.json'): f.unlink(); n += 1
+        print(f'cleared {n} outbox file(s)'); return 0
     lock = open(STATE / 'lock', 'w')
     try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError: print('another review-once is running'); return 0

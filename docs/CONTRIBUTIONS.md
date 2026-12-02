@@ -71,7 +71,9 @@ The last line prints `NEEDS_APPLY=<n>`. GitHub writes (comments, labels, issues,
 python3 contrib/review/apply_outbox.py --outbox <outbox dir> --repo frsport/frsport-parts-taxonomy
 ```
 
-It is safe to run twice. It never force-pushes or merges.
+It is safe to run twice. It never force-pushes or merges. If you applied the outbox on another machine, run `bash contrib/review/review-once --clear-outbox` on the box afterwards so the box forgets the applied files.
+
+The Claude slot of the panel uses `claude-pool`. If every Claude login has expired (`claude auth login` needed), the slot falls back to `codex-dn`, and the panel comment says `via codex-dn`. Three votes still run, with less model variety.
 
 ### Schedule it
 
