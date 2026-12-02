@@ -15,7 +15,7 @@ maintainer ── reviews PR, CI runs scripts/validate.py ── merges ── b
 ## 1. The website part (`contrib/worker`, `contrib/widget`)
 
 - **Button.** `contrib/widget/suggest.js` adds "Suggest a change" to the header and a "Suggest a change / report an issue" button to every term page. `contrib/widget/inject.py` (run by `scripts/build_site.py`) copies it to `site/suggest.js`, creates `site/suggest/index.html` and adds one script tag to each page. If the markup of the site changes, only this widget needs a look.
-- **Form.** Type (new term, rename, synonym, mapping fix, move, other), term id, the proposal, a source link, and an email.
+- **Form.** Type (new term, missing term, rename, synonym, mapping fix, move, other), term id, the proposal, a source link, and an email. **Missing term** is the no-stop path for classifiers: they keep the closest existing term, send the proposed name plus a product title or SKU, and continue working.
 - **Email check.** The visitor asks for a 6-digit code, sent by Resend from `no-reply@frsport.com`. The code lasts 10 minutes and 5 tries. A verified visitor gets a 30-day session cookie (HttpOnly). Verified emails are stored only in the Worker's D1 database (`verified_emails`). The email is never shown publicly and never sent to GitHub. GitHub shows only a hashed reference such as `u_3fa91c02be`.
 - **Limits.** Per email: 5 proposals a day and 5 codes an hour. Per IP (hashed): 10 proposals and 20 codes a day. Global: 200 proposals a day. Cloudflare Turnstile guards the code request. A hidden honeypot field catches simple bots. Text that names licensed catalogs is refused.
 - **Safe launch switch.** `EMAIL_MODE=allowlist` (default) sends codes only to addresses or domains in `EMAIL_ALLOW`. Set `EMAIL_MODE=open` to let the public in. That needs the owner's yes.
@@ -95,3 +95,7 @@ The Claude slot of the panel uses `claude-pool`. If every Claude login has expir
 - Emails stay in D1. GitHub only sees a hashed reference. Rate limits use hashed IPs.
 - The model panel never has write access to GitHub, the data files or live. Only `apply_change.py` edits data, and only after a majority vote and a passing validator.
 - Nothing is merged or deployed by this system.
+
+## Reassign list
+
+When a missing-term suggestion is approved and a new term is added, `review-once` appends a row to `data/reassign-queue.jsonl`. Each row names the closest-term placeholder, the new term id, and the product title or SKU. Catalog bots read this file and retag those products. This repository and the taxonomy Worker do not write to Shopify or any store catalog.

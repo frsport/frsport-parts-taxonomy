@@ -14,7 +14,7 @@ if not SITE.is_dir():
     sys.exit('site/ missing: run scripts/build_site.py first')
 shutil.copy(pathlib.Path(__file__).with_name('suggest.js'), SITE / 'suggest.js')
 
-MAIN = '<h1>Suggest a change</h1><p>Spot a missing part, a wrong name, a missing synonym or a bad mapping? Tell us. Use the words mechanics and enthusiasts use.</p><div id="frs-suggest"><noscript>Turn on JavaScript to use this form, or open an issue on GitHub.</noscript></div>'
+MAIN = '<h1>Suggest a change</h1><p>Spot a missing part, a wrong name, a missing synonym or a bad mapping? Tell us. Use the words mechanics and enthusiasts use.</p><p>If you are classifying a product and the right term is not here, open the closest term and click <strong>Missing term</strong>. Tag the product with that closest term for now, send the name you need plus the product title or SKU, and keep going. The review panel adds the term; catalog bots later use the reassign list in <code>data/reassign-queue.jsonl</code> to move the product. Nothing is written to the store from this site.</p><div id="frs-suggest"><noscript>Turn on JavaScript to use this form, or open an issue on GitHub.</noscript></div>'
 base = SITE / 'about' / 'index.html'
 if base.exists():
     h = base.read_text()

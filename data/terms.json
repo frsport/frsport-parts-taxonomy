@@ -4277,7 +4277,8 @@
       "synonyms": [
         "Lug Nuts & Extended Wheel Studs",
         "Wheel Locks",
-        "Titanium Lug Nuts"
+        "Titanium Lug Nuts",
+        "Wheel Lug Nut"
       ],
       "category": {
         "id": "FRS-C-0074",
@@ -11449,7 +11450,8 @@
         "Gas Hood Struts",
         "Bonnet Dampers",
         "Hood Prop",
-        "Support stick"
+        "Support stick",
+        "Hood Shock"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -11597,7 +11599,8 @@
         "Trunk, Hatch & Liftgate Lift Supports",
         "Trunk Lift Support",
         "Liftgate Gas Strut",
-        "Gas Spring Lift Support"
+        "Gas Spring Lift Support",
+        "Back Glass Shock"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -14071,7 +14074,8 @@
         "Locking Gas Door",
         "Carbon Fiber Fuel Door Trim",
         "Fuel tank door",
-        "fuel filler"
+        "fuel filler",
+        "Fuel Filler Door"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -28684,7 +28688,8 @@
         "Automotive DC Generators",
         "12V DC Generator",
         "6V Automotive Generator",
-        "Classic Car Dynamo Generator"
+        "Classic Car Dynamo Generator",
+        "Generator"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -103226,7 +103231,8 @@
         "Power Convertible Top Motor",
         "Soft Top Hydraulic Pump Motor",
         "Convertible Roof Drive Motor",
-        "Convertible Top Motor"
+        "Convertible Top Motor",
+        "Convertible Top Lift"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -129223,12 +129229,12 @@
       "definition": "An A Pillar is the part shoppers and mechanics know by that name, filed under Painting, Welding & Fabrication, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0149",
-        "name": "Painting, Welding & Fabrication"
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
       },
       "vehicle_types": [
         "car",
@@ -129242,12 +129248,12 @@
       "definition": "An A Pillar Trim is the part shoppers and mechanics know by that name, filed under Wheels, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
       },
       "vehicle_types": [
         "car",
@@ -129739,12 +129745,12 @@
       "definition": "A B Pillar Trim is the part shoppers and mechanics know by that name, filed under Wheels, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
       },
       "vehicle_types": [
         "car",
@@ -129857,12 +129863,12 @@
       "definition": "A Back Door Trim Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
@@ -129892,21 +129898,8 @@
     {
       "id": "FRS-T-4059",
       "name": "Back Glass Shock",
-      "definition": "A Back Glass Shock is the part shoppers and mechanics know by that name, filed under Shocks & Struts, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0057",
-        "name": "Suspension & Steering"
-      },
-      "subcategory": {
-        "id": "FRS-C-0062",
-        "name": "Shocks & Struts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0348"
     },
     {
       "id": "FRS-T-4060",
@@ -130235,12 +130228,12 @@
       "definition": "A C Pillar Trim is the part shoppers and mechanics know by that name, filed under Wheels, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
       },
       "vehicle_types": [
         "car",
@@ -130273,12 +130266,12 @@
       "definition": "A Cab Back Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
       },
       "vehicle_types": [
         "car",
@@ -130296,8 +130289,8 @@
         "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
       },
       "vehicle_types": [
         "car",
@@ -130446,12 +130439,12 @@
       "definition": "A Carpet is the part shoppers and mechanics know by that name, filed under Cleaning & Detailing, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0150",
-        "name": "Cleaning & Detailing"
+        "id": "FRS-C-0101",
+        "name": "Accessories"
       },
       "vehicle_types": [
         "car",
@@ -130505,12 +130498,12 @@
       "definition": "A Center Pillar is the part shoppers and mechanics know by that name, filed under Painting, Welding & Fabrication, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0149",
-        "name": "Painting, Welding & Fabrication"
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
       },
       "vehicle_types": [
         "car",
@@ -130713,21 +130706,8 @@
     {
       "id": "FRS-T-4099",
       "name": "Convertible Top Lift",
-      "definition": "A Convertible Top Lift is the part shoppers and mechanics know by that name, filed under Lifting & Shop Equipment, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
-      },
-      "subcategory": {
-        "id": "FRS-C-0147",
-        "name": "Lifting & Shop Equipment"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-3217"
     },
     {
       "id": "FRS-T-4100",
@@ -131247,12 +131227,12 @@
       "definition": "A Door Window Crank Handle is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0036",
-        "name": "Engine"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0037",
-        "name": "Crankshaft, Pistons & Rods"
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
       },
       "vehicle_types": [
         "car",
@@ -132074,12 +132054,12 @@
         "Rear Door Trim Panel"
       ],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
@@ -132294,21 +132274,8 @@
     {
       "id": "FRS-T-4174",
       "name": "Fuel Filler Door",
-      "definition": "A Fuel Filler Door is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0029",
-        "name": "Fuel System"
-      },
-      "subcategory": {
-        "id": "FRS-C-0034",
-        "name": "Tanks, Lines & Fittings"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0424"
     },
     {
       "id": "FRS-T-4175",
@@ -132411,12 +132378,12 @@
       "definition": "A Gate Interior Trim Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
@@ -132491,21 +132458,8 @@
     {
       "id": "FRS-T-4184",
       "name": "Generator",
-      "definition": "A Generator is the part shoppers and mechanics know by that name, filed under Lifting & Shop Equipment, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
-      },
-      "subcategory": {
-        "id": "FRS-C-0147",
-        "name": "Lifting & Shop Equipment"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0896"
     },
     {
       "id": "FRS-T-4185",
@@ -133095,21 +133049,8 @@
     {
       "id": "FRS-T-4215",
       "name": "Hood Shock",
-      "definition": "A Hood Shock is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0057",
-        "name": "Suspension & Steering"
-      },
-      "subcategory": {
-        "id": "FRS-C-0062",
-        "name": "Shocks & Struts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0344"
     },
     {
       "id": "FRS-T-4216",
@@ -133295,12 +133236,12 @@
         "Interior Trim Panel (Quarter)"
       ],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
@@ -133310,7 +133251,7 @@
     },
     {
       "id": "FRS-T-4226",
-      "name": "Interior Trim Panel, Door",
+      "name": "Door Interior Trim Panel",
       "definition": "An Interior Trim Panel, Door is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Interior Trim Panel, Door (Back)",
@@ -133318,12 +133259,12 @@
         "Interior Trim Panel, Door (Rear)"
       ],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
@@ -133518,12 +133459,12 @@
       "definition": "A Lid Interior Trim Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
@@ -134148,12 +134089,12 @@
       "definition": "A Quarter Interior Trim Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
@@ -134397,12 +134338,12 @@
       "definition": "A Radio Bezel Trim is the part shoppers and mechanics know by that name, filed under Wheels, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
@@ -134478,18 +134419,16 @@
     },
     {
       "id": "FRS-T-4284",
-      "name": "Clip",
-      "definition": "A Clip is the part shoppers and mechanics know by that name, filed under Vehicle Service Tools, excluding related hardware and assemblies sold separately.",
-      "synonyms": [
-        "Rear Clip"
-      ],
+      "name": "Rear Clip",
+      "definition": "A rear clip is the rear body assembly used as a salvage section, excluding a single panel or a small hardware clip sold alone.",
+      "synonyms": [],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0146",
-        "name": "Vehicle Service Tools"
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
       },
       "vehicle_types": [
         "car",
@@ -134841,12 +134780,12 @@
         "Roof Panel (see also Sunroof)"
       ],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0148",
-        "name": "Storage & Organization"
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
       },
       "vehicle_types": [
         "car",
@@ -135982,21 +135921,8 @@
     {
       "id": "FRS-T-4356",
       "name": "Wheel Lug Nut",
-      "definition": "A Wheel Lug Nut is the part shoppers and mechanics know by that name, filed under Wheels, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
-      },
-      "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0126"
     },
     {
       "id": "FRS-T-4357",
@@ -136004,12 +135930,12 @@
       "definition": "A Wheel Opening Molding is the part shoppers and mechanics know by that name, filed under Wheels, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
       },
       "vehicle_types": [
         "car",
@@ -136023,12 +135949,12 @@
       "definition": "A Wheelchair Lift is the part shoppers and mechanics know by that name, filed under Lifting & Shop Equipment, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0147",
-        "name": "Lifting & Shop Equipment"
+        "id": "FRS-C-0101",
+        "name": "Accessories"
       },
       "vehicle_types": [
         "car",
@@ -136269,12 +136195,12 @@
       "definition": "A Door Seal seals that joint or opening, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0036",
-        "name": "Engine"
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
       },
       "subcategory": {
-        "id": "FRS-C-0039",
-        "name": "Gaskets & Seals"
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
       },
       "vehicle_types": [
         "car",
@@ -136461,12 +136387,12 @@
         "Dashcam"
       ],
       "category": {
-        "id": "FRS-C-0095",
-        "name": "Interior"
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
       },
       "subcategory": {
-        "id": "FRS-C-0100",
-        "name": "Dash, Console & Trim"
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
       },
       "vehicle_types": [
         "car",
@@ -138410,8 +138336,8 @@
         "name": "Wheels & Tires"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0078",
+        "name": "Lug Nuts & Wheel Studs"
       },
       "vehicle_types": [
         "car",
@@ -140156,12 +140082,12 @@
       "definition": "A Chain Wheel and Sprocket is the part shoppers and mechanics know by that name, filed under Wheels, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
       "category": {
-        "id": "FRS-C-0074",
-        "name": "Wheels & Tires"
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
       },
       "subcategory": {
-        "id": "FRS-C-0075",
-        "name": "Wheels"
+        "id": "FRS-C-0125",
+        "name": "Engines & Drivetrain"
       },
       "vehicle_types": [
         "car",

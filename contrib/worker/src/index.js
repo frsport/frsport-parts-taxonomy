@@ -3,7 +3,7 @@
 // No emails are ever written to GitHub. Secrets (Worker secrets): RESEND_API_KEY, PEPPER, ADMIN_KEY,
 // TURNSTILE_SECRET (optional), GITHUB_TOKEN (optional; without it proposals are queued and filed by review-once).
 
-const TYPES = ['new_term', 'rename', 'synonym', 'mapping_fix', 'move', 'other'];
+const TYPES = ['new_term', 'missing_term', 'rename', 'synonym', 'mapping_fix', 'move', 'other'];
 const COOKIE = '__Host-frs_session';
 const enc = new TextEncoder();
 
@@ -182,7 +182,20 @@ async function handle(request, env) {
     const termId = cleanText(body.term_id, 20).toUpperCase();
     if (termId && !/^FRS-T-\d{4,}$/.test(termId)) return json({ error: 'Term id looks like FRS-T-0001 (or leave it empty for a new term).' }, 400);
     if (type !== 'new_term' && type !== 'other' && !termId) return json({ error: 'This type needs a term id.' }, 400);
-    const proposal = cleanText(body.proposal, 2000);
+    if (type === 'missing_term' && !termId) return json({ error: 'Pick the closest existing term, then send the name you need.' }, 400);
+    let proposal = cleanText(body.proposal, 2000);
+    if (type === 'missing_term') {
+      const proposed = cleanText(body.proposed_name, 80);
+      const ptitle = cleanText(body.product_title, 200);
+      const psku = cleanText(body.product_sku, 80);
+      if (!proposed) return json({ error: 'Tell us the part name you need.' }, 400);
+      if (!ptitle && !psku) return json({ error: 'Add a product title or SKU so we can retag it when the term is added.' }, 400);
+      const lines = [`Proposed name: ${proposed}`, `Closest term: ${termId || ''}`];
+      if (ptitle) lines.push(`Product title: ${ptitle}`);
+      if (psku) lines.push(`Product SKU: ${psku}`);
+      if (proposal) lines.push('', proposal);
+      proposal = lines.join('\n');
+    }
     if (proposal.length < 10) return json({ error: 'Describe the change in at least a sentence.' }, 400);
     let evidence = cleanText(body.evidence_url, 500);
     if (evidence && !/^https?:\/\/[^\s<>"']+$/.test(evidence)) return json({ error: 'Evidence must be a web link starting with http(s)://.' }, 400);
