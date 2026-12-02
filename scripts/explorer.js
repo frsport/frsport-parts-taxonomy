@@ -1,0 +1,424 @@
+/* The static pages are the source of truth. Enhance their links with a shared tree and search. */
+(() => {
+  'use strict';
+
+  const nav = document.getElementById('explorer-nav');
+  const search = document.getElementById('explorer-search');
+  const status = document.getElementById('explorer-status');
+  const detail = document.getElementById('node-detail');
+  const sidebar = document.getElementById('explorer-sidebar');
+  const panel = nav.closest('.browser-panel');
+  const panelHead = panel?.querySelector('.browser-head');
+  const clear = document.getElementById('explorer-clear');
+  const heading = document.getElementById('explorer-nav-label');
+  const smallScreen = matchMedia('(max-width: 767px)');
+  const root = location.pathname.replace(/(?:explorer|search|[ct]\/FRS-[CT]-\d+)\/?(?:index\.html)?$/, '');
+  const pageSize = 40;
+  const byId = new Map();
+  const children = new Map();
+  const expanded = new Set();
+  const entries = new Map();
+  const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+  let activeId = idFromPath(location.pathname);
+  let pending;
+  let resultLimit = pageSize;
+  let matches = [];
+
+  function el(tag, className, text) {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    if (text) element.textContent = text;
+    return element;
+  }
+
+  function idFromPath(path) {
+    return path.match(/\/(?:t|c)\/(FRS-[TC]-\d+)\/?(?:index\.html)?$/)?.[1];
+  }
+
+  function kind(node) {
+    if (node.id.startsWith('FRS-T-')) return 'term';
+    return node.parent_id ? 'subcategory' : 'category';
+  }
+
+  function urlFor(node) {
+    return `${root}${kind(node) === 'term' ? 't' : 'c'}/${node.id}/`;
+  }
+
+  function normalize(value) {
+    return value.normalize('NFKD').toLowerCase().replace(/\p{M}/gu, '')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  }
+
+  function canonical(id) {
+    let node = byId.get(id);
+    const seen = new Set();
+    while (node?.merged_into && !seen.has(node.id)) {
+      seen.add(node.id);
+      node = byId.get(node.merged_into);
+    }
+    return node?.merged_into ? undefined : node;
+  }
+
+  function parents(node) {
+    const list = [];
+    const seen = new Set([node.id]);
+    let parent = canonical(node.parent_id);
+    while (parent && !seen.has(parent.id)) {
+      seen.add(parent.id);
+      list.unshift(parent);
+      parent = canonical(parent.parent_id);
+    }
+    return list;
+  }
+
+  function prepare(nodes) {
+    for (const node of nodes) byId.set(node.id, node);
+    for (const node of nodes) {
+      if (node.merged_into) continue;
+      const parentId = canonical(node.parent_id)?.id || null;
+      if (!children.has(parentId)) children.set(parentId, []);
+      children.get(parentId).push(node);
+      const path = parents(node).map(parent => parent.name).join(' › ');
+      entries.set(node.id, { node, name: normalize(node.name), path, words: new Map() });
+    }
+    for (const list of children.values()) list.sort((a, b) => collator.compare(a.name, b.name));
+    for (const node of nodes) {
+      const entry = entries.get(canonical(node.id)?.id);
+      if (!entry) continue;
+      const words = [node.id, ...(node.synonyms || []), ...(node.aliases || [])];
+      if (node.merged_into) words.push(node.name);
+      for (const word of words) {
+        const key = normalize(word);
+        if (key && key !== entry.name && !entry.words.has(key)) entry.words.set(key, word);
+      }
+    }
+    for (const entry of entries.values()) {
+      entry.allWords = [entry.name, ...entry.words.keys(), normalize(entry.path)].join(' | ');
+    }
+  }
+
+  function revealActive() {
+    const node = byId.get(activeId);
+    if (!node) return;
+    for (const parent of parents(node)) expanded.add(parent.id);
+    if (children.has(node.id)) expanded.add(node.id);
+  }
+
+  function nodeLink(node, className) {
+    const link = el('a', className);
+    link.href = urlFor(node);
+    link.dataset.id = node.id;
+    if (node.id === activeId) link.setAttribute('aria-current', 'page');
+    return link;
+  }
+
+  function treeList(parentId) {
+    const list = el('ul', 'tree-list');
+    for (const node of children.get(parentId) || []) {
+      const item = el('li');
+      const row = el('div', 'tree-row');
+      row.dataset.kind = kind(node);
+      const open = expanded.has(node.id);
+      if (children.has(node.id)) {
+        const toggle = el('button', 'tree-toggle');
+        toggle.type = 'button';
+        toggle.dataset.toggle = node.id;
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', `${open ? 'Collapse' : 'Expand'} ${node.name}`);
+        row.append(toggle);
+      } else {
+        row.append(el('span', 'tree-spacer'));
+      }
+      const link = nodeLink(node, 'tree-link');
+      link.textContent = node.name;
+      row.append(link);
+      item.append(row);
+      if (open && children.has(node.id)) item.append(treeList(node.id));
+      list.append(item);
+    }
+    return list;
+  }
+
+  // Prefer exact names and aliases, then prefixes and phrases before scattered words.
+  function rank(field, query, tokens) {
+    if (field === query) return 0;
+    if (field.startsWith(query)) return 2;
+    if (field.includes(query)) return 4;
+    if (tokens.every(token => field.includes(token))) return 6;
+    return Infinity;
+  }
+
+  function findMatches(query) {
+    if (!query) return [];
+    const tokens = query.split(' ');
+    const results = [];
+    for (const entry of entries.values()) {
+      let score = rank(entry.name, query, tokens);
+      let alias = '';
+      for (const [key, word] of entry.words) {
+        const aliasScore = rank(key, query, tokens) + 1;
+        if (aliasScore < score) {
+          score = aliasScore;
+          alias = word;
+        }
+      }
+      if (score === Infinity && tokens.every(token => entry.allWords.includes(token))) score = 8;
+      if (score !== Infinity) results.push({ entry, score, alias });
+    }
+    return results.sort((a, b) => a.score - b.score || collator.compare(a.entry.name, b.entry.name)
+      || Number(kind(b.entry.node) === 'term') - Number(kind(a.entry.node) === 'term'));
+  }
+
+  function renderResults() {
+    const list = el('ul', 'search-results');
+    for (const { entry, alias } of matches.slice(0, resultLimit)) {
+      const node = entry.node;
+      const item = el('li');
+      const link = nodeLink(node, 'search-result');
+      link.dataset.kind = kind(node);
+      link.append(el('span', 'result-name', node.name));
+      link.append(el('span', 'result-path', entry.path || 'Top category'));
+      if (alias && alias !== node.id) link.append(el('span', 'result-match', `Matches “${alias}”`));
+      item.append(link);
+      list.append(item);
+    }
+    nav.replaceChildren(list);
+    if (resultLimit < matches.length) {
+      const more = el('button', 'show-more', `Show ${Math.min(pageSize, matches.length - resultLimit)} more`);
+      more.type = 'button';
+      nav.append(more);
+    }
+    if (!matches.length) nav.append(el('p', 'search-empty', 'Try a shorter name, another spelling, or a part ID.'));
+  }
+
+  function renderNav() {
+    const searching = Boolean(search.value.trim());
+    if (clear) clear.hidden = !search.value;
+    if (heading) heading.textContent = searching ? 'Search results' : 'Browse categories';
+    if (searching) {
+      matches = findMatches(normalize(search.value));
+      status.textContent = `${matches.length.toLocaleString()} ${matches.length === 1 ? 'match' : 'matches'}`;
+      renderResults();
+    } else {
+      const count = (children.get(null) || []).length;
+      status.textContent = `${count} top ${count === 1 ? 'category' : 'categories'}`;
+      nav.replaceChildren(treeList(null));
+    }
+  }
+
+  function writeQuery(url) {
+    if (search.value.trim()) url.searchParams.set('q', search.value);
+    else url.searchParams.delete('q');
+    return url;
+  }
+
+  function searchChanged() {
+    if (pending?.mode === 'push') pending.controller.abort();
+    history.replaceState(null, '', writeQuery(new URL(location.href)));
+    resultLimit = pageSize;
+    renderNav();
+    const viewport = smallScreen.matches ? nav : panel;
+    if (viewport) viewport.scrollTop = 0;
+    if (!search.value.trim()) showCurrentRow();
+  }
+
+  function setSidebarForPage() {
+    if (sidebar) sidebar.open = !smallScreen.matches || !activeId;
+  }
+
+  function showRow(row) {
+    if (!row || (sidebar && !sidebar.open)) return;
+    const viewport = smallScreen.matches ? nav : panel;
+    if (!viewport) return;
+    const bounds = viewport.getBoundingClientRect();
+    const top = !smallScreen.matches && panelHead ? panelHead.getBoundingClientRect().bottom : bounds.top;
+    const item = row.getBoundingClientRect();
+    if (item.top < top) viewport.scrollTop += item.top - top;
+    else if (item.bottom > bounds.bottom) viewport.scrollTop += item.bottom - bounds.bottom;
+  }
+
+  function showCurrentRow() {
+    showRow(nav.querySelector('a[aria-current="page"]'));
+  }
+
+  function focusDetail() {
+    const title = detail.querySelector('h1') || detail;
+    title.tabIndex = -1;
+    title.focus({ preventScroll: true });
+    const headerBottom = document.querySelector('.site-header')?.getBoundingClientRect().bottom || 0;
+    if (title.getBoundingClientRect().top < headerBottom || smallScreen.matches) detail.scrollIntoView({ block: 'start' });
+  }
+
+  async function navigate(url, mode, returnId) {
+    pending?.controller.abort();
+    const controller = new AbortController();
+    pending = { controller, mode };
+    detail.setAttribute('aria-busy', 'true');
+    try {
+      const response = await fetch(url.pathname, { signal: controller.signal });
+      if (!response.ok) throw new Error('Page unavailable');
+      const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const next = page.getElementById('node-detail');
+      if (!next) throw new Error('Missing detail');
+      if (controller.signal.aborted) return;
+      if (mode === 'push') {
+        history.replaceState(returnId ? { returnId, resultLimit } : null, '');
+        history.pushState(null, '', writeQuery(url));
+      }
+      if (mode === 'replace') history.replaceState(null, '', url);
+      activeId = idFromPath(url.pathname);
+      document.title = page.title;
+      const description = page.querySelector('meta[name="description"]');
+      if (description) document.querySelector('meta[name="description"]').content = description.content;
+      detail.replaceChildren(...next.childNodes);
+      search.value = new URL(location.href).searchParams.get('q') || '';
+      const restore = mode === 'pop' && history.state?.returnId;
+      if (restore) resultLimit = history.state.resultLimit || pageSize;
+      revealActive();
+      renderNav();
+      setSidebarForPage();
+      if (restore) {
+        if (sidebar) sidebar.open = true;
+        const row = nav.querySelector(`a[data-id="${restore}"]`) || search;
+        row.focus({ preventScroll: true });
+        showRow(row);
+        if (smallScreen.matches) sidebar?.scrollIntoView({ block: 'start' });
+      } else {
+        showCurrentRow();
+        focusDetail();
+      }
+    } catch (error) {
+      if (controller.signal.aborted) return;
+      // A fresh document also works when enhancement assets and pages span two releases.
+      if (mode === 'push') location.assign(writeQuery(url));
+      else location.replace(url);
+    } finally {
+      if (pending?.controller === controller) {
+        pending = null;
+        detail.removeAttribute('aria-busy');
+      }
+    }
+  }
+
+  function toggleBranch(id, focusSelector) {
+    if (expanded.has(id)) expanded.delete(id);
+    else expanded.add(id);
+    nav.replaceChildren(treeList(null));
+    nav.querySelector(focusSelector)?.focus({ preventScroll: true });
+  }
+
+  function bind() {
+    search.addEventListener('input', searchChanged);
+    search.form?.addEventListener('submit', event => {
+      event.preventDefault();
+      nav.querySelector('a')?.focus();
+    });
+    clear?.addEventListener('click', () => {
+      search.value = '';
+      searchChanged();
+      search.focus();
+    });
+    search.addEventListener('keydown', event => {
+      if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        nav.querySelector('a')?.focus();
+      } else if (event.key === 'Escape' && search.value) {
+        event.preventDefault();
+        search.value = '';
+        searchChanged();
+      }
+    });
+    nav.addEventListener('click', event => {
+      const toggle = event.target.closest('[data-toggle]');
+      if (toggle) toggleBranch(toggle.dataset.toggle, `[data-toggle="${toggle.dataset.toggle}"]`);
+      if (event.target.closest('.show-more')) {
+        const previous = resultLimit;
+        resultLimit += pageSize;
+        renderResults();
+        nav.querySelectorAll('.search-result')[previous]?.focus();
+      }
+    });
+    nav.addEventListener('focusin', event => showRow(event.target));
+    sidebar?.addEventListener('toggle', () => { if (sidebar.open) showCurrentRow(); });
+    nav.addEventListener('keydown', event => {
+      const link = event.target.closest('a[data-id]');
+      if (!link || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      const id = link.dataset.id;
+      if (['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) {
+        event.preventDefault();
+        const links = Array.from(nav.querySelectorAll('a[data-id]'));
+        let next = links.indexOf(link);
+        if (event.key === 'ArrowDown') next++;
+        if (event.key === 'ArrowUp') next--;
+        if (event.key === 'Home') next = 0;
+        if (event.key === 'End') next = links.length - 1;
+        links[next]?.focus();
+      } else if (link.classList.contains('tree-link') && ['ArrowLeft', 'ArrowRight'].includes(event.key)) {
+        event.preventDefault();
+        const right = event.key === 'ArrowRight';
+        if (children.has(id) && expanded.has(id) !== right) {
+          toggleBranch(id, `a[data-id="${id}"]`);
+        } else {
+          const neighbor = right ? children.get(id)?.[0] : canonical(byId.get(id).parent_id);
+          if (neighbor) nav.querySelector(`a[data-id="${neighbor.id}"]`)?.focus();
+        }
+      }
+    });
+    document.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest('a[href]');
+      if (!link || link.target || link.hasAttribute('download')) return;
+      const url = new URL(link.href);
+      const node = canonical(idFromPath(url.pathname));
+      if (!node || url.origin !== location.origin || !url.pathname.startsWith(root) || url.hash) return;
+      event.preventDefault();
+      const next = new URL(urlFor(node), location.href);
+      if (next.pathname !== location.pathname || activeId !== node.id) {
+        navigate(next, 'push', nav.contains(link) ? node.id : null);
+      } else {
+        pending?.controller.abort();
+        setSidebarForPage();
+        focusDetail();
+      }
+    });
+    window.addEventListener('popstate', () => navigate(new URL(location.href), 'pop'));
+    smallScreen.addEventListener('change', setSidebarForPage);
+  }
+
+  async function start(retry = false) {
+    const params = new URL(location.href).searchParams;
+    if (!retry) search.value = params.get('q') || search.value;
+    setSidebarForPage();
+    try {
+      const response = await fetch(`${root}explorer/index.json`, { cache: retry ? 'reload' : 'default' });
+      if (!response.ok) throw new Error('Index unavailable');
+      prepare((await response.json()).nodes);
+    } catch {
+      byId.clear();
+      children.clear();
+      entries.clear();
+      status.textContent = 'Search could not load. You can still browse by category.';
+      const button = el('button', 'show-more', 'Retry search');
+      button.type = 'button';
+      button.addEventListener('click', () => {
+        button.remove();
+        status.textContent = 'Loading search…';
+        start(true);
+      });
+      nav.prepend(button);
+      return;
+    }
+    bind();
+    revealActive();
+    renderNav();
+    if (search.value !== (params.get('q') || '')) history.replaceState(null, '', writeQuery(new URL(location.href)));
+    showCurrentRow();
+    const requestedId = !activeId && params.get('node');
+    if (requestedId) {
+      const node = canonical(requestedId.toUpperCase());
+      if (node) navigate(writeQuery(new URL(urlFor(node), location.href)), 'replace');
+      else status.textContent = 'Unknown taxonomy ID. Search by name or browse below.';
+    }
+  }
+  start();
+})();
