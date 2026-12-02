@@ -1,0 +1,33 @@
+{
+  "project": "taxonomy",
+  "repo": "frsport/frsport-parts-taxonomy",
+  "base_branch": "main",
+  "maintainers": ["grip240sx"],
+  "worker_url_env": "TAXONOMY_WORKER_URL",
+  "labels": {
+    "intake": "proposal",
+    "approved": "panel:approved",
+    "rejected": "panel:rejected",
+    "needs_info": "panel:needs-info",
+    "error": "panel:error"
+  },
+  "research": { "cli": "codex-dn", "model": "gpt-6.2-astra", "effort": "high", "network": true },
+  "panel": [
+    { "name": "astra-sales", "cli": "codex-sales", "model": "gpt-6.2-astra", "effort": "high" },
+    { "name": "astra-grip", "cli": "codex-grip", "model": "gpt-6.2-astra", "effort": "high" },
+    { "name": "claude", "cli": "claude-pool", "effort": "max" }
+  ],
+  "fallback_cli": "codex-dn",
+  "caps": {
+    "max_items_per_run": 5,
+    "run_seconds": 2400,
+    "call_seconds": 600,
+    "max_model_calls_per_day": 40,
+    "max_prompt_bytes": 90000,
+    "max_rereviews": 2,
+    "max_errors_per_item": 3
+  },
+  "rules_files": ["AGENTS.md", "contrib/review/rubric.md"],
+  "data_files": { "terms": "data/terms.json", "categories": "data/categories.json" },
+  "validate_cmd": ["python3", "scripts/validate.py"]
+}
