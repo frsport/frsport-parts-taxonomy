@@ -1,0 +1,3380 @@
+{
+  "title": "Wikipedia auto parts labels",
+  "fetched_at": "2026-12-02T04:04:00-08:00",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Part names were checked against the Wikipedia pages listed in sources. Those pages are available under the Creative Commons Attribution-ShareAlike 4.0 License.",
+  "sources": [
+    {
+      "title": "List of auto parts",
+      "url": "https://en.wikipedia.org/wiki/List_of_auto_parts",
+      "api": "https://en.wikipedia.org/w/api.php",
+      "pageid": 2938583,
+      "revid": 1379666330,
+      "revision_timestamp": "2026-10-11T05:37:40Z"
+    },
+    {
+      "title": "List of vehicle instruments",
+      "url": "https://en.wikipedia.org/wiki/List_of_vehicle_instruments",
+      "revid": 1355071422,
+      "note": "Short linked list of instrument names; included as additional common names."
+    }
+  ],
+  "notes": "Section headings, See also, References, generic groups, and non-part material were not treated as part labels. List of automotive light bulb types was not imported (bulb specifications, not part terms).",
+  "skipped_from_parse": [
+    {
+      "original": "Interior/cab/cabin",
+      "reason": "section heading, generic group, chemical, or non-part material",
+      "section": "Car body and main parts / Body components, including trim"
+    },
+    {
+      "original": "Engine compartment",
+      "reason": "section heading, generic group, chemical, or non-part material",
+      "section": "Car body and main parts / Body components, including trim"
+    },
+    {
+      "original": "Trim package",
+      "reason": "section heading, generic group, chemical, or non-part material",
+      "section": "Car body and main parts / Body components, including trim"
+    },
+    {
+      "original": "Welded assembly",
+      "reason": "section heading, generic group, chemical, or non-part material",
+      "section": "Car body and main parts / Body components, including trim"
+    },
+    {
+      "original": "Sulphuric Acid",
+      "reason": "section heading, generic group, chemical, or non-part material",
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system"
+    },
+    {
+      "original": "Distilled Water",
+      "reason": "section heading, generic group, chemical, or non-part material",
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system"
+    },
+    {
+      "original": "Ignition coil parts",
+      "reason": "section heading, generic group, chemical, or non-part material",
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system"
+    }
+  ],
+  "labels": [
+    {
+      "original": "Bonnet/hood",
+      "aliases": [
+        "Bonnet",
+        "hood"
+      ],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Support stick",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hinges and springs",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Car cover",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Bumper",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Unexposed bumper",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Exposed bumper",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cowl screen",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fender",
+      "aliases": [
+        "wing",
+        "mudguard"
+      ],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fascia",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Grille",
+      "aliases": [
+        "grill"
+      ],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Pillar and hard trim",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Quarter panel",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Radiator core support",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rocker",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Roof rack",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Spoiler",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Front spoiler",
+      "aliases": [
+        "air dam"
+      ],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rear spoiler",
+      "aliases": [
+        "wing"
+      ],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rims",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hubcap",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tire/Tyre",
+      "aliases": [
+        "Tire",
+        "Tyre"
+      ],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Trunk/boot/hatch",
+      "aliases": [
+        "Trunk",
+        "boot",
+        "hatch"
+      ],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Trunk/boot latch",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Decklid",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Valance",
+      "aliases": [],
+      "section": "Car body and main parts / Body components, including trim",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Anti-intrusion bar",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Outer door handle",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Inner door handle",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Door control module",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Door seal",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Door water-shield",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hinge",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Door latch",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Door lock and power door locks",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Central locking",
+      "aliases": [],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel tank door",
+      "aliases": [
+        "fuel filler"
+      ],
+      "section": "Car body and main parts / Doors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Glass",
+      "aliases": [],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Sunroof",
+      "aliases": [],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Sunroof motor",
+      "aliases": [],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Sunroof Rail",
+      "aliases": [],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Sunroof Glass",
+      "aliases": [],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Window motor",
+      "aliases": [],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Window regulator",
+      "aliases": [],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Windshield",
+      "aliases": [
+        "windscreen"
+      ],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Windshield washer motor",
+      "aliases": [
+        "windscreen wiper"
+      ],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Window seal",
+      "aliases": [],
+      "section": "Car body and main parts / Windows",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Antenna assembly",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Audio/video devices",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Antenna cable",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Audio/video devices",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Radio and media player",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Audio/video devices",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Speaker",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Audio/video devices",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tuner",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Audio/video devices",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Subwoofer",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Audio/video devices",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Video player",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Audio/video devices",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Backup camera",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Cameras",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Dashcam",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Cameras",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Digital Camera}}",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Cameras",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Alternator",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Performance Battery",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery Box",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery Cable terminal",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery Cable",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery Control system",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery Plate",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery tray",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery Cap",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Voltage regulator",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Low voltage electrical supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ammeter",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clinometer",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Dynamometer",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel gauge",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Manometer",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hydrometer",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Odometer",
+      "aliases": [
+        "milometer",
+        "mileometers"
+      ],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Speedometer",
+      "aliases": [
+        "speed indicator"
+      ],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tachometer",
+      "aliases": [
+        "rev counters"
+      ],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Temperature gauge",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tire pressure gauge",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Vacuum gauge",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Voltmeter",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Water temperature meter",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil pressure gauge",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Gauges and meters",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Sparking cable/Spark plug wire",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Distributor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Distributor Cap",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Distributor Rotor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Electronic timing controller",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ignition box",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ignition switch",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ignition cylinder/Ignition lock cylinder",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ignition coil/coil pack",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ignition Coil Connector",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ignition magneto",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Spark plug",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Glow plug",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Ignition system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Engine bay lighting",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fog light",
+      "aliases": [
+        "foglamp"
+      ],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Spotlight",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Headlight",
+      "aliases": [
+        "headlamp"
+      ],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Headlight motor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Interior light and lamp",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Center dome, Vanity-Sun visor and rear side, Floor and Door-front, back, Boot lamp or Trunk lamp",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "License plate lamp",
+      "aliases": [
+        "number plate lamp",
+        "registration plate lamp"
+      ],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Side lighting",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake light, Third or Center Brake light",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tail light",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tail light cover",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Indicator light",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Turn signal control",
+      "aliases": [
+        "turn signal lever",
+        "turn signal stalk"
+      ],
+      "section": "Low voltage/auxiliary electrical system and electronics / Lighting and signaling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "ABS Sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Airbag sensors",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Automatic transmission speed sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft position sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Crankshaft position sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Coolant temperature sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel level sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel pressure sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Knock sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Light sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "MAP sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Mass airflow sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil level sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil pressure sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oxygen sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Throttle position sensor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Sensors",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Starter",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Starting system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Starter drive",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Starting system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Starter pinion gear",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Starting system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Starter motor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Starting system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Starter solenoid",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Starting system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Glowplug",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Starting system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Door switch",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Power window switch",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering column switch",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Switch cover",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Switch panel",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Thermostat",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Frame switch",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fan ditch",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Parts and functions of starter system",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Neutral Safety Switch",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Electrical switches",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air conditioning harness",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Wiring harnesses",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Engine compartment harness",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Wiring harnesses",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Interior harness",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Wiring harnesses",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Floor harness",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Wiring harnesses",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Main harness",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Wiring harnesses",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "control harness",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Wiring harnesses",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air bag control module",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Alarm and siren",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Central locking system",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Chassis control computer",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cruise control computer",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Door contact",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Engine computer and management system",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Electronic control unit",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Engine control unit",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuse",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuse box",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ground strap",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Grab Handle",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Navigation system / GPS navigation device",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Performance chip",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Performance monitor",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Relay connector",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Remote lock",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Shift improver",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Speed controller",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Speedometer calibrator",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Transmission computer",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Wiring connector",
+      "aliases": [],
+      "section": "Low voltage/auxiliary electrical system and electronics / Miscellaneous",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Carpet and rubber and other floor material",
+      "aliases": [],
+      "section": "Interior / Floor components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Center console",
+      "aliases": [
+        "front and rear"
+      ],
+      "section": "Interior / Floor components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Roll cage or exo cage",
+      "aliases": [],
+      "section": "Interior / Other components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Dashboard or dash panel",
+      "aliases": [],
+      "section": "Interior / Other components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Armrest",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Bench seat",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Bucket seat",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Child safety seat",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fastener",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Headrest",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Seat belt",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Seat bracket",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Seat cover",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Seat track",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Other seat components",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Back seat",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Front seat",
+      "aliases": [],
+      "section": "Interior / Car seat",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Anti-lock braking system",
+      "aliases": [
+        "ABS"
+      ],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "ABS steel pin",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "FR side sensor",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "FL side sensor",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "RR side sensor",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "RL side sensor",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "ABS motor circuit",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Adjusting mechanism",
+      "aliases": [
+        "adjuster star wheel"
+      ],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Anchor",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Bleed nipple",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake backing plate",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake backing pad",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake cooling duct",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake disc",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake Fluid",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake drum",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake lining",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake pad",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake pedal",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake piston",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake pump",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake roll",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake rotor",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake servo",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake shoe",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Shoe web",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake warning light",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Calibrated friction brake",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Caliper",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Combination valve",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Dual circuit brake system",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hold-down springs",
+      "aliases": [
+        "retainer springs"
+      ],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hose",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake booster hose",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air brake nylon hose",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Brake duct hose",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hydraulic booster unit",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Load-sensing valve",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Master cylinder",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Metering valve",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Park brake lever/handle",
+      "aliases": [
+        "hand brake"
+      ],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Pressure differential valve",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Proportioning valve",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Reservoir",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Shoe return spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tyre",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Vacuum brake booster",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Wheel cylinder",
+      "aliases": [
+        "slave cylinder"
+      ],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Wheel stud",
+      "aliases": [],
+      "section": "Power-train and chassis / Braking system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Electric motor",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Induction motor",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Synchronous motor",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "High voltage battery pack",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Battery management system",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Nickel–metal hydride battery",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Lithium-ion battery",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel cell",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hydrogen tank",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "DC-DC converter",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Inverter",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Charge port",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "SAE J1772",
+      "aliases": [
+        "Type 1 connector"
+      ],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Type 2 connector",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "CHAdeMO",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "CCS",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Thermal management system",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Radiator",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fan",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Antifreeze",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Charger",
+      "aliases": [],
+      "section": "Power-train and chassis / Electrified powertrain components",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Diesel engine, petrol engine",
+      "aliases": [
+        "gasoline engine"
+      ],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Accessory belt",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air duct",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air intake housing",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air intake manifold",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft bearing",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft fastener",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft follower",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft locking plate",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft pushrod",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft spacer ring",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camshaft phase variator",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Connecting rod",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Connecting rod bearing",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Connecting rod bolt",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Connecting rod washer",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Crank case",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Crank pulley",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Crankshaft",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Crankshaft oil seal",
+      "aliases": [
+        "rear main seal"
+      ],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cylinder head",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cylinder head cover",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Other cylinder head cover parts",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cylinder head gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Drive belt",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Engine block",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Engine cradle",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Engine shake damper and vibration absorber",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Engine valve",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fan belt",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Gudgeon pin",
+      "aliases": [
+        "wrist pin"
+      ],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Harmonic balancer",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Heater",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Mounting",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Piston",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Piston pin and crank pin",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Piston pin bush",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Piston ring and circlip",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Poppet valve",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Positive crankcase ventilation valve",
+      "aliases": [
+        "PCV valve"
+      ],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Pulley part",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rocker arm",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rocker cover",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Starter pinion",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Starter ring",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Turbocharger and Supercharger",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tappet",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Timing belt",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Timing tape",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Valve cover",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Valve housing",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Valve spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Valve stem seal",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Water pump pulley",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine components and parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air blower",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Coolant hose",
+      "aliases": [
+        "clamp"
+      ],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cooling fan",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fan clutch",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Radiator bolt",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Radiator shroud",
+      "aliases": [
+        "fan"
+      ],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Radiator gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Radiator pressure cap",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Overflow tank",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Water neck",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Water neck o-ring",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Water pipe",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Water pump",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Water pump gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Water tank",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine cooling system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil filter",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine oil systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine oil systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil pan",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine oil systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil pipe",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine oil systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil pump",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine oil systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil strainer",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine oil systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Oil suction filter",
+      "aliases": [],
+      "section": "Power-train and chassis / Engine oil systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Catalytic converter",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Exhaust clamp and bracket",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Exhaust flange gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Exhaust gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Exhaust manifold",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Exhaust manifold gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Exhaust pipe",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Heat shield",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Heat sleeving and tape",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Resonator",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Muffler",
+      "aliases": [
+        "Silencer"
+      ],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Spacer ring",
+      "aliases": [],
+      "section": "Power-train and chassis / Exhaust system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air filter",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Carburetor",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Choke cable",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Exhaust gas recirculation valve",
+      "aliases": [
+        "EGR valve"
+      ],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel cap or fuel filler cap",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel cell component",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel cooler",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel distributor",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel filter",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel filter seal",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel injector",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel injector nozzle",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel vapor canister",
+      "aliases": [
+        "charcoal canister"
+      ],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel line",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel pump",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel pump gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel pressure regulator",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel rail",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel tank",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel tank cover",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel water separator",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Intake manifold",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Intake manifold gasket",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "LPG system assembly",
+      "aliases": [
+        "Liquefied petroleum gas"
+      ],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Throttle body",
+      "aliases": [],
+      "section": "Power-train and chassis / Fuel supply system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Axle",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Ball joint",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Beam axle",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Camber arm",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Control arm",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Idler arm",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Kingpin",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Lateral link",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Panhard rod",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Pitman arm",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Power steering assembly and component",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rack end",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Shock absorber",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Spindle",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Coil spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Leaf and parabolic leaf spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rubber spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Spiral spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Stabilizer bars and link",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering arm",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering box",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering pump",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering column assembly",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering rack",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering shaft",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering wheel",
+      "aliases": [
+        "driving wheel"
+      ],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Strut",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Stub axle",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Suspension link and bolt",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Tie Rod End",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Trailing arm",
+      "aliases": [],
+      "section": "Power-train and chassis / Suspension and steering systems",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Adjustable pedal",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Axle shaft",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Bell housing",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Universal joint",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Carrier assembly",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Chain wheel and sprocket",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch assembly",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch cable",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch disk",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch fan",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch fork",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch hose",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch lever",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch lining",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch pedal",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch pressure plate",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch shoe",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Clutch spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Differential",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Differential case",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Pinion bearing",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Differential clutch",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Spider gears",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Differential casing",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Differential flange",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Differential gear",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Differential seal",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Flywheel",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Flywheel ring gear",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Flywheel clutch",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Gear",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Gear coupling",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Gear pump",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Gear ring",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Gear stick",
+      "aliases": [
+        "gear-stick",
+        "gear lever",
+        "selection lever",
+        "shift stick",
+        "gear shifter"
+      ],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Gearbox",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Idler gear",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Knuckle",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Output shaft",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Pinion",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Planetary gear set",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Prop shaft",
+      "aliases": [
+        "drive shaft",
+        "propeller shaft"
+      ],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Shift cable",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Shift fork",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Shift knob",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Slave cylinder",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Speed reducer",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Speedometer gear",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Steering gear",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Torque converter",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Trans-axle housing",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Transfer case",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Transmission gear",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Transmission pan",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Transmission seal and bonded piston",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Transmission spring",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Transmission yoke",
+      "aliases": [],
+      "section": "Power-train and chassis / Transmission system",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Automobile air conditioning",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C clutch",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C compressor",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C condenser filter",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C hose high pressure",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C relay",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C valve",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C expansion valve",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C low-pressure valve",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C Schroeder valve",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C inner plate",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C cooler",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C suction hose pipe",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C discharge hose pipe",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "A/C gas receiver",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cabin air filter (British English: pollen filter",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Condenser",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Evaporator",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Air conditioning system (A/C)",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Grooved ball bearing",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Bearings",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Needle bearing",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Bearings",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Roller bearing",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Bearings",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Sleeve bearing",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Bearings",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Wheel bearing",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Bearings",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Fuel vapour hose",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Hose",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Reinforced hose",
+      "aliases": [
+        "high-pressure hose"
+      ],
+      "section": "Miscellaneous auto parts / Hose",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Non-reinforced hose",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Hose",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Radiator hose",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Hose",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Adhesive tape and foil",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Air bag",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Bolt cap",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "License plate bracket",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cables",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Speedometer cable",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Cotter pin",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Dashboard",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Glove compartment",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Drag link",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Dynamic seal",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Emblem/badge",
+      "aliases": [
+        "Emblem",
+        "badge"
+      ],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Gasket: flat, moulded, profiled",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hood and trunk release cable",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Horn and trumpet horn",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Injection-molded parts",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Instrument cluster",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Label",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Mirror",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Phone mount",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Name plate",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Nut",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Flange nut",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Hex nut",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "O-ring",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Paint",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rivet",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Rubber",
+      "aliases": [
+        "extruded and molded"
+      ],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Screw",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Shim",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Sun visor",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Washer",
+      "aliases": [],
+      "section": "Miscellaneous auto parts / Other miscellaneous parts",
+      "source_title": "List of auto parts"
+    },
+    {
+      "original": "Trip odometer",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Coolant Temperature gauge",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Battery/Charging system lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Low oil pressure lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Airbag lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Coolant overheat lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Hand-brake lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Door ajar lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "High beam lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "On-board diagnosis indicator/Check engine lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Low fuel lamp",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Hand brake indicator",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Turn light",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Engine service indicator",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    },
+    {
+      "original": "Seat belt indicator",
+      "aliases": [],
+      "section": "Types",
+      "source_title": "List of vehicle instruments"
+    }
+  ],
+  "label_count": 537
+}
