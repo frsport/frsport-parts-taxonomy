@@ -7,6 +7,13 @@ DATA = ROOT / 'data'
 OUT = ROOT / 'site'
 T = json.load(open(DATA / 'terms.json'))
 C = json.load(open(DATA / 'categories.json'))
+SRC = json.load(open(DATA / 'synonym-sources.json')) if (DATA / 'synonym-sources.json').exists() else {'sources': {}}
+BRAND_SYN = {}
+for _tid, _ents in (SRC.get('sources') or {}).items():
+    for _e in _ents or []:
+        src = str((_e or {}).get('source') or '')
+        if src.startswith('brand:') and _e.get('synonym'):
+            BRAND_SYN.setdefault(_tid, set()).add(_e['synonym'].casefold())
 terms = [t for t in T['terms'] if 'merged_into' not in t]
 cats = [c for c in C['categories'] if 'merged_into' not in c]
 e = lambda s: html.escape(str(s), quote=True)
@@ -94,8 +101,11 @@ for t in terms:
     category, subcategory = t['category'], t['subcategory']
     category_path = f'<a href="../../c/{category["id"]}/">{e(category["name"])}</a> › <a href="../../c/{subcategory["id"]}/">{e(subcategory["name"])}</a>'
     rows = [('ID', f'<code>{t["id"]}</code>'),
-            ('Synonyms', ''.join(f'<span class="pill">{e(s)}</span>' for s in t['synonyms']) or '<span class="mut">None yet</span>'),
+            ('Synonyms', ''.join(f'<span class="pill">{e(s)}</span>' for s in t['synonyms'] if s.casefold() not in BRAND_SYN.get(t['id'], set())) or '<span class="mut">None yet</span>'),
             ('Vehicle types', ''.join(f'<span class="pill">{e(VT.get(v, v))}</span>' for v in t['vehicle_types']) or '<span class="mut">Not set</span>')]
+    brand_pills = ''.join(f'<span class="pill">{e(s)}</span>' for s in t['synonyms'] if s.casefold() in BRAND_SYN.get(t['id'], set()))
+    if brand_pills:
+        rows.append(('Brand names', brand_pills))
     if positions := t.get('attributes', {}).get('position'):
         rows.append(('Position', ', '.join(e(value) for value in positions)))
     s = t.get('shopify')
