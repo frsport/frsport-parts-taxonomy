@@ -24,9 +24,16 @@
     }
     var h1 = document.querySelector('h1');
     if (TERM && h1 && !document.getElementById('frs-suggest-btn')) {
+      var wrap = el('div', { id: 'frs-suggest-actions' });
+      wrap.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px';
       var b = el('a', { id: 'frs-suggest-btn', href: suggestUrl(), text: 'Suggest a change / report an issue' });
-      b.style.cssText = 'display:inline-block;margin:6px 0 14px;padding:8px 14px;border:2px solid #d71920;border-radius:8px;font-weight:600;color:#d71920;text-decoration:none';
-      h1.insertAdjacentElement('afterend', b);
+      b.style.cssText = 'display:inline-block;padding:8px 14px;border:2px solid #d71920;border-radius:8px;font-weight:600;color:#d71920;text-decoration:none';
+      var missUrl = '/suggest/?term=' + encodeURIComponent(TERM) + '&name=' + encodeURIComponent(TERM_NAME) + '&kind=missing';
+      var m = el('a', { id: 'frs-missing-btn', href: missUrl, text: 'Missing term' });
+      m.style.cssText = 'display:inline-block;padding:8px 14px;border:2px solid #1a1a1a;border-radius:8px;font-weight:600;color:#1a1a1a;text-decoration:none';
+      m.title = 'Keep going: park this product on this closest term and tell us the name you need.';
+      wrap.appendChild(b); wrap.appendChild(m);
+      h1.insertAdjacentElement('afterend', wrap);
     }
   }
   function api(path, body) {
@@ -83,24 +90,48 @@
     function showProposalStep() {
       step2.innerHTML = '';
       var type = el('select');
-      [['new_term', 'New term'], ['rename', 'Rename'], ['synonym', 'Synonym'], ['mapping_fix', 'Mapping fix (Shopify / Google)'], ['move', 'Move to another group'], ['other', 'Other']]
+      [['new_term', 'New term'], ['missing_term', 'Missing term (keep classifying)'], ['rename', 'Rename'], ['synonym', 'Synonym'], ['mapping_fix', 'Mapping fix (Shopify / Google)'], ['move', 'Move to another group'], ['other', 'Other']]
         .forEach(function (o) { type.appendChild(el('option', { value: o[0], text: o[1] })); });
       var term = el('input', { type: 'text', placeholder: 'FRS-T-0001 (leave empty for a new term)', value: params.get('term') || '' });
       var prop = el('textarea', { rows: '6', maxlength: '2000', placeholder: 'What should change, and what do shoppers or mechanics actually call this part?' });
       var ev = el('input', { type: 'url', placeholder: 'https://… (a page that shows the name in use)' });
       var hp = el('input', { type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off' }); hp.style.cssText = 'position:absolute;left:-9999px';
       var send = btn('Send suggestion');
-      if (params.get('name')) step2.appendChild(el('p', { text: 'About: ' + params.get('name') }));
-      step2.appendChild(field('Type', type)); step2.appendChild(field('Term id', term)); step2.appendChild(field('Your suggestion', prop));
+      var proposed = el('input', { type: 'text', maxlength: '80', placeholder: 'The name a shopper or mechanic would use' });
+      var ptitle = el('input', { type: 'text', maxlength: '200', placeholder: 'Product title (so we can retag it later)' });
+      var psku = el('input', { type: 'text', maxlength: '80', placeholder: 'SKU or product id' });
+      var missingBox = el('div', { id: 'frs-missing-fields' });
+      function isMissing() { return type.value === 'missing_term'; }
+      function syncMissing() {
+        missingBox.style.display = isMissing() ? 'block' : 'none';
+        if (isMissing()) {
+          prop.placeholder = 'Optional notes. You can keep classifying under the closest term above.';
+        }
+      }
+      type.addEventListener('change', syncMissing);
+      if (params.get('kind') === 'missing') { type.value = 'missing_term'; }
+      if (params.get('name')) step2.appendChild(el('p', { text: 'Closest term: ' + params.get('name') + (params.get('term') ? ' (' + params.get('term') + ')' : '') }));
+      if (params.get('kind') === 'missing') {
+        step2.appendChild(el('p', { text: 'Keep going. Tag the product with this closest term for now, tell us the name you need, and we will add the term and list the product for retagging.' }));
+      }
+      step2.appendChild(field('Type', type)); step2.appendChild(field('Closest or existing term id', term));
+      missingBox.appendChild(field('Proposed part name', proposed));
+      missingBox.appendChild(field('Product title', ptitle));
+      missingBox.appendChild(field('Product SKU', psku));
+      step2.appendChild(missingBox);
+      step2.appendChild(field('Your suggestion', prop));
       step2.appendChild(field('Source or evidence link (recommended)', ev)); step2.appendChild(hp); step2.appendChild(send);
       step2.appendChild(el('p', { text: 'Do not paste licensed catalog data. An automated panel reviews every suggestion; a maintainer approves anything that goes live.' }));
+      syncMissing();
       send.onclick = function () {
         say('Sending…');
-        api('/api/proposals', { type: type.value, term_id: term.value, proposal: prop.value, evidence_url: ev.value, website: hp.value }).then(function (r) {
+        var body = { type: type.value, term_id: term.value, proposal: prop.value, evidence_url: ev.value, website: hp.value,
+          proposed_name: proposed.value, product_title: ptitle.value, product_sku: psku.value };
+        api('/api/proposals', body).then(function (r) {
           if (r._status === 401) { say('Please verify your email again.', true); return showEmailStep(); }
           if (!r.ok) return say(r.error || 'Could not send.', true);
           step2.innerHTML = '';
-          say(r.issue_url ? 'Thank you! Your suggestion is filed.' : 'Thank you! Your suggestion is received and queued for review.');
+          say(r.issue_url ? 'Thank you! Your suggestion is filed. You can keep classifying under the closest term.' : 'Thank you! You can keep classifying under the closest term. We will add the missing name and list the product for retagging.');
           if (r.issue_url) { var a = el('a', { href: r.issue_url, text: r.issue_url }); step2.appendChild(a); }
         }).catch(function () { say('Network error. Try again.', true); });
       };

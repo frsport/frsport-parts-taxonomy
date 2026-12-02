@@ -60,6 +60,16 @@ If a suggestion depends on licensed data, describe the shopper-facing wording on
 
 Use an issue template when you can. If something is a mapping mistake or a missing synonym, say so in the title. Please do not attach licensed data files.
 
+## Classifying products when a term is missing
+
+Do not stop a catalog job because the exact part is not in the list yet.
+
+1. Choose the closest existing term on [taxonomy.frsport.com](https://taxonomy.frsport.com) and tag the product with that term.
+2. On that term's page, click **Missing term**. After email verification, send the shopper-facing name you need plus the product title or SKU.
+3. The existing research agent and review panel treat this like a new-term suggestion. When the term is added, the product is listed in `data/reassign-queue.jsonl` so catalog bots can move it off the placeholder. That list does not write to Shopify or any store by itself.
+
+The same [suggest form](https://taxonomy.frsport.com/suggest/) is used for other changes (rename, synonym, mapping fix, move).
+
 ## Questions
 
 Open an issue. Do not send licensed datasets to maintainers by issue, pull request, or email.

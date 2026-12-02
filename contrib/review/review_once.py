@@ -107,7 +107,9 @@ def neighbors(repo, text, term_id):
         scored.append((max(best, overlap), t['id']))
     scored.sort(reverse=True)
     out['similar'] = [byid[i] for s, i in scored[:12] if s > 0.5]
-    if out['target']: out['same_group'] = [t['name'] for t in terms if t['group']['id'] == out['target']['group']['id']][:60]
+    if out['target']:
+        tid = (out['target'].get('subcategory') or out['target'].get('group') or {}).get('id')
+        out['same_group'] = [t['name'] for t in terms if (t.get('subcategory') or t.get('group') or {}).get('id') == tid and 'merged_into' not in t][:60]
     out['groups'] = [{'id': c['id'], 'name': c['name'], 'family': next((f['name'] for f in C['categories'] if f['id'] == c['parent_id']), None)} for c in C['categories'] if c['level'] == 2]
     out['term_count'] = len(terms)
     return out
@@ -285,6 +287,14 @@ def build_patch(item, change, repo, run_dir):
     r = subprocess.run([sys.executable, str(HERE / 'apply_change.py'), str(wd), str(cj)], capture_output=True, text=True)
     cj.unlink()
     if r.returncode: return None, r.stderr.strip()[:300]
+    if (change or {}).get('op') == 'add_term':
+        try:
+            if str(HERE) not in sys.path:
+                sys.path.insert(0, str(HERE))
+            from reassign_queue import append_ready_row
+            append_ready_row(wd, item, change)
+        except Exception:
+            pass
     v = subprocess.run(CFG['validate_cmd'], cwd=wd, capture_output=True, text=True)
     if v.returncode: return None, 'validator failed: ' + (v.stdout + v.stderr).strip()[-300:]
     d = subprocess.run(['git', 'diff', '--', 'data'], cwd=wd, capture_output=True, text=True).stdout

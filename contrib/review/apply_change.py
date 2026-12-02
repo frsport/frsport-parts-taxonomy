@@ -4,8 +4,8 @@ Usage: apply_change.py <repo_dir> <change.json>     exit 0 = applied, 1 = refuse
 Ops (all values come from the repo data itself; nothing is invented):
   add_synonym  {term_id, synonym}
   rename       {term_id, new_name, keep_old_as_synonym: true}
-  add_term     {name, synonyms[], group_id, vehicle_types[], copy_mapping_from?: term_id}   (next free FRS-T id)
-  move         {term_id, group_id}
+  add_term     {name, definition, synonyms[], group_id, vehicle_types[], copy_mapping_from?: term_id}   (next free FRS-T id; group_id is the subcategory)
+  move         {term_id, group_id}   (group_id is the subcategory)
   mapping_fix  {term_id, copy_mapping_from: term_id}  (copies the shopify/google objects of an existing term)
 Keep this file small; if the data format grows (positions, definitions), add ops here and in rubric.md."""
 import json, pathlib, re, sys
@@ -57,19 +57,24 @@ def main(repo, change_path):
             s = clean(s)
             if s and s.lower() not in seen and len(s) <= 80: seen.add(s.lower()); syn.append(s)
         nxt = max(int(t['id'].split('-')[-1]) for t in terms) + 1
-        new = {'id': f'FRS-T-{nxt:04d}', 'name': n, 'synonyms': syn, 'family': {'id': f['id'], 'name': f['name']},
-               'group': {'id': g['id'], 'name': g['name']}, 'vehicle_types': list(ch.get('vehicle_types') or [])}
+        definition = clean(ch.get('definition', ''))
+        if not definition: fail('definition required')
+        new = {'id': f'FRS-T-{nxt:04d}', 'name': n, 'definition': definition, 'synonyms': syn,
+               'category': {'id': f['id'], 'name': f['name']},
+               'subcategory': {'id': g['id'], 'name': g['name']},
+               'vehicle_types': list(ch.get('vehicle_types') or [])}
         src = byid.get(ch.get('copy_mapping_from'))
         if src:
             for k in ('shopify', 'google'):
                 if k in src: new[k] = dict(src[k])
         terms.append(new); T['term_count'] = len(terms)
+        if 'term_count' in C: C['term_count'] = len(terms)
     elif op == 'move':
         t = byid.get(ch.get('term_id')) or fail('unknown term_id')
         g = cats.get(ch.get('group_id'))
         if not g or g['level'] != 2: fail('unknown group_id')
         f = cats[g['parent_id']]
-        t['family'] = {'id': f['id'], 'name': f['name']}; t['group'] = {'id': g['id'], 'name': g['name']}
+        t['category'] = {'id': f['id'], 'name': f['name']}; t['subcategory'] = {'id': g['id'], 'name': g['name']}
     elif op == 'mapping_fix':
         t = byid.get(ch.get('term_id')) or fail('unknown term_id')
         src = byid.get(ch.get('copy_mapping_from')) or fail('copy_mapping_from must be an existing term id')
@@ -80,6 +85,7 @@ def main(repo, change_path):
     else:
         fail(f'unsupported op {op!r}')
     tp.write_text(json.dumps(T, **kw) + nl)
+    cp.write_text(json.dumps(C, indent=2, ensure_ascii=False) + '\n')
     print('applied', op)
 
 if __name__ == '__main__':
