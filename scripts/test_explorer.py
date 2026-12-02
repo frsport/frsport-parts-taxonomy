@@ -36,6 +36,8 @@ class ExplorerBuildTest(unittest.TestCase):
         for old, new in [('c/FRS-C-0003', 'c/FRS-C-0002'), ('t/FRS-T-0002', 't/FRS-T-0001')]:
             self.assertIn(f'content="0;url=/{new}/"', pages[f'{old}/index.html'])
         index = {n['id']: n for n in json.loads(pages['explorer/index.json'])['nodes']}
+        legacy = json.loads(pages['search-index.json'])
+        self.assertEqual(legacy[0][2], ['Disc pads', 'Rear Brake Pads', 'Rear pads'])
         self.assertEqual(index['FRS-T-0002']['synonyms'], ['Rear pads'])
         self.assertEqual(index['FRS-C-0003']['merged_into'], 'FRS-C-0002')
         self.assertEqual(index['FRS-T-0001']['synonyms'], ['Disc pads'])

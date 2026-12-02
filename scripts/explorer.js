@@ -19,7 +19,8 @@
   const expanded = new Set();
   const entries = new Map();
   const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
-  let activeId = idFromPath(location.pathname);
+  let displayedURL = new URL(location.href);
+  let activeId = idFromPath(displayedURL.pathname);
   let pending;
   let resultLimit = pageSize;
   let matches = [];
@@ -212,9 +213,15 @@
     return url;
   }
 
+  function replaceQuery() {
+    const url = writeQuery(new URL(location.href));
+    history.replaceState(null, '', url);
+    if (displayedURL.pathname === url.pathname) displayedURL.search = url.search;
+  }
+
   function searchChanged() {
     if (pending?.mode === 'push') pending.controller.abort();
-    history.replaceState(null, '', writeQuery(new URL(location.href)));
+    replaceQuery();
     resultLimit = pageSize;
     renderNav();
     const viewport = smallScreen.matches ? nav : panel;
@@ -298,6 +305,7 @@
         history.pushState(null, '', writeQuery(url));
       }
       if (mode === 'replace') history.replaceState(null, '', url);
+      displayedURL = new URL(location.href);
       activeId = idFromPath(url.pathname);
       document.title = page.title;
       const description = page.querySelector('meta[name="description"]');
@@ -414,8 +422,21 @@
         focusDetail();
       }
     });
-    window.addEventListener('popstate', () => navigate(new URL(location.href), 'pop'));
-    smallScreen.addEventListener('change', setSidebarForPage);
+    window.addEventListener('popstate', () => {
+      const url = new URL(location.href);
+      // Let the browser manage focus and scroll for same-document fragments.
+      if (url.pathname === displayedURL.pathname && url.search === displayedURL.search) {
+        pending?.controller.abort();
+        return;
+      }
+      navigate(url, 'pop');
+    });
+    smallScreen.addEventListener('change', () => {
+      if (!sidebar || (smallScreen.matches && sidebar.contains(document.activeElement))) return;
+      const onSummary = document.activeElement === sidebar.querySelector('summary');
+      setSidebarForPage();
+      if (onSummary && !smallScreen.matches) search.focus({ preventScroll: true });
+    });
   }
 
   async function start(retry = false) {
@@ -444,7 +465,7 @@
     bind();
     revealActive();
     renderNav();
-    if (search.value !== (params.get('q') || '')) history.replaceState(null, '', writeQuery(new URL(location.href)));
+    if (search.value !== (params.get('q') || '')) replaceQuery();
     showCurrentRow();
     const requestedId = !activeId && params.get('node');
     if (requestedId) {

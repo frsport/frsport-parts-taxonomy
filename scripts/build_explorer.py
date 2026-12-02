@@ -117,7 +117,8 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     for filename in ('explorer.js', 'explorer.css'):
         write(f'explorer/{filename}', (ASSETS / filename).read_text())
 
-    index, legacy_index = [], []
+    index, legacy_index = [], {}
+    former_names = defaultdict(list)
     for key, node in nodes.items():
         entry = {'id': key, 'name': node['name'], 'parent_id': parents.get(key)}
         synonyms = [name for value in node.get('synonyms', []) if (name := synonym_text(value))]
@@ -127,6 +128,8 @@ def build_explorer(write, terms_data, categories_data, data_dir):
         if 'merged_into' in node:
             entry['merged_into'] = node['merged_into']
             write(path, redirect_html(node, nodes[node['merged_into']]))
+            if key.startswith('FRS-T-'):
+                former_names[node['merged_into']].extend([node['name'], *synonyms])
         else:
             ancestors = []
             parent = parents[key]
@@ -138,8 +141,15 @@ def build_explorer(write, terms_data, categories_data, data_dir):
             description = node.get('definition') or node.get('description') or f'{node["name"]} in the FR SPORT Parts Taxonomy.'
             write(path, shell(node['name'], str(description), frame, detail, root_links))
             if key.startswith('FRS-T-'):
-                legacy_index.append([key, node['name'], synonyms, ancestors[-1]['name'], ancestors[0]['name']])
+                legacy_index[key] = [key, node['name'], list(synonyms), ancestors[-1]['name'], ancestors[0]['name']]
         index.append(entry)
     write('explorer/index.json', json.dumps({'nodes': index}, ensure_ascii=False, separators=(',', ':')))
-    # Preserve the public search-index format for consumers of earlier releases.
-    write('search-index.json', json.dumps(legacy_index, ensure_ascii=False, separators=(',', ':')))
+    # Older clients understand the five-column index but cannot resolve redirect rows.
+    for key, aliases in former_names.items():
+        name, synonyms = legacy_index[key][1:3]
+        seen = {s.casefold() for s in [name, *synonyms]}
+        for alias in aliases:
+            if alias.casefold() not in seen:
+                synonyms.append(alias)
+                seen.add(alias.casefold())
+    write('search-index.json', json.dumps(list(legacy_index.values()), ensure_ascii=False, separators=(',', ':')))
