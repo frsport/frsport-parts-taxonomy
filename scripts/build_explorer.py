@@ -54,16 +54,27 @@ def explorer_tree(terms, categories):
     return nodes, children, parents, counts
 
 
-def shell(title, description, version, detail, root_links):
-    return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} | FR SPORT Parts Taxonomy</title><meta name="description" content="{escape(description)}">
-<link rel="stylesheet" href="/explorer/explorer.css"><script defer src="/explorer/explorer.js"></script></head>
-<body><a class="skip-link" href="#node-detail">Skip to details</a>
+def site_frame(version):
+    """Use the content site's frame when the shared templates are installed."""
+    if (ASSETS / 'site_content.py').is_file():
+        from site_content import site_footer, site_header
+        return (site_header(active='explorer', skip_target='node-detail', browse_url='/explorer/'),
+                site_footer(version), '<link rel="stylesheet" href="/assets/content.css">')
+    header = f'''<a class="skip-link" href="#node-detail">Skip to details</a>
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="/">FR SPORT <span>Parts Taxonomy</span></a>
 <nav aria-label="Site"><a href="/explorer/" aria-current="location">Explorer</a><a href="/about/">About</a></nav>
-<span class="release">Release {escape(version)}</span></div></header>
+<span class="release">Release {escape(version)}</span></div></header>'''
+    return header, '', ''
+
+
+def shell(title, description, frame, detail, root_links):
+    header, footer, frame_style = frame
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{escape(title)} | FR SPORT Parts Taxonomy</title><meta name="description" content="{escape(description)}">
+<link rel="stylesheet" href="/explorer/explorer.css">{frame_style}<script defer src="/explorer/explorer.js"></script></head>
+<body>{header}
 <div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">
 <details open id="explorer-sidebar"><summary>Browse &amp; search</summary><div class="browser-head"><h2>Taxonomy explorer</h2>
 <form id="explorer-search-form" role="search" action="/search/">
@@ -73,7 +84,7 @@ def shell(title, description, version, detail, root_links):
 <h3 id="explorer-nav-label">Browse categories</h3><p id="explorer-status" role="status" aria-live="polite"></p>
 <noscript><p class="detail-note">Search requires JavaScript. Browse the category links below.</p></noscript>
 <nav id="explorer-nav" aria-labelledby="explorer-nav-label">{root_links}</nav></details></aside>
-<main id="node-detail" tabindex="-1">{detail}</main></div></body></html>'''
+<main id="node-detail" tabindex="-1">{detail}</main></div>{footer}</body></html>'''
 
 
 def redirect_html(old, target):
@@ -90,7 +101,7 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     terms, categories = terms_data['terms'], categories_data['categories']
     sidecar = public_mapping_rows(data_dir)
     nodes, children, parents, counts = explorer_tree(terms, categories)
-    version = terms_data['version']
+    frame = site_frame(terms_data['version'])
     mapping_metadata = {
         'shopify': {'version': terms_data.get('shopify_taxonomy_version')},
         'google': {'version': terms_data.get('google_taxonomy_version'), 'source': terms_data.get('google_mapping_source')},
@@ -102,7 +113,7 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     landing = landing_html(roots, counts)
     for route, title in [('explorer', 'Parts explorer'), ('search', 'Search part types')]:
         write(f'{route}/index.html', shell(title, 'Browse the FR SPORT parts tree or search by name, synonym or ID.',
-                                           version, landing, root_links))
+                                           frame, landing, root_links))
     for filename in ('explorer.js', 'explorer.css'):
         write(f'explorer/{filename}', (ASSETS / filename).read_text())
 
@@ -125,7 +136,7 @@ def build_explorer(write, terms_data, categories_data, data_dir):
             detail = detail_html(node, ancestors, children.get(key, []), counts=counts, mapping_metadata=mapping_metadata,
                                  sidecar_mappings=sidecar.get(key))
             description = node.get('definition') or node.get('description') or f'{node["name"]} in the FR SPORT Parts Taxonomy.'
-            write(path, shell(node['name'], str(description), version, detail, root_links))
+            write(path, shell(node['name'], str(description), frame, detail, root_links))
             if key.startswith('FRS-T-'):
                 legacy_index.append([key, node['name'], synonyms, ancestors[-1]['name'], ancestors[0]['name']])
         index.append(entry)

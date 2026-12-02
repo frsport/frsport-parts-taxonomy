@@ -1,5 +1,6 @@
 """Render the explorer's node details as static, linkable HTML."""
 from html import escape
+import re
 from urllib.parse import quote, urlsplit
 
 
@@ -46,6 +47,15 @@ def breadcrumbs(node, ancestors):
         parts.append(f'<li><a href="{node_href(parent)}">{escape(parent["name"])}</a></li>')
     parts.append(f'<li><span aria-current="page">{escape(node["name"])}</span></li>')
     return '<nav aria-label="Breadcrumb" class="detail-crumbs"><ol>' + ''.join(parts) + '</ol></nav>'
+
+
+def copy_actions(node, ancestors):
+    path = ' > '.join(item['name'] for item in [*ancestors, node])
+    actions = [('id', 'Copy ID', node['id']), ('path', 'Copy path', path), ('link', 'Copy link', node_href(node))]
+    buttons = ''.join(f'<button type="button" data-copy="{kind}" value="{escape(value)}">{title}</button>'
+                      for kind, title, value in actions)
+    return (f'<div class="detail-actions" role="group" aria-label="Copy entry details" hidden>{buttons}'
+            '<span class="copy-status" role="status" aria-live="polite"></span></div>')
 
 
 def child_links(children, counts):
@@ -193,7 +203,7 @@ def node_mappings(node, sidecar_mappings):
     return groups
 
 
-def mapping_html(record, metadata):
+def mapping_html(provider, record, metadata):
     if not isinstance(record, dict):
         record = {'value': record}
     data = {**metadata, **record}
@@ -205,6 +215,12 @@ def mapping_html(record, metadata):
         path_text = ' › '.join(map(str, path)) if isinstance(path, list) else str(path)
         parts.append(f'<p class="mapping-path">{escape(path_text)}</p>')
         omit.add('path')
+    if provider == 'shopify':
+        short_id, release = data.get('id'), data.get('version')
+        if (isinstance(short_id, str) and re.fullmatch(r'[a-z]{2}(?:-[0-9]+)*', short_id)
+                and isinstance(release, str) and re.fullmatch(r'[0-9]{4}-(?:0[1-9]|1[0-2])', release)):
+            url = f'https://shopify.github.io/product-taxonomy/releases/{release}/?categoryId={short_id}'
+            parts.append(f'<p class="mapping-link"><a href="{url}">View this category on Shopify</a></p>')
     rows = [(label(k), display_value(v, k)) for k, v in data.items() if k not in omit and present(v)]
     if rows:
         parts.append(fields(rows))
@@ -215,7 +231,7 @@ def mappings_html(node, metadata, sidecar_mappings):
     marketplaces, suppliers = [], []
     for provider, records in node_mappings(node, sidecar_mappings).items():
         title = LABELS.get(provider, label(provider))
-        values = ''.join(f'<div class="mapping-record">{mapping_html(record, metadata.get(provider, {}))}</div>'
+        values = ''.join(f'<div class="mapping-record">{mapping_html(provider, record, metadata.get(provider, {}))}</div>'
                          for record in records)
         card = f'<article class="detail-mapping"><h3>{escape(title)}</h3>{values}</article>'
         (suppliers if provider in SUPPLIERS else marketplaces).append(card)
@@ -240,7 +256,7 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
         if present(node.get(key)) and (key == 'definition' or node[key] != node.get('definition')):
             content = display_value(node[key])
             heading += f'<div class="detail-description">{content}</div>'
-    body = breadcrumbs(node, ancestors) + heading + '</div>'
+    body = breadcrumbs(node, ancestors) + heading + copy_actions(node, ancestors) + '</div>'
     if not term:
         title = 'Part types' if ancestors else 'Subcategories'
         links = child_links(children, counts) if children else '<p class="detail-empty">No entries listed.</p>'

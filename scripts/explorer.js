@@ -245,8 +245,40 @@
     const title = detail.querySelector('h1') || detail;
     title.tabIndex = -1;
     title.focus({ preventScroll: true });
-    const headerBottom = document.querySelector('.site-header')?.getBoundingClientRect().bottom || 0;
+    const headerBottom = document.querySelector('.site-header, .fr-header')?.getBoundingClientRect().bottom || 0;
     if (title.getBoundingClientRect().top < headerBottom || smallScreen.matches) detail.scrollIntoView({ block: 'start' });
+  }
+
+  function enableCopyActions() {
+    const actions = detail.querySelector('.detail-actions');
+    if (!actions) return;
+    const feedback = actions.querySelector('.copy-status');
+    const labels = { id: 'ID', path: 'Path', link: 'Link' };
+    let latest = 0;
+    actions.addEventListener('click', async event => {
+      const button = event.target.closest('button[data-copy]');
+      if (!button) return;
+      const action = ++latest;
+      const label = labels[button.dataset.copy];
+      const value = button.dataset.copy === 'link' ? new URL(button.value, location.href).href : button.value;
+      actions.querySelector('.copy-manual')?.remove();
+      feedback.textContent = '';
+      try {
+        await navigator.clipboard.writeText(value);
+        if (latest === action) feedback.textContent = `${label} copied.`;
+      } catch {
+        if (latest !== action || !actions.isConnected) return;
+        const field = el('input', 'copy-manual');
+        field.readOnly = true;
+        field.value = value;
+        field.setAttribute('aria-label', `${label} to copy`);
+        actions.append(field);
+        feedback.textContent = 'Use your device’s Copy command on the selected text.';
+        field.focus();
+        field.select();
+      }
+    });
+    actions.hidden = false;
   }
 
   async function navigate(url, mode, returnId) {
@@ -271,6 +303,7 @@
       const description = page.querySelector('meta[name="description"]');
       if (description) document.querySelector('meta[name="description"]').content = description.content;
       detail.replaceChildren(...next.childNodes);
+      enableCopyActions();
       search.value = new URL(location.href).searchParams.get('q') || '';
       const restore = mode === 'pop' && history.state?.returnId;
       if (restore) resultLimit = history.state.resultLimit || pageSize;
@@ -420,5 +453,6 @@
       else status.textContent = 'Unknown taxonomy ID. Search by name or browse below.';
     }
   }
+  enableCopyActions();
   start();
 })();
