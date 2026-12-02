@@ -152485,21 +152485,22 @@
     },
     {
       "id": "FRS-T-5142",
-      "name": "Lamp Access Covers",
+      "name": "Tail Light Access Covers",
       "definition": "A Lamp Access Covers is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [
+        "Lamp Access Covers",
         "Rear Lamp Access Covers",
         "rear lamp service cover",
         "trunk bulb access door",
         "reverse light access panel"
       ],
       "category": {
-        "id": "FRS-C-0095",
-        "name": "Interior"
+        "id": "FRS-C-0089",
+        "name": "Lighting"
       },
       "subcategory": {
-        "id": "FRS-C-0100",
-        "name": "Dash, Console & Trim"
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
       },
       "vehicle_types": [
         "car",
@@ -163075,9 +163076,10 @@
     },
     {
       "id": "FRS-T-5602",
-      "name": "Frame Air System Wiring Harness",
+      "name": "End-of-Frame Air Wiring Harness",
       "definition": "A Frame Air System Wiring Harness is the wiring or connector used for that circuit, excluding related hardware and assemblies sold separately.",
       "synonyms": [
+        "Frame Air System Wiring Harness",
         "Rear Frame Air System Wiring Harness",
         "End-of-frame air system harness",
         "Rear chassis air system wiring",
@@ -166988,8 +166990,8 @@
         "name": "Electrical & Electronics"
       },
       "subcategory": {
-        "id": "FRS-C-0107",
-        "name": "Wiring & Connectors"
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
       },
       "vehicle_types": [
         "car",
@@ -171037,12 +171039,12 @@
         "Backing pad disc cement"
       ],
       "category": {
-        "id": "FRS-C-0108",
-        "name": "Filters & Fluids"
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
       },
       "subcategory": {
-        "id": "FRS-C-0114",
-        "name": "Service Fluids & Additives"
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
       },
       "vehicle_types": [
         "car",

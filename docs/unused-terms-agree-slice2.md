@@ -57,3 +57,13 @@ After this slice was rebased onto the live dedupe (PR #25), 11 more slice-2-only
 - FRS-T-6437 Differential Repair Sleeves → FRS-T-6395 Differential Seal Repair Sleeves
 
 Active terms after these merges: 6,389 (6,543 records including redirects). PR #24 is still not merged.
+
+
+## Astra review of leftover filing items (2 December 2026)
+
+Astra Ultra reviewed the nine leftover borderline items. Five names were kept (hatch already implies rear; Upper Engine is a product phrase; Front stays a position on valance end caps and grille crossbars). Three filing changes were applied:
+
+- FRS-T-5142 renamed to Tail Light Access Covers and moved to Lighting > Tail Lights & Signals.
+- FRS-T-5602 renamed to End-of-Frame Air Wiring Harness (the established heavy-truck circuit name).
+- FRS-T-5774 moved to Electrical & Electronics > Audio, Video & Navigation.
+- FRS-T-5947 moved to Tools & Garage > Painting, Welding & Fabrication.
