@@ -20,8 +20,71 @@ def has_text(value):
     return isinstance(value, str) and bool(value.strip())
 
 
+
 def normalized(value):
     return value.strip().casefold()
+
+
+# Stronger key used only to catch spacing, hyphen, punctuation, &/and and simple
+# plural collisions between active term names (e.g. "Mass Air Flow Sensor" vs
+# "Mass Airflow Sensor"). Word-order and abbreviation expansions are not part
+# of this key; those are reviewed by hand.
+_COMPOUNDS = {
+    ('air', 'flow'): 'airflow',
+    ('air', 'bag'): 'airbag',
+    ('tail', 'light'): 'taillight',
+    ('tail', 'lamp'): 'taillamp',
+    ('head', 'light'): 'headlight',
+    ('head', 'lamp'): 'headlamp',
+    ('fog', 'light'): 'foglight',
+    ('fog', 'lamp'): 'foglamp',
+    ('drive', 'shaft'): 'driveshaft',
+    ('sub', 'frame'): 'subframe',
+    ('trans', 'axle'): 'transaxle',
+    ('push', 'rod'): 'pushrod',
+    ('seat', 'belt'): 'seatbelt',
+}
+_IRREGULAR = {
+    'chassis': 'chassis', 'glass': 'glass', 'brass': 'brass', 'compass': 'compass',
+    'series': 'series', 'species': 'species', 'housings': 'housing',
+    'lenses': 'lens', 'hoses': 'hose', 'leaves': 'leaf',
+}
+
+
+def _singularize(tok):
+    if tok in _IRREGULAR:
+        return _IRREGULAR[tok]
+    if len(tok) <= 3:
+        return tok
+    if tok.endswith(('ss', 'us', 'is')):
+        return tok
+    if tok.endswith('ies') and len(tok) > 4:
+        return tok[:-3] + 'y'
+    if tok.endswith(('ches', 'shes', 'xes', 'zes', 'sses')):
+        return tok[:-2]
+    if tok.endswith('s') and not tok.endswith('ss'):
+        return tok[:-1]
+    return tok
+
+
+def collision_key(value):
+    if not isinstance(value, str):
+        return ''
+    s = value.strip().casefold()
+    s = s.replace('&', ' and ').replace('+', ' and ')
+    s = re.sub(r'a\s*/\s*c', ' ac ', s)
+    s = re.sub(r'[^a-z0-9]+', ' ', s)
+    raw = [tok for tok in s.split() if tok]
+    toks = []
+    i = 0
+    while i < len(raw):
+        if i + 1 < len(raw) and (raw[i], raw[i + 1]) in _COMPOUNDS:
+            toks.append(_COMPOUNDS[(raw[i], raw[i + 1])])
+            i += 2
+            continue
+        toks.append(raw[i])
+        i += 1
+    return ''.join(_singularize(tok) for tok in toks)
 
 
 def check_fields(record, required, path, errors, optional=()):
@@ -176,6 +239,25 @@ def check_links(row, errors):
             errors.append(f'{row["id"]}: Google link requires a Shopify link')
 
 
+def check_name_collisions(terms, errors):
+    keys = {}
+    for tid, row in terms.items():
+        if 'merged_into' in row:
+            continue
+        if not has_text(row.get('name')):
+            continue
+        key = collision_key(row['name'])
+        if not key:
+            continue
+        if key in keys:
+            errors.append(
+                f'{tid}: normalized-name collision with {keys[key]} '
+                f'({row["name"]!r} ~ {terms[keys[key]]["name"]!r})'
+            )
+        else:
+            keys[key] = tid
+
+
 def check_terms(terms, cats, errors):
     names = {}
     for tid, row in terms.items():
@@ -218,6 +300,7 @@ def validate(terms_root, cats_root):
                     errors.append(f'{field} must equal {count} including redirects')
     check_categories(cats, errors)
     check_terms(terms, cats, errors)
+    check_name_collisions(terms, errors)
     return errors
 
 

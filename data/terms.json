@@ -2522,7 +2522,9 @@
       "name": "Oil Pan",
       "definition": "An engine oil pan forms the sump beneath the engine that collects lubricating oil.",
       "synonyms": [
-        "Baffled Oil Pan & Oil Pump"
+        "Baffled Oil Pan & Oil Pump",
+        "Engine Oil Pan",
+        "Oil Pan, Engine"
       ],
       "category": {
         "id": "FRS-C-0036",
@@ -2534,7 +2536,8 @@
       },
       "vehicle_types": [
         "car",
-        "light_truck"
+        "light_truck",
+        "hd_truck"
       ],
       "shopify": {
         "id": "vp-1-4-5",
@@ -4765,7 +4768,8 @@
         "LED Headlights",
         "Projector Headlights",
         "Headlight",
-        "headlamp"
+        "headlamp",
+        "Headlight Assembly"
       ],
       "category": {
         "id": "FRS-C-0089",
@@ -4805,7 +4809,8 @@
       "synonyms": [
         "Tail Lights & Side Markers",
         "LED Tail Lights",
-        "Sequential Tail Lights"
+        "Sequential Tail Lights",
+        "Taillight"
       ],
       "category": {
         "id": "FRS-C-0089",
@@ -4846,7 +4851,12 @@
         "Yellow Fog Light Kit",
         "Fog & Cornering Lights",
         "Cornering Fog Light",
-        "Bumper Fog & Cornering Lamp"
+        "Bumper Fog & Cornering Lamp",
+        "Foglight",
+        "foglamp",
+        "Fog Lamp Rear",
+        "Park/Fog Lamp Front",
+        "Turn Signal/Fog Lamp"
       ],
       "category": {
         "id": "FRS-C-0089",
@@ -4865,7 +4875,9 @@
       "attributes": {
         "position": [
           "Left",
-          "Right"
+          "Right",
+          "Front",
+          "Rear"
         ]
       },
       "shopify": {
@@ -9012,7 +9024,9 @@
         "Chromoly Pushrods",
         "Engine Pushrods",
         "Hardened Pushrod Set",
-        "One-Piece Pushrods"
+        "One-Piece Pushrods",
+        "Push Rod",
+        "Push Rod (Engine)"
       ],
       "category": {
         "id": "FRS-C-0036",
@@ -9940,7 +9954,10 @@
         "Bare Cylinder Head",
         "CNC Ported Cylinder Head",
         "Cylinder Head Assembly",
-        "Cylinder Head (Engine)"
+        "Cylinder Head (Engine)",
+        "Engine Cylinder Head",
+        "Head",
+        "Head (Cylinder)"
       ],
       "category": {
         "id": "FRS-C-0036",
@@ -13946,7 +13963,11 @@
         "Interior Door Trim Panel",
         "Aluminum Motorsport Door Panels",
         "Carbon Fiber Door Cards",
-        "Replacement Door Skins & Panels"
+        "Replacement Door Skins & Panels",
+        "Door Interior Trim Panel",
+        "Interior Trim Panel, Door (Back)",
+        "Interior Trim Panel, Door (Front)",
+        "Interior Trim Panel, Door (Rear)"
       ],
       "category": {
         "id": "FRS-C-0095",
@@ -14274,7 +14295,10 @@
         "Rear & Suspension Subframes",
         "Rear Subframe",
         "Suspension Crossmember Assembly",
-        "Rear Axle Carrier Subframe"
+        "Rear Axle Carrier Subframe",
+        "Sub Frame",
+        "Sub Frame, Front",
+        "Sub Frame, Rear"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -14286,7 +14310,8 @@
       },
       "vehicle_types": [
         "car",
-        "light_truck"
+        "light_truck",
+        "hd_truck"
       ],
       "attributes": {
         "position": [
@@ -15636,7 +15661,8 @@
         "Inner Fender Aprons & Panels",
         "Inner Fender Panel",
         "Engine Bay Wheelhouse Apron",
-        "Inner Fender Splash Shield"
+        "Inner Fender Splash Shield",
+        "Fender Inner Panel"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -17183,7 +17209,8 @@
         "Interior Quarter Trim Panel",
         "Rear Side Interior Panel",
         "Kick & Pillar Trim Panels",
-        "Cargo Area Side Trim Panel"
+        "Cargo Area Side Trim Panel",
+        "Quarter Interior Trim Panel"
       ],
       "category": {
         "id": "FRS-C-0095",
@@ -29195,7 +29222,9 @@
       "synonyms": [
         "Turn Signal & Multifunction Levers",
         "Cruise Control & Wiper Stalk",
-        "Steering Column Tilt Lever"
+        "Steering Column Tilt Lever",
+        "Turn Signal Control",
+        "turn signal lever"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -30856,7 +30885,10 @@
         "Hybrid & EV Drive Motors",
         "Electric Vehicle Traction Motor",
         "EV Drive Motor",
-        "Hybrid Propulsion Motor"
+        "Hybrid Propulsion Motor",
+        "Drive Motor, Electric",
+        "Motor, Electric",
+        "Electric Motor"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -50640,7 +50672,11 @@
         "Headlight Retrofit Kits",
         "Sealed Beam to H4 Conversion Kit",
         "LED & HID Headlight Conversion Kit",
-        "Headlight Retrofit Kit"
+        "Headlight Retrofit Kit",
+        "Lighting Retrofit & Conversion Kits",
+        "LED Light Conversion Kit",
+        "Projector & HID Retrofit Kit",
+        "Lamp Retrofit Kit"
       ],
       "category": {
         "id": "FRS-C-0089",
@@ -50654,7 +50690,9 @@
         "car",
         "light_truck",
         "hd_truck",
-        "motorcycle"
+        "motorcycle",
+        "atv_utv",
+        "rv"
       ],
       "shopify": {
         "id": "vp-1-4-12-2",
@@ -51407,7 +51445,8 @@
         "Headlight Mounting Bracket",
         "Headlight Bucket & Retainer",
         "Headlamp Support Bracket",
-        "Headlight Bucket"
+        "Headlight Bucket",
+        "Headlight Bracket"
       ],
       "category": {
         "id": "FRS-C-0089",
@@ -60014,7 +60053,8 @@
       "synonyms": [
         "Mass Air Flow (MAF) Sensors",
         "MAF Sensor",
-        "Air Flow Meter"
+        "Air Flow Meter",
+        "Mass Airflow Sensor"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -70244,7 +70284,8 @@
         "Polycarbonate Quarter Windows",
         "Quarter & Side Window Glass",
         "Van Side Body Window",
-        "Quarter Window"
+        "Quarter Window",
+        "Glass, Quarter Window"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -70672,7 +70713,8 @@
       "synonyms": [
         "Exhaust Tailpipes",
         "Over-Axle Tailpipe",
-        "Rear Exhaust Exit Pipe"
+        "Rear Exhaust Exit Pipe",
+        "Exhaust Tail Pipe"
       ],
       "category": {
         "id": "FRS-C-0015",
@@ -77453,7 +77495,13 @@
       "synonyms": [
         "3-Point Retractable Seat Belt",
         "Lap & Shoulder Seat Belt",
-        "Replacement Seat Belt Assembly"
+        "Replacement Seat Belt Assembly",
+        "Seatbelt Assembly",
+        "Front Seat Belt Assembly",
+        "Rear Seat Belt Assembly",
+        "Seat Belt, Front",
+        "Seat Belt, Rear",
+        "Seat belt"
       ],
       "category": {
         "id": "FRS-C-0095",
@@ -91091,7 +91139,8 @@
       "synonyms": [
         "Xenon Headlight Igniter",
         "HID Bulb Starter Socket",
-        "D2S & D2R HID Igniter Module"
+        "D2S & D2R HID Igniter Module",
+        "Headlight Igniter"
       ],
       "category": {
         "id": "FRS-C-0089",
@@ -102267,29 +102316,13 @@
     {
       "id": "FRS-T-3186",
       "name": "Headlight Retrofit Kits",
-      "definition": "This term covers matched hardware changing an existing lamp to a different lighting technology, excluding direct-replacement bulbs of the original type.",
       "synonyms": [
         "Lighting Retrofit & Conversion Kits",
         "LED Light Conversion Kit",
         "Projector & HID Retrofit Kit",
         "Lamp Retrofit Kit"
       ],
-      "category": {
-        "id": "FRS-C-0089",
-        "name": "Lighting"
-      },
-      "subcategory": {
-        "id": "FRS-C-0093",
-        "name": "Bulbs & Ballasts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck",
-        "motorcycle",
-        "atv_utv",
-        "rv"
-      ]
+      "merged_into": "FRS-T-1596"
     },
     {
       "id": "FRS-T-3187",
@@ -102681,7 +102714,9 @@
       "definition": "A four-wheel-drive axle actuator engages or disconnects the driven axle, excluding the shift switch.",
       "synonyms": [
         "Front Axle Disconnect Actuator",
-        "Four-Wheel Drive Engagement Actuator"
+        "Four-Wheel Drive Engagement Actuator",
+        "Axle Actuator",
+        "Axle Actuator (4WD)"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -102694,7 +102729,8 @@
       "vehicle_types": [
         "light_truck",
         "hd_truck",
-        "atv_utv"
+        "atv_utv",
+        "car"
       ],
       "attributes": {
         "position": [
@@ -103928,7 +103964,8 @@
         "Front Windshield",
         "Replacement Windshield Glass",
         "Laminated Auto Windshield",
-        "Windshield"
+        "Windshield",
+        "Glass, Windshield"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -127652,7 +127689,8 @@
         "Transmission Pan",
         "Deep Finned Transmission Pan",
         "Automatic Transmission Sump Pan",
-        "Billet & Cast Transmission Pan"
+        "Billet & Cast Transmission Pan",
+        "Oil Pan, Transmission"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -129345,7 +129383,10 @@
       "id": "FRS-T-4032",
       "name": "A/C Wiring Harness",
       "definition": "An A/C Wiring Harness is the wiring or connector used for that circuit, excluding related hardware and assemblies sold separately.",
-      "synonyms": [],
+      "synonyms": [
+        "Air Conditioning Wiring Harness",
+        "Wiring Harness (Air Conditioning)"
+      ],
       "category": {
         "id": "FRS-C-0043",
         "name": "Cooling, Heating & AC"
@@ -129633,23 +129674,10 @@
     {
       "id": "FRS-T-4047",
       "name": "Axle Actuator",
-      "definition": "An Axle Actuator is the part shoppers and mechanics know by that name, filed under Axles & Driveshafts, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Axle Actuator (4WD)"
       ],
-      "category": {
-        "id": "FRS-C-0050",
-        "name": "Drivetrain"
-      },
-      "subcategory": {
-        "id": "FRS-C-0054",
-        "name": "Axles & Driveshafts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-3199"
     },
     {
       "id": "FRS-T-4048",
@@ -129698,7 +129726,8 @@
         "Front Axle Beam (2WD, incl I Beam Susp)",
         "Front Axle Beam",
         "Rear Axle Beam (FWD)",
-        "Rear Axle Beam"
+        "Rear Axle Beam",
+        "Beam Axle"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -129763,7 +129792,9 @@
       "name": "Back Door",
       "definition": "A Back Door is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Back Door(above bmpr-see also Door Shell, Back)"
+        "Back Door(above bmpr-see also Door Shell, Back)",
+        "Door Back",
+        "Door Back(above bmpr-see also Door Shell, Back)"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -129842,7 +129873,10 @@
       "id": "FRS-T-4056",
       "name": "Back Door Shell",
       "definition": "A Back Door Shell is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
-      "synonyms": [],
+      "synonyms": [
+        "Door Shell, Back",
+        "Door Shell, Back (see also Door Back)"
+      ],
       "category": {
         "id": "FRS-C-0080",
         "name": "Body & Exterior"
@@ -129880,7 +129914,9 @@
       "id": "FRS-T-4058",
       "name": "Back Glass",
       "definition": "A Back Glass is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
-      "synonyms": [],
+      "synonyms": [
+        "Glass, Back"
+      ],
       "category": {
         "id": "FRS-C-0080",
         "name": "Body & Exterior"
@@ -129933,7 +129969,9 @@
       "id": "FRS-T-4061",
       "name": "Backup Camera",
       "definition": "A Backup Camera is the part shoppers and mechanics know by that name, filed under Audio, Video & Navigation, excluding related hardware and assemblies sold separately.",
-      "synonyms": [],
+      "synonyms": [
+        "Parking Assist Camera"
+      ],
       "category": {
         "id": "FRS-C-0102",
         "name": "Electrical & Electronics"
@@ -129953,7 +129991,8 @@
       "name": "Bed Floor",
       "definition": "A Bed Floor is the part shoppers and mechanics know by that name, filed under Truck Beds & Covers, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Bed Floor (Pickup)"
+        "Bed Floor (Pickup)",
+        "Pickup Bed Floor"
       ],
       "category": {
         "id": "FRS-C-0115",
@@ -129974,7 +130013,8 @@
       "name": "Bed Front Panel",
       "definition": "A Bed Front Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Bed Front Panel (Pickup)"
+        "Bed Front Panel (Pickup)",
+        "Pickup Bed Front Panel"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -129995,7 +130035,8 @@
       "name": "Bed Side",
       "definition": "A Bed Side is the part shoppers and mechanics know by that name, filed under Truck Beds & Covers, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Bed Side, Pickup"
+        "Bed Side, Pickup",
+        "Pickup Bed Side"
       ],
       "category": {
         "id": "FRS-C-0115",
@@ -131046,23 +131087,10 @@
     {
       "id": "FRS-T-4117",
       "name": "Door Back",
-      "definition": "A Door Back is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Door Back(above bmpr-see also Door Shell, Back)"
       ],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0086",
-        "name": "Fenders, Doors & Mirrors"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4052"
     },
     {
       "id": "FRS-T-4118",
@@ -131171,23 +131199,10 @@
     {
       "id": "FRS-T-4123",
       "name": "Door Shell, Back",
-      "definition": "A Door Shell, Back is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Door Shell, Back (see also Door Back)"
       ],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0086",
-        "name": "Fenders, Doors & Mirrors"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4056"
     },
     {
       "id": "FRS-T-4124",
@@ -131243,21 +131258,8 @@
     {
       "id": "FRS-T-4126",
       "name": "Drive Motor, Electric",
-      "definition": "A Drive Motor, Electric is the unit that moves fluid or air in that system, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0102",
-        "name": "Electrical & Electronics"
-      },
-      "subcategory": {
-        "id": "FRS-C-0158",
-        "name": "EV Drive & Charging"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0967"
     },
     {
       "id": "FRS-T-4127",
@@ -131435,21 +131437,8 @@
     {
       "id": "FRS-T-4136",
       "name": "Engine Cylinder Head",
-      "definition": "An Engine Cylinder Head is the part shoppers and mechanics know by that name, filed under Cylinder Heads & Valvetrain, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0036",
-        "name": "Engine"
-      },
-      "subcategory": {
-        "id": "FRS-C-0038",
-        "name": "Cylinder Heads & Valvetrain"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0297"
     },
     {
       "id": "FRS-T-4137",
@@ -131473,21 +131462,8 @@
     {
       "id": "FRS-T-4138",
       "name": "Engine Oil Pan",
-      "definition": "An Engine Oil Pan is the part shoppers and mechanics know by that name, filed under Oil System, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0036",
-        "name": "Engine"
-      },
-      "subcategory": {
-        "id": "FRS-C-0041",
-        "name": "Oil System"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0078"
     },
     {
       "id": "FRS-T-4139",
@@ -131625,21 +131601,8 @@
     {
       "id": "FRS-T-4146",
       "name": "Exhaust Tail Pipe",
-      "definition": "An Exhaust Tail Pipe carries fluid, air or vapor in that system, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0015",
-        "name": "Exhaust & Emissions"
-      },
-      "subcategory": {
-        "id": "FRS-C-0016",
-        "name": "Exhaust Systems"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-2225"
     },
     {
       "id": "FRS-T-4147",
@@ -131663,27 +131626,16 @@
     {
       "id": "FRS-T-4148",
       "name": "Fender Inner Panel",
-      "definition": "A Fender Inner Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0086",
-        "name": "Fenders, Doors & Mirrors"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0475"
     },
     {
       "id": "FRS-T-4149",
       "name": "Fender Molding",
       "definition": "A Fender Molding is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
-      "synonyms": [],
+      "synonyms": [
+        "Wheel Opening Molding"
+      ],
       "category": {
         "id": "FRS-C-0080",
         "name": "Body & Exterior"
@@ -131739,31 +131691,12 @@
     {
       "id": "FRS-T-4152",
       "name": "Foglamp",
-      "definition": "A Foglamp is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Fog Lamp Rear",
         "Park/Fog Lamp Front",
         "Turn Signal/Fog Lamp"
       ],
-      "category": {
-        "id": "FRS-C-0089",
-        "name": "Lighting"
-      },
-      "subcategory": {
-        "id": "FRS-C-0092",
-        "name": "Fog & Driving Lights"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Front",
-          "Rear"
-        ]
-      }
+      "merged_into": "FRS-T-0142"
     },
     {
       "id": "FRS-T-4153",
@@ -131886,7 +131819,8 @@
       "name": "Door Glass",
       "definition": "A Door Glass is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Front Door Glass"
+        "Front Door Glass",
+        "Glass, Front Door"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -131903,7 +131837,8 @@
       ],
       "attributes": {
         "position": [
-          "Front"
+          "Front",
+          "Rear"
         ]
       }
     },
@@ -132153,7 +132088,6 @@
     {
       "id": "FRS-T-4169",
       "name": "Seatbelt Assembly",
-      "definition": "A Seatbelt Assembly is the part shoppers and mechanics know by that name, filed under Seats & Mounts, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Front Seat Belt Assembly",
         "Rear Seat Belt Assembly",
@@ -132161,25 +132095,7 @@
         "Seat Belt, Rear",
         "Seat belt"
       ],
-      "category": {
-        "id": "FRS-C-0095",
-        "name": "Interior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0096",
-        "name": "Seats & Mounts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Front",
-          "Rear"
-        ]
-      }
+      "merged_into": "FRS-T-2426"
     },
     {
       "id": "FRS-T-4170",
@@ -132415,7 +132331,8 @@
       "name": "Gate / Lid",
       "definition": "A Gate / Lid is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Rear Gate/Lid"
+        "Rear Gate/Lid",
+        "Lid / Gate"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -132464,40 +132381,14 @@
     {
       "id": "FRS-T-4185",
       "name": "Glass, Back",
-      "definition": "A Glass, Back is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4058"
     },
     {
       "id": "FRS-T-4186",
       "name": "Glass, Front Door",
-      "definition": "A Glass, Front Door is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0086",
-        "name": "Fenders, Doors & Mirrors"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4159"
     },
     {
       "id": "FRS-T-4187",
@@ -132521,21 +132412,8 @@
     {
       "id": "FRS-T-4188",
       "name": "Glass, Quarter Window",
-      "definition": "A Glass, Quarter Window is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-2212"
     },
     {
       "id": "FRS-T-4189",
@@ -132580,7 +132458,8 @@
       "name": "Glass, Special",
       "definition": "A Glass, Special is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Glass, Special (see also Sunroof/TTop)"
+        "Glass, Special (see also Sunroof/TTop)",
+        "Special Glass"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -132599,21 +132478,8 @@
     {
       "id": "FRS-T-4192",
       "name": "Glass, Windshield",
-      "definition": "A Glass, Windshield is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-3237"
     },
     {
       "id": "FRS-T-4193",
@@ -132715,42 +132581,16 @@
     {
       "id": "FRS-T-4198",
       "name": "Head",
-      "definition": "A Head is the part shoppers and mechanics know by that name, filed under Gaskets & Seals, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Head (Cylinder)"
       ],
-      "category": {
-        "id": "FRS-C-0036",
-        "name": "Engine"
-      },
-      "subcategory": {
-        "id": "FRS-C-0039",
-        "name": "Gaskets & Seals"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0297"
     },
     {
       "id": "FRS-T-4199",
       "name": "Headlight Assembly",
-      "definition": "A Headlight Assembly is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0089",
-        "name": "Lighting"
-      },
-      "subcategory": {
-        "id": "FRS-C-0090",
-        "name": "Headlights"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0140"
     },
     {
       "id": "FRS-T-4200",
@@ -132774,21 +132614,8 @@
     {
       "id": "FRS-T-4201",
       "name": "Headlight Bracket",
-      "definition": "A Headlight Bracket is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0089",
-        "name": "Lighting"
-      },
-      "subcategory": {
-        "id": "FRS-C-0090",
-        "name": "Headlights"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-1618"
     },
     {
       "id": "FRS-T-4202",
@@ -132812,21 +132639,8 @@
     {
       "id": "FRS-T-4203",
       "name": "Headlight Igniter",
-      "definition": "A Headlight Igniter is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0089",
-        "name": "Lighting"
-      },
-      "subcategory": {
-        "id": "FRS-C-0090",
-        "name": "Headlights"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-2836"
     },
     {
       "id": "FRS-T-4204",
@@ -133252,31 +133066,12 @@
     {
       "id": "FRS-T-4226",
       "name": "Door Interior Trim Panel",
-      "definition": "An Interior Trim Panel, Door is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Interior Trim Panel, Door (Back)",
         "Interior Trim Panel, Door (Front)",
         "Interior Trim Panel, Door (Rear)"
       ],
-      "category": {
-        "id": "FRS-C-0095",
-        "name": "Interior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0100",
-        "name": "Dash, Console & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Front",
-          "Rear"
-        ]
-      }
+      "merged_into": "FRS-T-0420"
     },
     {
       "id": "FRS-T-4227",
@@ -133437,21 +133232,8 @@
     {
       "id": "FRS-T-4235",
       "name": "Lid / Gate",
-      "definition": "A Lid / Gate is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4182"
     },
     {
       "id": "FRS-T-4236",
@@ -133660,21 +133442,8 @@
     {
       "id": "FRS-T-4246",
       "name": "Motor, Electric",
-      "definition": "A Motor, Electric is the unit that moves fluid or air in that system, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0102",
-        "name": "Electrical & Electronics"
-      },
-      "subcategory": {
-        "id": "FRS-C-0158",
-        "name": "EV Drive & Charging"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0967"
     },
     {
       "id": "FRS-T-4247",
@@ -133770,40 +133539,14 @@
     {
       "id": "FRS-T-4251",
       "name": "Oil Pan, Engine",
-      "definition": "An Oil Pan, Engine is the part shoppers and mechanics know by that name, filed under Oil System, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0036",
-        "name": "Engine"
-      },
-      "subcategory": {
-        "id": "FRS-C-0041",
-        "name": "Oil System"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0078"
     },
     {
       "id": "FRS-T-4252",
       "name": "Oil Pan, Transmission",
-      "definition": "An Oil Pan, Transmission is the part shoppers and mechanics know by that name, filed under Oil System, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0036",
-        "name": "Engine"
-      },
-      "subcategory": {
-        "id": "FRS-C-0041",
-        "name": "Oil System"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-3978"
     },
     {
       "id": "FRS-T-4253",
@@ -133894,78 +133637,26 @@
     {
       "id": "FRS-T-4257",
       "name": "Parking Assist Camera",
-      "definition": "A Parking Assist Camera is the part shoppers and mechanics know by that name, filed under Audio, Video & Navigation, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0102",
-        "name": "Electrical & Electronics"
-      },
-      "subcategory": {
-        "id": "FRS-C-0142",
-        "name": "Audio, Video & Navigation"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4061"
     },
     {
       "id": "FRS-T-4258",
       "name": "Pickup Bed Floor",
-      "definition": "A Pickup Bed Floor is the part shoppers and mechanics know by that name, filed under Truck Beds & Covers, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0115",
-        "name": "Off-Road & Towing"
-      },
-      "subcategory": {
-        "id": "FRS-C-0156",
-        "name": "Truck Beds & Covers"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4062"
     },
     {
       "id": "FRS-T-4259",
       "name": "Pickup Bed Front Panel",
-      "definition": "A Pickup Bed Front Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0115",
-        "name": "Off-Road & Towing"
-      },
-      "subcategory": {
-        "id": "FRS-C-0156",
-        "name": "Truck Beds & Covers"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4063"
     },
     {
       "id": "FRS-T-4260",
       "name": "Pickup Bed Side",
-      "definition": "A Pickup Bed Side is the part shoppers and mechanics know by that name, filed under Truck Beds & Covers, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0115",
-        "name": "Off-Road & Towing"
-      },
-      "subcategory": {
-        "id": "FRS-C-0156",
-        "name": "Truck Beds & Covers"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4064"
     },
     {
       "id": "FRS-T-4261",
@@ -134065,42 +133756,16 @@
     {
       "id": "FRS-T-4266",
       "name": "Push Rod",
-      "definition": "A Push Rod is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Push Rod (Engine)"
       ],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0269"
     },
     {
       "id": "FRS-T-4267",
       "name": "Quarter Interior Trim Panel",
-      "definition": "A Quarter Interior Trim Panel is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0095",
-        "name": "Interior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0100",
-        "name": "Dash, Console & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0524"
     },
     {
       "id": "FRS-T-4268",
@@ -135129,21 +134794,8 @@
     {
       "id": "FRS-T-4316",
       "name": "Special Glass",
-      "definition": "A Special Glass is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4191"
     },
     {
       "id": "FRS-T-4317",
@@ -135256,30 +134908,11 @@
     {
       "id": "FRS-T-4322",
       "name": "Sub Frame",
-      "definition": "A Sub Frame is the part shoppers and mechanics know by that name, filed under Bumpers & Grilles, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Sub Frame, Front",
         "Sub Frame, Rear"
       ],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0085",
-        "name": "Bumpers & Grilles"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Front",
-          "Rear"
-        ]
-      }
+      "merged_into": "FRS-T-0431"
     },
     {
       "id": "FRS-T-4323",
@@ -135324,21 +134957,8 @@
     {
       "id": "FRS-T-4325",
       "name": "Taillight",
-      "definition": "A Taillight is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0089",
-        "name": "Lighting"
-      },
-      "subcategory": {
-        "id": "FRS-C-0091",
-        "name": "Tail Lights & Signals"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0141"
     },
     {
       "id": "FRS-T-4326",
@@ -135537,7 +135157,8 @@
       "name": "Transaxle Housing",
       "definition": "A Transaxle Housing is the part shoppers and mechanics know by that name, filed under Axles & Driveshafts, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Transaxle Housing Only"
+        "Transaxle Housing Only",
+        "Trans-Axle Housing"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -135927,21 +135548,8 @@
     {
       "id": "FRS-T-4357",
       "name": "Wheel Opening Molding",
-      "definition": "A Wheel Opening Molding is the part shoppers and mechanics know by that name, filed under Wheels, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4149"
     },
     {
       "id": "FRS-T-4358",
@@ -136127,23 +135735,10 @@
     {
       "id": "FRS-T-4367",
       "name": "Air Conditioning Wiring Harness",
-      "definition": "An Air Conditioning Wiring Harness is the wiring or connector used for that circuit, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Wiring Harness (Air Conditioning)"
       ],
-      "category": {
-        "id": "FRS-C-0043",
-        "name": "Cooling, Heating & AC"
-      },
-      "subcategory": {
-        "id": "FRS-C-0048",
-        "name": "Air Conditioning"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4032"
     },
     {
       "id": "FRS-T-4368",
@@ -136767,23 +136362,10 @@
     {
       "id": "FRS-T-4400",
       "name": "Foglight",
-      "definition": "A Foglight is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "foglamp"
       ],
-      "category": {
-        "id": "FRS-C-0089",
-        "name": "Lighting"
-      },
-      "subcategory": {
-        "id": "FRS-C-0092",
-        "name": "Fog & Driving Lights"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0142"
     },
     {
       "id": "FRS-T-4401",
@@ -136924,24 +136506,11 @@
     {
       "id": "FRS-T-4408",
       "name": "Turn Signal Control",
-      "definition": "A Turn Signal Control is the part shoppers and mechanics know by that name, filed under Tail Lights & Signals, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "turn signal lever",
         "turn signal stalk"
       ],
-      "category": {
-        "id": "FRS-C-0089",
-        "name": "Lighting"
-      },
-      "subcategory": {
-        "id": "FRS-C-0091",
-        "name": "Tail Lights & Signals"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0914"
     },
     {
       "id": "FRS-T-4409",
@@ -137041,21 +136610,8 @@
     {
       "id": "FRS-T-4414",
       "name": "Mass Airflow Sensor",
-      "definition": "A Mass Airflow Sensor senses or controls that circuit on the vehicle, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0102",
-        "name": "Electrical & Electronics"
-      },
-      "subcategory": {
-        "id": "FRS-C-0105",
-        "name": "Sensors & Senders"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-1893"
     },
     {
       "id": "FRS-T-4415",
@@ -138348,21 +137904,8 @@
     {
       "id": "FRS-T-4482",
       "name": "Electric Motor",
-      "definition": "An Electric Motor is the unit that moves fluid or air in that system, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0102",
-        "name": "Electrical & Electronics"
-      },
-      "subcategory": {
-        "id": "FRS-C-0158",
-        "name": "EV Drive & Charging"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-0967"
     },
     {
       "id": "FRS-T-4483",
@@ -139851,21 +139394,8 @@
     {
       "id": "FRS-T-4560",
       "name": "Beam Axle",
-      "definition": "A Beam Axle is the part shoppers and mechanics know by that name, filed under Axles & Driveshafts, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0050",
-        "name": "Drivetrain"
-      },
-      "subcategory": {
-        "id": "FRS-C-0054",
-        "name": "Axles & Driveshafts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4049"
     },
     {
       "id": "FRS-T-4561",
@@ -140598,21 +140128,8 @@
     {
       "id": "FRS-T-4599",
       "name": "Trans-Axle Housing",
-      "definition": "A Trans-Axle Housing is the part shoppers and mechanics know by that name, filed under Axles & Driveshafts, excluding related hardware and assemblies sold separately.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0050",
-        "name": "Drivetrain"
-      },
-      "subcategory": {
-        "id": "FRS-C-0054",
-        "name": "Axles & Driveshafts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ]
+      "merged_into": "FRS-T-4336"
     },
     {
       "id": "FRS-T-4600",

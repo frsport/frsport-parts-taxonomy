@@ -11,3 +11,6 @@
 9. Run `python3 scripts/validate.py` and `python3 scripts/build_site.py`, then open a PR and fill the template.
 
 Wording: use the words people type into a store search box. Plural for part types where natural ("Brake Rotors"). Title Case. No supplier jargon or catalog-style inverted names ("Pump, Water"). Never paste names from a licensed catalog.
+
+9. **Near-duplicates:** do not add a new term whose name is the same as an existing term after ignoring case, spaces, hyphens, punctuation, `&`/`and`, and simple plurals (for example "Mass Airflow Sensor" when "Mass Air Flow Sensor" already exists). Add a synonym on the existing term instead. `scripts/validate.py` fails on that kind of name collision.
+
