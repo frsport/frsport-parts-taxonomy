@@ -1,5 +1,5 @@
 {
-  "description": "Source tags for synonyms added in the 2026-12-02 car-part.com and Wikipedia coverage pass. Term records still store synonym strings only.",
+  "description": "Source tags for synonyms. Term records still store synonym strings only. A source of brand:<name> marks a maker's own wording, not a general synonym.",
   "sources": {
     "FRS-T-2039": [
       {
@@ -7574,24 +7574,6 @@
       },
       {
         "synonym": "Speedometer gasket",
-        "source": "unused-terms-agree"
-      }
-    ],
-    "FRS-T-4954": [
-      {
-        "synonym": "Rear Window Glass",
-        "source": "unused-terms-agree"
-      },
-      {
-        "synonym": "Rear windshield",
-        "source": "unused-terms-agree"
-      },
-      {
-        "synonym": "Back glass",
-        "source": "unused-terms-agree"
-      },
-      {
-        "synonym": "Hatch window glass",
         "source": "unused-terms-agree"
       }
     ],
@@ -31581,6 +31563,36 @@
       {
         "synonym": "wiper motor housing magnet",
         "source": "unused-terms-agree"
+      }
+    ],
+    "FRS-T-4058": [
+      {
+        "synonym": "Rear Window Glass",
+        "source": "unused-terms-agree"
+      },
+      {
+        "synonym": "Rear windshield",
+        "source": "unused-terms-agree"
+      },
+      {
+        "synonym": "Back glass",
+        "source": "unused-terms-agree"
+      },
+      {
+        "synonym": "Hatch window glass",
+        "source": "unused-terms-agree"
+      }
+    ],
+    "FRS-T-0001": [
+      {
+        "synonym": "HPS Cold Air Intake",
+        "source": "brand:HPS"
+      }
+    ],
+    "FRS-T-0002": [
+      {
+        "synonym": "HPS Short Ram Intake",
+        "source": "brand:HPS"
       }
     ],
     "FRS-T-0142": [

@@ -22,3 +22,19 @@ Official names, IDs, and descriptions from paid industry catalogs are not in thi
 The 7 skipped names are office or household items that are not a vehicle or shop part type (for example printers and plotters, pocket knives, snow shovels).
 
 Catalog bots can keep classifying against the closest existing term and use the missing-term form when something is still absent.
+
+
+## Review fixes (2 December 2026)
+
+Clear filing mistakes from this slice were corrected before asking to put it live:
+
+- Restored EVAP (evaporative emissions, not the A/C evaporator) on FRS-T-4693, FRS-T-5613 and FRS-T-5620.
+- Merged FRS-T-4954 Window Glass into existing Back Glass (FRS-T-4058).
+- Restored Rear on rear parcel-shelf and rear-deck terms FRS-T-5168, FRS-T-5169 and FRS-T-5170, and moved them from Tools & Garage > Storage & Organization to Interior > Dash, Console & Trim.
+- Moved FRS-T-5535 Taillight Bulb Carriers and Socket Boards to Lighting > Tail Lights & Signals.
+- Moved coolant hardware FRS-T-4819, FRS-T-4820 and FRS-T-5362 to Cooling, Heating & AC > Coolant Hoses & Tanks.
+- Restored Rear in established names: Rear Seat Monitoring Camera, Rear Window / Rear Deck hardware, and Rear Cab Fairing Lights. Power Rear Sunshade Relays and Lighted Rear Reflectors already had Rear in the name.
+
+Active terms after these fixes: 6,441 (6,543 records including redirects). Borderline position cases (hatch already being rear; "Upper Engine" as a product phrase) are left for a later Astra review.
+
+Also in this change: "HPS Cold Air Intake" and "HPS Short Ram Intake" stay searchable on FRS-T-0001 and FRS-T-0002, but are tagged as brand names (`brand:HPS`) rather than general synonyms.

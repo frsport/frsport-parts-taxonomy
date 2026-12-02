@@ -129970,8 +129970,12 @@
     {
       "id": "FRS-T-4058",
       "name": "Back Glass",
-      "definition": "A Back Glass is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
+      "definition": "The rear window, also called back glass or a rear windshield.",
       "synonyms": [
+        "Window Glass",
+        "Rear Window Glass",
+        "Rear windshield",
+        "Hatch window glass",
         "Glass, Back"
       ],
       "category": {
@@ -142212,8 +142216,8 @@
     },
     {
       "id": "FRS-T-4693",
-      "name": "Evaporator Vent Valve Pigtail",
-      "definition": "An Evaporator Vent Valve Pigtail is the wiring or connector used for that circuit, excluding related hardware and assemblies sold separately.",
+      "name": "EVAP Vent Valve Pigtail",
+      "definition": "A wiring pigtail or connector for an evaporative-emissions (EVAP) vent valve.",
       "synonyms": [
         "Fuel tank vent solenoid connector",
         "Canister vent valve plug",
@@ -145111,7 +145115,7 @@
     {
       "id": "FRS-T-4819",
       "name": "Coolant Level Dipstick",
-      "definition": "A Coolant Level Dipstick is the part shoppers and mechanics know by that name, filed under Cabin Heating & Ventilation, excluding related hardware and assemblies sold separately.",
+      "definition": "A dipstick for checking engine coolant level in a radiator or coolant tank.",
       "synonyms": [
         "Coolant Level Stick",
         "Radiator Coolant Dipstick",
@@ -145122,8 +145126,8 @@
         "name": "Cooling, Heating & AC"
       },
       "subcategory": {
-        "id": "FRS-C-0049",
-        "name": "Cabin Heating & Ventilation"
+        "id": "FRS-C-0045",
+        "name": "Coolant Hoses & Tanks"
       },
       "vehicle_types": [
         "car",
@@ -145135,7 +145139,7 @@
     {
       "id": "FRS-T-4820",
       "name": "Coolant Reservoir Cap Gasket",
-      "definition": "A Coolant Reservoir Cap Gasket seals that joint or opening, excluding related hardware and assemblies sold separately.",
+      "definition": "A gasket or seal for a coolant reservoir, expansion tank, or surge tank cap.",
       "synonyms": [
         "Expansion Tank Cap Seal",
         "Coolant Bottle Cap Gasket",
@@ -145146,8 +145150,8 @@
         "name": "Cooling, Heating & AC"
       },
       "subcategory": {
-        "id": "FRS-C-0049",
-        "name": "Cabin Heating & Ventilation"
+        "id": "FRS-C-0045",
+        "name": "Coolant Hoses & Tanks"
       },
       "vehicle_types": [
         "car",
@@ -148175,31 +148179,13 @@
     {
       "id": "FRS-T-4954",
       "name": "Window Glass",
-      "definition": "A Window Glass is the part shoppers and mechanics know by that name, filed under Glass, Wipers & Trim, excluding related hardware and assemblies sold separately.",
       "synonyms": [
         "Rear Window Glass",
         "Rear windshield",
         "Back glass",
         "Hatch window glass"
       ],
-      "category": {
-        "id": "FRS-C-0080",
-        "name": "Body & Exterior"
-      },
-      "subcategory": {
-        "id": "FRS-C-0088",
-        "name": "Glass, Wipers & Trim"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck",
-        "hd_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      "merged_into": "FRS-T-4058"
     },
     {
       "id": "FRS-T-4955",
@@ -148598,10 +148584,9 @@
     },
     {
       "id": "FRS-T-4972",
-      "name": "Window Mounting Hardware",
-      "definition": "A Window Mounting Hardware locates or supports the related part on the vehicle, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Window Mounting Hardware",
+      "definition": "Bolts, clips, nuts, or spacers that mount a rear window or back glass.",
       "synonyms": [
-        "Rear Window Mounting Hardware",
         "Back Glass Mounting Bolts",
         "Rear Glass Retaining Clips",
         "Rear Window Mounting Nuts",
@@ -148618,19 +148603,13 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-4973",
-      "name": "Window Deflector Mounting Hardware",
-      "definition": "A Window Deflector Mounting Hardware locates or supports the related part on the vehicle, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Window Deflector Mounting Hardware",
+      "definition": "Clips, screws, or nuts that mount a rear window deflector or visor.",
       "synonyms": [
-        "Rear Window Deflector Mounting Hardware",
         "Rear Window Visor Clips",
         "Rear Window Deflector Screws",
         "Rear Air Deflector Mounting Nuts"
@@ -148646,19 +148625,13 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-4974",
-      "name": "Window Sunshade Mounting Hardware",
-      "definition": "A Window Sunshade Mounting Hardware locates or supports the related part on the vehicle, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Window Sunshade Mounting Hardware",
+      "definition": "Clips, retainers, or nuts that mount a rear window sunshade.",
       "synonyms": [
-        "Rear Window Sunshade Mounting Hardware",
         "Rear Window Shade Clips",
         "Sunblind Mounting Screws",
         "Rear Sunshade Retainers",
@@ -148675,12 +148648,7 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-4975",
@@ -153035,10 +153003,9 @@
     },
     {
       "id": "FRS-T-5167",
-      "name": "Deck Access Covers",
-      "definition": "A Deck Access Covers is the body or trim piece of that name, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Deck Access Covers",
+      "definition": "Access covers in a rear deck or rear parcel shelf.",
       "synonyms": [
-        "Rear Deck Access Covers",
         "rear shelf access panel",
         "package tray access lid",
         "parcel shelf service cover"
@@ -153054,96 +153021,73 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-5168",
-      "name": "Shelf Impact Absorbers",
-      "definition": "A Shelf Impact Absorbers is the part shoppers and mechanics know by that name, filed under Storage & Organization, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Shelf Impact Absorbers",
+      "definition": "Impact absorbers for a vehicle's rear parcel shelf or rear deck.",
       "synonyms": [
-        "Rear Shelf Impact Absorbers",
         "rear deck impact absorber",
         "package shelf crash absorber",
         "rear parcel shelf energy absorber"
       ],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0148",
-        "name": "Storage & Organization"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
         "light_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-5169",
-      "name": "Shelf Insulation Pads",
-      "definition": "A Shelf Insulation Pads is the brake part of that name, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Shelf Insulation Pads",
+      "definition": "Insulation or anti-rattle pads for a vehicle's rear parcel shelf or rear deck.",
       "synonyms": [
-        "Rear Shelf Insulation Pads",
         "rear deck sound deadener",
         "parcel shelf anti-rattle pad",
         "package tray insulation"
       ],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0148",
-        "name": "Storage & Organization"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
         "light_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-5170",
-      "name": "Deck Shelf Trim",
-      "definition": "A Deck Shelf Trim is the part shoppers and mechanics know by that name, filed under Storage & Organization, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Deck Shelf Trim",
+      "definition": "Trim for a vehicle's rear deck or rear parcel shelf.",
       "synonyms": [
-        "Rear Deck Shelf Trim",
         "rear window shelf covering",
         "package tray trim panel",
         "rear parcel shelf trim"
       ],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0095",
+        "name": "Interior"
       },
       "subcategory": {
-        "id": "FRS-C-0148",
-        "name": "Storage & Organization"
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
       },
       "vehicle_types": [
         "car",
         "light_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-5171",
@@ -157478,7 +157422,7 @@
     {
       "id": "FRS-T-5362",
       "name": "Inverter Coolant Air Separator",
-      "definition": "An Inverter Coolant Air Separator is the part shoppers and mechanics know by that name, filed under Cabin Heating & Ventilation, excluding related hardware and assemblies sold separately.",
+      "definition": "An air separator or degasser in a hybrid or EV inverter coolant circuit.",
       "synonyms": [
         "Inverter coolant degasser",
         "Hybrid inverter coolant air trap",
@@ -157489,8 +157433,8 @@
         "name": "Cooling, Heating & AC"
       },
       "subcategory": {
-        "id": "FRS-C-0049",
-        "name": "Cabin Heating & Ventilation"
+        "id": "FRS-C-0045",
+        "name": "Coolant Hoses & Tanks"
       },
       "vehicle_types": [
         "car",
@@ -161475,10 +161419,9 @@
     },
     {
       "id": "FRS-T-5532",
-      "name": "Cab Fairing Lights",
-      "definition": "A Cab Fairing Lights is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Cab Fairing Lights",
+      "definition": "Lights in a truck cab or sleeper fairing that face the rear.",
       "synonyms": [
-        "Rear Cab Fairing Lights",
         "Roof Fairing Rear Lamp",
         "Sleeper Fairing Light",
         "Rear-Facing Cab Fairing Lamp"
@@ -161493,12 +161436,7 @@
       },
       "vehicle_types": [
         "hd_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-5533",
@@ -161545,7 +161483,7 @@
     {
       "id": "FRS-T-5535",
       "name": "Taillight Bulb Carriers and Socket Boards",
-      "definition": "A Taillight Bulb Carriers and Socket Boards is the lamp or lighting part used in that location, excluding related hardware and assemblies sold separately.",
+      "definition": "A bulb carrier or socket board that holds the bulbs in a taillight.",
       "synonyms": [
         "Rear lamp bulb carrier",
         "Tail light socket plate",
@@ -161553,12 +161491,12 @@
         "Tail lamp contact plate"
       ],
       "category": {
-        "id": "FRS-C-0140",
-        "name": "Tools & Garage"
+        "id": "FRS-C-0089",
+        "name": "Lighting"
       },
       "subcategory": {
-        "id": "FRS-C-0144",
-        "name": "Hand & Power Tools"
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
       },
       "vehicle_types": [
         "car",
@@ -163365,8 +163303,8 @@
     },
     {
       "id": "FRS-T-5613",
-      "name": "Evaporator Filter Mounting Brackets",
-      "definition": "An Evaporator Filter Mounting Brackets locates or supports the related part on the vehicle, excluding related hardware and assemblies sold separately.",
+      "name": "EVAP Filter Mounting Brackets",
+      "definition": "Brackets that hold a filter on an evaporative-emissions (EVAP) system.",
       "synonyms": [
         "EVAP leak detection pump filter bracket",
         "Charcoal canister filter mount",
@@ -163521,8 +163459,8 @@
     },
     {
       "id": "FRS-T-5620",
-      "name": "Evaporator Canister Wiring Plug",
-      "definition": "An Evaporator Canister Wiring Plug is the wiring or connector used for that circuit, excluding related hardware and assemblies sold separately.",
+      "name": "EVAP Canister Wiring Plug",
+      "definition": "A wiring plug or pigtail for an evaporative-emissions (EVAP) canister.",
       "synonyms": [
         "Charcoal Canister Electrical Connector",
         "Vapor Canister Harness Plug",
@@ -167073,10 +167011,9 @@
     },
     {
       "id": "FRS-T-5774",
-      "name": "Seat Monitoring Camera",
-      "definition": "A Seat Monitoring Camera is the part shoppers and mechanics know by that name, filed under Wiring & Connectors, excluding related hardware and assemblies sold separately.",
+      "name": "Rear Seat Monitoring Camera",
+      "definition": "A camera that watches the rear seats, such as a child-monitoring camera.",
       "synonyms": [
-        "Rear Seat Monitoring Camera",
         "Rear Passenger Camera",
         "Back Seat Monitor Camera",
         "In-Cabin Child Monitoring Camera"
@@ -167092,12 +167029,7 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ],
-      "attributes": {
-        "position": [
-          "Rear"
-        ]
-      }
+      ]
     },
     {
       "id": "FRS-T-5775",
