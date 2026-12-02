@@ -51,6 +51,22 @@ def attribution(release, license_name):
         <a href="/assets/Barlow-LICENSE.txt">Read the font license</a>.</p>"""
 
 
+def release_downloads(context):
+    """Render same-origin downloads with the release version in their suggested names."""
+    links = []
+    version = escape(context["release"])
+    for filename, label in (("terms.json", "Term records"), ("categories.json", "Category tree")):
+        size = context["download_bytes"][filename]
+        if size >= 1_000_000:
+            display_size = f"{size / 1_000_000:,.2f} MB"
+        else:
+            display_size = f"{size / 1_000:,.1f} kB"
+        links.append(f'<a class="file-download" href="/data/{filename}" download="frsport-{version}-{filename}">'
+                     f'<strong>{label}</strong><small>JSON · {display_size}</small>'
+                     '<span aria-hidden="true">↓</span></a>')
+    return '<div class="file-downloads">' + "".join(links) + '</div>'
+
+
 def content_pages(context):
     """Return page titles, descriptions and body markup keyed by URL slug."""
     release = escape(context["release"] or "unversioned")
@@ -131,7 +147,8 @@ def content_pages(context):
             <p>For a bulk import, match products to IDs in the
             <a href="/data/terms.json">term data</a> and join each term to the
             <a href="/data/categories.json">category tree</a> by its category IDs.
-            Keep the file’s version with your import so you can compare releases.</p>
+            Keep the file’s version with your import so you can compare releases.
+            <a href="/releases/#downloads">Download both release files</a>.</p>
             """,
         ),
         "faq": (
@@ -210,9 +227,9 @@ def content_pages(context):
             and Google taxonomy version {escape(context["google_version"])}.
             <a href="https://github.com/Shopify/product-taxonomy">Browse Shopify’s taxonomy and crosswalks</a>.</p>
             <h2 id="downloads">Download the data</h2>
-            <p>Download the <a href="/data/terms.json">term records (JSON)</a> and
-            <a href="/data/categories.json">category tree (JSON)</a>. Each file carries its
-            release version. Use both files from the same release.</p>
+            <p>Save both files from release {release}. The term records hold part names,
+            synonyms and channel mappings. The category tree lists each subcategory and its parent.</p>
+            {release_downloads(context)}
             <p>Keep the <a href="/data/LICENSE-DATA.txt">data license notice</a>,
             <a href="/data/LICENSE.txt">FR SPORT MIT license</a> and
             <a href="/data/NOTICE.txt">Shopify notice</a> with your copy.

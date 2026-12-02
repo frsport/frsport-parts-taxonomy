@@ -117,6 +117,13 @@ main[tabindex="-1"]:focus { outline: none; }
 .prose li + li { margin-top: .65rem; }
 .prose blockquote { margin: 1.2rem 0; border-left: 3px solid var(--fr-red); padding: .9rem 1.25rem; background: #eeefe7; }
 .prose blockquote p { margin: 0; }
+.file-downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)); gap: .75rem; margin-block: 1rem 1.25rem; }
+.reading .file-download { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .2rem 1rem; padding: .85rem 1rem; border: 1px solid #a5aa9c; background: #fff; text-decoration: none; color: var(--fr-ink); }
+.file-download strong { font-size: 1rem; }
+.file-download small { grid-row: 2; font: .75rem/1.5 var(--fr-mono); color: var(--fr-muted); }
+.file-download span { grid-column: 2; grid-row: 1 / 3; font-size: 1.4rem; color: var(--fr-red); }
+.reading .file-download:hover { border-color: var(--fr-red); }
+.reading .file-download:hover strong { text-decoration: underline; text-underline-offset: .16em; }
 .prose summary { font-weight: 680; cursor: pointer; }
 .prose details { border-bottom: 1px solid var(--fr-rule); padding: .95rem 0; }
 .prose details p:last-child { margin-bottom: .1rem; }

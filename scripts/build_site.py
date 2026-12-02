@@ -100,6 +100,7 @@ fetch('../search-index.json').then(r=>r.json()).then(d=>{I=d;q.value=new URLSear
 
 # Home and shared site assets
 context = release_context(T, terms, cats)
+context['download_bytes'] = {name: (DATA / name).stat().st_size for name in ('terms.json', 'categories.json')}
 shutil.copytree(ROOT / 'scripts' / 'site_assets', OUT / 'assets')
 browse_url = '/explorer/' if (OUT / 'explorer' / 'index.html').is_file() else '/#categories'
 w('index.html', layout('FR SPORT Parts Taxonomy', homepage(context, terms, cats),
