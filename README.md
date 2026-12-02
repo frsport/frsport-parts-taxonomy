@@ -35,6 +35,12 @@ Auto Care Association PIES, PCdb, ACES, or related licensed data, including IDs,
 
 ## License
 
-MIT. See `LICENSE` and `NOTICE`. Shopify's Standard Product Taxonomy is copyright Shopify and is also MIT-licensed; attribution is retained.
+The code uses the [MIT License](LICENSE). Data release `2026.12.01` also carries MIT. FR SPORT proposes Creative Commons Attribution 4.0 International (CC BY 4.0) for its original work in `data/`. The proposal takes effect for releases marked CC BY 4.0 after approval by Dung Nguyen. See the [data license proposal](LICENSE-DATA).
 
-Owned by FR SPORT (frsport.com).
+### How to attribute
+
+For a CC BY 4.0 release, put this credit on your store's credits page or in the file accompanying a download.
+
+> [FR SPORT Parts Taxonomy](https://taxonomy.frsport.com), © 2026 FR SPORT, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Keep the supplied notices and indicate any edits you made, such as translating names or adding synonyms. For Shopify taxonomy and Shopify-to-Google crosswalk material, include the Shopify MIT notice supplied in [NOTICE](NOTICE).

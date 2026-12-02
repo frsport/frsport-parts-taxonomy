@@ -2,6 +2,8 @@
 """Build the static site for taxonomy.frsport.com from data/*.json.
 Writes only under ./site/ (build output, not committed). No network."""
 import json, html, pathlib, shutil, collections
+from content_pages import content_pages
+from site_content import homepage, layout, reading_page, release_context
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 OUT = ROOT / 'site'
@@ -36,12 +38,7 @@ ul.terms{columns:2 300px;padding-left:18px}ul.terms li{break-inside:avoid;margin
 footer{border-top:1px solid var(--line);margin-top:40px}footer .w{font-size:.9rem;color:var(--mut)}
 """
 def page(title, body, depth, desc=''):
-    r = '../' * depth
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><meta name="description" content="{e(desc or title)}"><link rel="stylesheet" href="{r}style.css"></head><body>
-<header><div class="w"><a href="{r}">FR SPORT Parts Taxonomy</a><nav><a href="{r}">Browse</a><a href="{r}search/">Search</a><a href="{r}about/">About</a><a href="{REPO}">GitHub</a></nav></div></header>
-<main class="w">{body}</main>
-<footer><div class="w">Open data under the MIT License. {len(terms):,} part types. Version {e(T['version'])}. Maintained by <a href="https://frsport.com">FR SPORT</a>. <a href="{REPO}">Contribute on GitHub</a>.</div></footer></body></html>"""
+    return layout(title, body, desc, version=T['version'])
 
 if OUT.exists(): shutil.rmtree(OUT)  # build output only, rebuilt each run
 OUT.mkdir()
@@ -51,19 +48,10 @@ kids = collections.defaultdict(list)
 for c in cats: kids[c['parent_id']].append(c)
 tg = collections.defaultdict(list)
 for t in terms: tg[t['group']['id']].append(t)
-fams = [c for c in cats if c['level'] == 1]
 def w(path, s):
     p = (OUT / path).resolve()
     if OUT.resolve() not in p.parents: sys.exit(f'ABORT: path escapes site/: {path}')
     p.parent.mkdir(parents=True, exist_ok=True); p.write_text(s)
-
-# Home
-cards = ''.join(f'<div class="card"><h3><a href="c/{f["id"]}/">{e(f["name"])}</a></h3><div class="mut">{sum(len(tg[g["id"]]) for g in kids[f["id"]])} part types</div>'
-                + ''.join(f'<a class="pill" href="c/{g["id"]}/">{e(g["name"])}</a>' for g in kids[f['id']]) + '</div>' for f in fams)
-w('index.html', page('FR SPORT Parts Taxonomy', f"""<h1>FR SPORT Parts Taxonomy</h1>
-<p class="mut">An open, shopper-first list of {len(terms):,} vehicle and performance part types in {len(fams)} families and {len(cats)-len(fams)} groups. Each part type has common synonyms, vehicle-type tags, and links to the Shopify Standard Product Taxonomy and Google product categories.</p>
-<p><input id="q" placeholder="Search part types and synonyms, e.g. cold air intake, carrier bearing" onkeydown="if(event.key==='Enter')location.href='search/?q='+encodeURIComponent(this.value)"></p>
-<div class="grid">{cards}</div>""", 0, 'Open-source vehicle parts taxonomy: part types, synonyms, Shopify and Google category links.'))
 
 # Category pages
 for c in cats:
@@ -110,17 +98,28 @@ R.innerHTML=out.slice(0,200).map(([s,t])=>{const m=t[2].filter(y=>w.every(x=>nz(
 fetch('../search-index.json').then(r=>r.json()).then(d=>{I=d;q.value=new URLSearchParams(location.search).get('q')||'';run()});q.addEventListener('input',run);
 </script>""", 1))
 
-# About + data
-w('about/index.html', page('About | FR SPORT Parts Taxonomy', f"""<h1>About</h1>
-<p>The FR SPORT Parts Taxonomy is an open list of vehicle and performance part types, written in the words shoppers and mechanics use. It is organized part type first, then tagged by vehicle type (car, truck, motorcycle, powersports, marine, bicycle and more).</p>
-<p>Each part type has a stable ID (<code>FRS-T-0001</code>), synonyms, a family and group (<code>FRS-C-0001</code>), and, where one fits, a link to the <a href="https://github.com/Shopify/product-taxonomy">Shopify Standard Product Taxonomy</a> and the matching Google product category from Shopify's official open-source crosswalk.</p>
-<h2>Download</h2><ul><li><a href="../data/terms.json">terms.json</a> ({len(terms):,} part types)</li><li><a href="../data/categories.json">categories.json</a> ({len(cats)} families and groups)</li></ul>
-<h2>Contribute</h2><p>Suggestions are welcome. Read <a href="{REPO}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>, then open an issue or a pull request on <a href="{REPO}">GitHub</a>.</p>
-<h2>License</h2><p>MIT. Shopify taxonomy names and IDs come from Shopify/product-taxonomy (MIT).</p>""", 1))
+# Home and shared site assets
+context = release_context(T, terms, cats)
+shutil.copytree(ROOT / 'scripts' / 'site_assets', OUT / 'assets')
+browse_url = '/explorer/' if (OUT / 'explorer' / 'index.html').is_file() else '/#categories'
+w('index.html', layout('FR SPORT Parts Taxonomy', homepage(context, terms, cats),
+                       'Find parts by their common names, browse categories, and download FR SPORT’s open parts taxonomy.',
+                       version=T['version'], main_class='home-page', browse_url=browse_url))
+
+# Content pages and release downloads
+guides = content_pages(context)
+for slug, (title, description, article) in guides.items():
+    body = reading_page(slug, title, description, article)
+    w(f'{slug}/index.html', layout(f'{title} | FR SPORT Parts Taxonomy', body, description,
+                                   version=T['version'], active=slug, main_class='reading-page', browse_url=browse_url))
 (OUT / 'data').mkdir()
 shutil.copy(DATA / 'terms.json', OUT / 'data/terms.json'); shutil.copy(DATA / 'categories.json', OUT / 'data/categories.json')
-w('404.html', page('Not found | FR SPORT Parts Taxonomy', '<h1>Page not found</h1><p><a href="/">Back to the taxonomy</a> or <a href="/search/">search</a>.</p>', 0).replace('href="style.css"', 'href="/style.css"').replace('<a href="">', '<a href="/">').replace('href="search/"', 'href="/search/"').replace('href="about/"', 'href="/about/"'))
+for filename in ('LICENSE', 'LICENSE-DATA', 'NOTICE'):
+    shutil.copy(ROOT / filename, OUT / 'data' / f'{filename}.txt')
+w('404.html', page('Page not found | FR SPORT Parts Taxonomy',
+                   '<h1>Page not found</h1><p><a href="/">Go to the homepage</a> or <a href="/search/">search for a part</a>.</p>', 0))
 w('robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://taxonomy.frsport.com/sitemap.xml\n')
 urls = ['', 'search/', 'about/'] + [f'c/{c["id"]}/' for c in cats] + [f't/{t["id"]}/' for t in terms]
+urls += [f'{slug}/' for slug in guides if f'{slug}/' not in urls]
 w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://taxonomy.frsport.com/{u}</loc></url>' for u in urls) + '</urlset>\n')
 print('pages', len(urls), 'files', sum(1 for _ in OUT.rglob('*') if _.is_file()))
