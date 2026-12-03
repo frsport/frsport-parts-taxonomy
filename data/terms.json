@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 9140,
+  "term_count": 9338,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -263657,6 +263657,3813 @@
         "light_truck",
         "hd_truck",
         "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9141",
+      "name": "Blow-Off Valve Springs",
+      "definition": "Calibrated internal coil spring that sets the boost or vacuum pressure at which a blow-off or diverter valve opens.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0012",
+        "name": "Blow Off Valves"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9142",
+      "name": "Blower End Plate Oil Seal",
+      "definition": "Lip seal in a supercharger rotor housing end plate that keeps bearing and gear lubricant from leaking past the rotor shafts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9143",
+      "name": "Blower Housing Access Plugs",
+      "definition": "Rubber or plastic plug that seals a service or mounting access opening in an HVAC blower motor housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9144",
+      "name": "Blower Housing Baffles",
+      "definition": "Internal air deflector or partition inside an HVAC blower housing that directs cabin airflow through the heater box.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9145",
+      "name": "Blower Motor Delay Module",
+      "definition": "Electronic timer module that delays HVAC cabin blower engagement on startup or keeps the fan running briefly after shutdown.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9146",
+      "name": "Blower Motor Grommets",
+      "definition": "Rubber grommet that seals a wiring pass-through or cushions mounting points on an HVAC blower motor housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9147",
+      "name": "Blower Motor Mounting Brackets",
+      "definition": "Metal or molded support bracket that secures an HVAC cabin blower motor to the firewall or heater housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9148",
+      "name": "Blower Motor Mounting Screws",
+      "definition": "Threaded mounting screws sized to fasten an HVAC blower motor flange to its housing or firewall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9149",
+      "name": "Blower Motor Regulator Adapter Harnesses",
+      "definition": "Plug-in wiring adapter harness that connects a vehicle harness to an updated or replacement HVAC blower motor regulator or resistor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9150",
+      "name": "Blower Motor Resistor Gasket",
+      "definition": "Mounting gasket that seals a blower motor resistor pack against the HVAC duct or heater box to prevent cabin air leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9151",
+      "name": "Blower Wheel Bushing Kits",
+      "definition": "Hub bushing kit that adapts or restores the center bore of an HVAC squirrel-cage blower wheel to fit the motor shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9152",
+      "name": "Blower Wheel Retaining Hardware",
+      "definition": "Retaining clip, nut, or washer that locks an HVAC squirrel-cage blower wheel onto the blower motor shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9153",
+      "name": "Boat Anchor Chain",
+      "definition": "Corrosion-resistant steel chain attached between a boat anchor and rode to weigh down the shank and resist seabed abrasion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0139",
+        "name": "Deck & Docking Gear"
+      },
+      "vehicle_types": [
+        "pwc",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9154",
+      "name": "Boat Bilge Blowers",
+      "definition": "Ignition-protected electric ventilation fan that exhausts fuel vapors and hot air from a boat bilge or engine compartment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0137",
+        "name": "Pumps & Plumbing"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9155",
+      "name": "Boat Deck Access Plates",
+      "definition": "Flush-mount removable cover installed in a boat deck or bulkhead to provide inspection access to below-deck compartments.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0139",
+        "name": "Deck & Docking Gear"
+      },
+      "vehicle_types": [
+        "pwc",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9156",
+      "name": "Boat Drain Tubes",
+      "definition": "Brass or plastic sleeve pressed through a boat transom, hull, or splashwell to line a drain passage and accept a drain plug.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0137",
+        "name": "Pumps & Plumbing"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9157",
+      "name": "Boat Fishing Rod Holders",
+      "definition": "Flush-mount or rail-mount holder attached to a boat gunwale or deck to secure fishing rods while trolling or under way.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0139",
+        "name": "Deck & Docking Gear"
+      },
+      "vehicle_types": [
+        "pwc",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9158",
+      "name": "Boat Flags",
+      "definition": "Weather-resistant nautical flag flown from a boat staff or rigging for identification, signaling, or water-sports safety.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0139",
+        "name": "Deck & Docking Gear"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9159",
+      "name": "Boat Fuel Tank Vent Fitting",
+      "definition": "Thru-hull marine vent fitting with a flame-arrestor screen that lets air escape and enter a boat fuel tank while keeping water out.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0137",
+        "name": "Pumps & Plumbing"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9160",
+      "name": "Boat Power Trim Hoses",
+      "definition": "High-pressure hydraulic line carrying fluid between a boat power trim pump and the outboard or sterndrive trim cylinders.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0136",
+        "name": "Propulsion & Steering"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9161",
+      "name": "Boat Propeller Locks",
+      "definition": "Keyed anti-theft locking nut that secures a marine propeller to the prop shaft to prevent theft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0136",
+        "name": "Propulsion & Steering"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9162",
+      "name": "Boat Rearview Mirrors",
+      "definition": "Wide-angle mirror mounted to a boat windshield, helm, or tower so the operator can watch water skiers and trailing traffic.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0139",
+        "name": "Deck & Docking Gear"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9163",
+      "name": "Boat Speedometer Pickups",
+      "definition": "Transom-mounted pitot tube that converts water ram pressure into a signal for a marine speedometer gauge.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0138",
+        "name": "Electrical & Instruments"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9164",
+      "name": "Boat Storage Covers",
+      "definition": "Protective fitted fabric cover that shields a boat hull and interior from sun, rain, and debris during storage or mooring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0139",
+        "name": "Deck & Docking Gear"
+      },
+      "vehicle_types": [
+        "pwc",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9165",
+      "name": "Bobtail Brake Proportioning Valves",
+      "definition": "Heavy-truck air brake valve that reduces rear brake pressure when operating a tractor without a trailer to prevent rear wheel lockup.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9166",
+      "name": "Body Control Module Pigtails",
+      "definition": "Pre-wired electrical connector plug spliced into a vehicle harness to repair or replace a damaged body control module connection.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9167",
+      "name": "Body Control Module Seals",
+      "definition": "Gasket or rubber seal that keeps moisture and dust out of a body control module housing or mounting interface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9168",
+      "name": "Body Drain Water Deflectors",
+      "definition": "Molded body panel shield that routes runoff water out through drain channels and away from interior cavities or electronics.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9169",
+      "name": "Body Filler Dispenser Air Regulator",
+      "definition": "Air pressure regulator mounted on a pneumatic body filler dispenser to control output pressure and material flow.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9170",
+      "name": "Body Filler Dispenser Valve",
+      "definition": "Outlet valve on a body filler pump or dispenser that opens and shuts off filler flow cleanly onto a mixing board.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9171",
+      "name": "Body Jack Friction Rod",
+      "definition": "Replacement friction shaft for a mechanical body repair jack used to push or pull damaged sheet metal and frame sections.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9172",
+      "name": "Body Lift Gap Guards",
+      "definition": "Flexible urethane wheel-well shields that cover the exposed gap between a truck frame and body after installing a body lift kit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0116",
+        "name": "Lift Kits"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9173",
+      "name": "Body Pillar Insulation Pads",
+      "definition": "Acoustic or vibration-damping pads fitted inside or along vehicle body pillars to reduce wind noise, heat, and trim rattles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9174",
+      "name": "Body Pillar Repair Panels",
+      "definition": "Stamped sheet-metal replacement panels welded in to restore rusted or collision-damaged door posts and roof pillars.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9175",
+      "name": "Body Side Panel Support Brackets",
+      "definition": "Structural mounting brackets that support and reinforce a vehicle's body side panel or door aperture framing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9176",
+      "name": "Body Tram Gauge",
+      "definition": "Telescoping point-to-point measuring bar with pointers used in collision repair to check frame and body alignment dimensions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9177",
+      "name": "Bolt Extractor Adapters",
+      "definition": "Drive adapters that connect bolt or stud extractors to a ratchet, wrench, or power tool to remove seized or broken fasteners.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0144",
+        "name": "Hand & Power Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9178",
+      "name": "Bolt Retainers",
+      "definition": "Push-on clips or retaining washers that hold a bolt captive in a bracket, cover, or panel during assembly and service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9179",
+      "name": "Boost Control Valve Seals",
+      "definition": "O-rings or gaskets that seal a turbo boost control solenoid or valve interface against boost and vacuum leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9180",
+      "name": "Boost Pressure Sensor Bracket",
+      "definition": "Mounting bracket that secures a boost pressure sensor or sender to the engine bay, intake, or firewall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9181",
+      "name": "Boost Solenoid Vent Filter",
+      "definition": "Small breather filter threaded into a boost control solenoid vent port to block dust and debris while releasing air pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9182",
+      "name": "Borescope Accessory Kit",
+      "definition": "Set of probe tip attachments such as mirrors, hooks, and magnets that clip onto an inspection camera head.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9183",
+      "name": "Borescope Battery Holder",
+      "definition": "Replacement battery housing or cartridge that secures batteries and supplies power to a handheld inspection borescope.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9184",
+      "name": "Borescope Camera Cable",
+      "definition": "Flexible probe or extension cable carrying the camera head and signal between the inspection area and a borescope display.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9185",
+      "name": "Bottle Jack Repair Hardware",
+      "definition": "Small replacement bolts, clips, and retaining hardware used to service a hydraulic bottle jack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9186",
+      "name": "Brake Accumulator Hose",
+      "definition": "High-pressure hydraulic line that carries fluid between the pump or valve block and a brake pressure accumulator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9187",
+      "name": "Brake Accumulator O-Rings",
+      "definition": "Elastomeric sealing rings that prevent high-pressure fluid leaks where a brake accumulator attaches to its housing or modulator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9188",
+      "name": "Brake Air Compressor Bearing Covers",
+      "definition": "End cover plates bolted to an air brake compressor crankcase to enclose and retain the crankshaft bearings.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9189",
+      "name": "Brake Air Compressor Connecting Rods",
+      "definition": "Internal rods linking the crankshaft to the pistons inside a reciprocating air brake compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9190",
+      "name": "Brake Air Compressor Crankcase Covers",
+      "definition": "Covers or plates bolted to the bottom or side of an air brake compressor crankcase to seal the housing and retain oil.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9191",
+      "name": "Brake Air Compressor Drive Gears",
+      "definition": "Input gears mounted on an air brake compressor crankshaft to mesh with and be driven by the engine gear train.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9192",
+      "name": "Brake Air Compressor Piston Rings",
+      "definition": "Compression and oil-control rings fitted to an air brake compressor piston to seal air pressure and limit oil carryover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9193",
+      "name": "Brake Air Compressor Pulleys",
+      "definition": "Belt-drive pulleys mounted on an air brake compressor input shaft to receive power from the engine drive belt.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9194",
+      "name": "Brake Air Compressor Unloader Valves",
+      "definition": "Cylinder head valves that open at governor cut-out pressure to vent air and pause compression until system pressure drops.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9195",
+      "name": "Brake Air Compressor Valve Plates",
+      "definition": "Plates mounted between an air brake compressor cylinder block and head that house the intake and discharge valves.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9196",
+      "name": "Brake Air Dryer Housings",
+      "definition": "Outer shells or bodies of an air brake dryer that enclose the desiccant cartridge and support the purge valve assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9197",
+      "name": "Brake Air Dryer Purge Tanks",
+      "definition": "Small air reservoirs that store dry air to back-flush and regenerate the desiccant bed in an air brake dryer during purge cycles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9198",
+      "name": "Brake Air Dryer Shafts",
+      "definition": "Internal guide or actuator shafts used inside an air brake dryer valve or cartridge assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9199",
+      "name": "Brake Air Dryer Thermostats",
+      "definition": "Temperature-actuated switches that cycle an air brake dryer heater element on and off to prevent moisture from freezing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9200",
+      "name": "Brake Air Manifold Mounting Pads",
+      "definition": "Isolator cushions placed between an air brake distribution manifold and its mounting bracket to dampen vibration and prevent wear.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9201",
+      "name": "Brake Air Tank Mount Spacers",
+      "definition": "Spacers placed between a brake air reservoir tank bracket and the frame to set mounting alignment and clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9202",
+      "name": "Brake Anti-Rattle Washers",
+      "definition": "Damping washers installed on disc brake caliper or pad hardware to absorb play and prevent brake rattle or chatter.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-9203",
+      "name": "Brake Backing Plate Gaskets",
+      "definition": "Gaskets that seal the mating surface between a brake backing plate or dust shield and the axle flange or knuckle to block dirt and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9204",
+      "name": "Brake Bleeder Bottle Kit",
+      "definition": "A collection bottle with hose and bleeder screw adapters used to catch expelled brake fluid and prevent air draw-back while bleeding brakes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9205",
+      "name": "Brake Booster Bushings",
+      "definition": "Bushings fitted in a brake booster pushrod eye or linkage so it pivots smoothly on the brake pedal pin without play.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9206",
+      "name": "Brake Booster Control Valves",
+      "definition": "Valves in or on a power brake booster that regulate vacuum or hydraulic assist pressure proportionally to brake pedal input.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9207",
+      "name": "Brake Booster Dust Covers",
+      "definition": "Protective caps or boots that cover the brake booster pushrod opening and seal to keep dust and debris out of the booster housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9208",
+      "name": "Brake Booster Pump Motors",
+      "definition": "Electric motors that drive the assist pump in an electric or electro-hydraulic power brake booster system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9209",
+      "name": "Brake Booster Pump Wiring Hardware",
+      "definition": "Clips, retainers, and mounting hardware that route and secure the electrical wiring harness for a brake booster pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9210",
+      "name": "Brake Booster Pushrod Gauge",
+      "definition": "A measuring gauge used to check master cylinder piston bore depth and set proper brake booster pushrod length and clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9211",
+      "name": "Brake Booster Rebuild Kits",
+      "definition": "Service kits containing replacement seals, diaphragms, and internal wear parts to overhaul a power brake booster.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9212",
+      "name": "Brake Booster Travel Sensor Pigtail",
+      "definition": "An electrical connector with short wire leads used to splice and connect the vehicle harness to a brake booster travel sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9213",
+      "name": "Brake Booster Travel Sensors",
+      "definition": "Electronic sensors that measure brake booster diaphragm or pushrod travel to report brake application to the ABS or stability control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9214",
+      "name": "Brake Booster Vacuum Hose Brackets",
+      "definition": "Mounting brackets that support and secure the brake booster vacuum hose or line along the firewall or engine bay.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9215",
+      "name": "Brake Booster Vacuum Pump Mounts",
+      "definition": "Brackets or isolated mounts that attach an electric or auxiliary brake booster vacuum pump to the chassis or engine bay.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9216",
+      "name": "Brake Booster Vacuum Pump Seal Tool Kit",
+      "definition": "A specialty service tool kit for removing and installing seals on a brake booster vacuum pump without damaging the shaft or housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9217",
+      "name": "Brake Caliper Actuator Screws",
+      "definition": "Threaded internal drive screws inside mechanical, air-disc, or electric parking brake calipers that convert rotation into piston clamping force.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9218",
+      "name": "Brake Caliper Adjuster Hardware",
+      "definition": "Clips, springs, and retainers that secure and tension the internal self-adjusting mechanism inside a disc brake caliper.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9219",
+      "name": "Brake Caliper Adjuster Shaft Seals",
+      "definition": "Seals or O-rings fitted on a disc brake caliper adjuster shaft or spindle to retain brake fluid and block moisture and dirt from the adjuster bore.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9220",
+      "name": "Brake Caliper Adjuster Spindles",
+      "definition": "Threaded adjustment shafts inside a disc brake caliper that advance the piston to compensate for pad wear and maintain parking brake clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9221",
+      "name": "Brake Caliper Alignment Spacers",
+      "definition": "Precision spacers placed between a brake caliper and its mounting bracket to center the caliper over the rotor or adjust radial clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9222",
+      "name": "Brake Caliper Guide Pin Bushings",
+      "definition": "Rubber or polymer sleeves fitted on caliper slide pins or inside the bracket bore to dampen vibration and keep a floating caliper sliding smoothly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9223",
+      "name": "Brake Caliper Lock Plates",
+      "definition": "Metal locking plates with bendable tabs or retaining profiles that keep brake caliper mounting bolts or pins from loosening under vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9224",
+      "name": "Brake Caliper Piston Dust Boots",
+      "definition": "Flexible rubber boots that fit around brake caliper pistons to seal dirt, water, and brake dust out of the caliper bore.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9225",
+      "name": "Brake Caliper Piston Springs",
+      "definition": "Internal or anti-knockback springs seated inside or behind brake caliper pistons to maintain piston preload and consistent pedal feel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9226",
+      "name": "Brake Cam Lever Return Springs",
+      "definition": "Return springs attached to drum brake cam actuating levers that pull the lever back to the released position when braking pressure drops.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9227",
+      "name": "Brake Compressor Line Mufflers",
+      "definition": "Inline acoustic mufflers fitted to air brake compressor lines to dampen pressure pulsations and reduce compressor air noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9228",
+      "name": "Brake Cooling Duct Brackets",
+      "definition": "Mounting brackets that secure brake cooling air ducts or hose inlets to the knuckle, suspension, or bumper to direct airflow to the brakes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9229",
+      "name": "Brake Cooling Duct Seals",
+      "definition": "Gaskets or seals fitted between brake cooling ducts and their mounting flanges or inlets to prevent cooling airflow leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9230",
+      "name": "Brake Drum Damping Springs",
+      "definition": "Coil springs wrapped around the outside of a brake drum to dampen harmonic vibration and reduce brake squeal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9231",
+      "name": "Brake Drum Retaining Screws",
+      "definition": "Countersunk screws that secure a brake drum to the wheel hub so the drum stays seated when the wheel is removed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9232",
+      "name": "Brake Dust Shield Brackets",
+      "definition": "Mounting brackets that attach or support a rotor brake dust shield on the steering knuckle, spindle, or axle housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9233",
+      "name": "Brake Dust Shield Delete Kits",
+      "definition": "Spacer and hardware kits used to remove factory brake dust shields cleanly while maintaining hub spacing for cooling or big brake clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9234",
+      "name": "Brake Fluid Flow Switches",
+      "definition": "Electrical switches installed in a hydraulic brake or booster line that detect fluid flow and trigger a warning light or backup pump if flow drops.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9235",
+      "name": "Brake Fluid Level Sensor Connectors",
+      "definition": "Electrical plug connectors or pre-wired pigtails that join the vehicle wiring harness to the brake fluid level sensor on the reservoir.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9236",
+      "name": "Brake Fluid Level Sensor Grommets",
+      "definition": "Rubber grommets that seat and seal the brake fluid level sensor in the master cylinder reservoir to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9237",
+      "name": "Brake Fluid Reservoir Brackets",
+      "definition": "Mounting brackets that secure a brake fluid reservoir to the firewall, strut tower, or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9238",
+      "name": "Brake Fluid Reservoir Screens",
+      "definition": "Fine mesh strainer screens seated inside a brake fluid reservoir fill neck to keep dirt and debris out of the brake fluid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9239",
+      "name": "Brake Fluid Reservoirs",
+      "definition": "Fluid tanks mounted on or plumbed to a brake master cylinder to hold reserve brake fluid for the hydraulic braking system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9240",
+      "name": "Brake Hose Pinch-Off Clamps",
+      "definition": "Service clamp tool that pinches a flexible brake hose shut to stop fluid leaks while replacing a caliper or hydraulic line.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-9241",
+      "name": "Brake Hose Service Plugs",
+      "definition": "Temporary shop stopper fitted into or over an open brake hose or line during service to block fluid drips and dirt.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9242",
+      "name": "Brake Lathe Arbor Nuts",
+      "definition": "Threaded retaining nut on a brake lathe spindle that clamps centering cones, spacers, and a rotor or drum in place for machining.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9243",
+      "name": "Brake Lathe Lug Adapter Hardware",
+      "definition": "Specialized lug adapter nuts and mounting hardware that secure an on-car brake lathe adapter plate to a vehicle hub's wheel studs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9244",
+      "name": "Brake Light Control Modules",
+      "definition": "Electronic module that controls stop lamp operation, such as brake light switching, modulation, or auxiliary lamp output.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9245",
+      "name": "Brake Light Relays",
+      "definition": "Electrical relay switched by the brake pedal circuit or body module to deliver battery power to the stop lamps.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9246",
+      "name": "Brake Light Switch Actuators",
+      "definition": "Mechanical lever, arm, or striker on the brake pedal assembly that presses or releases the brake light switch as the pedal moves.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9247",
+      "name": "Brake Light Switch Interface Modules",
+      "definition": "Electronic adapter module that translates or isolates the brake pedal switch signal for trailer brake controllers, cruise control, or aftermarket systems.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9248",
+      "name": "Brake Light Switch Pigtails",
+      "definition": "Pre-wired electrical plug with short splice leads used to replace a damaged connector at the brake light switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9249",
+      "name": "Brake Light Switch Pressure Hoses",
+      "definition": "Hydraulic brake hose or pressure line that routes brake fluid pressure from the circuit to a hydraulic brake light switch.",
+      "synonyms": [
+        "Brake Light Switch Pressure Hose"
+      ],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9250",
+      "name": "Brake Light Switch Repair Kits",
+      "definition": "Service kit containing replacement contacts, springs, stop pads, or hardware to rebuild or repair a brake light switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9251",
+      "name": "Brake Light Switch Wiring Harnesses",
+      "definition": "Electrical sub-harness or jumper loom that connects the brake pedal or pressure switch to the vehicle wiring harness.",
+      "synonyms": [
+        "Brake Light Switch Wiring Harness"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9252",
+      "name": "Brake Light Wiring Harnesses",
+      "definition": "Electrical wiring loom that carries power and ground to the vehicle's rear stop lamps or center high-mount brake light.",
+      "synonyms": [
+        "Brake Light Wiring Harness"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9253",
+      "name": "Brake Line Fitting Kits",
+      "definition": "Assortment or vehicle-specific set of hydraulic flare nuts, unions, tees, and adapters used to plumb or repair hard brake lines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9254",
+      "name": "Brake Line Heat Shield Hardware",
+      "definition": "Mounting bolts and fasteners that secure a protective heat shield over brake lines near exhaust or high-heat areas.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9255",
+      "name": "Brake Line Junction Plugs",
+      "definition": "Threaded hydraulic blanking plug installed to seal an unused port on a brake distribution block or junction block.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9256",
+      "name": "Brake Line Lock Installation Hardware",
+      "definition": "Mounting brackets, hydraulic adapter fittings, and installation hardware used to mount and plumb a brake line lock solenoid into the brake system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9257",
+      "name": "Brake Line Lock Kits",
+      "definition": "Electrically actuated hydraulic solenoid valve kit plumbed into the brake line to hold front brake pressure for burnouts or hill holds.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9258",
+      "name": "Brake Lining Bolts",
+      "definition": "Heavy-duty threaded bolts used to fasten replaceable friction linings or brake blocks onto drum brake shoes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9259",
+      "name": "Brake Master Cylinder Bushings",
+      "definition": "Pivot bushing installed in the master cylinder pushrod eye or pedal linkage to eliminate play and wear at the brake pedal pin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9260",
+      "name": "Brake Master Cylinder Return Springs",
+      "definition": "Internal coil springs inside a brake master cylinder that push the piston back to its rest position when the brake pedal is released.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9261",
+      "name": "Brake Master Cylinder Spacers",
+      "definition": "Mounting spacers or plates installed between a brake master cylinder and the brake booster or firewall to set pushrod depth and alignment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9262",
+      "name": "Brake Pad Thickness Gauge",
+      "definition": "A handheld measuring tool with stepped blades used to check remaining brake pad or shoe lining thickness during inspection.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9263",
+      "name": "Brake Pad Wear Sensor Brackets",
+      "definition": "Retaining brackets or holders that secure a brake pad wear sensor wire or plug near the caliper or wheel knuckle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0069",
+        "name": "Pads & Rotors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9264",
+      "name": "Brake Pad Wear Sensor Connectors",
+      "definition": "Electrical plug housings and mating connectors that join a brake pad wear sensor lead to the vehicle wiring harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9265",
+      "name": "Brake Pad Wear Sensor Harness",
+      "definition": "A wiring sub-harness or extension loom that routes the brake pad wear sensor circuit from the wheel assembly to the main chassis harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9266",
+      "name": "Brake Parts Washer",
+      "definition": "A mobile shop wash basin and pump unit positioned under a wheel hub to flush brake dust and grease from brake assemblies with cleaning fluid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9267",
+      "name": "Brake Pedal Bracket Insulators",
+      "definition": "Rubber or elastomer isolation pads that cushion the brake pedal mounting bracket against the firewall or dash structure to reduce vibration and noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9268",
+      "name": "Brake Pedal Mounting Brackets",
+      "definition": "Structural support brackets bolted under the dash or to the firewall to mount and pivot the brake pedal assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9269",
+      "name": "Brake Pedal Position Sensor Harness",
+      "definition": "A wiring sub-harness that routes the brake pedal position sensor circuit between the pedal assembly and the main vehicle harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9270",
+      "name": "Brake Pedal Position Sensor Pigtails",
+      "definition": "Short repair connector plugs with bare wire leads used to splice a new plug onto the brake pedal position sensor wiring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9271",
+      "name": "Brake Pedal Pushrod Clips",
+      "definition": "Spring-steel retaining clips that lock the brake booster pushrod or clevis onto the brake pedal pivot pin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9272",
+      "name": "Brake Pressure Gauge",
+      "definition": "A dash- or panel-mounted instrument gauge that displays hydraulic brake line pressure to monitor braking force or set brake bias.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9273",
+      "name": "Brake Pressure Sensor Seals",
+      "definition": "O-rings or sealing gaskets that prevent hydraulic fluid leaks where a brake pressure sensor threads into a master cylinder, ABS unit, or brake fitting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9274",
+      "name": "Brake Pressure Tester Adapters",
+      "definition": "Threaded diagnostic fittings that connect a shop brake pressure test gauge to caliper bleeder ports, master cylinders, or brake lines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9275",
+      "name": "Brake Pressure Warning Switch Boots",
+      "definition": "Protective rubber boots that cover the brake pressure warning switch and its terminal to block moisture, dirt, and road spray.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9276",
+      "name": "Brake Proportioning Valve Brackets",
+      "definition": "Metal mounting brackets or plates that secure a brake proportioning or bias valve to the master cylinder, firewall, or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9277",
+      "name": "Brake Reservoir Adapters",
+      "definition": "Fittings or adapters that connect a brake fluid reservoir or remote reservoir hose to the inlet ports on a brake master cylinder.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9278",
+      "name": "Brake Reservoir Cap Retainers",
+      "definition": "Wire bails or retaining clips that clamp or hold the fluid reservoir cap securely onto a brake master cylinder.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9279",
+      "name": "Brake Reservoir Grommets",
+      "definition": "Rubber sealing grommets pressed into master cylinder ports to cushion and seal a push-in brake fluid reservoir against leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9280",
+      "name": "Brake Rotor Drive Pins",
+      "definition": "Pins that couple a floating two-piece brake rotor ring to its center hat while allowing thermal expansion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0069",
+        "name": "Pads & Rotors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9281",
+      "name": "Brake S-Cam Repair Kits",
+      "definition": "Service kits with bushings, seals, washers, and retainers to rebuild an air drum brake S-camshaft assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9282",
+      "name": "Brake S-Cam Retaining Rings",
+      "definition": "Snap or lock rings that hold an air drum brake S-camshaft and its components axially in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9283",
+      "name": "Brake Service Tool Kit",
+      "definition": "Multi-piece specialty tool set for servicing brake components such as caliper pistons, drum springs, and adjusters.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9284",
+      "name": "Brake Shoe Adjuster Lever Hardware",
+      "definition": "Pivot pins, retaining clips, and washers that mount and secure the drum brake shoe self-adjuster lever.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9285",
+      "name": "Brake Shoe Adjuster Screw Hardware",
+      "definition": "Adjuster nuts, sockets, and washers that assemble and support the drum brake shoe star-wheel adjuster screw.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9286",
+      "name": "Brake Shoe Adjuster Springs",
+      "definition": "Tension springs that actuate or hold the self-adjuster lever, cable, or screw in a drum or parking brake assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9287",
+      "name": "Brake Shoe Anchor Pin Bushings",
+      "definition": "Wear sleeves fitted over the drum brake anchor pin to support and reduce friction at the brake shoe pivot.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9288",
+      "name": "Brake Shoe Anchor Pin Seals",
+      "definition": "Sealing rings that retain lubricant and keep dirt and moisture out of the drum brake shoe anchor pin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9289",
+      "name": "Brake Shoe Self-Adjuster Cables",
+      "definition": "Short wire cables inside a drum brake that connect the anchor pin to the self-adjuster lever to advance the star wheel as shoes wear.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9290",
+      "name": "Brake Vacuum Pump Grommet",
+      "definition": "Rubber grommet that cushions a brake vacuum pump mount or seals its hose pass-through against vibration and leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9291",
+      "name": "Brake Vacuum Pump Vent Hose",
+      "definition": "Breather or exhaust hose that vents air discharged by a brake booster vacuum pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9292",
+      "name": "Brake Warning Alarm Pigtails",
+      "definition": "Replacement electrical connector plugs with short wire leads for connecting a brake warning buzzer or booster alarm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9293",
+      "name": "Brake Warning Lamp Diode",
+      "definition": "One-way electrical diode in the brake warning light circuit that prevents current backfeed between indicator triggers.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9294",
+      "name": "Brake Warning Light Modules",
+      "definition": "Electronic modules that monitor brake system inputs and control illumination of the dashboard brake warning indicator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9295",
+      "name": "Brake Warning Relays",
+      "definition": "Electrical relays that switch power to the brake, parking brake, or ABS warning indicator light circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9296",
+      "name": "Brake Wear Sensor Wire Clips",
+      "definition": "Retaining clips that secure and route a brake pad wear sensor wire along the caliper, brake hose, or suspension.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0069",
+        "name": "Pads & Rotors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9297",
+      "name": "Brazing Rods",
+      "definition": "Metal filler rods melted with a torch to join metal parts by brazing without melting the base metal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9298",
+      "name": "Broken Exhaust Manifold Bolt Repair Clamps",
+      "definition": "Clamping brackets that bolt to unused cylinder head holes to press and seal an exhaust manifold flange after a mounting bolt breaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9299",
+      "name": "Built-In Garage Door Opener Brackets",
+      "definition": "Mounting brackets that secure a factory-integrated garage door opener transmitter module inside the overhead console or dash.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9300",
+      "name": "Bulb Failure Sensor Connectors",
+      "definition": "Electrical harness plugs and pigtails that connect vehicle wiring to a bulb failure warning sensor or lamp monitor module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9301",
+      "name": "Bulb Socket Gaskets",
+      "definition": "Rubber or foam sealing rings that fit between a lamp bulb socket and light housing to keep out moisture and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0093",
+        "name": "Bulbs & Ballasts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9302",
+      "name": "Bulk Storage Drums",
+      "definition": "Large shop drums used to store bulk automotive fluids such as motor oil, coolant, or solvents.",
+      "synonyms": [
+        "Bulk Storage Drum"
+      ],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0148",
+        "name": "Storage & Organization"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9303",
+      "name": "Bulkhead Power Studs",
+      "definition": "Insulated threaded terminal posts that safely route high-current power or ground cables through a firewall or panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9304",
+      "name": "Bullet Connectors",
+      "definition": "Cylindrical male and female crimp terminals that push together for quick-disconnect single-wire electrical connections.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9305",
+      "name": "Bumper Cover Alignment Bushings",
+      "definition": "Adjustment sleeves or bushings that position a bumper cover to maintain even alignment and panel gaps with adjacent body panels.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9306",
+      "name": "Bumper Cover Swap Kits",
+      "definition": "Conversion kits combining a bumper cover with matching grilles, trim, or brackets to update a vehicle to another trim or facelift style.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9307",
+      "name": "Bumper Energy Absorber Seals",
+      "definition": "Foam or rubber gaskets fitted around a bumper impact absorber to seal against moisture, airflow, and vibration between the absorber and body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9308",
+      "name": "Bumper Heat Shield Brackets",
+      "definition": "Mounting brackets that secure a thermal shield to the bumper assembly to protect the bumper cover from exhaust heat.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9309",
+      "name": "Bumper Hitch Access Covers",
+      "definition": "Removable trim panels that snap into a rear bumper fascia to conceal the trailer hitch cutout when the hitch is not in use.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9310",
+      "name": "Bumper Mounting Nut Plates",
+      "definition": "Steel backing plates with captive nuts that sit inside frame rails or brackets to anchor bumper mounting bolts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9311",
+      "name": "Bumper Mounting Spacers",
+      "definition": "Spacers placed between a bumper or bumper bracket and the vehicle frame to set proper clearance and alignment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9312",
+      "name": "Bumper Repair Kits",
+      "definition": "Body repair kits containing plastic adhesives, reinforcement mesh, or filler materials used to mend cracks and tears in plastic bumper covers.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9313",
+      "name": "Bumper Shock Mounting Sleeves",
+      "definition": "Cylindrical sleeves that locate and support bumper impact absorber shocks and their mounting bolts at the frame or bumper beam.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9314",
+      "name": "Bumper Splash Shield Brackets",
+      "definition": "Mounting brackets that support and attach the lower splash shield or undertray to the bumper assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9315",
+      "name": "Bumper Step Pad Retainers",
+      "definition": "Retaining brackets and mounts that secure a rear bumper step pad or tread surface to the bumper assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9316",
+      "name": "Bumper Step Support Brackets",
+      "definition": "Structural reinforcement brackets that support the load-bearing step section of a rear bumper against the frame or beam.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9317",
+      "name": "Bumper Tow Hook Covers",
+      "definition": "Snap-in trim caps that cover the tow-eye opening in a bumper cover when a recovery hook is not installed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9318",
+      "name": "Bumper Valance Bolt Covers",
+      "definition": "Cosmetic trim caps and plugs that conceal exposed mounting bolt or screw heads on a bumper valance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9319",
+      "name": "Bumper Valance Mounting Brackets",
+      "definition": "Support brackets that attach and stabilize a lower bumper valance or front apron panel to the bumper or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9320",
+      "name": "Bunk Latch Release Cables",
+      "definition": "Pull cable connecting the release handle to the latch on a folding sleeper cab bunk.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9321",
+      "name": "Bunk Latch Release Handles",
+      "definition": "Interior handle pulled by hand to disengage the latch on a folding sleeper cab bunk.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9322",
+      "name": "Bunk Latch Strikers",
+      "definition": "Mounted catch or pin that a sleeper bunk latch locks onto to hold a folding bunk in position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9323",
+      "name": "Bunk Platform Pads",
+      "definition": "Cushioning or protective pad that rests on a sleeper cab bunk platform beneath the mattress or bunk deck.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9324",
+      "name": "Bunk Restraint Mounts",
+      "definition": "Anchor bracket or mounting plate that secures a sleeper berth safety restraint belt or net to the cab structure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0097",
+        "name": "Harnesses & Safety Equipment"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9325",
+      "name": "Bunk Support Trim Covers",
+      "definition": "Interior trim cap or cover that conceals a sleeper bunk support bracket and its mounting hardware.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9326",
+      "name": "Bus Door Handle Springs",
+      "definition": "Return spring that pulls a bus entrance door operating handle or lever back to its resting position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9327",
+      "name": "Bus Entrance Door Motors",
+      "definition": "Electric drive motor that opens and closes a powered passenger entrance door on a bus.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9328",
+      "name": "Butt Splice Connectors",
+      "definition": "Tubular inline crimp or heat-shrink connector that joins two electrical wires end-to-end.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9329",
+      "name": "Cab Tilt Pump Harnesses",
+      "definition": "Electrical wiring harness that supplies power and control circuits to a cab-over truck hydraulic cab tilt pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9330",
+      "name": "Cabin Air Duct Retaining Spring",
+      "definition": "Spring clip retainer that secures a cabin HVAC or fresh air intake duct joint or cover in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9331",
+      "name": "Cabin Air Filter Conversion Kit",
+      "definition": "Retrofit kit with an access cover and filter assembly that adds a replaceable cabin air filter to an HVAC housing not equipped with one from the factory.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0110",
+        "name": "Air & Cabin Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9332",
+      "name": "Cabin Air Filter Housing",
+      "definition": "HVAC enclosure that holds the cabin air filter element inside the passenger compartment airflow path.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9333",
+      "name": "Cabin Air Filter Retaining Brackets",
+      "definition": "Support bracket or holder frame that positions and retains a cabin air filter inside the HVAC housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9334",
+      "name": "Cabin Air Filter Seals",
+      "definition": "Gasket or foam seal on the cabin air filter housing or access door that blocks unfiltered air and moisture leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9335",
+      "name": "Cabin Air Intake Housing",
+      "definition": "HVAC inlet box that channels outside or recirculated air into the cabin blower and ventilation system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9336",
+      "name": "Cabin Air Intake Housing Cover",
+      "definition": "Removable lid or cover that encloses the cabin fresh air intake housing at the HVAC inlet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9337",
+      "name": "Cabin Air Intake Housing Insulator",
+      "definition": "Sound, thermal, or vibration-damping pad fitted to the cabin air intake housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9338",
+      "name": "Cabin Air Intake Water Shield",
+      "definition": "Baffle or rain deflector that diverts water away from the cabin HVAC fresh air intake opening.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
       ]
     }
   ]
