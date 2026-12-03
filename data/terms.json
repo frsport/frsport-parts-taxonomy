@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 9922,
+  "term_count": 10117,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -49542,7 +49542,8 @@
       "synonyms": [
         "FTP Sensor Bracket",
         "EVAP Tank Pressure Sensor Mount",
-        "Fuel Tank Sensor Bracket"
+        "Fuel Tank Sensor Bracket",
+        "EVAP Pressure Sensor Brackets"
       ],
       "category": {
         "id": "FRS-C-0029",
@@ -178207,7 +178208,8 @@
       "synonyms": [
         "Harness Plug Holder",
         "Electrical Connector Mount",
-        "Wiring Plug Support Bracket"
+        "Wiring Plug Support Bracket",
+        "Electrical Connector Mounting Brackets"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -278525,6 +278527,3731 @@
       "subcategory": {
         "id": "FRS-C-0054",
         "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9923",
+      "name": "Driveshaft Slip Yoke Bearings",
+      "definition": "Bearing that supports and guides a driveshaft slip yoke as it slides axially on its splines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9924",
+      "name": "Driveshaft U-Joint Housings",
+      "definition": "Protective housing or casing that encloses and retains a driveshaft universal joint.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9925",
+      "name": "Drivetrain Fluid Fill Adapters",
+      "definition": "Threaded or push-in fittings that connect a fluid fill pump to transmission, differential, or transfer case fill ports.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9926",
+      "name": "Drivetrain Fluid Fill Pump",
+      "definition": "Manual or powered dispensing pump used to fill transmissions, differentials, and transfer cases with gear oil or ATF.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9927",
+      "name": "Driveway Bell Hoses",
+      "definition": "Pneumatic rubber hose laid across a shop driveway or bay entrance to trigger a signal bell when a vehicle drives over it.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-9928",
+      "name": "Drum Brake Adjuster Lever Boots",
+      "definition": "Rubber dust boot that seals a drum brake adjuster lever opening to keep out dirt and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9929",
+      "name": "Drum Brake S-Cam Tubes",
+      "definition": "Tubular housing that encloses and protects an air drum brake S-camshaft between the brake spider and support bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9930",
+      "name": "Drum Bung Lock",
+      "definition": "Locking security device that fits over a fluid drum bung opening to prevent unauthorized access or tampering.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9931",
+      "name": "Drum Lid",
+      "definition": "Removable cover that fits over the top of a shop fluid or waste drum to seal contents and keep out debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9932",
+      "name": "Drum Pump",
+      "definition": "Manual, air-operated, or electric transfer pump that mounts to a bulk drum to dispense oil or shop fluids.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9933",
+      "name": "Drum Pump Air Motor Cover",
+      "definition": "Protective housing cover that shields the pneumatic air motor on a shop drum pump from impacts and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9934",
+      "name": "Drum Pump Bung Adapters",
+      "definition": "Threaded adapter fitting that mounts a fluid transfer pump securely into a drum bung opening.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9935",
+      "name": "Drum Top Absorbent Pad",
+      "definition": "Pre-cut absorbent mat placed on top of a bulk fluid drum to soak up oil and chemical drips during dispensing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-9936",
+      "name": "Dual Fuel Tank Selector Solenoid",
+      "definition": "Electrically actuated solenoid valve that switches fuel supply between primary and auxiliary fuel tanks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9937",
+      "name": "Dual Tank Selector Relay",
+      "definition": "Electrical relay that switches power for the tank selector valve, pumps, or fuel sender circuits in a dual-tank system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9938",
+      "name": "Dual-Clutch Transmission Clutch Actuators",
+      "definition": "Electromechanical or hydraulic actuator that engages and disengages the clutches inside a dual-clutch transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0051",
+        "name": "Clutches & Flywheels"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9939",
+      "name": "Dump Bed Gas Strut",
+      "definition": "Gas-charged lift support strut that assists in raising and holding up a tilting dump bed or utility box.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-9940",
+      "name": "Dump Bed Shaker Cover",
+      "definition": "Protective guard or shield mounted over a dump bed vibrator assembly to protect it from rocks, mud, and road debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9941",
+      "name": "Dump Bed Shaker Drive Coupling",
+      "definition": "Shaft coupling that connects a dump bed vibrator motor to the eccentric shaker shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9942",
+      "name": "Dump Bed Shaker Motor",
+      "definition": "Electric or hydraulic motor that drives a dump bed vibrator to shake loose stuck material during unloading.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9943",
+      "name": "Dump Bed Shaker Switch",
+      "definition": "An electrical switch that activates a dump bed vibrator to help clear stuck material during unloading.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9944",
+      "name": "Dump Truck Tarp Springs",
+      "definition": "Torsion or return springs that tension and retract the tarp arms on a dump truck bed cover system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9945",
+      "name": "DVD Player Power Relay",
+      "definition": "An electrical relay that switches battery power to an in-vehicle DVD entertainment player.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9946",
+      "name": "ECM Mounting Gasket",
+      "definition": "A gasket that seals the engine control module housing or mounting plate against the firewall or cowl to keep out moisture and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9947",
+      "name": "ECU Harness Mounting Bolts",
+      "definition": "Fastening bolts that secure an ECU wiring harness, harness cover, or connector bracket in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9948",
+      "name": "ECU Mounting Isolators",
+      "definition": "Rubber grommets or bushings that cushion an engine control unit on its mounting bracket to dampen vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9949",
+      "name": "EFE Heat Riser Control Solenoid",
+      "definition": "A vacuum control solenoid that operates the exhaust manifold heat riser valve during cold start to aid fuel vaporization.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9950",
+      "name": "EGR Control Module Connectors",
+      "definition": "Electrical wiring plugs or pigtails that connect the vehicle harness to an exhaust gas recirculation control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9951",
+      "name": "EGR Controllers",
+      "definition": "Electronic control modules that regulate exhaust gas recirculation valve operation based on engine conditions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9952",
+      "name": "EGR Cooler Bypass Solenoid",
+      "definition": "A control solenoid that actuates the EGR cooler bypass valve to route exhaust gas through or around the cooler.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9953",
+      "name": "EGR Cooler Bypass Valves",
+      "definition": "Valves that divert recirculated exhaust gas around the EGR cooler during warm-up to help the engine reach operating temperature faster.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9954",
+      "name": "EGR Cooler Coolant Pipes",
+      "definition": "Rigid coolant lines that route engine coolant into and out of an exhaust gas recirculation cooler.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9955",
+      "name": "EGR Delay Switch Connectors",
+      "definition": "Electrical plugs or pigtails that wire an EGR time-delay switch into the vehicle harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9956",
+      "name": "EGR Mixer Housings",
+      "definition": "Housings that blend recirculated exhaust gas with incoming intake air before the mixture enters the intake manifold.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9957",
+      "name": "EGR Pressure Sensor Hoses",
+      "definition": "High-temperature hoses that link the EGR exhaust tube ports to the differential pressure feedback sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9958",
+      "name": "EGR Pressure Sensor Pigtail",
+      "definition": "A pre-wired connector plug that repairs or connects the harness wiring for an EGR differential pressure sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9959",
+      "name": "EGR Solenoid Filter Brackets",
+      "definition": "Mounting brackets that hold the breather or vacuum regulator filter assembly on an EGR control solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9960",
+      "name": "EGR Temperature Sensor Brackets",
+      "definition": "Mounting brackets that support and position an EGR gas temperature sensor or its wiring lead.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9961",
+      "name": "EGR Temperature Sensor Pigtail",
+      "definition": "A pre-wired electrical connector plug that links an EGR temperature sensor to the engine wiring harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9962",
+      "name": "EGR Temperature Sensor Seals",
+      "definition": "Gaskets or O-rings that seal an EGR temperature sensor against its mounting port to prevent exhaust gas leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9963",
+      "name": "EGR Temperature Switch",
+      "definition": "Temperature-activated electrical switch mounted in the EGR passage that signals the engine control system when exhaust gas recirculation reaches threshold temperature.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9964",
+      "name": "EGR Thermal Vacuum Switches",
+      "definition": "Thermostatic vacuum valve threaded into a coolant passage that blocks or routes vacuum to the EGR valve based on engine temperature.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9965",
+      "name": "EGR Vacuum Check Valves",
+      "definition": "One-way inline valve in an EGR vacuum circuit that holds vacuum and prevents reverse airflow during manifold pressure changes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9966",
+      "name": "EGR Vacuum Delay Valve Brackets",
+      "definition": "Mounting bracket or holder that secures an EGR vacuum delay valve to the engine, intake, or firewall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9967",
+      "name": "EGR Vacuum Delay Valves",
+      "definition": "Inline vacuum-metering valve that slows vacuum flow to delay EGR valve opening or closing during throttle transitions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9968",
+      "name": "EGR Vacuum Reservoir Bolts",
+      "definition": "Mounting bolts that secure an EGR vacuum reservoir tank or canister to its bracket or the vehicle chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9969",
+      "name": "EGR Vacuum Solenoid Brackets",
+      "definition": "Mounting bracket that secures an EGR vacuum control solenoid or vacuum regulator to the engine, intake, or firewall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9970",
+      "name": "EGR Vacuum Solenoid Gaskets",
+      "definition": "Gasket that seals the mounting surface between an EGR vacuum control solenoid and its housing or manifold to prevent vacuum leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9971",
+      "name": "EGR Vacuum Solenoid Pigtail",
+      "definition": "Pre-wired electrical connector plug that splices into the engine harness to connect power and control signals to an EGR vacuum solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9972",
+      "name": "EGR Valve Actuator Motors",
+      "definition": "Electric drive motor mounted on an electronic EGR valve that opens and closes the valve pintle based on engine control commands.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9973",
+      "name": "EGR Valve Covers",
+      "definition": "Protective housing cover or cap that shields an EGR valve diaphragm, gear drive, or actuator assembly from heat and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9974",
+      "name": "EGR Valve Position Sensor",
+      "definition": "Feedback sensor mounted on an EGR valve that measures valve pintle lift and reports opening position to the engine control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9975",
+      "name": "EGR Valve Relay",
+      "definition": "Electrical relay that switches power to an EGR control solenoid or valve actuator circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9976",
+      "name": "EGT Sensor Bracket",
+      "definition": "Support bracket that mounts or secures an exhaust gas temperature (EGT) sensor probe or its harness connector.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9977",
+      "name": "EGT Sensor Relay",
+      "definition": "Electrical relay in an exhaust gas temperature monitoring circuit that switches power or triggers a warning or control function based on EGT sensor input.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9978",
+      "name": "EGT Sensor Wire Retainers",
+      "definition": "Heat-resistant clips or retainers that route and secure an exhaust gas temperature (EGT) sensor lead wire away from hot exhaust surfaces.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9979",
+      "name": "Electric Choke Heater Switch",
+      "definition": "Electrical switch that controls power to a carburetor's electric choke heating element based on engine temperature or operating state.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9980",
+      "name": "Electric Choke Relay",
+      "definition": "Electrical relay that supplies power to a carburetor's electric choke heating element while the engine is running.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9981",
+      "name": "Electric Choke Sensor",
+      "definition": "Sensor that monitors temperature or choke state to regulate power to a carburetor's electric choke heating element.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9982",
+      "name": "Electric Coolant Heater Connector",
+      "definition": "Electrical connector or wiring pigtail that links the power cord or vehicle harness to an electric engine coolant heater.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9983",
+      "name": "Electric Coolant Pump Mounting Brackets",
+      "definition": "Brackets that secure an electric or auxiliary coolant pump to the engine, chassis, or inverter cooling assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0046",
+        "name": "Water Pumps & Thermostats"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9984",
+      "name": "Electric Drive Motor Mounting Brackets",
+      "definition": "Structural brackets that support and anchor an electric or hybrid traction drive motor to the subframe or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9985",
+      "name": "Electric Drive Motor Position Sensor Pigtails",
+      "definition": "Short pre-wired connector leads used to replace a damaged plug on an EV or hybrid traction motor rotor position sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9986",
+      "name": "Electric Drive Motor Temperature Sensor Pigtails",
+      "definition": "Short pre-wired connector leads used to repair or replace the harness plug on an EV or hybrid drive motor stator temperature sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9987",
+      "name": "Electric Fuel Pump Rebuild Kits",
+      "definition": "Assortments of replacement wear parts, seals, and hardware used to service and overhaul an electric fuel pump.",
+      "synonyms": [
+        "Electric Fuel Pump Rebuild Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0032",
+        "name": "Fuel Pumps"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9988",
+      "name": "Electric Locker Coil Brackets",
+      "definition": "Brackets that mount and prevent rotation of the electromagnet actuator coil inside an electric locking differential.",
+      "synonyms": [
+        "Electric Locker Coil Bracket"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9989",
+      "name": "Electric Parking Brake Switch Screws",
+      "definition": "Threaded fasteners that secure an electric parking brake switch assembly to the console or dash panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9990",
+      "name": "Electric Power Steering Motor Connectors",
+      "definition": "Electrical plugs or pigtails that connect the vehicle power and control wiring harness to an electric power steering assist motor.",
+      "synonyms": [
+        "Electric Power Steering Motor Connector"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9991",
+      "name": "Electric Power Steering Motor Couplers",
+      "definition": "Flexible star or gear-style drive couplings that link an electric power steering assist motor shaft to the steering gear input.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9992",
+      "name": "Electric Power Steering Motor O-Rings",
+      "definition": "Elastomeric sealing rings that prevent moisture, dust, or fluid intrusion between an electric power steering motor and its housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9993",
+      "name": "Electric Power Steering Pump Brush Springs",
+      "definition": "Tension springs that press the carbon brushes against the motor commutator inside an electric or electrohydraulic power steering pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9994",
+      "name": "Electric Vacuum Pump Harnesses",
+      "definition": "Dedicated wiring looms that route power, ground, and control circuits to an electric brake or auxiliary vacuum pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9995",
+      "name": "Electric Vacuum Pump Pigtails",
+      "definition": "Short pre-wired connector plugs used to repair or replace the electrical harness connection at an electric vacuum pump motor.",
+      "synonyms": [
+        "Electric Vacuum Pump Pigtail"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9996",
+      "name": "Electric Vacuum Pump Relays",
+      "definition": "Electromagnetic switching relays that deliver high-current power to an auxiliary or brake electric vacuum pump on demand.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9997",
+      "name": "Electric Water Pump Relays",
+      "definition": "Electrical switching relays that supply switched power to an auxiliary or primary electric water pump motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9998",
+      "name": "Electric Winch Motors",
+      "definition": "DC electric drive motors that power the gear train and cable drum of a vehicle recovery or utility winch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9999",
+      "name": "Electrical Connector Dust Caps",
+      "definition": "Protective caps or covers that seal unused or disconnected wiring harness connectors against dirt, moisture, and corrosion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10000",
+      "name": "Electrical Connector Retaining Clips",
+      "definition": "Locking clips or spring wire retainers that keep mated electrical harness plugs secured together against vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10001",
+      "name": "Electrical Junction Block Covers",
+      "definition": "Insulated protective lids or caps that shield exposed terminals on an electrical junction or power distribution block from moisture and shorts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10002",
+      "name": "Electrical Socket Dust Cover",
+      "definition": "Protective cap or hinged lid that seals an unused electrical receptacle or wiring socket against dust and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10003",
+      "name": "Electrical Test Probes",
+      "definition": "Pointed test leads and back-probe pins used with a multimeter or circuit tester to check voltage, continuity, and signals in vehicle wiring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-10004",
+      "name": "Electronic Compass Modules",
+      "definition": "Electronic module that senses vehicle magnetic heading and sends directional data to the dash, mirror, or overhead display.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10005",
+      "name": "Electronic Ignition Switch Modules",
+      "definition": "Control module that authenticates the electronic key or fob and manages vehicle ignition power states and starter authorization.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10006",
+      "name": "Electronic Parking Brake Module Covers",
+      "definition": "Protective housing cover that shields the electronic parking brake control unit from road debris, dirt, and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10007",
+      "name": "Electronic Parking Brake Switch Pigtails",
+      "definition": "Replacement electrical connector with wire leads that plugs into the electronic parking brake switch to repair damaged harness wiring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10008",
+      "name": "Electronic Shock Absorber Pigtails",
+      "definition": "Pre-wired electrical connector that links the chassis harness to an electronic or adaptive shock absorber actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10009",
+      "name": "Electronic Steering Lock Module",
+      "definition": "Anti-theft electronic actuator and control unit that locks and unlocks the steering column based on key authorization.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10010",
+      "name": "Electronic Wastegate Actuator Motor",
+      "definition": "Electric motor that drives an electronic turbocharger wastegate actuator to position the wastegate valve and regulate boost pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10011",
+      "name": "Emblem Retaining Nuts",
+      "definition": "Thread-cutting speed nuts or push-on retaining nuts that secure exterior emblem, badge, or nameplate studs to body panels.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10012",
+      "name": "Emergency Call Speakers",
+      "definition": "Dedicated cabin speaker wired to the vehicle telematics or SOS module to play emergency call audio independently of the main stereo.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10013",
+      "name": "Emergency Exit Door Hinges",
+      "definition": "Heavy-duty pivot hinge that mounts an emergency exit door on a bus or commercial vehicle body so it swings open reliably.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10014",
+      "name": "Emergency Exit Door Latch Harnesses",
+      "definition": "Wiring harness that connects an emergency exit door latch switch to the vehicle body electrical and warning buzzer circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10015",
+      "name": "Emergency Exit Door Light Harnesses",
+      "definition": "Wiring harness that routes power and ground to the illumination or warning lights at a bus or commercial vehicle emergency exit door.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10016",
+      "name": "Emergency Exit Hatch Harnesses",
+      "definition": "Wiring harness that connects a bus or commercial vehicle roof emergency escape hatch switch to the warning circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10017",
+      "name": "Emergency Exit Sign Bulbs",
+      "definition": "Replacement lamp bulb that illuminates an emergency exit sign or marker lamp inside a bus or commercial vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0093",
+        "name": "Bulbs & Ballasts"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10018",
+      "name": "Emergency Eyewash Bottles",
+      "definition": "Sterile eye-rinse squeeze bottle or station refill used in the shop to flush chemicals or debris from the eyes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-10019",
+      "name": "Emergency Light Switch Connectors",
+      "definition": "Electrical connector or pigtail plug that wires an emergency, beacon, or warning light switch to the vehicle harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-10020",
+      "name": "Emergency Light Switch Controllers",
+      "definition": "In-cab switch panel or control box that powers and manages flash patterns for emergency light bars, strobes, and warning beacons.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-10021",
+      "name": "Emergency Light Wiring Harnesses",
+      "definition": "Pre-built wiring loom that routes power, ground, and control circuits to emergency light bars, strobes, or warning beacons.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-10022",
+      "name": "Emergency Telematics Module Connectors",
+      "definition": "Electrical plug or pigtail that connects the vehicle wiring harness to an emergency telematics or SOS call module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10023",
+      "name": "Emergency Vehicle Siren Speaker",
+      "definition": "Weatherproof exterior horn speaker wired to a siren amplifier to project emergency warning tones and PA announcements.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0155",
+        "name": "Horns & Alarms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-10024",
+      "name": "Emergency Warning Light Relay",
+      "definition": "Electrical relay that switches supply power to emergency light bars, warning beacons, or strobe circuits from a control switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-10025",
+      "name": "Emission Check Valve Isolators",
+      "definition": "Rubber cushion or damping pad that mounts an emissions check valve to absorb vibration and prevent rattling.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10026",
+      "name": "Emissions Control Modules",
+      "definition": "Electronic control module that monitors emissions sensors and regulates exhaust aftertreatment or evaporative emission systems.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10027",
+      "name": "Front End Service Tool Kits",
+      "definition": "Set of pullers and separators used to remove pitman arms, tie rod ends, and ball joints during front steering and suspension service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10028",
+      "name": "Engine Access Cover Seals",
+      "definition": "Rubber gasket or weatherstrip that seals a cab doghouse or floor engine access panel to block heat, noise, and fumes from entering the cabin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10029",
+      "name": "Engine Bay Fender Seam Covers",
+      "definition": "Underhood trim panels that cover the inner fender apron seams, pinch welds, and fasteners along the sides of the engine compartment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10030",
+      "name": "Engine Bay Fluid Cap Covers",
+      "definition": "Decorative dress-up covers that fit over factory underhood fluid reservoir caps such as oil, coolant, brake, and washer caps.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10031",
+      "name": "Engine Bay Wiring Harness",
+      "definition": "Main underhood wiring loom that distributes power, ground, and signal circuits between the fuse box, chassis, and engine compartment components.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10032",
+      "name": "Engine Block Freeze Plugs",
+      "definition": "Metal cup or disc expansion plugs pressed into the casting core holes of an engine block to seal the coolant passages.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10033",
+      "name": "Engine Brake Actuator Line",
+      "definition": "Pressurized oil supply tube or feed line that delivers fluid to a compression-release engine brake actuator assembly on the cylinder head.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10034",
+      "name": "Engine Brake Control Valve",
+      "definition": "Hydraulic spool valve inside a compression-release engine brake housing that directs pressurized oil to open the exhaust valves for engine braking.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10035",
+      "name": "Engine Brake Control Valve Springs",
+      "definition": "Return springs that seat and reset the hydraulic control valves inside a compression-release engine brake housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10036",
+      "name": "Engine Brake Solenoid Connectors",
+      "definition": "Electrical plug or pigtail connector that links the wiring harness to a compression-release engine brake solenoid valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10037",
+      "name": "Engine Brake Solenoid Wiring Harness",
+      "definition": "Multi-lead wiring loom that connects the compression-release engine brake solenoids to the engine control harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10038",
+      "name": "Engine Brake Switch Brackets",
+      "definition": "Mounting brackets or plates that secure the activation or stage-selector switch for a diesel engine brake.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10039",
+      "name": "Engine Building Tool Kit",
+      "definition": "Assortment of specialty assembly tools used to disassemble, measure, and reassemble internal engine components during a rebuild.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10040",
+      "name": "Engine Computer Covers",
+      "definition": "Protective lid or housing cover that shields the engine control module (ECU/ECM) from moisture, heat, and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10041",
+      "name": "Engine Computer Housing Seals",
+      "definition": "Gasket or seal that weatherproofs an engine control module housing against moisture and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10042",
+      "name": "Engine Crossmember Mounting Brackets",
+      "definition": "Structural bracket that secures an engine crossmember or cradle to the chassis or supports motor mounts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10043",
+      "name": "Engine Governor Wiring Connectors",
+      "definition": "Electrical plug or pigtail connector that joins an engine speed governor or solenoid to the wiring harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10044",
+      "name": "Engine Governor Wiring Harness",
+      "definition": "Bundled wiring loom that routes power and control signals to an electronic engine speed governor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10045",
+      "name": "Engine Intermediate Shaft Bearings",
+      "definition": "Bearing that supports and locates an engine intermediate or auxiliary shaft inside the crankcase.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0037",
+        "name": "Crankshaft, Pistons & Rods"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10046",
+      "name": "Engine Intermediate Shaft Flanges",
+      "definition": "Bolt-on flange or bearing cover that retains and seals an engine intermediate shaft bearing in the crankcase.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10047",
+      "name": "Engine Intermediate Shaft Repair Sleeves",
+      "definition": "Thin metal wear sleeve pressed onto a worn engine intermediate shaft to restore a smooth oil-seal surface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10048",
+      "name": "Engine Jackshaft Plugs",
+      "definition": "Press-fit or threaded plug that seals the machined bore of an engine jackshaft or intermediate shaft in the block.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10049",
+      "name": "Engine Lifting Chains",
+      "definition": "Heavy-duty steel chain sling with mounting plates used with an engine hoist to lift and pull an engine.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10050",
+      "name": "Engine Mount Vacuum Line Filters",
+      "definition": "Inline filter in the vacuum supply line of an active engine mount that keeps debris and oil vapor out of the actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10051",
+      "name": "Engine Noise Shields",
+      "definition": "Acoustic cover or padded panel mounted on or around the engine to dampen mechanical and combustion noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10052",
+      "name": "Engine Oil Drain Plugs",
+      "definition": "Threaded sealing plug removed during service to drain oil from an engine oil pan, oil pump, or dry-sump tank.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0041",
+        "name": "Oil System"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-10053",
+      "name": "Engine Oil Extractor Pump",
+      "definition": "Manual or electric suction pump that draws used engine oil out through the dipstick tube during oil changes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "pwc",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10054",
+      "name": "Engine Oil Line Clips",
+      "definition": "Retaining or routing clip that secures an engine oil line or pipe to the engine block, bracket, or fitting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10055",
+      "name": "Engine Splash Shields",
+      "definition": "Protective panel mounted beneath the engine bay to shield the engine, belts, and lower bay components from road water, salt, and debris, excluding top engine covers and heavy-duty skid plates.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10056",
+      "name": "Engine Timing Tool Kits",
+      "definition": "Specialty locking pins, bars, and alignment tools used to hold camshafts and crankshafts in time during timing service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10057",
+      "name": "Engine Torque Gauge",
+      "definition": "Instrument panel gauge that displays real-time engine torque or percent torque output from the engine management system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10058",
+      "name": "Engine Vacuum Regulator",
+      "definition": "Valve that modulates engine vacuum supplied to emissions control components such as EGR or air-injection actuators.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10059",
+      "name": "Engine Water Pump Rebuild Kits",
+      "definition": "Service kit containing replacement seals, bearings, gaskets, and wear parts used to rebuild an engine water pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0046",
+        "name": "Water Pumps & Thermostats"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10060",
+      "name": "Engine Wiring Harness Clips",
+      "definition": "Retaining clip or push-in fastener that anchors and routes an engine wiring harness along the engine or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10061",
+      "name": "Entertainment DVD Control Modules",
+      "definition": "Electronic module that controls playback, inputs, and signal output for an in-vehicle DVD entertainment system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10062",
+      "name": "Ether Start Kits",
+      "definition": "Cold-weather diesel starting aid kit that injects metered ether starting fluid into the air intake to assist ignition.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0030",
+        "name": "Fuel Injection & Flex Fuel"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10063",
+      "name": "Ether Start Metering Valves",
+      "definition": "Solenoid or mechanical valve that releases a measured shot of ether starting fluid from the supply cylinder into a diesel intake during cold starts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0030",
+        "name": "Fuel Injection & Flex Fuel"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10064",
+      "name": "Ether Start Relays",
+      "definition": "Electrical relay that switches power to the ether start metering valve solenoid during cold-weather engine cranking.",
+      "synonyms": [
+        "Ether Start Relay"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10065",
+      "name": "Ether Start Temperature Switch Connectors",
+      "definition": "Electrical plug or pigtail harness that connects the vehicle wiring to an ether start temperature switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10066",
+      "name": "Ether Start Temperature Switches",
+      "definition": "Engine-mounted thermal cutout switch that allows ether injection when the engine is cold and opens the circuit once warm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10067",
+      "name": "EV Battery Chiller Expansion Valves",
+      "definition": "Refrigerant metering valve that regulates A/C refrigerant flow into an EV or hybrid battery chiller heat exchanger to cool the traction battery.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10068",
+      "name": "EV Battery Control Module Covers",
+      "definition": "Protective lid or cover that shields an EV or hybrid high-voltage battery control module from debris, moisture, and contact.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10069",
+      "name": "EV Battery Control Module Insulators",
+      "definition": "Insulating pad or barrier that electrically or thermally isolates an EV or hybrid battery control module from its housing or mounting surface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10070",
+      "name": "EV Battery Coolant Hose O-Rings",
+      "definition": "Elastomeric O-ring seal that prevents coolant leaks at hose or fitting connections in an EV or hybrid battery cooling loop.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0045",
+        "name": "Coolant Hoses & Tanks"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10071",
+      "name": "EV Battery Cover Locks",
+      "definition": "Latch or locking mechanism that secures the cover or access lid on an EV or hybrid high-voltage traction battery enclosure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10072",
+      "name": "EV Battery Disconnect Handles",
+      "definition": "Insulated lever or pull handle used to disengage an EV or hybrid high-voltage traction battery service disconnect for maintenance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10073",
+      "name": "EV Battery Disconnect Switch Housings",
+      "definition": "Protective housing that mounts and encloses the high-voltage battery service disconnect switch on an EV or hybrid vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10074",
+      "name": "EV Battery Disconnect Switch Insulators",
+      "definition": "Dielectric insulating pad or barrier that electrically isolates an EV or hybrid high-voltage battery disconnect switch from surrounding metal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10075",
+      "name": "EV Battery Enclosure Gaskets",
+      "definition": "Perimeter gasket fitted between an EV or hybrid high-voltage battery case and its cover to seal out water and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10076",
+      "name": "EV Battery Pack Isolation Pads",
+      "definition": "Cushioning and insulating pad placed between an EV or hybrid traction battery pack and its chassis or enclosure to damp vibration and isolate contact surfaces.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10077",
+      "name": "EV Battery Service Disconnect Seals",
+      "definition": "Gasket or sealing ring that seals an EV or hybrid high-voltage battery service disconnect plug opening against moisture and dust.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10078",
+      "name": "EV Battery Temperature Sensor Harnesses",
+      "definition": "Wiring loom that connects temperature sensors inside an EV or hybrid traction battery pack to the battery management module.",
+      "synonyms": [
+        "EV Battery Temperature Sensor Harness"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10079",
+      "name": "EV Charge Door Release Cables",
+      "definition": "Mechanical cable connecting an interior release lever or actuator to the latch on an EV charge port door.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10080",
+      "name": "EV Charge Port Caps",
+      "definition": "Protective cap that covers an EV charging inlet to keep out dust and moisture when not plugged in.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10081",
+      "name": "EV Charge Port Door Grommets",
+      "definition": "Rubber grommet that cushions or seals a pass-through opening on an EV charge port door.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10082",
+      "name": "EV Charge Port Door Seals",
+      "definition": "Rubber gasket or weatherseal that seals an EV charge port door against water and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10083",
+      "name": "EV Charge Port Wiring Connectors",
+      "definition": "Electrical harness connector or pigtail plug that wires an EV charging inlet to the vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10084",
+      "name": "EV Charging Adapters",
+      "definition": "Plug adapter that adapts an EV charger connector to fit a different vehicle charging inlet or power outlet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10085",
+      "name": "EV Charging Cables",
+      "definition": "Power cord assembly that connects an electric or plug-in hybrid vehicle to a charging station or wall outlet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10086",
+      "name": "EV Inverter Cable Covers",
+      "definition": "Protective cover or guard that shields high-voltage cables connected to an electric or hybrid traction inverter.",
+      "synonyms": [
+        "EV Inverter Cable Cover"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10087",
+      "name": "EV Pedestrian Warning Sound Modules",
+      "definition": "Electronic control module that generates exterior low-speed alert sounds to warn pedestrians of an approaching electric or hybrid vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10088",
+      "name": "EV Pedestrian Warning Speaker Mounts",
+      "definition": "Mounting bracket that secures an electric or hybrid vehicle's exterior pedestrian warning speaker to the body or bumper.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0155",
+        "name": "Horns & Alarms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10089",
+      "name": "Charcoal Canister Drain Hoses",
+      "definition": "Drain hose that vents moisture or excess vapor from an evaporative emissions charcoal canister.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10090",
+      "name": "Charcoal Canister Mount Insulators",
+      "definition": "Rubber cushion or isolator pad that damps vibration where an evaporative emissions charcoal canister mounts to the vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10091",
+      "name": "Charcoal Canister Mounting Brackets",
+      "definition": "Mounting bracket that secures an evaporative emissions charcoal canister to the vehicle chassis or underbody.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10092",
+      "name": "Charcoal Canister Vent Valve Brackets",
+      "definition": "Mounting bracket that holds an evaporative canister vent valve or solenoid to the chassis or canister.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10093",
+      "name": "Charcoal Canister Vent Valve Pigtails",
+      "definition": "Electrical connector with short wire leads that links the vehicle harness to an evaporative canister vent valve or solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10094",
+      "name": "Fuel Vapor Check Valve Brackets",
+      "definition": "Mounting bracket that holds an evaporative emissions fuel vapor check valve in position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10095",
+      "name": "Leak Detection Pump Brackets",
+      "definition": "Mounting bracket that secures an evaporative emissions leak detection pump to the vehicle body or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10096",
+      "name": "Leak Detection Pump Filters",
+      "definition": "Inlet air filter that keeps dust and debris out of an evaporative emissions leak detection pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10097",
+      "name": "Leak Detection Pump Grommets",
+      "definition": "Rubber mounting grommet that cushions and isolates an evaporative emissions leak detection pump in its bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10098",
+      "name": "Leak Detection Pump Hoses",
+      "definition": "Vapor or air hose connecting an evaporative emissions leak detection pump to the charcoal canister or inlet filter.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10099",
+      "name": "EVAP Leak Detection Pump Seals",
+      "definition": "Rubber seals, gaskets, or O-rings that seal an EVAP leak detection pump to the vapor canister or housing to prevent fuel vapor leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10100",
+      "name": "EVAP Leak Detection Pump Wiring Harnesses",
+      "definition": "Replacement wiring harnesses that connect an EVAP leak detection pump to the vehicle electrical harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10101",
+      "name": "EVAP Line Support Brackets",
+      "definition": "Brackets and retainers that secure EVAP fuel vapor lines and canister hoses along the underbody or engine bay.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10102",
+      "name": "EVAP Pressure Sensor Seals",
+      "definition": "O-rings, grommets, or gaskets that seal an EVAP fuel tank pressure (FTP) sensor to the fuel tank module or vapor line to prevent vapor leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10103",
+      "name": "EVAP Purge Flow Sensors",
+      "definition": "Sensors that monitor fuel vapor flow through the EVAP purge line between the charcoal canister and intake manifold to verify purge operation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10104",
+      "name": "EVAP Purge Flow Sensor Pigtails",
+      "definition": "Replacement electrical connector plugs with wire leads used to splice in and repair the wiring connection at an EVAP purge flow sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10105",
+      "name": "EVAP Purge Switch Pigtails",
+      "definition": "Replacement electrical connector plugs with wire leads used to repair the wiring plug at an EVAP canister purge switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10106",
+      "name": "EVAP Purge Valve Mount Insulators",
+      "definition": "Rubber vibration-damping cushions or pads that isolate an EVAP canister purge valve from its mounting bracket to reduce solenoid noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10107",
+      "name": "EVAP Purge Valve Pigtails",
+      "definition": "Replacement electrical connector plugs with bare wire leads used to splice in and repair the connector at an EVAP canister purge valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10108",
+      "name": "EVAP Purge Valve Relays",
+      "definition": "Electrical relays that switch power to the EVAP canister purge solenoid circuit when commanded by the engine control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10109",
+      "name": "EVAP Purge Valve Wiring Harnesses",
+      "definition": "Replacement plug-in jumper and sub-wiring harnesses that connect an EVAP canister purge solenoid valve to the main vehicle wiring harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10110",
+      "name": "EVAP Service Port Valves",
+      "definition": "Schrader-style test port valves fitted to the EVAP purge line for attaching smoke testers and pressure gauges during leak diagnostics.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10111",
+      "name": "EVAP Smoke Test Adapters",
+      "definition": "Diagnostic test fittings that connect a smoke machine to a vehicle EVAP service port or vapor line for leak testing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10112",
+      "name": "EVAP Smoke Tester Pressure Gauges",
+      "definition": "Replacement low-pressure gauges for diagnostic smoke testers used to monitor test pressure during EVAP leak inspections.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-10113",
+      "name": "EVAP Vent Valve Repair Kits",
+      "definition": "Service kits containing replacement seals, filters, hoses, or updated hardware used to repair or relocate an EVAP canister vent solenoid valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10114",
+      "name": "EVAP Vent Valve Wiring Harnesses",
+      "definition": "Replacement wiring and adapter harnesses that connect an EVAP canister vent solenoid valve to the vehicle electrical harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10115",
+      "name": "EVAP Water Separator Gaskets",
+      "definition": "Gaskets and seals that seal an EVAP charcoal canister vent water separator to prevent moisture intrusion and fuel vapor leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10116",
+      "name": "Exhaust Air Injection Rails",
+      "definition": "Metal distribution tubes that route air from a secondary air injection pump into the exhaust manifold ports to reduce cold-start emissions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-10117",
+      "name": "Exhaust Ammonia Sensor Modules",
+      "definition": "Exhaust aftertreatment sensor modules that measure ammonia slip in diesel SCR systems to help regulate DEF dosing and emissions control.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
       },
       "vehicle_types": [
         "car",
