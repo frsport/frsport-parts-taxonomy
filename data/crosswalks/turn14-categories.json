@@ -1,0 +1,360 @@
+{
+  "source": "Turn 14 Distribution official public line-card departments",
+  "source_url": "https://turn14.com/linecard.php",
+  "taxonomy_version": "Turn 14 line card departments retrieved 2026-12-02",
+  "date": "December 3, 2026",
+  "description": "Placement index: each official Turn 14 line-card department is mapped to the FR SPORT category or, when the department is clearly one part type, the FR SPORT term where those products belong. Official department names are stored as vendor category / branch / path strings (the explorer treats these as the public synonym for the department on that node). This file does not change the existing term-to-department crosswalk in turn14.json. Departments left unsure, and non-official category labels, are omitted rather than invented or published.",
+  "mappings": [
+    {
+      "frs_id": "FRS-C-0110",
+      "turn14": {
+        "branch": "Air Filters",
+        "category": "Air Filters",
+        "path": "Air Filters",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0001",
+      "turn14": {
+        "branch": "Air Intake Systems",
+        "category": "Air Intake Systems",
+        "path": "Air Intake Systems",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0152",
+      "turn14": {
+        "branch": "Apparel",
+        "category": "Apparel",
+        "path": "Apparel",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0142",
+      "turn14": {
+        "branch": "Audio, Video & Radios",
+        "category": "Audio, Video & Radios",
+        "path": "Audio, Video & Radios",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0154",
+      "turn14": {
+        "branch": "Bags & Packs",
+        "category": "Bags & Packs",
+        "path": "Bags & Packs",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0104",
+      "turn14": {
+        "branch": "Batteries, Starting & Charging",
+        "category": "Batteries, Starting & Charging",
+        "path": "Batteries, Starting & Charging",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0080",
+      "turn14": {
+        "branch": "Body",
+        "category": "Body",
+        "path": "Body",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0117",
+      "turn14": {
+        "branch": "Body Armor & Protection",
+        "category": "Body Armor & Protection",
+        "path": "Body Armor & Protection",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0067",
+      "turn14": {
+        "branch": "Brakes, Rotors & Pads",
+        "category": "Brakes, Rotors & Pads",
+        "path": "Brakes, Rotors & Pads",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0085",
+      "turn14": {
+        "branch": "Bumpers, Grilles & Guards",
+        "category": "Bumpers, Grilles & Guards",
+        "path": "Bumpers, Grilles & Guards",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0043",
+      "turn14": {
+        "branch": "Cooling",
+        "category": "Cooling",
+        "path": "Cooling",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0088",
+      "turn14": {
+        "branch": "Deflectors",
+        "category": "Deflectors",
+        "path": "Deflectors",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0150",
+      "turn14": {
+        "branch": "Detailing & Care",
+        "category": "Detailing & Care",
+        "path": "Detailing & Care",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0050",
+      "turn14": {
+        "branch": "Drivetrain",
+        "category": "Drivetrain",
+        "path": "Drivetrain",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0036",
+      "turn14": {
+        "branch": "Engine Components",
+        "category": "Engine Components",
+        "path": "Engine Components",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0015",
+      "turn14": {
+        "branch": "Exhaust, Mufflers & Tips",
+        "category": "Exhaust, Mufflers & Tips",
+        "path": "Exhaust, Mufflers & Tips",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0080",
+      "turn14": {
+        "branch": "Exterior Styling",
+        "category": "Exterior Styling",
+        "path": "Exterior Styling",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0080",
+      "turn14": {
+        "branch": "Fender Flares & Trim",
+        "category": "Fender Flares & Trim",
+        "path": "Fender Flares & Trim",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0155",
+      "turn14": {
+        "branch": "Floor Mats",
+        "category": "Floor Mats",
+        "path": "Floor Mats",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0001",
+      "turn14": {
+        "branch": "Forced Induction",
+        "category": "Forced Induction",
+        "path": "Forced Induction",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0029",
+      "turn14": {
+        "branch": "Fuel Delivery",
+        "category": "Fuel Delivery",
+        "path": "Fuel Delivery",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0026",
+      "turn14": {
+        "branch": "Gauges & Pods",
+        "category": "Gauges & Pods",
+        "path": "Gauges & Pods",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0103",
+      "turn14": {
+        "branch": "Ignition",
+        "category": "Ignition",
+        "path": "Ignition",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0115",
+      "turn14": {
+        "branch": "Implements",
+        "category": "Implements",
+        "path": "Implements",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0095",
+      "turn14": {
+        "branch": "Interior Accessories",
+        "category": "Interior Accessories",
+        "path": "Interior Accessories",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0089",
+      "turn14": {
+        "branch": "Lights",
+        "category": "Lights",
+        "path": "Lights",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0121",
+      "turn14": {
+        "branch": "Misc Powersports",
+        "category": "Misc Powersports",
+        "path": "Misc Powersports",
+        "confidence": "low"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0108",
+      "turn14": {
+        "branch": "Oils & Oil Filters",
+        "category": "Oils & Oil Filters",
+        "path": "Oils & Oil Filters",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0023",
+      "turn14": {
+        "branch": "Programmers & Chips",
+        "category": "Programmers & Chips",
+        "path": "Programmers & Chips",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0096",
+      "turn14": {
+        "branch": "Seats",
+        "category": "Seats",
+        "path": "Seats",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0057",
+      "turn14": {
+        "branch": "Suspension",
+        "category": "Suspension",
+        "path": "Suspension",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0124",
+      "turn14": {
+        "branch": "Tires",
+        "category": "Tires",
+        "path": "Tires",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0185",
+      "turn14": {
+        "branch": "Tonneau Covers",
+        "category": "Tonneau Covers",
+        "path": "Tonneau Covers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0140",
+      "turn14": {
+        "branch": "Tools",
+        "category": "Tools",
+        "path": "Tools",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0156",
+      "turn14": {
+        "branch": "Truck Bed Accessories",
+        "category": "Truck Bed Accessories",
+        "path": "Truck Bed Accessories",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0074",
+      "turn14": {
+        "branch": "Wheel and Tire Accessories",
+        "category": "Wheel and Tire Accessories",
+        "path": "Wheel and Tire Accessories",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0075",
+      "turn14": {
+        "branch": "Wheels",
+        "category": "Wheels",
+        "path": "Wheels",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0115",
+      "turn14": {
+        "branch": "Winches & Hitches",
+        "category": "Winches & Hitches",
+        "path": "Winches & Hitches",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-C-0088",
+      "turn14": {
+        "branch": "Windshields",
+        "category": "Windshields",
+        "path": "Windshields",
+        "confidence": "medium"
+      }
+    }
+  ]
+}
