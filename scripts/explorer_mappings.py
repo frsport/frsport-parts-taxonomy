@@ -124,6 +124,11 @@ def public_mapping_rows(data_dir):
             for path in provider_files(Path(data_dir) / directory, provider):
                 for target, row, metadata in read_rows(path):
                     payload = row[provider] if isinstance(row.get(provider), dict) else row
+                    if provider == 'meta' and not isinstance(row.get(provider), dict):
+                        for alt in ('facebook', 'meta_commerce'):
+                            if isinstance(row.get(alt), dict):
+                                payload = row[alt]
+                                break
                     value = public_fields(payload, keys)
                     if isinstance(value.get('id'), str) and NODE_ID.fullmatch(value['id']):
                         del value['id']
