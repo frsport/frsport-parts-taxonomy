@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 11664,
+  "term_count": 11860,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -209162,7 +209162,8 @@
       "synonyms": [
         "Paddle shifter connector",
         "Steering wheel shift switch plug",
-        "Paddle shift wiring pigtail"
+        "Paddle shift wiring pigtail",
+        "Steering Wheel Shift Switch Pigtails"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -211507,7 +211508,8 @@
         "Synchro hub snap ring",
         "Synchronizer key retainer",
         "Synchro ring retainer",
-        "Range synchronizer washer"
+        "Range synchronizer washer",
+        "Synchronizer Ring Retainers"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -236775,7 +236777,9 @@
       "id": "FRS-T-7745",
       "name": "Ported Vacuum Switch",
       "definition": "Coolant-temperature-actuated thermal vacuum valve that opens or closes vacuum lines to control emissions devices such as the EGR valve or distributor advance.",
-      "synonyms": [],
+      "synonyms": [
+        "Thermal Vacuum Switch"
+      ],
       "category": {
         "id": "FRS-C-0015",
         "name": "Exhaust & Emissions"
@@ -311898,6 +311902,3660 @@
         "car",
         "light_truck",
         "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11665",
+      "name": "Starter Thermal Switch Pigtails",
+      "definition": "Wiring connector with lead wires that plugs into a starter motor's overheat thermal switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11666",
+      "name": "Starter-Generator Controller Brackets",
+      "definition": "Mounting bracket that secures a hybrid or mild-hybrid starter-generator control module to the body or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11667",
+      "name": "Starting Fluid Lines",
+      "definition": "Supply tube that carries ether starting fluid from the cold-start canister or valve to the intake manifold.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11668",
+      "name": "Stator Temperature Sensor Sleeves",
+      "definition": "Protective sleeve that houses and insulates the temperature probe mounted on an electric motor stator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11669",
+      "name": "Steel Rivets",
+      "definition": "Steel blind or solid mechanical fasteners deformed during installation to permanently join panels, brackets, or sheet metal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11670",
+      "name": "Steer Control Module",
+      "definition": "Electronic control unit that governs electric, active, or four-wheel steering actuation based on vehicle sensor inputs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11671",
+      "name": "Steering Angle Sensor Control Modules",
+      "definition": "Electronic module that processes steering wheel angle and turn-rate data for stability control and steering systems.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11672",
+      "name": "Steering Angle Sensor Mount",
+      "definition": "Bracket or holder that positions and supports the steering angle sensor on the steering column.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11673",
+      "name": "Steering Angle Sensor Retainers",
+      "definition": "Retaining clip that secures the steering angle sensor in position on the steering column assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11674",
+      "name": "Steering Bellcrank Pivot Bearing",
+      "definition": "Bearing that supports smooth rotational pivoting of the steering bellcrank or center arm on its pivot shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11675",
+      "name": "Steering Box Adjuster Plug Seal",
+      "definition": "Seal or gasket that prevents fluid leaks around the threaded bearing-preload adjuster plug on a steering gearbox.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11676",
+      "name": "Steering Box Dust Shield",
+      "definition": "Protective cover or guard that keeps dirt, road debris, and moisture away from the steering gearbox shaft and seal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11677",
+      "name": "Steering Box Housing",
+      "definition": "Main cast outer body that encloses and supports the internal gears, shafts, and bearings of a steering gearbox.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11678",
+      "name": "Steering Box Housing Caps",
+      "definition": "End cap or cover plate that closes and protects an opening on the steering gearbox housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11679",
+      "name": "Steering Box Housing Seal",
+      "definition": "Gasket or seal fitted between the steering gearbox housing and its cover or end cap to retain gear oil or hydraulic fluid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11680",
+      "name": "Steering Box Input Shaft Adjuster Nuts",
+      "definition": "Threaded adjusting or lock nut that sets and holds bearing preload on a steering gearbox input worm shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11681",
+      "name": "Steering Box Input Shaft Seal",
+      "definition": "Rotary shaft seal that keeps power steering fluid or lubricant from leaking around the steering gearbox input shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11682",
+      "name": "Steering Box Input Stub Shaft",
+      "definition": "Splined input shaft extending from the steering gearbox that couples to the steering column shaft or rag joint.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11683",
+      "name": "Steering Box Mounting Bracket",
+      "definition": "Structural bracket that attaches the steering gearbox housing to the vehicle frame rail.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11684",
+      "name": "Steering Box Mounting Kit",
+      "definition": "Installation hardware kit containing the fasteners, spacers, or mount components needed to bolt a steering gearbox to the frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11685",
+      "name": "Steering Box Pressure Relief Valves",
+      "definition": "Hydraulic relief valve in a power steering gearbox that bleeds excess fluid pressure to protect internal seals and hoses.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11686",
+      "name": "Steering Box Sector Shaft Bushing",
+      "definition": "Pressed-in sleeve bushing inside a steering gearbox housing that supports the sector (pitman) shaft and minimizes radial play.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11687",
+      "name": "Steering Box Sector Shaft Repair Sleeves",
+      "definition": "Thin metal wear sleeve pressed onto a grooved steering box sector shaft to restore a smooth sealing surface for the shaft oil seal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11688",
+      "name": "Steering Box Worm Shaft",
+      "definition": "Threaded input shaft inside a steering gearbox that transfers steering column rotation to the ball nut or sector gear.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11689",
+      "name": "Steering Center Link Hardware",
+      "definition": "Mounting nuts, washers, and spacers used to secure a steering center link (relay rod) to the pitman arm, idler arm, and tie rods.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11690",
+      "name": "Steering Column Adjuster Relay",
+      "definition": "Electrical relay that switches power to the motor driving power tilt or telescoping steering column adjustments.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11691",
+      "name": "Steering Column Adjustment Gears",
+      "definition": "Drive gears inside a power tilt or telescoping steering column mechanism that transfer motor rotation to adjust column position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11692",
+      "name": "Steering Column Adjustment Motor",
+      "definition": "Electric motor mounted on a power steering column that drives tilt or telescoping column position adjustments.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11693",
+      "name": "Steering Column Adjustment Motor Connector",
+      "definition": "Electrical plug or pigtail connector that links the vehicle wiring harness to a power tilt or telescoping steering column motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11694",
+      "name": "Steering Column Adjustment Switch Connector",
+      "definition": "Electrical plug or pigtail connector that joins the dash harness to the power tilt or telescoping steering column control switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11695",
+      "name": "Steering Column Gap Cover",
+      "definition": "Flexible filler boot or trim closeout panel that conceals the gap between a tilt steering column shroud and the instrument cluster bezel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11696",
+      "name": "Steering Column Lock Actuators",
+      "definition": "Electromechanical actuator assembly on the steering column that extends and retracts the locking bolt to lock or unlock the steering shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11697",
+      "name": "Steering Column Lock Cover",
+      "definition": "Protective cover plate or housing cover that encloses the lock mechanism or lock plate area on a steering column.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11698",
+      "name": "Steering Column Lock Cover Gasket",
+      "definition": "Sealing gasket fitted between the steering column lock housing and its cover plate to keep dust and moisture out of the lock mechanism.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11699",
+      "name": "Steering Column Lock Pin",
+      "definition": "Metal locking pin or bolt inside the steering column lock assembly that engages the steering shaft or lock plate to prevent rotation when locked.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11700",
+      "name": "Steering Column Lock Plate Compressors",
+      "definition": "Specialty service tool that threads onto the steering shaft to compress the spring-loaded lock plate so its retaining snap ring can be removed or installed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11701",
+      "name": "Steering Column Lock Relay",
+      "definition": "Electrical relay that switches power to an electronic steering column lock actuator or solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11702",
+      "name": "Steering Column Lock Solenoid",
+      "definition": "Electromagnetic solenoid mounted on a steering column that engages or releases the steering shaft lock mechanism.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11703",
+      "name": "Steering Column Memory Relay",
+      "definition": "Electrical relay in the steering column memory circuit that switches power for automatic tilt and telescoping position recall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11704",
+      "name": "Steering Column Module Connector",
+      "definition": "Electrical plug or pigtail connector that joins the vehicle wiring harness to the steering column control module (SCCM).",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11705",
+      "name": "Steering Column Module Cover",
+      "definition": "Protective cover that encloses and shields the steering column control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11706",
+      "name": "Steering Column Module Mount Insulator",
+      "definition": "Vibration-damping isolator pad that cushions and separates the steering column control module from its mount.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11707",
+      "name": "Steering Column Mounting Spacers",
+      "definition": "Spacers or sleeves fitted at steering column mounts to set proper height, alignment, and clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11708",
+      "name": "Steering Column Shroud Bracket",
+      "definition": "Mounting bracket that secures and supports the steering column shroud on the column assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11709",
+      "name": "Steering Column Shroud Seal",
+      "definition": "Rubber or foam seal between the steering column shroud and surrounding trim to block dust, drafts, and rattles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11710",
+      "name": "Steering Column Tube Grommets",
+      "definition": "Rubber grommets that cushion and seal the steering column tube where it passes through the firewall, dash, or bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11711",
+      "name": "Steering Column Tube Seal",
+      "definition": "Seal or O-ring that closes the joint on the steering column tube or jacket to block moisture, dust, and noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11712",
+      "name": "Steering Control Module Mounting Bolts",
+      "definition": "Threaded mounting bolts or screws that fasten the steering control module to its bracket or column.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11713",
+      "name": "Steering Control Valve Ball Stud Sleeves",
+      "definition": "Machined sleeves that seat and retain the linkage ball stud inside a hydraulic power steering control valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11714",
+      "name": "Steering Coupler Bushing",
+      "definition": "Flexible bushing inside a steering shaft coupler that transmits steering torque while absorbing vibration and play.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11715",
+      "name": "Steering Kingpin Bushings",
+      "definition": "Bushings pressed into a steering knuckle or axle eye to provide a low-friction pivot surface for the kingpin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11716",
+      "name": "Steering Kingpin Rebuild Kits",
+      "definition": "Overhaul kit containing kingpins, bushings or bearings, seals, and shims to rebuild solid-axle steering knuckles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11717",
+      "name": "Steering Knuckle Ball Wiper Seals",
+      "definition": "Wiper seals around a closed steering knuckle or swivel ball that keep dirt and water out while retaining grease.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11718",
+      "name": "Steering Knuckle Cap Seals",
+      "definition": "Gaskets or O-rings that seal the kingpin or trunnion bearing cap on a steering knuckle against grease leaks and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11719",
+      "name": "Steering Linkage Ball Studs",
+      "definition": "Ball-ended tapered pivot studs that connect steering linkage components such as a pitman arm, center link, or steering ram.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11720",
+      "name": "Steering Lock Module Connector",
+      "definition": "Electrical plug or pigtail connector that links the vehicle harness to the electronic steering column lock module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11721",
+      "name": "Steering Lock Position Switches",
+      "definition": "Switches on the steering column lock mechanism that detect locked or unlocked status for the ignition and immobilizer system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11722",
+      "name": "Steering Lock Solenoid Connector",
+      "definition": "Electrical wiring plug or pigtail that connects the vehicle harness to the steering column lock solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11723",
+      "name": "Steering Rack Control Valve",
+      "definition": "Rotary hydraulic valve inside a power steering rack that meters pressurized fluid to assist steering based on wheel input.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11724",
+      "name": "Steering Rack Drain Plugs",
+      "definition": "Threaded sealing plugs fitted to a steering rack housing to close the fluid drain port.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11725",
+      "name": "Steering Rack Heat Shield Hardware",
+      "definition": "Bolts, screws, and fasteners used to mount a heat shield to a steering rack assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11726",
+      "name": "Steering Rack Heat Shield Mount",
+      "definition": "Mounting bracket or support that holds a thermal heat shield in place over a steering rack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11727",
+      "name": "Steering Rack Housing",
+      "definition": "Outer cast or machined body of a rack-and-pinion steering gear that encloses the rack bar, pinion, and seals.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11728",
+      "name": "Steering Stabilizer Bushings",
+      "definition": "Rubber or polyurethane bushings that fit in a steering stabilizer mounting eye to isolate vibration and secure the damper.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11729",
+      "name": "Steering Stop Bolt Cap",
+      "definition": "Protective nylon or plastic cap that slips over a steering lock stop bolt head to prevent metal-on-metal noise at full steering lock.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11730",
+      "name": "Steering Wheel Airbag Mounts",
+      "definition": "Mounting brackets or retainers that secure the driver airbag module inside the steering wheel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0097",
+        "name": "Harnesses & Safety Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11731",
+      "name": "Steering Wheel Heater Control Module",
+      "definition": "Electronic module that regulates electrical power and temperature for a heated steering wheel element.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11732",
+      "name": "Steering Wheel Heater Relay",
+      "definition": "Electromechanical relay that switches electrical power to a heated steering wheel circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11733",
+      "name": "Steering Wheel Heater Switches",
+      "definition": "Driver-operated switches that turn a steering wheel heating element on and off.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11734",
+      "name": "Steering Wheel Horn Contact Rings",
+      "definition": "Conductive slip rings that maintain electrical contact for the horn circuit while the steering wheel rotates.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0155",
+        "name": "Horns & Alarms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11735",
+      "name": "Steering Wheel Vibration Damper Mount",
+      "definition": "Mounting bracket that secures a vibration mass damper to the steering wheel frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0098",
+        "name": "Steering Wheels"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11736",
+      "name": "Steering Wheel Vibration Dampers",
+      "definition": "Weighted mass dampers mounted inside the steering wheel to absorb resonant vibrations and reduce wheel shimmy.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0098",
+        "name": "Steering Wheels"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11737",
+      "name": "Stereo AUX Input Wiring Harnesses",
+      "definition": "Pre-terminated wiring harnesses that connect an auxiliary audio input jack or module to the vehicle stereo.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11738",
+      "name": "Sterndrive Locks",
+      "definition": "Keyed anti-theft locking fasteners that secure a boat sterndrive or outdrive unit to its transom mount.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0136",
+        "name": "Propulsion & Steering"
+      },
+      "vehicle_types": [
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-11739",
+      "name": "Stick Electrode Holders",
+      "definition": "Insulated clamping handles that grip stick welding electrodes and conduct current from an arc welder lead.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11740",
+      "name": "Storage Lid Gas Struts",
+      "definition": "Gas-charged lift supports that assist opening and hold open interior storage compartment or console lids.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11741",
+      "name": "Strobe Light Cables",
+      "definition": "Electrical cables and extension harnesses that connect a strobe power pack to warning or hideaway strobe lights.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11742",
+      "name": "Strut Cartridge Gland Nuts",
+      "definition": "Threaded retaining collars that screw into the top of a strut housing tube to lock a replaceable strut cartridge in place around the piston rod.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0062",
+        "name": "Shocks & Struts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11743",
+      "name": "Strut Housings",
+      "definition": "Outer structural tubes and lower mounting bodies of MacPherson strut assemblies that hold replaceable strut cartridges.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0062",
+        "name": "Shocks & Struts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11744",
+      "name": "Strut Mount Cap Seals",
+      "definition": "Rubber seal or gasket fitted under or around the upper strut mount cap to keep water and debris away from the strut shaft nut and bearing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0062",
+        "name": "Shocks & Struts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11745",
+      "name": "Stud Welder Kits",
+      "definition": "Auto body welding gun and pin kit that welds pulling studs onto sheet metal panels so dents can be pulled with a slide hammer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11746",
+      "name": "Subframe Bushing Covers",
+      "definition": "Protective cap or dust cover installed over a subframe mounting bushing to shield the bushing and bolt from road grime and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11747",
+      "name": "Subframe Bushing Seals",
+      "definition": "Rubber seal or sealing ring fitted to a subframe mounting bushing to keep water and debris out of the bushing interface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11748",
+      "name": "Subframe Pass-Through Grommets",
+      "definition": "Rubber grommet fitted into a subframe or crossmember hole to cushion and protect lines, hoses, or wiring passing through the metal frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11749",
+      "name": "Subframe Repair Kits",
+      "definition": "Steel reinforcement plates and patch hardware welded or bolted onto a cracked or rusted suspension subframe to restore structural strength.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0060",
+        "name": "Sway Bars & Braces"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11750",
+      "name": "Sun Gear Shaft Seal",
+      "definition": "Sealing ring or lip seal on a transmission planetary sun gear shaft that maintains internal hydraulic pressure and prevents fluid bypass.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11751",
+      "name": "Sun Visor Mirror Retainers",
+      "definition": "Retaining clip that secures a vanity mirror or mirror glass assembly into an interior sun visor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11752",
+      "name": "Sun Visor Repair Kit",
+      "definition": "Replacement clips, bushings, or reinforcement brackets used to repair a loose, broken, or drooping interior sun visor pivot.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11753",
+      "name": "Sun Visor Retainer Brackets",
+      "definition": "Roof-mounted bracket or base plate that anchors the sun visor support clip or pivot mount to the headliner.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11754",
+      "name": "Sun Visor Vanity Mirror Brackets",
+      "definition": "Mounting bracket or support holder that attaches a vanity mirror assembly to an interior sun visor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11755",
+      "name": "Sun Visor Vanity Mirrors",
+      "definition": "Replacement mirror or hinged-cover mirror assembly built into the back of an interior sun visor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11756",
+      "name": "Sunload Sensor",
+      "definition": "Dash-mounted photovoltaic sensor that measures sunlight intensity so the automatic climate control system can adjust cabin cooling.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11757",
+      "name": "Sunload Sensor Connectors",
+      "definition": "Electrical plug or wiring pigtail that joins the vehicle harness to the HVAC sunload sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11758",
+      "name": "Sunload Sensor Trim Bezel",
+      "definition": "Small trim ring or bezel that frames and finishes the sunload sensor opening on top of the dashboard.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11759",
+      "name": "Sunroof Drain Channel Brackets",
+      "definition": "Support bracket that mounts and aligns the sunroof water drain trough or drip rail inside the roof frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11760",
+      "name": "Sunroof Drain Hose O-Rings",
+      "definition": "Rubber O-ring that seals the connection between a sunroof drain tube and its roof frame fitting to prevent cabin water leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11761",
+      "name": "Sunroof Drain Hose Retainers",
+      "definition": "Clip or routing holder that secures a sunroof drain hose along the roof frame and pillars.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11762",
+      "name": "Sunroof Drive Cable Hardware",
+      "definition": "Clips, retainers, guide clamps, and guide screws that route and secure the sunroof drive cable inside the track mechanism.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11763",
+      "name": "Sunroof Frame Repair Kits",
+      "definition": "Replacement frame sections and components used to repair a rusted or damaged sunroof frame assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11764",
+      "name": "Sunroof Motor Mounts",
+      "definition": "Brackets or supports that secure the power sunroof drive motor to the roof structure or sunroof cassette.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11765",
+      "name": "Sunroof Wind Deflector Brackets",
+      "definition": "Mounting brackets and retainers that hold a sunroof wind deflector in place along the roof opening.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11766",
+      "name": "Sunroof Wind Deflector Hardware",
+      "definition": "Clips, guide pins, and screws used to attach and guide a sunroof wind deflector in the sunroof frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11767",
+      "name": "Sunroof Wind Deflector Springs",
+      "definition": "Lift springs that raise a pop-up sunroof wind deflector into position when the sunroof opens.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11768",
+      "name": "Supercharger Bypass Actuator",
+      "definition": "Vacuum or boost actuator mounted on a supercharger that opens and closes the bypass valve to regulate boost under low load.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11769",
+      "name": "Supercharger Bypass Control Cable",
+      "definition": "Mechanical cable linkage that operates a supercharger bypass valve to open or close the air bypass passage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11770",
+      "name": "Supercharger Bypass Control Solenoid",
+      "definition": "ECU-controlled vacuum solenoid that directs vacuum or boost signal to the supercharger bypass actuator to dump boost when required.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11771",
+      "name": "Supercharger Bypass Valve",
+      "definition": "Valve that recirculates or vents pressurized air around a supercharger during idle, cruise, or deceleration to prevent surge and reduce parasitic drag.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11772",
+      "name": "Supercharger Cover Bolts",
+      "definition": "Threaded bolts or screws that fasten the top cover or lid onto a supercharger housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11773",
+      "name": "Supercharger Drive Clutch",
+      "definition": "Pulley-mounted clutch that engages and disengages the supercharger input shaft from the belt drive.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11774",
+      "name": "Supercharger Drive Coupler",
+      "definition": "Drive isolator coupling inside the supercharger snout that connects the input shaft to the rotor gear drive and absorbs torsional shock.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11775",
+      "name": "Supercharger Driveshaft Springs",
+      "definition": "Springs used in a supercharger driveshaft or torsion isolator assembly to dampen driveline lash and vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11776",
+      "name": "Supercharger Intercooler Core Gasket",
+      "definition": "Gasket that seals the intercooler core or brick to the supercharger housing or lid to prevent boost and coolant leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0011",
+        "name": "Intercoolers & Charge Pipes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11777",
+      "name": "Supercharger Intercooler Lid Bolts",
+      "definition": "Bolts or screws that secure the intercooler lid or cover onto a supercharger housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11778",
+      "name": "Supercharger Lid",
+      "definition": "Removable top housing cover on a supercharger that encloses the discharge plenum and often houses the intercooler core.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11779",
+      "name": "Supercharger Rebuild Kit",
+      "definition": "Overhaul kit containing wear components such as bearings, seals, gaskets, and couplers needed to rebuild a supercharger.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11780",
+      "name": "Supercharger Rotor Repair Sleeves",
+      "definition": "Thin metal sleeves pressed onto worn supercharger rotor shafts to restore a smooth sealing surface for oil seals.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11781",
+      "name": "Supercharger Seal Spacers",
+      "definition": "Precision spacer rings that locate and separate shaft seals or bearings inside a supercharger housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11782",
+      "name": "Supercharger Shaft Oil Seals",
+      "definition": "Rotary oil seals on supercharger snout or rotor shafts that keep gear oil inside the drive housing and out of the intake charge.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0010",
+        "name": "Superchargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "pwc",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-11783",
+      "name": "Supercharger Wiring Harness",
+      "definition": "Electrical wiring harness that connects supercharger sensors, actuators, clutch, or intercooler pump controls to the vehicle electrical system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11784",
+      "name": "Suspension Air Compressor Oil Dipsticks",
+      "definition": "Graduated dipstick used to check the lubricating oil level inside an oil-lubricated air suspension compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11785",
+      "name": "Suspension Arm Heat Shields",
+      "definition": "Thermal shield mounted on or near a control arm or radius arm to protect the arm, bushings, and joints from exhaust or brake heat.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0061",
+        "name": "Control Arms & Alignment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11786",
+      "name": "Suspension Bushing Seals",
+      "definition": "Dust and grease seals fitted at suspension pivot bushings to keep out contaminants and retain lubricant.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11787",
+      "name": "Suspension Control Module Covers",
+      "definition": "Protective cover or housing that shields an electronic suspension or ride control module from moisture, debris, and impact.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11788",
+      "name": "Suspension Lowering Kits",
+      "definition": "Matched suspension component kits—such as lowering springs, drop spindles, shackles, flip kits, or torsion keys—used to reduce vehicle ride height.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0058",
+        "name": "Springs & Coilovers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11789",
+      "name": "Suspension Solenoid Mounting Isolators",
+      "definition": "Rubber or elastomer isolators that cushion a suspension or ride-control solenoid mount to dampen vibration and noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11790",
+      "name": "Suspension Trunnion Bushings",
+      "definition": "Pivot bushings that support and cushion a suspension trunnion shaft within its housing or bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11791",
+      "name": "Suspension Trunnion Hardware",
+      "definition": "Retainers, snap rings, spacers, and related small hardware used to locate and secure a suspension trunnion pivot assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11792",
+      "name": "Suspension Trunnion Seals",
+      "definition": "Shaft and pivot seals that keep dirt and moisture out of a suspension trunnion joint while retaining grease or oil.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11793",
+      "name": "Suspension Wear Plates",
+      "definition": "Replaceable rub plates or wear pads installed in spring hangers or suspension brackets to absorb friction from moving suspension components.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11794",
+      "name": "Sway Bar End Link Boots",
+      "definition": "Flexible dust boots covering sway bar end link ball joints to retain grease and keep out dirt and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0060",
+        "name": "Sway Bars & Braces"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11795",
+      "name": "Sway Bar End Link Springs",
+      "definition": "Small coil or retaining springs used in sway bar end link or disconnect assemblies to maintain tension or hold link hardware in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0060",
+        "name": "Sway Bars & Braces"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11796",
+      "name": "Sway Bar Vibration Dampers",
+      "definition": "Tuned mass or elastomeric dampers attached to a sway bar to suppress resonant vibration and reduce suspension noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0060",
+        "name": "Sway Bars & Braces"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11797",
+      "name": "Swing-Away Spare Tire Carrier Hinges",
+      "definition": "Heavy-duty pivot hinge assembly that lets a rear-mounted spare tire carrier swing open for cargo or tailgate access.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11798",
+      "name": "Switch Backlight Bulbs",
+      "definition": "Miniature replacement bulbs that illuminate dash, console, rocker, or door switches for night visibility.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0093",
+        "name": "Bulbs & Ballasts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11799",
+      "name": "Synchro Rings",
+      "definition": "Friction rings inside a manual transmission that match gear and shaft speeds for smooth engagement during shifts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11800",
+      "name": "Tablecloth Clips",
+      "definition": "Spring or slide-on clips that secure a tablecloth or cover to a picnic or camp table in windy conditions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11801",
+      "name": "Tach Drive Cross Shaft",
+      "definition": "Geared drive shaft that meshes with an engine or distributor shaft to spin a mechanical tachometer cable.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11802",
+      "name": "Tach Drive Retainer Plate",
+      "definition": "Metal locking plate that secures a mechanical tachometer drive gear or coupling assembly inside its housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11803",
+      "name": "Tachometer Signal Filter",
+      "definition": "Inline electronic filter that suppresses ignition noise and voltage spikes to stabilize the RPM signal sent to a tachometer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11804",
+      "name": "Tailgate Access Panel Gaskets",
+      "definition": "Seals fitted between a tailgate's removable inner service access panel and the tailgate shell to block moisture, dust, and rattles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11805",
+      "name": "Tailgate Assist Dampers",
+      "definition": "Hydraulic or gas-charged struts that control and slow a tailgate's downward swing for smooth, soft-open operation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11806",
+      "name": "Tailgate Gap Covers",
+      "definition": "Flexible protective strips mounted across the seam between a truck bed and tailgate to stop debris and cargo from falling into the gap.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11807",
+      "name": "Tailgate Hinge Covers",
+      "definition": "Protective trim covers that fit over tailgate hinge assemblies to shield the pivot hardware from debris and improve appearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11808",
+      "name": "Tailgate Hinge Hardware",
+      "definition": "Mounting bolts, nuts, spacers, and bushing retainers used to fasten and align tailgate hinges to the vehicle body and tailgate.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11809",
+      "name": "Tailgate Latch Gaskets",
+      "definition": "Seals installed between a tailgate latch housing and the tailgate panel to prevent water intrusion and vibration noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11810",
+      "name": "Tailgate Latch Mount Pads",
+      "definition": "Cushioning isolator pads placed behind a tailgate latch assembly to dampen vibration and prevent metal-to-metal contact.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11811",
+      "name": "Tailgate Latch Rod Clips",
+      "definition": "Small retaining clips that snap into tailgate handle and latch levers to hold the metal release linkage rods in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11812",
+      "name": "Tailgate Latch Rods",
+      "definition": "Metal linkage rods that connect the tailgate release handle to the side latch mechanisms to unlatch the tailgate.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11813",
+      "name": "Tailgate Lift Assist Rods",
+      "definition": "Spring-steel torsion rods mounted along the tailgate hinge axis to counterbalance tailgate weight and reduce lifting effort.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11814",
+      "name": "Tailgate Lock Actuator Brackets",
+      "definition": "Support brackets that secure the electric tailgate lock actuator motor inside the tailgate or liftgate shell.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11815",
+      "name": "Tailgate Release Switch Connector",
+      "definition": "Electrical plug or wiring pigtail that links the vehicle harness to the tailgate or liftgate release button switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11816",
+      "name": "Tailgate Striker Mounting Brackets",
+      "definition": "Reinforcing backing plates or support brackets that anchor the tailgate latch striker to the truck bed side or liftgate jamb.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11817",
+      "name": "Tailgate Support Cable Hardware",
+      "definition": "Mounting bolts, washers, and anchor studs used to attach tailgate support check cables to the bed jamb and tailgate.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11818",
+      "name": "Taillight Drain Hoses",
+      "definition": "Flexible drain tubes attached to a taillight housing or mounting pocket to route condensation and rainwater away from the lamp assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11819",
+      "name": "Taillight Harness Retainers",
+      "definition": "Loom clips and retainers that secure and route the taillight wiring harness along the rear body structure to prevent chafing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11820",
+      "name": "Taillight Housings",
+      "definition": "Rear lamp body enclosures that mount to the vehicle quarter panel and hold the taillight reflector, bulb sockets, and lens.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11821",
+      "name": "Taillight Junction Block Cover",
+      "definition": "Protective lid that snaps or fastens over a rear taillight wiring junction block to shield terminals from moisture, dirt, and shorts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11822",
+      "name": "Taillight Mounting Grommets",
+      "definition": "Rubber or plastic bushings pressed into the body panel that hold and cushion a taillight assembly's mounting pins.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11823",
+      "name": "Taillight Rebuild Kits",
+      "definition": "Kits containing replacement seals, sockets, lenses, or hardware used to refurbish a worn taillight assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11824",
+      "name": "Taillight Retaining Rings",
+      "definition": "Locking or snap rings that secure a taillight lens, housing, or bulb socket in its mounting opening.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-11825",
+      "name": "Tailpipe Exhaust Extraction Hoses",
+      "definition": "Flexible, heat-resistant hoses attached to a vehicle's tailpipe to vent exhaust fumes out of a shop bay.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11826",
+      "name": "Tamper-Evident Hose Seals",
+      "definition": "Breakaway security seals or shrink sleeves applied over hose fittings to show if a connection has been loosened or altered.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11827",
+      "name": "Tandem Axle Oil Pump",
+      "definition": "Internal lube pump that circulates gear oil to the power divider and inter-axle differential on a tandem drive axle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11828",
+      "name": "Tandem Trailer Jumper Cables",
+      "definition": "Electrical jumper cables that carry lighting, brake, and power signals between a lead trailer and a trailing pup trailer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11829",
+      "name": "Telematics Module Mounting Brackets",
+      "definition": "Brackets or holders that secure a telematics control unit or interface module to the body or dash structure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11830",
+      "name": "Temperature Gauge Pigtail",
+      "definition": "Replacement electrical connector with short wire leads that plugs into a temperature gauge or its dash wiring circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11831",
+      "name": "Temperature Sensor Insulator",
+      "definition": "Protective sleeve or isolating mount that shields an air or ambient temperature sensor from heat soak and vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11832",
+      "name": "Temperature Sensor Wiring Harness",
+      "definition": "Dedicated wiring sub-harness that connects a temperature sensor to the main vehicle harness or control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11833",
+      "name": "Terminal Block Housings",
+      "definition": "Insulated enclosures or shells that hold and protect electrical terminal block connections from shorts and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11834",
+      "name": "Thermostat Housing Wiring Connectors",
+      "definition": "Replacement electrical connectors or pigtails that plug into an electronically controlled or heated thermostat housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11835",
+      "name": "Thermostat Spring",
+      "definition": "Coil return spring that pushes the coolant thermostat valve closed as the wax element cools.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0046",
+        "name": "Water Pumps & Thermostats"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11836",
+      "name": "Third Brake Light Bezels",
+      "definition": "Trim surrounds that frame and finish the outer edge of a center high-mount third brake light.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11837",
+      "name": "Third Brake Light Gaskets",
+      "definition": "Foam or rubber seals placed between a third brake light housing and the body panel to prevent water leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11838",
+      "name": "Third Brake Light Housings",
+      "definition": "Molded lamp bodies that hold the lens, bulb sockets, or LED board of a center high-mount third brake light.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11839",
+      "name": "Third Brake Light Mounts",
+      "definition": "Brackets or mounting bases that secure a center high-mount third brake light to the body, rear glass, or spare tire carrier.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11840",
+      "name": "Third Brake Light Pigtails",
+      "definition": "Replacement electrical connectors with wire leads that plug into a center high-mount third brake light.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11841",
+      "name": "Third Member Gaskets",
+      "definition": "Gasket that seals the mating surface between a dropout differential carrier (third member) and the axle housing to prevent gear oil leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11842",
+      "name": "Threaded Chain Quick Links",
+      "definition": "Oval metal link with a threaded hex sleeve that opens and closes to join chains or attach rigging and hardware.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11843",
+      "name": "Threaded Mounting Studs",
+      "definition": "Headless fastener threaded on both ends that threads into a housing or bracket so a mating part can be positioned and secured with a nut.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11844",
+      "name": "Threaded Pipe Fittings",
+      "definition": "Internally or externally threaded coupling or connector used to join, extend, or adapt threaded pipe and fluid or air lines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11845",
+      "name": "Threaded Port Plugs",
+      "definition": "Externally threaded plug that screws into an unused fluid, vacuum, or sensor port to seal it off.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11846",
+      "name": "Threaded Rod",
+      "definition": "Continuously threaded metal rod that can be cut to length for making custom studs, hangers, or clamping hardware.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11847",
+      "name": "Throttle Actuator Motor Clutch",
+      "definition": "Clutch assembly inside an electronic throttle body that couples the actuator motor to the throttle shaft and disengages during fail-safe operation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0006",
+        "name": "Throttle Bodies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11848",
+      "name": "Throttle Actuator Mounting Bolts",
+      "definition": "Threaded bolt or screw that secures an electronic throttle actuator or motor housing to the throttle body or intake assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11849",
+      "name": "Throttle Body Heater Plate",
+      "definition": "Coolant-heated or electric plate mounted to a throttle body housing to warm the bore and prevent throttle blade icing in cold weather.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0006",
+        "name": "Throttle Bodies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11850",
+      "name": "Throttle Body Heater Seals",
+      "definition": "Gasket or O-ring that seals the coolant passage between a throttle body housing and its heater plate or coolant pipe.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0006",
+        "name": "Throttle Bodies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11851",
+      "name": "Throttle Body Inlet Screen",
+      "definition": "Mesh or honeycomb screen fitted at the throttle body inlet bore to block foreign debris and smooth incoming airflow.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0006",
+        "name": "Throttle Bodies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11852",
+      "name": "Throttle Body Support Bracket",
+      "definition": "Rigid metal bracket that braces the throttle body housing to the intake manifold or engine to support its weight and reduce vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0006",
+        "name": "Throttle Bodies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11853",
+      "name": "Throttle Body Vibration Damper",
+      "definition": "Weighted or elastomer-isolated damper attached to a throttle body housing to absorb engine vibration and prevent resonance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0006",
+        "name": "Throttle Bodies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11854",
+      "name": "Throttle Butterfly Plates",
+      "definition": "Flat metal disc mounted to the throttle shaft inside a carburetor or throttle bore that pivots to meter airflow into the engine.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-11855",
+      "name": "Throttle Butterfly Screws",
+      "definition": "Small machine screw that fastens a throttle butterfly plate to the throttle shaft in a throttle body or carburetor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-11856",
+      "name": "Throttle Cable Barrel Nuts",
+      "definition": "Cylindrical cross-drilled nut or pinch barrel with a set screw that clamps onto a throttle cable end to anchor it in a carburetor or throttle lever.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-11857",
+      "name": "Throttle Position Switch Seals",
+      "definition": "Gasket or O-ring that seals the mounting interface between a throttle position switch and the throttle body to prevent vacuum leaks and moisture ingress.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11858",
+      "name": "Throttle Return Spring Bracket",
+      "definition": "Metal bracket mounted near the carburetor base or intake manifold that anchors the throttle return spring to pull the throttle closed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11859",
+      "name": "Through-Hull Fittings",
+      "definition": "Flanged marine hose fitting that passes through a boat hull to connect bilge, drain, or water intake plumbing to the outside of the hull.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0134",
+        "name": "Marine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0137",
+        "name": "Pumps & Plumbing"
+      },
+      "vehicle_types": [
+        "pwc",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-11860",
+      "name": "Tie Rod Reinforcement Sleeves",
+      "definition": "Heavy-wall metal sleeve installed over a steering tie rod to stiffen it and prevent bending or buckling under heavy steering or 4WD loads.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "atv_utv"
       ]
     }
   ]
