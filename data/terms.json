@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 11860,
+  "term_count": 12052,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -74362,7 +74362,8 @@
         "Rim Retaining Clamps",
         "Spoke Wheel Rim Clamp",
         "Dayton Wheel Wedge Clamp",
-        "Demountable Rim Clamp"
+        "Demountable Rim Clamp",
+        "Trailer Wheel Rim Clamps"
       ],
       "category": {
         "id": "FRS-C-0074",
@@ -211475,7 +211476,8 @@
       "synonyms": [
         "Gearbox housing studs",
         "Transmission cover bolts",
-        "Auxiliary gearbox mounting studs"
+        "Auxiliary gearbox mounting studs",
+        "Transmission Case Studs"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -220931,7 +220933,9 @@
       "id": "FRS-T-6886",
       "name": "Valve Stem Caps",
       "definition": "A Valve Stem Caps is the part mechanics know by that name, used in tire valves & pressure sensors. Filed under Wheels & Tires > Tire Valves & Pressure Sensors.",
-      "synonyms": [],
+      "synonyms": [
+        "Tire Valve Caps"
+      ],
       "category": {
         "id": "FRS-C-0074",
         "name": "Wheels & Tires"
@@ -310402,7 +310406,9 @@
       "id": "FRS-T-11588",
       "name": "Snow Chain Tensioners",
       "definition": "Elastic or spring-loaded tighteners that pull slack out of tire snow chains to keep them snug against the tire while driving.",
-      "synonyms": [],
+      "synonyms": [
+        "Tire Chain Tensioners"
+      ],
       "category": {
         "id": "FRS-C-0074",
         "name": "Wheels & Tires"
@@ -315556,6 +315562,3623 @@
         "car",
         "light_truck",
         "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-11861",
+      "name": "Tie-Down Strap Heat Sleeves",
+      "definition": "Heat-resistant protective sleeve that slides over a tie-down or ratchet strap to shield webbing from exhaust heat and abrasion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11862",
+      "name": "Tilt Steering Column Gas Struts",
+      "definition": "Pressurized gas spring that assists raising and holding a tilt steering column when the adjustment lock is released.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11863",
+      "name": "Tilt Steering Column Release Cable",
+      "definition": "Mechanical cable linking the tilt adjustment lever to the steering column locking latch to unlock column tilt.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11864",
+      "name": "Time Delay Relay Socket",
+      "definition": "Electrical connector base that holds a plug-in time delay relay and provides terminals for circuit wiring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11865",
+      "name": "Timing Belt Tension Gauges",
+      "definition": "Measuring tool used to check timing belt deflection or tension against factory service specifications.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-11866",
+      "name": "Timing Belt Tensioner Mounting Gasket",
+      "definition": "Gasket that seals the mounting flange between a timing belt tensioner housing and the engine block or timing cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11867",
+      "name": "Timing Chain Guide Brackets",
+      "definition": "Mounting bracket that secures and positions a timing chain guide rail on the engine block or cylinder head.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-11868",
+      "name": "Timing Chain Master Links",
+      "definition": "Connecting or rivet link used to join the open ends of a timing chain during installation or repair.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-11869",
+      "name": "Timing Chain Tensioner Bushings",
+      "definition": "Pivot sleeve or wear bushing installed in a timing chain tensioner arm or housing to maintain alignment and smooth movement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11870",
+      "name": "Timing Chain Tensioner Pigtail",
+      "definition": "Replacement wiring connector with pre-attached leads for splicing into the harness of an electronically controlled timing chain tensioner.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11871",
+      "name": "Timing Chain Tensioner Springs",
+      "definition": "Spring inside a timing chain tensioner that applies preload to the plunger or arm to keep tension on the timing chain.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-11872",
+      "name": "Timing Chain Tensioner Sprockets",
+      "definition": "Toothed sprocket mounted on a timing chain tensioner assembly that rides against the chain to take up slack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-11873",
+      "name": "Timing Sprocket Spring Plates",
+      "definition": "Spring steel plate mounted with a timing sprocket to maintain axial preload or dampen gear and chain vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11874",
+      "name": "Tire Air Chuck Locking Clips",
+      "definition": "Replacement spring latch clip for a clip-on tire air chuck that locks the chuck onto a valve stem during inflation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-11875",
+      "name": "Tire Bead Depressor Clamps",
+      "definition": "Rim-mounted clamp that holds a tire bead down in the wheel drop center to ease mounting stiff or low-profile tires.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11876",
+      "name": "Tire Buffer Exhaust Hose",
+      "definition": "Flexible hose that attaches to a pneumatic tire buffer to direct exhaust air away from the tire repair area and operator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-11877",
+      "name": "Tire Buffer Work Light Bulb",
+      "definition": "Replacement bulb for the built-in work lamp on a tire buffer that illuminates the inside of a tire casing during repair.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11878",
+      "name": "Tire Changer Duckhead Mounting Flange",
+      "definition": "Adapter flange that bolts to a tire changer shaft to mount and align the tire mount/demount duckhead.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-11879",
+      "name": "Tire Changer Helper Arm",
+      "definition": "Auxiliary press arm attached to a tire changer machine that holds stiff or low-profile tire beads in place while mounting and demounting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-11880",
+      "name": "Tire Crayon Holder",
+      "definition": "Protective sleeve or chuck-style handle that holds tire marking chalk or crayons during tire inspection and mounting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11881",
+      "name": "Tire Deflator Pins",
+      "definition": "Small depressor pins used to press a tire valve core open and bleed air pressure when airing down or deflating tires.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-11882",
+      "name": "Tire Inflator Bracket Bolts",
+      "definition": "Mounting bolts that secure a tire inflator or flat-tire mobility kit bracket to the vehicle body or trunk.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11883",
+      "name": "Tire Leak Test Tank",
+      "definition": "Water-filled shop tub used to submerge inflated tire and wheel assemblies to spot air leaks via rising bubbles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-11884",
+      "name": "Tire Pressure Gauge Replacement Lens",
+      "definition": "Clear protective cover lens that replaces a scratched or cracked face on a dial tire pressure gauge.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11885",
+      "name": "Tire Regroover Handle",
+      "definition": "Insulated replacement handle grip for a heated tire regrooving iron used to cut or deepen tire tread grooves.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11886",
+      "name": "Tire Repair Kit Holder",
+      "definition": "Vehicle-mounted bracket or retainer in the trunk or cargo area that holds a flat-tire mobility or inflator kit securely in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11887",
+      "name": "Tire Sealant Bottle Holders",
+      "definition": "Vehicle-mounted brackets or retainers in the trunk or cargo compartment that hold a flat-tire sealant canister or bottle in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11888",
+      "name": "Tire Valve Cap Seals",
+      "definition": "Small rubber O-rings or flat gaskets seated inside tire valve caps to seal against slow air leaks, moisture, and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0079",
+        "name": "Tire Valves & Pressure Sensors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-11889",
+      "name": "Tire Valve Core Housings",
+      "definition": "Threaded metal housings that fit into large-bore or specialty tire valve stems to hold and seal the replaceable valve core.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0079",
+        "name": "Tire Valves & Pressure Sensors"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11890",
+      "name": "Tire Valve Stem Sleeves",
+      "definition": "Tubular metal covers that slide over rubber tire valve stems to shield the stem and match the wheel finish.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0079",
+        "name": "Tire Valves & Pressure Sensors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11891",
+      "name": "Toe Link Boot Clamps",
+      "definition": "Retaining clips or band clamps that secure the rubber dust boot over a suspension toe link ball joint.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0061",
+        "name": "Control Arms & Alignment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11892",
+      "name": "Toe Link Bushings",
+      "definition": "Rubber or polyurethane pivot bushings pressed into suspension toe links to isolate vibration while holding toe alignment steady.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11893",
+      "name": "Toe Link Ends",
+      "definition": "Threaded ball joints or spherical rod ends at the end of a suspension toe link that connect to the knuckle or subframe for toe adjustment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0061",
+        "name": "Control Arms & Alignment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11894",
+      "name": "Toggle Switch Guards",
+      "definition": "Hinged flip-up safety covers or protective shrouds mounted over toggle switches to prevent accidental actuation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11895",
+      "name": "Toll Transponder Holder",
+      "definition": "Suction-cup or adhesive windshield mount that holds an electronic toll pass transponder inside the cabin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0101",
+        "name": "Accessories"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11896",
+      "name": "Tonneau Cover Hinge Brackets",
+      "definition": "Mounting brackets or plates that anchor tonneau cover hinges to the pickup bed rail or hard cover underside.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11897",
+      "name": "Tonneau Cover Hinges",
+      "definition": "Pivoting hinges that attach a hard or folding tonneau cover to the pickup bed or join folding lid panels together.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11898",
+      "name": "Tonneau Cover Latch Strikers",
+      "definition": "Catch plates or striker pins mounted on the pickup bed rail that engage the tonneau cover latch to lock the lid closed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11899",
+      "name": "Tonneau Cover Lift Struts",
+      "definition": "Gas-charged struts that assist in lifting and holding open a hard truck bed tonneau cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11900",
+      "name": "Tonneau Cover Release Cables",
+      "definition": "Pull cables that link the release handle to the latch mechanisms on a truck bed tonneau cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11901",
+      "name": "Tonneau Cover Release Handles",
+      "definition": "Handles that actuate the latch or release cable to unlatch and open a truck bed tonneau cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11902",
+      "name": "Tonneau Cover Switch Pigtails",
+      "definition": "Wired electrical connector pigtails that plug into a tonneau cover control or limit switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11903",
+      "name": "Tool Tether Clamps",
+      "definition": "Clamps that attach to hand tools to create an anchor point for a drop-prevention tether or lanyard.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0144",
+        "name": "Hand & Power Tools"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11904",
+      "name": "Toolbox Locks",
+      "definition": "Replacement keyed lock cylinders and latch locks used to secure toolboxes, tool chests, and rolling cabinets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0148",
+        "name": "Storage & Organization"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-11905",
+      "name": "Torque Angle Gauges",
+      "definition": "Measuring gauges mounted inline with a drive tool to measure rotational degrees when tightening torque-to-yield fasteners.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11906",
+      "name": "Torque Converter Bushings",
+      "definition": "Sleeve bushings that support and center the torque converter hub inside an automatic transmission front pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11907",
+      "name": "Torque Converter Clutch Apply Regulator Valves",
+      "definition": "Transmission valve body valves that regulate hydraulic apply pressure to engage the torque converter lockup clutch.",
+      "synonyms": [
+        "Torque Converter Clutch Apply Regulator Valve"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11908",
+      "name": "Torque Converter Clutch Pressure Limit Valves",
+      "definition": "Transmission valve body valves that cap maximum hydraulic pressure supplied to the torque converter clutch circuit.",
+      "synonyms": [
+        "Torque Converter Clutch Pressure Limit Valve"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11909",
+      "name": "Torque Converter Filters",
+      "definition": "Fluid filters that screen debris from automatic transmission fluid circulating through the torque converter circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0111",
+        "name": "Fuel, Transmission & Coolant Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11910",
+      "name": "Torque Converter Lockup Controllers",
+      "definition": "Control modules or kits that manage when an automatic transmission's torque converter clutch engages and disengages.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11911",
+      "name": "Torque Converter Lockup Regulator Valves",
+      "definition": "Transmission valve body spool valves that regulate hydraulic pressure in the torque converter lockup circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11912",
+      "name": "Torque Converter Stator Shafts",
+      "definition": "Splined support shafts in an automatic transmission front pump that anchor the torque converter stator during torque multiplication.",
+      "synonyms": [
+        "Torque Converter Stator Shaft"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11913",
+      "name": "Torque Strut Mounting Brackets",
+      "definition": "Structural brackets that anchor an engine torque strut, pitch stop, or dogbone mount to the powertrain or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11914",
+      "name": "Torsion Bar Bushings",
+      "definition": "Rubber or polyurethane bushings that support and isolate a suspension torsion bar at its anchor or crossmember mount.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11915",
+      "name": "Torsion Bar Covers",
+      "definition": "Protective plates or end caps that shield a suspension torsion bar anchor or housing end from dirt and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11916",
+      "name": "Torsion Spring Plate Bushings",
+      "definition": "Bushings that support and isolate the pivot end of a rear torsion bar spring plate inside the torsion housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11917",
+      "name": "Torsion Spring Plate Covers",
+      "definition": "Bolted retainer caps that enclose the spring plate bushings and hold a rear torsion spring plate against the torsion tube.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11918",
+      "name": "Torsion Springs",
+      "definition": "Coiled helical springs that exert rotational torque to return levers, latches, hinges, or linkages to a resting position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-11919",
+      "name": "Touch-Up Paint Bottle",
+      "definition": "Small container, typically with an integrated brush or fine tip, used to hold and apply touch-up paint to minor paint chips and scratches.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11920",
+      "name": "Tow Hook Cover Retainers",
+      "definition": "Clip, bracket, or holder behind the bumper opening that retains a removable tow hook cover cap in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11921",
+      "name": "Tow Hook Mounting Brackets",
+      "definition": "Heavy-duty bracket or mounting plate bolted to the frame rail to anchor a recovery or tow hook to the chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11922",
+      "name": "Tow Hook Opening Bezels",
+      "definition": "Finished trim ring or surround that frames the tow hook access cutout in a bumper cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11923",
+      "name": "TPMS Module Connector Seals",
+      "definition": "Elastomeric seal or gasket that weatherproofs the electrical plug on a TPMS control module against moisture and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11924",
+      "name": "TPMS Receiver Antennas",
+      "definition": "RF antenna mounted on the vehicle body or wheel well that picks up wireless pressure and temperature signals from TPMS wheel sensors.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0079",
+        "name": "Tire Valves & Pressure Sensors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11925",
+      "name": "TPMS Receiver Mounts",
+      "definition": "Mounting bracket or holder that secures a TPMS receiver module to the vehicle body or underbody.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0079",
+        "name": "Tire Valves & Pressure Sensors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11926",
+      "name": "TPMS Reset Switch Connectors",
+      "definition": "Electrical plug or wiring pigtail that links the TPMS reset switch to the vehicle wiring harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11927",
+      "name": "TPMS Sensor Connectors",
+      "definition": "Electrical connector plug or wiring pigtail that joins a wired TPMS sensing unit or wheel-well initiator to the vehicle harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11928",
+      "name": "TPMS Valve Stem Grommets",
+      "definition": "Rubber sealing grommet that forms an airtight seal between a clamp-in TPMS valve stem and the wheel rim valve hole.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0079",
+        "name": "Tire Valves & Pressure Sensors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11929",
+      "name": "Track Bar Bracket Covers",
+      "definition": "Protective cover or guard that shields a track bar (Panhard bar) mounting bracket from road debris, impacts, and corrosion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0061",
+        "name": "Control Arms & Alignment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11930",
+      "name": "Traction Battery Current Sensors",
+      "definition": "Sensor that measures charge and discharge amperage flowing through a hybrid or EV high-voltage traction battery pack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11931",
+      "name": "Traction Battery Temperature Sensor Grommets",
+      "definition": "Protective rubber grommet that seals and cushions a hybrid or EV traction battery temperature sensor probe or lead where it passes through the pack enclosure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11932",
+      "name": "Traction Battery Temperature Sensors",
+      "definition": "Thermistor or temperature probe that monitors hybrid or EV traction battery pack temperature for thermal management and cell protection.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11933",
+      "name": "Traction Battery Voltage Sensor Connectors",
+      "definition": "Electrical plug or wiring pigtail that links a hybrid or EV traction battery voltage sensor to the battery monitoring harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11934",
+      "name": "Traction Battery Voltage Sensor Mounts",
+      "definition": "Mounting bracket or holder that secures a voltage sensor onto or inside a hybrid or EV traction battery pack assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11935",
+      "name": "Traction Battery Voltage Sensors",
+      "definition": "Sensor that monitors cell-group or overall pack voltage in a hybrid or EV high-voltage traction battery for the battery management system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11936",
+      "name": "Traction Control Brake Fluid Filters",
+      "definition": "Fine screen or hydraulic filter that traps debris in brake fluid before it enters a traction or stability control hydraulic modulator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11937",
+      "name": "Traction Control Brake Valve Connectors",
+      "definition": "Electrical plug or wiring pigtail that connects a traction control brake modulator solenoid valve to the vehicle wiring harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11938",
+      "name": "Traction Control Module Mounting Bolts",
+      "definition": "Threaded bolt or mounting screw that fastens a traction control module to its bracket or the vehicle chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11939",
+      "name": "Traction Control Relays",
+      "definition": "An electrical relay that switches power to the traction control module or actuator circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11940",
+      "name": "Traction Inverter Cover Grommets",
+      "definition": "A rubber pass-through grommet that seals and protects openings in a hybrid or EV traction inverter cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11941",
+      "name": "Traction Inverter Mounting Brackets",
+      "definition": "A structural bracket that secures a hybrid or EV traction inverter assembly to the vehicle chassis or powertrain.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11942",
+      "name": "Traction Motor Bearing Snap Rings",
+      "definition": "A retaining snap ring that holds a traction motor rotor bearing axially on its shaft or inside its housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11943",
+      "name": "Traction Motor Position Sensor Mounts",
+      "definition": "A bracket or holder that secures and aligns a traction motor rotor position sensor on an electric drive unit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11944",
+      "name": "Traction Motor Rotor Bearings",
+      "definition": "A shaft bearing that supports the spinning rotor inside a hybrid or EV traction drive motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11945",
+      "name": "Traction Motor Rotor Spacers",
+      "definition": "A precision spacer fitted on a traction motor rotor shaft to set axial clearance and component alignment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0158",
+        "name": "EV Drive & Charging"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11946",
+      "name": "Traction Motor Stator Alignment Pins",
+      "definition": "A dowel or guide pin that locates and aligns the stator inside an electric traction motor housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11947",
+      "name": "Tractor Protection Valve Harnesses",
+      "definition": "A wiring harness or connector pigtail that links a heavy-duty truck's tractor protection valve switch or solenoid to the vehicle wiring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11948",
+      "name": "Trailer ABS Mounting Panels",
+      "definition": "A mounting plate or panel that holds a trailer ABS modulator valve and controller assembly to the trailer frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11949",
+      "name": "Trailer Air Brake Breakaway Valves",
+      "definition": "A pneumatic emergency valve that automatically applies trailer air brakes if the trailer disconnects or loses supply air pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11950",
+      "name": "Trailer Air Hose Hanger Springs",
+      "definition": "A coil support spring that suspends trailer air brake hoses and electrical cords between a tractor and trailer to prevent sagging or chafing.",
+      "synonyms": [
+        "Trailer Air Hose Hanger Spring"
+      ],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11951",
+      "name": "Trailer Ball Couplers",
+      "definition": "A latching coupler mounted on a trailer tongue that locks onto a tow vehicle's hitch ball.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11952",
+      "name": "Trailer Brake Actuating Arms",
+      "definition": "A pivoting lever inside an electric trailer brake assembly that transfers magnet force to press the brake shoes against the drum.",
+      "synonyms": [
+        "Trailer Brake Actuating Arm"
+      ],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11953",
+      "name": "Trailer Brake Backing Plate Bolts",
+      "definition": "Mounting bolts that fasten a trailer brake backing plate to the trailer axle flange.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11954",
+      "name": "Trailer Breakaway Switches",
+      "definition": "A pull-pin electrical switch that activates a trailer's electric brakes from the breakaway battery if the trailer separates from the tow vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11955",
+      "name": "Trailer Cargo Roller Shafts",
+      "definition": "A steel axle shaft or spindle that supports a rotating cargo or loading roller on a trailer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11956",
+      "name": "Trailer Coupler Safety Pins",
+      "definition": "A removable locking pin inserted through a trailer coupler latch to prevent accidental release from the hitch ball.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11957",
+      "name": "Trailer Drum Brake Shoes",
+      "definition": "Curved friction-lined brake shoes that press against the inside of a trailer brake drum to slow or stop the trailer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11958",
+      "name": "Trailer Gladhand Air Hoses",
+      "definition": "Flexible air brake lines that connect a tractor's service and emergency air supply to a trailer through gladhand couplings.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11959",
+      "name": "Trailer Gladhand Locks",
+      "definition": "Security locks that fit over a trailer's emergency gladhand air coupling to prevent unauthorized brake release and towing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11960",
+      "name": "Trailer Hand Valve Handle",
+      "definition": "Cab-mounted lever for a trailer air brake hand valve that applies the trailer service brakes independently of the tractor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11961",
+      "name": "Trailer Hitch Mounting Brackets",
+      "definition": "Structural steel frame brackets and side plates used to bolt or weld a trailer hitch assembly to a tow vehicle's chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11962",
+      "name": "Trailer Hub Grease Cap",
+      "definition": "Press-fit or threaded cap on the outer end of a trailer wheel hub that retains bearing grease and blocks dirt and water.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11963",
+      "name": "Trailer Hub Grease Seals",
+      "definition": "Radial lip seals pressed into the rear of a trailer wheel hub around the spindle to keep bearing grease in and contaminants out.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11964",
+      "name": "Trailer Light Converters",
+      "definition": "Wiring modules that adapt a tow vehicle's separate turn-signal and brake-light circuits to a trailer's combined two-wire taillight system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11965",
+      "name": "Trailer Plug Holders",
+      "definition": "Mounting brackets or dummy sockets that hold and protect an unplugged trailer electrical cord and plug when disconnected.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11966",
+      "name": "Trailer Power Distribution Modules",
+      "definition": "Electronic controllers that manage, switch, and protect electrical power supplied to trailer lighting, brake, and auxiliary circuits.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11967",
+      "name": "Trailer Power Distribution Panel",
+      "definition": "Fuse and circuit-breaker distribution panel that splits incoming power into protected branch circuits for trailer lights and accessories.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11968",
+      "name": "Trailer Reefer Hose",
+      "definition": "Flexible fluid or refrigerant hose built for a refrigerated trailer's transport cooling unit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11969",
+      "name": "Trailer Reefer Hose Clamp",
+      "definition": "Retaining clamp or clip that fastens and secures fluid or refrigerant lines on a trailer refrigeration unit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11970",
+      "name": "Trailer Safety Chain Connecting Links",
+      "definition": "Load-rated coupling or quick links used to attach, extend, or repair trailer safety chains at the tongue or hitch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11971",
+      "name": "Trailer Safety Chains",
+      "definition": "Heavy-duty steel chains strung between a trailer tongue and tow hitch to hold the trailer if the coupler detaches.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11972",
+      "name": "Trailer Storage Covers",
+      "definition": "Fitted protective fabric covers draped over a parked trailer to shield it from sun, rain, and dust during storage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11973",
+      "name": "Trailer Tow Relays",
+      "definition": "Plug-in automotive relays in a tow vehicle's relay box that switch power for trailer running lights, turn signals, or battery charging.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11974",
+      "name": "Tram Gauge Point Lock",
+      "definition": "Locking clamp or fastener assembly that holds a movable measuring pointer in position along the bar of a frame-measuring tram gauge.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11975",
+      "name": "Tram Gauge Shortening Adapter",
+      "definition": "Offset bar attachment for a frame-measuring tram gauge that reduces minimum pointer spacing for short-span body and chassis measurements.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-11976",
+      "name": "Transaxle Cooling Duct Clips",
+      "definition": "Retaining clips that fasten a transaxle air cooling duct to the chassis, undertray, or gearbox housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11977",
+      "name": "Transfer Case Adapter Bolt Seals",
+      "definition": "Sealing rings placed under transfer case adapter mounting bolts to prevent fluid from leaking past the fastener threads.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11978",
+      "name": "Transfer Case Bearing Retainers",
+      "definition": "Retaining plates or collars that bolt to a transfer case housing to hold a shaft bearing in position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11979",
+      "name": "Transfer Case Breather Hoses",
+      "definition": "Vent hoses connected to a transfer case breather port to equalize internal pressure while keeping water and debris out of the housing.",
+      "synonyms": [
+        "Transfer Case Breather Hose"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11980",
+      "name": "Transfer Case Breather Hose Hardware",
+      "definition": "Fittings, clips, and retainers used to connect and secure a transfer case breather hose.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11981",
+      "name": "Transfer Case Chain Sprockets",
+      "definition": "Toothed sprockets inside a chain-driven transfer case that mesh with the drive chain to transfer torque between shafts.",
+      "synonyms": [
+        "Transfer Case Chain Sprocket"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11982",
+      "name": "Transfer Case Chains",
+      "definition": "Heavy-duty drive chains inside a chain-driven transfer case that link the drive and driven sprockets to send power to the front output shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11983",
+      "name": "Transfer Case Clutch Bearing Hubs",
+      "definition": "Machined hubs inside an AWD or 4WD transfer case that support the transfer clutch bearing and clutch plate assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11984",
+      "name": "Transfer Case Clutch Cam Gears",
+      "definition": "Cam-profiled actuator gears inside an electronic transfer case that rotate to apply clamping force to the transfer clutch pack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11985",
+      "name": "Transfer Case Clutch Return Springs",
+      "definition": "Springs inside a transfer case clutch assembly that push the pressure plate back to release the clutch pack when apply force is removed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11986",
+      "name": "Transfer Case Clutch Solenoids",
+      "definition": "Electrically controlled solenoids in an AWD or 4WD transfer case that regulate engagement of the transfer clutch pack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11987",
+      "name": "Transfer Case Detent Plug O-Rings",
+      "definition": "O-ring seals fitted on transfer case shift detent plugs to prevent fluid leaks from the detent bores.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11988",
+      "name": "Transfer Case Gasket Kits",
+      "definition": "Assorted gasket sets used to reseal transfer case housings, covers, and adapter interfaces during service or overhaul.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11989",
+      "name": "Transfer Case Guard Mounting Bolts",
+      "definition": "Mounting bolts used to secure a protective guard or shield beneath a transfer case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11990",
+      "name": "Transfer Case Housings",
+      "definition": "Outer structural cases or case halves that enclose and support the shafts, gears, chain, and lubricant of a transfer case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11991",
+      "name": "Transfer Case Input Shafts",
+      "definition": "Splined shafts that receive torque from the transmission output and drive the internal gearset of a transfer case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11992",
+      "name": "Transfer Case Intermediate Shaft Bearing Housings",
+      "definition": "Machined bearing housings or supports that locate and retain the bearings for the intermediate or idler shaft inside a transfer case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11993",
+      "name": "Transfer Case Intermediate Shafts",
+      "definition": "Internal countershafts or idler shafts in a gear-driven transfer case that support the intermediate gear transferring power between input and output gears.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11994",
+      "name": "Transfer Case Modulator Valve Springs",
+      "definition": "Calibrated springs that control hydraulic pressure regulation of the modulator valve inside a transfer case.",
+      "synonyms": [
+        "Transfer Case Modulator Valve Spring"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11995",
+      "name": "Transfer Case Oil Distribution Hubs",
+      "definition": "Internal lubrication hubs that channel oil from the transfer case pump to bearings, shafts, and gears.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11996",
+      "name": "Transfer Case Oil Pickup Screens",
+      "definition": "Mesh strainer screens on the oil pump intake inside a transfer case that block debris from entering the internal oil pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11997",
+      "name": "Transfer Case Oil Pump Hoses",
+      "definition": "Flexible hose or pickup line that routes lubricating fluid to or from the transfer case oil pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11998",
+      "name": "Transfer Case Oil Pump Housings",
+      "definition": "Metal casing that encloses the transfer case oil pump rotor or gears and seals its internal fluid passages.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-11999",
+      "name": "Transfer Case Oil Pumps",
+      "definition": "Internal shaft-driven pump that circulates lubricating fluid through the transfer case bearings, gears, and chain.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12000",
+      "name": "Transfer Case Oil Tube Seals",
+      "definition": "O-ring or elastomeric seal that prevents fluid leaks or air suction at the transfer case oil pickup or feed tube connection.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12001",
+      "name": "Transfer Case Output Shaft Hubs",
+      "definition": "Splined hub on the transfer case output shaft that engages the clutch sleeve, synchronizer, or drive flange to transmit torque.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12002",
+      "name": "Transfer Case Pan Gaskets",
+      "definition": "Gasket that seals the mating surface between the transfer case oil pan or sump cover and the main housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12003",
+      "name": "Transfer Case Planetary Gears",
+      "definition": "Planetary gear set or planet pinions inside a transfer case that provide low-range gear reduction and torque multiplication.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12004",
+      "name": "Transfer Case Range Clutch Hubs",
+      "definition": "Splined internal hub in a transfer case that engages the range shift collar to select high range, neutral, or low range.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12005",
+      "name": "Transfer Case Range Clutch Lock Plates",
+      "definition": "Metal locking or retainer plate that secures the range clutch hub or shift components against axial movement inside the transfer case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12006",
+      "name": "Transfer Case Repair Sleeves",
+      "definition": "Thin-walled metal sleeve pressed onto a worn shaft journal or into a worn bore to restore a smooth sealing or mating surface in a transfer case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12007",
+      "name": "Transfer Case Ring Gear Bolts",
+      "definition": "High-strength threaded bolts that fasten the planetary ring (annulus) gear inside a transfer case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12008",
+      "name": "Transfer Case Shaft Plugs",
+      "definition": "Plug fitted into the end or bore of a transfer case input or output shaft to seal internal oil passages and keep out debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12009",
+      "name": "Transfer Case Shift Fork Springs",
+      "definition": "Spring mounted on the transfer case shift rail or fork to apply preload and assist positive range or mode engagement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12010",
+      "name": "Transfer Case Shift Motor Connector",
+      "definition": "Electrical harness plug or pigtail that connects vehicle power and control signals to the transfer case shift or encoder motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12011",
+      "name": "Transfer Case Shift Motor Resistors",
+      "definition": "Electrical calibration or control resistor mounted in the transfer case shift motor circuit to regulate motor operation or provide actuator coding to the control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12012",
+      "name": "Transfer Case Sprocket Spacer",
+      "definition": "Machined spacer or collar on a transfer case shaft that sets axial positioning and alignment for the drive chain sprocket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12013",
+      "name": "Transfer Case Synchro Hubs",
+      "definition": "Splined center hub of a transfer case synchronizer assembly that guides the shift sleeve to match shaft speeds during 4WD engagement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12014",
+      "name": "Transfer Case Vibration Damper",
+      "definition": "Weighted, elastomer-isolated damper mounted on the transfer case housing or output assembly to absorb driveline vibration and resonance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12015",
+      "name": "Transfer Case Viscous Coupler",
+      "definition": "Sealed, silicone-fluid-filled coupling inside an AWD or 4WD transfer case that progressively transfers torque between axles when speed differences occur.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12016",
+      "name": "Transfer Pump Hose",
+      "definition": "Flexible intake or discharge hose used with a shop fluid transfer pump to move oil, coolant, fuel, or other service fluids.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12017",
+      "name": "Transit HVAC Motor Inverter",
+      "definition": "Power inverter that converts vehicle DC power into variable-frequency AC to drive a transit bus HVAC induction motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12018",
+      "name": "Transmission Accumulator Bleed Orifice",
+      "definition": "Calibrated flow restrictor in an automatic transmission accumulator circuit that meters fluid bleed rate to control shift cushioning.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12019",
+      "name": "Transmission Accumulator Bleed Valve",
+      "definition": "Hydraulic valve in an automatic transmission accumulator circuit that controls fluid or air bleed to regulate shift engagement pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12020",
+      "name": "Transmission Accumulator Bolts",
+      "definition": "Threaded bolts that fasten an automatic transmission accumulator cover or housing to the transmission case or valve body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12021",
+      "name": "Transmission Accumulator Cover",
+      "definition": "Housing cover or cap that seals the accumulator bore and retains the accumulator piston and spring inside an automatic transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12022",
+      "name": "Transmission Accumulator Piston Seals",
+      "definition": "Sealing rings, lip seals, or O-rings fitted to an automatic transmission accumulator piston to prevent hydraulic fluid bypass in the bore.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12023",
+      "name": "Transmission Accumulator Spring Washers",
+      "definition": "Spring seat washers installed between an automatic transmission accumulator coil spring and the piston or housing to distribute load and prevent wear.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12024",
+      "name": "Transmission Accumulator Valve Springs",
+      "definition": "Calibrated coil springs in an automatic transmission valve body that oppose hydraulic pressure to regulate accumulator valve movement and shift feel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12025",
+      "name": "Transmission Adapter Housing Repair Sleeves",
+      "definition": "Press-fit metal wear sleeves installed into a worn bore or sealing surface of a transmission adapter housing to restore factory dimensions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12026",
+      "name": "Transmission Ball Valve Bushing Seals",
+      "definition": "Oil seals or sealing rings fitted to a transmission ball valve bushing to prevent fluid leakage around the valve sleeve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12027",
+      "name": "Transmission Band Adjustment Screws",
+      "definition": "Threaded adjustment screws in an automatic transmission case that set clearance and apply travel on an internal brake band.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12028",
+      "name": "Transmission Band Servo Bushings",
+      "definition": "Wear sleeves pressed into an automatic transmission servo bore or cover to guide the band servo piston or pin and limit fluid leakage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12029",
+      "name": "Transmission Band Servo Cushion Springs",
+      "definition": "Calibrated coil springs in an automatic transmission band servo that absorb hydraulic shock and soften brake band engagement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12030",
+      "name": "Transmission Band Servo Housing",
+      "definition": "Hydraulic cylinder housing that encloses the servo piston, springs, and seals used to apply an automatic transmission brake band.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12031",
+      "name": "Transmission Band Servo Pins",
+      "definition": "Hardened pushrod pins driven by the band servo piston to mechanically press and apply an automatic transmission brake band.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12032",
+      "name": "Transmission Bearing Retainer Washers",
+      "definition": "Retaining or lock washers that secure and axially locate a shaft bearing or bearing retainer inside a transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12033",
+      "name": "Transmission Brake Band Brackets",
+      "definition": "Mounting or support brackets that anchor and position a brake band inside an automatic transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12034",
+      "name": "Transmission Breather Hose Clips",
+      "definition": "Retaining clips that secure a transmission vent or breather hose to its fitting, bracket, or chassis routing point.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12035",
+      "name": "Transmission Breather Hose Fitting",
+      "definition": "Barbed or threaded connector on a transmission case that attaches the breather vent hose to relieve internal case pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12036",
+      "name": "Transmission Breather Hose Retainers",
+      "definition": "Brackets or retainers that hold and route a transmission breather hose or vent tube away from heat and moving drivetrain parts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12037",
+      "name": "Transmission Breather Hoses",
+      "definition": "Vent hose routed from the transmission case breather to equalize internal pressure while keeping water and debris out.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12038",
+      "name": "Transmission Breather Seals",
+      "definition": "Grommet or seal that fits the transmission case vent port to prevent fluid leaks and block contaminants.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12039",
+      "name": "Transmission Case Bushings",
+      "definition": "Press-fit sleeve bushing installed in the transmission main housing to support internal rotating shafts or drums.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12040",
+      "name": "Transmission Case Plug Seals",
+      "definition": "Sealing washer or gasket placed under a transmission case access or pressure-test plug to stop fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12041",
+      "name": "Transmission Case Plugs",
+      "definition": "Threaded or press-in plug that closes an access opening, oil gallery, or pressure-test port in the transmission housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12042",
+      "name": "Transmission Center Support",
+      "definition": "Stationary internal housing bolted inside an automatic transmission case to support rotating drums and feed hydraulic fluid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12043",
+      "name": "Transmission Center Support Bolts",
+      "definition": "Mounting bolts that anchor the internal center support housing to the automatic transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12044",
+      "name": "Transmission Chain Sprocket Support",
+      "definition": "Internal support housing in a chain-driven transaxle that carries the drive or driven chain sprocket and its bearings.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12045",
+      "name": "Transmission Clutch Booster Springs",
+      "definition": "Internal assist spring in an automatic transmission clutch assembly that aids engagement and modulates apply feel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12046",
+      "name": "Transmission Clutch Drum Bolts",
+      "definition": "Fastening bolts that secure an automatic transmission clutch drum or clutch housing assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12047",
+      "name": "Transmission Clutch Exhaust Valve",
+      "definition": "Valve body spool valve that vents hydraulic fluid from a clutch circuit to allow clean disengagement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12048",
+      "name": "Transmission Clutch Pressure Regulator Valve",
+      "definition": "Valve body spool valve that controls hydraulic apply pressure supplied to automatic transmission clutch packs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12049",
+      "name": "Transmission Clutch Return Spring Retainers",
+      "definition": "Stamped plate or cage secured by a snap ring to hold clutch piston return springs in place inside the drum.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12050",
+      "name": "Transmission Clutch Spring Washers",
+      "definition": "Conical or waved disc spring washer inside a transmission clutch pack that cushions clutch engagement and smooths shifts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12051",
+      "name": "Transmission Clutch Support",
+      "definition": "Stationary internal support hub or housing that carries an automatic transmission clutch drum or clutch pack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12052",
+      "name": "Transmission Conductor Plate",
+      "definition": "Molded electrical contact and sensor carrier plate mounted to an automatic transmission valve body to link internal solenoids and sensors to the harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
       ]
     }
   ]
