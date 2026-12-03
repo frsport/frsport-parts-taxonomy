@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 12238,
+  "term_count": 12432,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -58292,7 +58292,8 @@
         "Fluid Transfer & Siphon Pumps",
         "Hand Fluid Transfer Pump",
         "Gear Oil & ATF Bottle Pump",
-        "Multi-Purpose Siphon & Extractor Pump"
+        "Multi-Purpose Siphon & Extractor Pump",
+        "Utility Transfer Pump"
       ],
       "category": {
         "id": "FRS-C-0140",
@@ -188423,7 +188424,8 @@
         "MDS Solenoid",
         "Active Fuel Management Solenoid",
         "Displacement on Demand Solenoid",
-        "Cylinder Deactivation Oil Control Valve"
+        "Cylinder Deactivation Oil Control Valve",
+        "Valve Lifter Oil Control Valves"
       ],
       "category": {
         "id": "FRS-C-0036",
@@ -217387,7 +217389,9 @@
       "id": "FRS-T-6694",
       "name": "Vacuum Pump Pulleys",
       "definition": "A pulley that mounts to an engine vacuum pump shaft to drive the pump via a belt. Filed under Engine > Timing & Belt Drive.",
-      "synonyms": [],
+      "synonyms": [
+        "Vacuum Pump Drive Pulley"
+      ],
       "category": {
         "id": "FRS-C-0036",
         "name": "Engine"
@@ -322071,7 +322075,9 @@
       "id": "FRS-T-12209",
       "name": "Transmission Valve Body Sleeve Seals",
       "definition": "O-rings or sealing sleeves that seal the mechatronic connector sleeve or fluid passages between the valve body and transmission case.",
-      "synonyms": [],
+      "synonyms": [
+        "Valve Body Sleeve Seals"
+      ],
       "category": {
         "id": "FRS-C-0050",
         "name": "Drivetrain"
@@ -322597,6 +322603,3779 @@
       "vehicle_types": [
         "car",
         "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12239",
+      "name": "Trunk Lid Torsion Bar Isolator",
+      "definition": "Rubber or polymer cushion that insulates the trunk lid torsion bar from metal contact to prevent rattling and wear.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12240",
+      "name": "Trunk Light Switch Pigtail",
+      "definition": "Wiring harness connector with short wire leads that plugs into the trunk light switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12241",
+      "name": "Trunk Light Switch Spacer",
+      "definition": "Spacer or shim that sets the mounting depth of a trunk light switch so the decklid properly actuates it when closed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12242",
+      "name": "Trunk Lock Cylinder Pigtail",
+      "definition": "Wiring harness connector with short wire leads that attaches to the electrical switch on a trunk lock cylinder.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12243",
+      "name": "Trunk Occupant Sensor Pigtail",
+      "definition": "Wiring harness connector with short wire leads that plugs into a trunk occupant or entrapment detection sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12244",
+      "name": "Trunk Pass-Through Door Latch",
+      "definition": "Latch assembly that secures the interior pass-through hatch between the rear seat cabin and the trunk.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12245",
+      "name": "Trunk Pull-Down Motor Bracket",
+      "definition": "Mounting bracket that secures the motorized trunk lid pull-down actuator assembly to the vehicle body.",
+      "synonyms": [
+        "Trunk Pull-Down Motor Brackets"
+      ],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12246",
+      "name": "Trunk Pull-Down Motor Gear",
+      "definition": "Internal drive gear inside a power trunk pull-down unit that transfers motor torque to cinch the decklid closed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12247",
+      "name": "Trunk Pull-Down Motor Mount Insulator",
+      "definition": "Rubber pad or bushing that cushions the trunk pull-down motor mount to reduce operating vibration and noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12248",
+      "name": "Trunk Pull-Down Relay",
+      "definition": "Electrical relay that switches power to the motorized trunk pull-down actuator when the decklid latch engages.",
+      "synonyms": [
+        "Trunk Pull-Down Relays"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12249",
+      "name": "Trunk Release Button Connector",
+      "definition": "Electrical wiring connector or pigtail plug that links the vehicle harness to the trunk release switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12250",
+      "name": "Trunk Release Motor Housing",
+      "definition": "Protective outer casing that encloses the electric motor and drive mechanism of a power trunk release actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12251",
+      "name": "Trunk Release Relay",
+      "definition": "Electrical relay that delivers power to the trunk release solenoid or actuator when triggered by the switch or remote.",
+      "synonyms": [
+        "Trunk Release Relays"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12252",
+      "name": "Tube Retaining Clips",
+      "definition": "Retaining clips that secure rigid fluid, fuel, brake, or vacuum tubing along the chassis or body panels.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12253",
+      "name": "Tubeless Tire Repair Plugs",
+      "definition": "Rubberized cord or mushroom inserts pressed into a tread puncture to seal a tubeless tire without removing it from the rim.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12254",
+      "name": "Tuner Interface Cable",
+      "definition": "Data cable that links a handheld ECU programmer or tuning device to the vehicle OBD-II port or a computer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0023",
+        "name": "Engine Management & Tuning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12255",
+      "name": "Tuner Power Cable",
+      "definition": "Power supply cord that delivers electrical power to a handheld ECU programmer or tuning device.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0023",
+        "name": "Engine Management & Tuning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12256",
+      "name": "Turbo Actuator Air Filter",
+      "definition": "Small inline or vent filter that keeps dirt and moisture out of the pneumatic air supply line for a turbocharger actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12257",
+      "name": "Turbo Bypass Vacuum Reservoir Bracket",
+      "definition": "Mounting bracket that holds the vacuum reservoir canister used to actuate a turbocharger bypass or diverter valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0012",
+        "name": "Blow Off Valves"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12258",
+      "name": "Turbo Compressor Cover",
+      "definition": "Cold-side scroll housing of a turbocharger that encloses the compressor wheel and directs pressurized intake air to the outlet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0009",
+        "name": "Turbochargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12259",
+      "name": "Turbo Coolant Line Hardware",
+      "definition": "Bolts, sealing washers, and mounting hardware used to attach and seal turbocharger coolant lines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0014",
+        "name": "Turbo Plumbing & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12260",
+      "name": "Turbo Coolant Pump Bracket",
+      "definition": "Mounting bracket that secures an auxiliary turbocharger coolant pump to the engine or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0014",
+        "name": "Turbo Plumbing & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12261",
+      "name": "Turbo Diverter Valve Control Solenoid",
+      "definition": "Electrically controlled solenoid valve that regulates vacuum or boost signal to actuate a turbocharger diverter or bypass valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0012",
+        "name": "Blow Off Valves"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12262",
+      "name": "Turbo Inlet Transport Cover",
+      "definition": "Protective dust cap or cover fitted over a turbocharger compressor inlet to keep out dirt and debris during shipping, storage, or service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0014",
+        "name": "Turbo Plumbing & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12263",
+      "name": "Turbo Journal Bearings",
+      "definition": "Internal sleeve bearings inside a turbocharger center housing that support the rotating turbine and compressor shaft on a film of oil.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0009",
+        "name": "Turbochargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12264",
+      "name": "Turbo Oil Feed Check Valve",
+      "definition": "One-way valve in a turbocharger oil supply line that maintains oil prime and prevents oil drainback or seepage when the engine is shut off.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0014",
+        "name": "Turbo Plumbing & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12265",
+      "name": "Turbo Oil Line Bracket",
+      "definition": "Support bracket that mounts and stabilizes a turbocharger oil feed or drain line against vibration and chafing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0014",
+        "name": "Turbo Plumbing & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12266",
+      "name": "Turbo Oil Line Heat Shield",
+      "definition": "Thermal barrier or shield that protects a turbocharger oil line from nearby exhaust and turbine heat to prevent oil coking and line damage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0014",
+        "name": "Turbo Plumbing & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12267",
+      "name": "Turbo Oil Tank Seals",
+      "definition": "Gaskets or O-rings that seal the housing, cover, or connections of a turbocharger oil sump or scavenge tank against oil leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0014",
+        "name": "Turbo Plumbing & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12268",
+      "name": "Turbo Rebuild Kit",
+      "definition": "Overhaul kit containing internal wear parts such as bearings, piston ring seals, O-rings, and retaining hardware to rebuild a turbocharger.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0009",
+        "name": "Turbochargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12269",
+      "name": "Turbo System Pressure Test Kits",
+      "definition": "Diagnostic test kit with intake adapters and a pressure gauge used to pressurize a turbocharged charge-air system and locate boost leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12270",
+      "name": "Turbo Thrust Bearing",
+      "definition": "Internal turbocharger center-housing bearing that absorbs axial loads and controls end play on the turbine and compressor shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0009",
+        "name": "Turbochargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12271",
+      "name": "Turn Signal Cancel Cam Brackets",
+      "definition": "Mounting bracket or support inside the steering column that positions and holds the turn signal cancel cam mechanism.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12272",
+      "name": "Turn Signal Cancel Cam Plates",
+      "definition": "Rotating cam plate beneath the steering wheel hub that trips the turn signal switch to self-cancel after completing a turn.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12273",
+      "name": "Turn Signal Cancel Cam Springs",
+      "definition": "Small tension springs in the turn signal cancel mechanism that return the switch pawls to neutral after a turn.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12274",
+      "name": "Turn Signal Lever Insulators",
+      "definition": "Insulating sleeve or bushing on a turn signal lever that prevents rattle and isolates the stalk from the switch or steering column.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12275",
+      "name": "Turn Signal Lever Springs",
+      "definition": "Springs that provide pivot tension and detent return force for the turn signal lever inside the steering column switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12276",
+      "name": "Turn Signal Stalk Trim Covers",
+      "definition": "Decorative or replacement trim cover or sleeve that fits over the exposed turn signal stalk in the vehicle interior.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12277",
+      "name": "Turn Signal Switch Actuator Rods",
+      "definition": "Linkage rod that transmits movement from the turn signal lever to operate the column-mounted turn signal switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12278",
+      "name": "Turn Signal Switch Repair Hardware",
+      "definition": "Small replacement hardware such as pivot pins, cam washers, and cancel springs used to repair or rebuild a turn signal switch mechanism.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12279",
+      "name": "Two-Speed Axle Shift Fork Pins",
+      "definition": "Retaining pin that secures the shift fork inside a two-speed axle assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12280",
+      "name": "Two-Speed Axle Shift Motor",
+      "definition": "Electric actuator motor mounted on a two-speed axle to shift between high and low gear ranges.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12281",
+      "name": "Two-Speed Axle Shift Relay",
+      "definition": "Electrical relay that switches power to the shift motor on a two-speed axle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12282",
+      "name": "Underbody Heat Shield Brackets",
+      "definition": "Mounting bracket or retainer that secures an underbody or exhaust tunnel heat shield to the vehicle floor pan.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12283",
+      "name": "Underbody Splash Shield Hardware",
+      "definition": "Clips, bolts, and retainers used to fasten an underbody splash shield to the chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12284",
+      "name": "Underbody Splash Shield Seals",
+      "definition": "Rubber or foam seal fitted along the edge of an underbody splash shield to block water and road debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12285",
+      "name": "Underhoist Oil Drain Accessory Kits",
+      "definition": "Kit of replacement funnels, screens, hoses, or fittings used to service or expand an underhoist oil drain cart.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12286",
+      "name": "Underhood Light Bulbs",
+      "definition": "Replacement light bulb for a vehicle's underhood or engine bay lamp.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0093",
+        "name": "Bulbs & Ballasts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12287",
+      "name": "Underride Guard Brackets",
+      "definition": "Heavy-duty mounting bracket that attaches a rear underride guard or ICC bumper to a truck or trailer frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12288",
+      "name": "Underride Guards",
+      "definition": "Structural rear or side impact bar mounted beneath a truck or trailer frame to prevent vehicles from sliding underneath in a collision.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12289",
+      "name": "Universal Fluid Level Sensors",
+      "definition": "General-purpose sensor or sender installed in a reservoir or tank to monitor fluid level.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12290",
+      "name": "Universal Mounting Brackets",
+      "definition": "General-purpose metal bracket used to mount accessories or components to a vehicle chassis, panel, or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12291",
+      "name": "Universal Pressure Gauge",
+      "definition": "General-purpose gauge that measures and displays fluid or air pressure in a vehicle system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12292",
+      "name": "Universal Replacement Gaskets",
+      "definition": "General-purpose sealing gasket used to prevent fluid or gas leaks between mating surfaces across multiple applications.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12293",
+      "name": "USB Port Dust Caps",
+      "definition": "Protective rubber or plastic cover that seals an unused vehicle USB port against dust and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12294",
+      "name": "Utility Chain",
+      "definition": "General-purpose metal link chain used for securing cargo, light rigging, and shop or trailer utility tasks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12295",
+      "name": "Utility Springs",
+      "definition": "General-purpose tension or extension springs used as replacement hardware in automotive and shop repairs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12296",
+      "name": "UV Lamp Bulb",
+      "definition": "Replacement ultraviolet bulb or tube for a shop UV inspection or leak-detection lamp.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12297",
+      "name": "UV Leak Detection Kits",
+      "definition": "Diagnostic kit with fluorescent UV dye and inspection tools used to locate leaks in A/C, oil, coolant, or fuel systems.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12298",
+      "name": "UV Leak Light Replacement Bulbs",
+      "definition": "Replacement ultraviolet bulbs for shop leak-detection lamps used to spot fluorescent dye in fluid and A/C leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12299",
+      "name": "V-Band Clamp Bolts",
+      "definition": "Replacement T-bolts and clamp bolts used to draw and secure V-band clamps around flanged pipe joints.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12300",
+      "name": "Vacuum Advance Bushings",
+      "definition": "Stop and limiter bushings fitted inside a distributor vacuum advance mechanism to set maximum vacuum timing advance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0103",
+        "name": "Ignition"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12301",
+      "name": "Vacuum Axle Shift Sleeve Seals",
+      "definition": "Seals that retain gear oil and block contaminants around the sliding shift sleeve of a vacuum-actuated axle disconnect.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12302",
+      "name": "Vacuum Brake Bleeder Kit",
+      "definition": "A vacuum pump, reservoir, and hose kit used to draw air and old fluid out of hydraulic brake lines and calipers during bleeding.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12303",
+      "name": "Vacuum Check Valve Mounting Bracket",
+      "definition": "A bracket that mounts and secures a one-way vacuum check valve in the engine bay or along intake vacuum lines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0005",
+        "name": "Intake Manifolds"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12304",
+      "name": "Vacuum Check Valve Seals",
+      "definition": "Gaskets or rubber seals that prevent vacuum leaks where a one-way vacuum check valve seats into its port or housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12305",
+      "name": "Vacuum Control Valve Brackets",
+      "definition": "Mounting brackets that hold an emissions vacuum control valve or vacuum switching solenoid to the engine or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12306",
+      "name": "Vacuum Locking Hub Actuators",
+      "definition": "Vacuum-operated actuators that engage and disengage 4WD front wheel hubs from the axle shafts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12307",
+      "name": "Vacuum Pump Drive Sprocket",
+      "definition": "A toothed sprocket that drives an engine vacuum pump via a chain or cogged drive belt.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12308",
+      "name": "Vacuum Reservoir Gasket",
+      "definition": "A gasket or seal that prevents vacuum leaks at an engine vacuum reservoir or vacuum canister mounting interface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12309",
+      "name": "Vacuum Reservoir Mounting Insulator",
+      "definition": "A rubber cushion or isolator pad that damps vibration where a vacuum reservoir or canister mounts to the vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0005",
+        "name": "Intake Manifolds"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12310",
+      "name": "Vacuum Secondary Springs",
+      "definition": "Calibrated diaphragm springs inside a carburetor vacuum secondary housing used to tune when the secondary throttle blades open.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12311",
+      "name": "Vacuum Sensor Pigtail",
+      "definition": "A replacement electrical connector plug with short wire leads used to splice and connect the harness at a vacuum sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12312",
+      "name": "Vacuum Switch Sockets",
+      "definition": "Specialty slotted or deep sockets shaped to remove and install automotive vacuum switches without damaging their hose ports.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12313",
+      "name": "Vacuum Wiper Hoses",
+      "definition": "Flexible vacuum supply hoses that carry engine vacuum to drive a vacuum-operated windshield wiper motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12314",
+      "name": "Valley Pan Coolant Covers",
+      "definition": "Metal plates that bolt over and seal the coolant passages in the lifter valley between the cylinder banks on V-engines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12315",
+      "name": "Valve Body Control Valve Retainer Plate",
+      "definition": "A retaining plate inside an automatic transmission valve body that holds control spool valves and plugs in their bores.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12316",
+      "name": "Valve Body Separator Plate",
+      "definition": "Stamped metal plate with calibrated orifices positioned between an automatic transmission valve body and case or valve body halves to route pressurized fluid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12317",
+      "name": "Valve Body Separator Plate Support",
+      "definition": "Rigid reinforcement plate or bracket that supports an automatic transmission valve body separator plate against hydraulic pressure and warping.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12318",
+      "name": "Valve Cover Harness Pass-Through Connector",
+      "definition": "Oil-sealed bulkhead electrical connector that passes injector or glow plug wiring harness circuits through an engine valve cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12319",
+      "name": "Valve Cover Plugs",
+      "definition": "Plugs that seal unused breather ports, cam cutouts, or access holes in an engine valve cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-12320",
+      "name": "Valve Guide Retaining Clips",
+      "definition": "Snap rings seated in an outer groove on valve guides to set installed height and keep the guides from shifting in the cylinder head.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-12321",
+      "name": "Valve Lash Caps",
+      "definition": "Hardened steel caps fitted over valve stem tips to reduce rocker arm wear and fine-tune valve lash or valvetrain geometry.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-12322",
+      "name": "Valve Lift Eccentric Shaft Bearings",
+      "definition": "Bearings that support the eccentric shaft inside the cylinder head on a variable valve lift system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12323",
+      "name": "Valve Lifter Oil Manifold Screens",
+      "definition": "Fine mesh oil filter screens installed in the engine block feed passage of a valve lifter oil manifold to keep debris out of cylinder deactivation solenoids and lifters.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0109",
+        "name": "Oil Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12324",
+      "name": "Valve Spring Dampers",
+      "definition": "Flat-wound spring steel coils fitted inside valve springs to dampen harmonic vibration and reduce spring surge at high RPM.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12325",
+      "name": "Valve Spring Oiler Kits",
+      "definition": "Pressurized oil spray bars and plumbing kits mounted under valve covers to direct cooling and lubricating oil onto valve springs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0041",
+        "name": "Oil System"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12326",
+      "name": "Valve Stem Stabilizers",
+      "definition": "Support grommets or brackets fitted in outer wheel openings on dual-wheel vehicles to steady extended tire valve stems and prevent flexing or chafing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0079",
+        "name": "Tire Valves & Pressure Sensors"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12327",
+      "name": "Van Cargo Slide Canopy Rail",
+      "definition": "Mounting or guide rail that supports and tracks a canopy frame over a pull-out van cargo slide platform.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12328",
+      "name": "Van Cargo Slide Wall Panel",
+      "definition": "Side retaining wall panel mounted along a pull-out van cargo slide deck to keep tools and cargo contained.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12329",
+      "name": "Van First Aid Kit Holder",
+      "definition": "Mounting bracket or rack that holds a first aid kit box securely to a work van wall, shelf, or cargo partition.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12330",
+      "name": "Van Gas Cylinder Holder",
+      "definition": "Restraint cradle or bracket with straps that secures pressurized welding or refrigerant gas cylinders upright inside a work van.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12331",
+      "name": "Van Partition Mounting Kit",
+      "definition": "Vehicle-specific mounting brackets and installation hardware used to bolt a cargo partition or cab divider into a work van.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12332",
+      "name": "Van Shelf End Cap",
+      "definition": "Protective trim cap fitted over the exposed end or edge of a van cargo shelf to cover sharp sheet-metal edges.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12333",
+      "name": "Van Shelving Mounting Spacers",
+      "definition": "Standoff spacers installed between van shelving brackets and interior wall or floor contours to clear body ribs and trim during mounting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12334",
+      "name": "Vanity Mirror Light Bulb",
+      "definition": "Replacement bulb that illuminates the vanity mirror built into an interior sun visor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0093",
+        "name": "Bulbs & Ballasts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12335",
+      "name": "Variable Valve Lift Eccentric Shafts",
+      "definition": "Lobed shaft in the cylinder head rotated by an actuator to vary intake valve lift on variable valve lift engines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12336",
+      "name": "Variable Valve Timing Controllers",
+      "definition": "Electronic control module that drives variable valve timing solenoids or actuators to adjust camshaft phase based on engine operating conditions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0023",
+        "name": "Engine Management & Tuning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12337",
+      "name": "Variable Venturi Carburetor Actuator",
+      "definition": "Feedback actuator mounted on a variable venturi carburetor that adjusts air-fuel metering in response to engine control signals.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12338",
+      "name": "Vehicle Alarm Wiring Harness",
+      "definition": "Pre-terminated wiring loom that connects a vehicle security or anti-theft alarm module to power, trigger inputs, and output circuits.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12339",
+      "name": "Vehicle Antenna Covers",
+      "definition": "Protective exterior housing or cap that fits over a roof shark-fin, radio, or GPS antenna assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12340",
+      "name": "Vehicle Cell Signal Boosters",
+      "definition": "In-vehicle RF amplifier unit that captures, boosts, and rebroadcasts cellular signals to improve mobile reception inside the cabin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12341",
+      "name": "Vehicle Cellular Antennas",
+      "definition": "Vehicle-mounted RF antenna tuned for cellular or LTE bands to supply reception for mobile routers, telematics modules, or signal boosters.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12342",
+      "name": "Vehicle GPS Antennas",
+      "definition": "Satellite-receiving antenna that feeds positioning signals to an in-vehicle navigation unit, telematics system, or data logger.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12343",
+      "name": "Vehicle Interior Protection Kit",
+      "definition": "Shop protection kit of seat, steering wheel, shifter, and floor covers used to shield a vehicle interior from grease and dirt during service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12344",
+      "name": "Vehicle Network Gateway Connectors",
+      "definition": "Electrical plug or pigtail connector that mates to a vehicle's CAN or data network gateway module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12345",
+      "name": "Vehicle Refrigerator Relay",
+      "definition": "Electrical relay that switches power to an in-vehicle or RV refrigerator circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12346",
+      "name": "Vehicle Router Wiring Harnesses",
+      "definition": "Power and ignition-sense wiring loom that connects an in-vehicle cellular or Wi-Fi router to the vehicle electrical system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12347",
+      "name": "Vehicle Speed Sensor Brackets",
+      "definition": "Mounting bracket that positions and secures a vehicle speed sensor to the transmission, differential, or axle housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12348",
+      "name": "Vehicle Speed Sensor Mounting Bolts",
+      "definition": "Threaded bolts that fasten a vehicle speed sensor or its hold-down bracket to the transmission or differential housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12349",
+      "name": "Vehicle Speed Sensor Retainers",
+      "definition": "Retaining clip or hold-down plate that locks a vehicle speed sensor inside its transmission or differential bore.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12350",
+      "name": "Vehicle Speed Warning Modules",
+      "definition": "Electronic module that monitors vehicle speed signals and triggers an audible or visual alert when a preset speed threshold is exceeded.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12351",
+      "name": "Vehicle Window Security Grilles",
+      "definition": "Metal mesh or bar guards mounted over side or rear vehicle windows to deter break-ins and protect glass from shifting cargo.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12352",
+      "name": "Velocity Stack Base Gaskets",
+      "definition": "Flange gasket that seals the mounting base of a velocity stack or intake trumpet to a throttle body, carburetor, or airbox backing plate.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0004",
+        "name": "Intake Tubes & Hoses"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-12353",
+      "name": "Vent Window Crank Gaskets",
+      "definition": "Seal or gasket fitted behind a vent window crank handle or regulator shaft to block drafts, rattles, and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12354",
+      "name": "Vent Window Pivot Hardware",
+      "definition": "Pivot studs, tension springs, and retainers that hinge a front door vent window and hold it at the desired opening angle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12355",
+      "name": "Ventilated Seat Air Filter",
+      "definition": "Replaceable intake air filter mounted on a cooled or ventilated seat blower to keep dust and lint out of the seat airflow system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0110",
+        "name": "Air & Cabin Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12356",
+      "name": "Ventilated Seat Fan Gaskets",
+      "definition": "Foam or rubber seals between a ventilated seat blower motor and the seat air duct to prevent cooled air leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0096",
+        "name": "Seats & Mounts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12357",
+      "name": "VGT Unison Ring",
+      "definition": "Slotted ring inside a variable geometry turbocharger that links the actuator to the turbine vanes so they pivot together.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0009",
+        "name": "Turbochargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12358",
+      "name": "Video Screen Gaskets",
+      "definition": "Seals that fit between an in-vehicle video display or monitor housing and its mounting bezel to block dust and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12359",
+      "name": "VIN Plate",
+      "definition": "Stamped metal identification plate displaying the vehicle identification number or chassis data, mounted to the body, firewall, or dash.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12360",
+      "name": "VIN Plate Access Cover",
+      "definition": "Removable trim cover or inspection panel that conceals and protects a vehicle identification number plate or stamped chassis number.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12361",
+      "name": "Voltage Converter Pigtail",
+      "definition": "Replacement electrical connector with wire leads used to splice and connect a vehicle DC-DC voltage converter to the wiring harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12362",
+      "name": "Voltage Regulator Mounting Brackets",
+      "definition": "Metal brackets that secure an external charging-system voltage regulator to the firewall, inner fender, or engine.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0104",
+        "name": "Batteries, Starters & Alternators"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-12363",
+      "name": "VVT Solenoid Sockets",
+      "definition": "Specialty drive sockets shaped to remove and install variable valve timing oil control valve solenoids without damaging the housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12364",
+      "name": "Walking Beam Bolster Springs",
+      "definition": "Heavy-duty rubber-and-steel load springs that cushion vertical weight between the frame hanger and a tandem-axle walking beam suspension.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12365",
+      "name": "Walking Beam Bushing Press Adapters",
+      "definition": "Heavy-duty press adapters used with a hydraulic service tool to remove and install bushings in tandem-axle walking beam suspensions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12366",
+      "name": "Walking Beam Cross Tubes",
+      "definition": "Steel tubes that pass through the center bushings to tie the left and right equalizer beams together on a tandem-axle walking beam suspension.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12367",
+      "name": "Walking Beam End Adapters",
+      "definition": "Steel adapters that bolt the end bushings of a tandem-axle walking beam to the axle mounting brackets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12368",
+      "name": "Warm-Up Fuel Pressure Regulator",
+      "definition": "Temperature-sensitive fuel control pressure regulator used on mechanical continuous fuel injection (CIS) systems to enrich cold-start and warm-up mixtures.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0033",
+        "name": "Fuel Rails & Pressure Regulators"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12369",
+      "name": "Warning Beacon Mounts",
+      "definition": "Brackets, plates, or pole mounts used to attach rotating or strobe warning beacons to a vehicle roof, rack, or body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0094",
+        "name": "Auxiliary & Work Lights"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-12370",
+      "name": "Warning Beacon Wiring Harness",
+      "definition": "Pre-wired power and control harness used to connect a strobe or rotating warning beacon to a vehicle power source and cab switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12371",
+      "name": "Warning Chime Connectors",
+      "definition": "Electrical harness connectors or pigtails that plug into an interior door-ajar, key, or seatbelt warning chime module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12372",
+      "name": "Wash Bucket Lids",
+      "definition": "Snap-on or screw-top lids that seal detailing wash buckets to prevent spills during transport and keep wash water clean.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0150",
+        "name": "Cleaning & Detailing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12373",
+      "name": "Washer Bottle Filler Neck Seals",
+      "definition": "Rubber O-rings or grommets that seal the joint between a windshield washer fluid reservoir and its filler neck to prevent leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12374",
+      "name": "Washer Bottle Pickup Tubes",
+      "definition": "Internal suction tube that draws washer fluid from the bottom of the windshield washer reservoir to the pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12375",
+      "name": "Washer Fluid Level Sensor Mounts",
+      "definition": "Bracket or retainer that holds the windshield washer fluid level sensor in place on the reservoir.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12376",
+      "name": "Washer Fluid Level Sensor Pigtails",
+      "definition": "Pre-wired electrical connector harness that plugs the vehicle wiring into the washer fluid level sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12377",
+      "name": "Washer Fluid Level Sensor Seals",
+      "definition": "Rubber grommet or gasket that seals the washer fluid level sensor in the reservoir opening to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12378",
+      "name": "Washer Hose Grommets",
+      "definition": "Rubber pass-through grommet that protects and seals a washer fluid hose where it routes through a body panel or bulkhead.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12379",
+      "name": "Washer Hose Retaining Clips",
+      "definition": "Clip or holder that secures windshield or camera washer fluid tubing along the hood, cowl, or wiper arm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12380",
+      "name": "Washer Nozzle Mounts",
+      "definition": "Bracket or holder that positions and secures a washer spray nozzle to the hood, cowl, wiper arm, or bumper.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12381",
+      "name": "Washer Pump Mounting Brackets",
+      "definition": "Bracket that secures a windshield or washer fluid pump to the washer reservoir or vehicle body, excluding headlight washer pump mounts and isolators.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12382",
+      "name": "Washer Pump Mounting Isolators",
+      "definition": "Rubber cushion or bushing that dampens vibration and noise between a washer fluid pump and its mounting bracket or reservoir.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12383",
+      "name": "Washer Pump Mounting Spacers",
+      "definition": "Spacer that sets proper clearance and alignment between a washer fluid pump and its mounting bracket or reservoir.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12384",
+      "name": "Washer Pump Rebuild Kits",
+      "definition": "Service kit containing replacement seals, valves, or internal components to repair and restore a windshield washer pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12385",
+      "name": "Washer Reservoir Cap Seals",
+      "definition": "Gasket or O-ring fitted inside the washer reservoir cap to seal the tank opening against leaks and evaporation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12386",
+      "name": "Washer Reservoir Filler Neck Brackets",
+      "definition": "Support bracket or retainer that holds the windshield washer reservoir filler neck steady against the fender apron or core support.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12387",
+      "name": "Washer Reservoir Filler Neck Seals",
+      "definition": "Rubber grommet or gasket that creates a watertight seal where the filler neck connects to the washer fluid reservoir.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12388",
+      "name": "Washer Reservoir Mounting Brackets",
+      "definition": "Support bracket that mounts and secures the windshield washer fluid reservoir to the vehicle body or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12389",
+      "name": "Washer Tank Insulators",
+      "definition": "Protective cushion or insulating pad positioned against the washer fluid tank to dampen vibration, prevent chafing, or shield against engine bay heat.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12390",
+      "name": "Wastegate Actuator Heat Shields",
+      "definition": "Thermal barrier or metal guard that shields a turbocharger wastegate actuator from radiant exhaust and turbine housing heat.",
+      "synonyms": [
+        "Wastegate Actuator Heat Shield"
+      ],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12391",
+      "name": "Wastegate Anti-Rattle Clips",
+      "definition": "Tension spring clip fitted to a turbocharger wastegate actuator rod or pivot linkage to eliminate play and rattling noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12392",
+      "name": "Wastegate Gaskets",
+      "definition": "High-temperature sealing gasket placed between a wastegate flange and its manifold, dump tube, or mounting surface to prevent exhaust leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12393",
+      "name": "Wastegate Lever Arms",
+      "definition": "Pivoting arm on a turbocharger turbine housing that links the wastegate actuator rod to the internal wastegate flapper valve.",
+      "synonyms": [
+        "Wastegate Lever Arm"
+      ],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12394",
+      "name": "Wastegate Lockout Bracket",
+      "definition": "A bracket that locks an internal turbocharger wastegate flapper closed, typically when converting to an external wastegate.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12395",
+      "name": "Wastegate Mounting Bracket",
+      "definition": "A bracket that secures and supports a turbocharger wastegate or wastegate actuator on the turbo housing or exhaust manifold.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12396",
+      "name": "Water Hose Y Splitter",
+      "definition": "A Y-shaped hose fitting, often with shutoff valves, that splits a single water or garden hose supply into two outlets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12397",
+      "name": "Water Pump Drain Tubes",
+      "definition": "A tube attached to a water pump weep hole or housing that directs leaking coolant away from drive belts, pulleys, and engine components.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0046",
+        "name": "Water Pumps & Thermostats"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12398",
+      "name": "Water Pump Drive Chains",
+      "definition": "A drive chain inside the engine front cover that transfers rotation from the crankshaft or balance shaft to turn the water pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12399",
+      "name": "Water Pump Drive Sprockets",
+      "definition": "A toothed sprocket mounted on the water pump shaft that engages the engine timing or water pump drive chain.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12400",
+      "name": "Water Pump Mounting Bolts",
+      "definition": "Bolts that fasten the water pump housing to the engine block or timing cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12401",
+      "name": "Water Pump Sockets",
+      "definition": "A specialty socket designed to engage and turn a water pump cartridge or housing for removal and installation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12402",
+      "name": "Water Pump Speed Sensors",
+      "definition": "A sensor that monitors the rotational speed of a coolant pump shaft or impeller and reports it to the engine control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12403",
+      "name": "Water Pump Sprocket Holders",
+      "definition": "A service tool that locks the water pump drive sprocket and chain in place so the pump can be replaced without losing engine timing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12404",
+      "name": "Water-In-Fuel Sensor O-Ring",
+      "definition": "A sealing O-ring that prevents fuel leaks where the water-in-fuel sensor mounts into the fuel filter housing or water separator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0111",
+        "name": "Fuel, Transmission & Coolant Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12405",
+      "name": "Watts Linkages",
+      "definition": "A suspension linkage with a central pivot and two lateral rods that controls side-to-side movement of a solid axle through suspension travel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0061",
+        "name": "Control Arms & Alignment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12406",
+      "name": "Weatherstrip Retainer Clips",
+      "definition": "Push-in plastic or metal clips that fasten rubber door, trunk, or body weatherstripping into mounting holes along the panel flange.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12407",
+      "name": "Wedge Brake Adjuster Bolt",
+      "definition": "A threaded adjusting screw inside a wedge drum brake plunger assembly that sets and maintains clearance between the brake shoes and drum.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12408",
+      "name": "Wedge Brake Rebuild Kits",
+      "definition": "A repair kit containing internal wear parts such as wedges, rollers, boots, seals, and adjuster hardware to overhaul a wedge drum brake actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12409",
+      "name": "Weight Distribution Hitch Frame Brackets",
+      "definition": "Heavy-duty brackets mounted on a trailer A-frame that anchor the lift chains or ends of weight distribution hitch spring bars under tension.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12410",
+      "name": "Weight Distribution Hitch Head Tilt Kits",
+      "definition": "A set of spacers, washers, or adjustment hardware installed between a weight distribution hitch head and shank to adjust head tilt angle and spring bar tension.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12411",
+      "name": "Weight Distribution Hitch Lift Chains",
+      "definition": "Heavy-duty chains attached to weight distribution hitch spring bars that hook onto trailer frame brackets to tension the bars and level the trailer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12412",
+      "name": "Weight Distribution Hitch Lift Handles",
+      "definition": "A leverage bar that fits onto a weight distribution hitch snap-up bracket to raise and lock the spring bar lift chains into place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12413",
+      "name": "Weight Distribution Hitch Spring Bar Brackets",
+      "definition": "Frame-mounted brackets on a trailer tongue that support and tension the spring bars of a weight distribution hitch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0143",
+        "name": "Hitches & Trailer Parts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12414",
+      "name": "Weld-On Studs",
+      "definition": "Metal pins or studs designed to be welded directly onto sheet metal or panels for dent pulling or component mounting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12415",
+      "name": "Welder Overload Relays",
+      "definition": "Protective electrical relays inside a welding machine that interrupt power when excessive current or heat is detected.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12416",
+      "name": "Welding Cape Sleeves",
+      "definition": "Flame-resistant or leather upper-body garments covering the arms, shoulders, and upper torso to protect against welding sparks and spatter.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0141",
+        "name": "Apparel & Shop Merchandise"
+      },
+      "subcategory": {
+        "id": "FRS-C-0153",
+        "name": "Protective Gear"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12417",
+      "name": "Welding Glove Heat Shields",
+      "definition": "Heat-reflective pads that strap over the back of a welding glove to shield the hand from radiant heat and sparks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0141",
+        "name": "Apparel & Shop Merchandise"
+      },
+      "subcategory": {
+        "id": "FRS-C-0153",
+        "name": "Protective Gear"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12418",
+      "name": "Welding Helmet Cover Plates",
+      "definition": "Replaceable clear plastic plates installed in a welding helmet to protect the shade lens from sparks, spatter, and scratches.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0141",
+        "name": "Apparel & Shop Merchandise"
+      },
+      "subcategory": {
+        "id": "FRS-C-0153",
+        "name": "Protective Gear"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12419",
+      "name": "Welding Lead Connectors",
+      "definition": "Heavy-duty quick-disconnect plugs and couplers that join welding cables or attach leads to a welding machine.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12420",
+      "name": "Welding Rods",
+      "definition": "Consumable metal electrodes or bare filler rods melted into a weld joint during stick, TIG, or gas welding.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "snowmobile",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12421",
+      "name": "Welding Sleeves",
+      "definition": "Flame-resistant or leather tubular arm covers worn to protect the forearms and upper arms from sparks and weld spatter.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0141",
+        "name": "Apparel & Shop Merchandise"
+      },
+      "subcategory": {
+        "id": "FRS-C-0153",
+        "name": "Protective Gear"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12422",
+      "name": "Welding Soapstone Holders",
+      "definition": "Metal pen-style holders that grip flat or round soapstone sticks for marking cut and weld lines on metal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12423",
+      "name": "Welding Torch Handles",
+      "definition": "Valved grip bodies for oxy-fuel torches that regulate gas flow and accept interchangeable welding tips or cutting attachments.",
+      "synonyms": [
+        "Welding Torch Handle"
+      ],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12424",
+      "name": "Wheel Air Deflectors",
+      "definition": "Lower aerodynamic deflectors mounted ahead of the wheel wells to guide airflow around the tires and reduce drag.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0082",
+        "name": "Lips, Splitters & Diffusers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12425",
+      "name": "Wheel Balancer Adapters",
+      "definition": "Flange plates, cones, or spindle adapters that center and secure wheels on a wheel balancing machine.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12426",
+      "name": "Wheel Bolt Pattern Gauges",
+      "definition": "Measuring templates or sliding gauges used to determine the lug count and bolt circle diameter of a wheel or hub.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12427",
+      "name": "Wheel Chock Storage Mounts",
+      "definition": "Wall-, floor-, or frame-mounted brackets and holders designed to stow wheel chocks when not in use.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0148",
+        "name": "Storage & Organization"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12428",
+      "name": "Wheel Cover Gaskets",
+      "definition": "Sealing gaskets fitted between a wheel cover or trim cover and the rim to cushion contact and keep out moisture and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0075",
+        "name": "Wheels"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12429",
+      "name": "Wheel Fitment Gauges",
+      "definition": "Adjustable hub-mounted measuring tools used to mock up wheel diameter, width, and offset to verify fender and brake clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12430",
+      "name": "Wheel Hanger Guide Pins",
+      "definition": "Temporary threaded pins screwed into a lug-bolt hub to support and align a wheel during installation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12431",
+      "name": "Wheel Hub Cleaning Disc Holders",
+      "definition": "Drill- or impact-driven backing pad holders designed to spin hollow-center abrasive discs for cleaning rust off wheel hub faces.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12432",
+      "name": "Wheel Rim Hole Plugs",
+      "definition": "Plugs or caps inserted into unused rim-lock, secondary valve, or accessory holes in a wheel rim to keep out water and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0075",
+        "name": "Wheels"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
       ]
     }
   ]
