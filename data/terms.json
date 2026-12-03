@@ -667,10 +667,10 @@
       "name": "Intercooler",
       "definition": "An intercooler transfers heat from compressed intake air before the air reaches the engine, excluding charge pipes and remote coolant radiators.",
       "synonyms": [
-        "Front Mount Intercooler",
         "FMIC",
-        "Top Mount Intercooler",
-        "TMIC"
+        "TMIC",
+        "Front Mount Intercooler",
+        "Top Mount Intercooler"
       ],
       "category": {
         "id": "FRS-C-0001",
@@ -2007,8 +2007,8 @@
       "name": "Fuel Pressure Regulator",
       "definition": "A regulator controls the pressure supplied to the engine fuel system.",
       "synonyms": [
-        "Fuel Pressure Regulator & Fuel Rail",
-        "FPR"
+        "FPR",
+        "Fuel Pressure Regulator & Fuel Rail"
       ],
       "category": {
         "id": "FRS-C-0029",
@@ -2489,9 +2489,9 @@
       "name": "Oil Catch Can",
       "definition": "A catch can or air-oil separator removes oil mist from crankcase ventilation flow, excluding replacement hoses, filters and reservoir brackets.",
       "synonyms": [
+        "AOS",
         "Oil Catch Can & Air Oil Separator",
-        "Air Oil Separator",
-        "AOS"
+        "Air Oil Separator"
       ],
       "category": {
         "id": "FRS-C-0036",
@@ -8067,9 +8067,9 @@
       "name": "Fuel Cut Defender",
       "definition": "This term covers an electronic unit that modifies a boost-related sensor signal to prevent a preset cut and excludes a mechanical pressure regulator or a replacement sensor.",
       "synonyms": [
+        "FCD",
         "Boost Cut Defender & MAP Clamp",
         "Fuel Cut Defencer",
-        "FCD",
         "Boost Fooler",
         "Overboost Code Eliminator",
         "MAP Sensor Clamp"
@@ -25744,10 +25744,10 @@
       "name": "Power Steering Control Modules",
       "definition": "These electronic units control or monitor the steering assist system, excluding its sensors and actuators.",
       "synonyms": [
+        "PSCM",
         "Steering Assist Controllers",
         "EPS Control Module",
-        "Variable Assist Power Steering Module",
-        "PSCM"
+        "Variable Assist Power Steering Module"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -27345,9 +27345,9 @@
       "name": "Engine Control Modules",
       "definition": "This term covers replacement computers that manage engine or powertrain operation, excluding programmers used to change their calibration.",
       "synonyms": [
-        "Engine Control Modules (ECM & PCM)",
         "ECM",
         "PCM",
+        "Engine Control Modules (ECM & PCM)",
         "OE Replacement ECU"
       ],
       "category": {
@@ -27590,10 +27590,10 @@
       "definition": "An electronic control unit manages operation of the relay system, excluding the input switches, wiring and actuators it connects to.",
       "synonyms": [
         "Relay Controllers",
-        "Constant Control Relay Module",
-        "CCRM",
         "Multi-Function Relay Module",
-        "Integrated Power Relay Module"
+        "Integrated Power Relay Module",
+        "Constant Control Relay Module",
+        "CCRM"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -29288,9 +29288,9 @@
       "name": "Transmission Control Modules",
       "definition": "This term covers electronic units that command transmission shift operation, excluding shift solenoids and shifter switches.",
       "synonyms": [
-        "Transmission Control Modules (TCM)",
         "TCM",
         "TCU",
+        "Transmission Control Modules (TCM)",
         "Transmission Computer"
       ],
       "category": {
@@ -31288,9 +31288,9 @@
       "name": "Body Control Module",
       "definition": "An electronic control unit manages operation of the body and vehicle system, excluding the input switches, wiring and actuators it connects to.",
       "synonyms": [
-        "Body & Vehicle Control Modules",
         "BCM",
         "VCM",
+        "Body & Vehicle Control Modules",
         "Chassis Control Module"
       ],
       "category": {
@@ -43852,9 +43852,9 @@
       "definition": "An ABS control module governs anti-lock braking from wheel speed and other inputs, excluding wheel speed sensors.",
       "synonyms": [
         "ABS Modules",
+        "Anti-Lock Brake Modules",
         "Electronic Brake Control Modules",
-        "EBCM",
-        "Anti-Lock Brake Modules"
+        "EBCM"
       ],
       "category": {
         "id": "FRS-C-0067",
@@ -46194,9 +46194,9 @@
       "name": "Fuel Injection Control Modules",
       "definition": "These control units manage operation of the efi and fuel injection, excluding passive sensors, wiring and separately sold actuators.",
       "synonyms": [
+        "FICM",
         "EFI & Fuel Injection Control Modules",
         "Fuel Injection Control Module",
-        "FICM",
         "EFI Control Unit",
         "Lambda Control Unit"
       ],
@@ -46754,9 +46754,9 @@
       "name": "Fuel Pump Control Modules",
       "definition": "These control units manage operation of the fuel pump, excluding passive sensors, wiring and separately sold actuators.",
       "synonyms": [
-        "Fuel Pump Controllers",
-        "FPDM",
         "FPCM",
+        "FPDM",
+        "Fuel Pump Controllers",
         "Fuel Pump Speed Controller",
         "EKPM"
       ],
@@ -51318,14 +51318,14 @@
       "name": "Vacuum Switching Valves",
       "definition": "A valve that switches vacuum between lines or opens and closes a vacuum supply.",
       "synonyms": [
-        "Vacuum Switching & Control Valves",
         "VSV",
+        "Vacuum Switching & Control Valves",
         "Vacuum Solenoid Valve",
         "Vacuum Change-Over & Solenoid Valves",
         "Vacuum Change-Over Valve",
-        "Pierburg Electric Switchover Valve",
         "3-Way Vacuum Control Solenoid",
-        "Pneumatic Switchover Valve"
+        "Pneumatic Switchover Valve",
+        "Pierburg Electric Switchover Valve"
       ],
       "category": {
         "id": "FRS-C-0015",
@@ -53072,8 +53072,8 @@
       "name": "VPOD Valves",
       "definition": "These valves open, close or meter a passage in the diesel vpod system, excluding mounting seals and external controls sold separately.",
       "synonyms": [
-        "Diesel VPOD Control Valves",
         "VPOD",
+        "Diesel VPOD Control Valves",
         "VPOD Actuator Valve",
         "Wastegate & CGI Pressure Regulator"
       ],
