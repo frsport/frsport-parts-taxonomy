@@ -12,4 +12,5 @@
 Optional sidecar files in `data/mappings/{amazon,ebay,meta,microsoft}` link FR SPORT terms to official marketplace categories. The explorer already reads these files when present. They are not stored as fields on `data/terms.json`.
 
 - **Microsoft Advertising:** official product taxonomy linked from Microsoft Advertising docs (`Taxonomy.en-US.txt` in the published taxonomy zip). Each mapping stores the official numeric `id` when the official file has one, and the official full `path`. Some official rows have a path but no id; those mappings omit `id` and do not invent one. Version metadata is in the sidecar file. A term with no good official category is left out of the file.
-- Amazon, eBay, and Meta sidecars will use the same pattern once those official trees are reviewed and shipped.
+- **Meta / Facebook:** official U.S. English Facebook product category list (`fb_product_category`). Each mapping stores the official numeric `id` (also as `category_id`) and official `path` under a `facebook` / `meta_commerce` object. Apparel and shop merchandise are not mapped to car parts unless the item is truly a vehicle accessory. A term with no good official category is left out of the file.
+- Amazon and eBay sidecars will use the same pattern once those official trees are reviewed and shipped.
