@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 8747,
+  "term_count": 8944,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -256081,6 +256081,3749 @@
         "motorcycle",
         "atv_utv",
         "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8748",
+      "name": "4WD Actuator Harness",
+      "definition": "Wiring harness that connects the vehicle electrical system to the 4WD axle disconnect or engagement actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8749",
+      "name": "4WD Actuator Pigtail",
+      "definition": "Short replacement wiring connector with bare leads spliced onto the vehicle harness to plug into a 4WD shift or axle actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8750",
+      "name": "4WD Actuator Vacuum Reservoir",
+      "definition": "Sealed vacuum storage tank that holds engine vacuum to operate vacuum-actuated 4WD axle or hub engagement mechanisms.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8751",
+      "name": "4WD Axle Actuator Cover Gaskets",
+      "definition": "Sealing gasket fitted between a 4WD axle disconnect housing and its actuator cover to prevent lubricant leaks and moisture intrusion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-8752",
+      "name": "4WD Axle Disconnect Rebuild Kit",
+      "definition": "Repair kit containing replacement internal parts such as gears, bearings, seals, or shift hardware to overhaul a 4WD front axle disconnect assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8753",
+      "name": "4WD Engagement Relay",
+      "definition": "Electrical relay that switches power to the transfer case shift motor or front axle actuator to engage and disengage four-wheel drive.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-8754",
+      "name": "4WD Hub Actuator Delete Kit",
+      "definition": "Conversion kit that replaces vacuum-operated 4WD wheel-end hub actuators with solid locking components to keep the front hubs permanently engaged.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8755",
+      "name": "4WD Hub Actuators",
+      "definition": "Wheel-end actuator mounted at the front hub that engages and disengages the axle shaft from the hub when switching between 2WD and 4WD.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8756",
+      "name": "4WD Hub Disconnect Springs",
+      "definition": "Internal coil, wave, or garter springs inside a 4WD locking hub or wheel-end disconnect that bias the locking ring between engaged and disengaged positions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8757",
+      "name": "4WD Hub Lock Solenoid Pigtail",
+      "definition": "Short replacement wiring plug with leads spliced into the vehicle harness to connect power and control signals to a 4WD hub lock solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8758",
+      "name": "4WD Indicator Lamp Connector",
+      "definition": "Replacement electrical plug or pigtail connector that links vehicle wiring to a dashboard 4WD engagement indicator light.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8759",
+      "name": "4WD Indicator Switches",
+      "definition": "Transfer case or axle-mounted electrical switch that closes a circuit to illuminate the dashboard 4WD indicator light when four-wheel drive is engaged.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8760",
+      "name": "4WD Indicator Wiring Harnesses",
+      "definition": "Dedicated wiring harness that connects the transfer case or axle 4WD indicator switch to the main chassis harness and instrument cluster.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-8761",
+      "name": "4WD Vacuum Switches",
+      "definition": "Mechanical vacuum selector valve mounted on the transfer case that routes engine vacuum to the front axle disconnect actuator when shifted into 4WD.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8762",
+      "name": "ABS Acceleration Sensor Brackets",
+      "definition": "Mounting bracket that secures an ABS or stability control lateral or longitudinal acceleration sensor to the vehicle chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8763",
+      "name": "ABS Accumulator Mounts",
+      "definition": "Support bracket or mount that secures the ABS brake pressure accumulator to the hydraulic modulator assembly or vehicle body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8764",
+      "name": "ABS Actuator Dust Covers",
+      "definition": "Protective cover or dust shield fitted over the ABS hydraulic actuator or modulator unit to keep out dirt, moisture, and road debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8765",
+      "name": "ABS Check Valves",
+      "definition": "One-way hydraulic valve in an antilock brake circuit that allows brake fluid flow in one direction while preventing reverse flow.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8766",
+      "name": "ABS Control Module Covers",
+      "definition": "Protective cover or housing shield that guards the electronic antilock brake control module against moisture, debris, and impact damage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8767",
+      "name": "ABS Control Module Mounting Bolts",
+      "definition": "Threaded bolts or screws that secure an ABS control module to the hydraulic unit or mounting bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8768",
+      "name": "ABS G-Sensors",
+      "definition": "Acceleration and deceleration sensors that measure vehicle G-force so the ABS module can detect wheel lockup.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8769",
+      "name": "ABS Hydraulic Unit Rebuild Kits",
+      "definition": "Service kits with seals, O-rings, and internal repair parts for rebuilding an ABS hydraulic control unit or modulator valve block.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8770",
+      "name": "ABS Hydraulic Valve Mounting Brackets",
+      "definition": "Brackets that support and mount an ABS hydraulic valve or modulator assembly to the chassis or firewall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8771",
+      "name": "ABS Modulator Filters",
+      "definition": "Fine inline or internal screens that filter debris from brake fluid entering the ABS modulator valve block.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8772",
+      "name": "ABS Modulator Reservoirs",
+      "definition": "Fluid tanks that store and supply brake fluid for the ABS hydraulic modulator unit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8773",
+      "name": "ABS Modulator Valves",
+      "definition": "Solenoid-controlled valves that hold, release, and reapply brake pressure during ABS activation to prevent wheel lockup.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8774",
+      "name": "ABS Pressure Delay Valves",
+      "definition": "Hydraulic valves that briefly delay brake fluid pressure buildup in an ABS circuit to balance braking or smooth ABS modulation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8775",
+      "name": "ABS Pressure Relief Valves",
+      "definition": "Valves that bleed off excess hydraulic pressure in an ABS unit to protect brake lines and internal components.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8776",
+      "name": "ABS Pump Relay",
+      "definition": "Electrical relay that switches high-current power to the ABS hydraulic pump motor when commanded by the ABS control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8777",
+      "name": "ABS Relay Mounting Brackets",
+      "definition": "Brackets or holders that mount and secure an ABS relay to the body, engine bay, or relay box.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8778",
+      "name": "ABS Sensor Hole Plugs",
+      "definition": "Blanking plugs that seal an unused ABS wheel speed sensor bore in a hub, knuckle, or axle housing to keep out dirt and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8779",
+      "name": "ABS Tone Ring Bolts",
+      "definition": "Threaded bolts or screws that fasten an ABS tone (reluctor) ring to a wheel hub, axle flange, or brake rotor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-8780",
+      "name": "ABS Wheel Speed Sensor Mounts",
+      "definition": "Brackets or holders that position and mount an ABS wheel speed sensor near the tone ring on a knuckle, hub, or axle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8781",
+      "name": "ABS Wheel Speed Sensor Retainers",
+      "definition": "Clamping sleeves, spring bushings, or retaining clips that hold an ABS wheel speed sensor securely in its bore at the proper air gap.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8782",
+      "name": "Accelerator Pedal Actuator Plug",
+      "definition": "Electrical wiring connector or pigtail that links the vehicle harness to an accelerator pedal actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8783",
+      "name": "Accelerator Pedal Position Sensor Brackets",
+      "definition": "Mounting brackets that secure an accelerator pedal position (APP) sensor to the pedal assembly or firewall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8784",
+      "name": "Accelerator Pedal Position Sensor Pigtail",
+      "definition": "Replacement wiring harness pigtail and connector plug for an accelerator pedal position (APP) sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8785",
+      "name": "Accelerator Pump Check Valves",
+      "definition": "One-way valves in a carburetor accelerator pump circuit that control fuel intake and discharge during rapid throttle opening.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-8786",
+      "name": "Accelerator Pump Cover Hardware",
+      "definition": "Screws and washers that fasten the accelerator pump diaphragm cover to a carburetor fuel bowl or body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-8787",
+      "name": "Accelerator Pump Covers",
+      "definition": "Metal cover plate on a carburetor body that encloses the accelerator pump diaphragm and supports the pump operating arm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-8788",
+      "name": "Accelerator Pump Squirter Screws",
+      "definition": "Retaining screw that secures the accelerator pump discharge nozzle to a carburetor main body and passes fuel on hollow-shank designs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-8789",
+      "name": "Accelerator Pump Transfer Tubes",
+      "definition": "Small metal tube that carries pressurized fuel from a carburetor's accelerator pump circuit to the discharge passage or opposite fuel bowl.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8790",
+      "name": "Accelerator Pump Tuning Kits",
+      "definition": "Calibration assortment of cams, discharge nozzles, springs, or diaphragms used to adjust a carburetor's accelerator pump fuel shot.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8791",
+      "name": "Accelerometer Pigtail",
+      "definition": "Replacement wiring harness connector with wire leads that plugs into a vehicle's acceleration or G-sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8792",
+      "name": "Accessory Drive Coupler Springs",
+      "definition": "Spring inside an engine accessory drive coupling that absorbs torsional shock between the drive shaft and driven accessory.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8793",
+      "name": "Accessory Drive Repair Sleeves",
+      "definition": "Thin metal wear sleeve pressed onto a grooved accessory drive shaft to restore a smooth sealing surface for the shaft seal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8794",
+      "name": "Accessory Interface Module Plug",
+      "definition": "Wiring connector or pigtail that mates the vehicle harness to an accessory interface control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8795",
+      "name": "Accumulator Cover Spacer Plate",
+      "definition": "Machined shim or spacer plate fitted between an automatic transmission accumulator cover and housing to set clearance and support the assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8796",
+      "name": "Accumulator Valve Bushing Pins",
+      "definition": "Retaining pin that locks the accumulator valve sleeve in position inside an automatic transmission valve body bore.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8797",
+      "name": "Active Differential Clutch Pump",
+      "definition": "Hydraulic pump that generates fluid pressure to engage and modulate the clutch pack in an electronically controlled differential.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8798",
+      "name": "Active Engine Mount Connectors",
+      "definition": "Electrical connector or pigtail that links the vehicle wiring harness to an electronically controlled engine mount solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8799",
+      "name": "Active Engine Mount Controllers",
+      "definition": "Electronic control module that varies active engine mount stiffness based on engine speed, load, and vibration inputs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8800",
+      "name": "Active Engine Mount Module Pigtail",
+      "definition": "Replacement wiring connector with leads that plugs into the active engine mount control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8801",
+      "name": "Active Exhaust Actuator Covers",
+      "definition": "Protective cover or heat shield fitted over an active exhaust valve actuator motor to guard against heat, moisture, and road debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0016",
+        "name": "Exhaust Systems"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8802",
+      "name": "Active Exhaust Vacuum Reservoirs",
+      "definition": "Vacuum storage canister that maintains steady vacuum supply to operate vacuum-actuated exhaust bypass valves under low engine vacuum.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0016",
+        "name": "Exhaust Systems"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8803",
+      "name": "Active Exhaust Valve Cables",
+      "definition": "Mechanical control cable linking a remote servo motor or lever to open and close an active exhaust bypass valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0016",
+        "name": "Exhaust Systems"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-8804",
+      "name": "Active Exhaust Valve Switch",
+      "definition": "Driver-operated electrical switch used to open, close, or toggle modes on an active exhaust valve or electric exhaust cutout.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-8805",
+      "name": "Active Grille Shutter Actuator",
+      "definition": "Electric motor assembly that opens and closes front grille shutter louvers to balance radiator airflow and aerodynamic drag.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8806",
+      "name": "Active Grille Shutter Wiring Harness",
+      "definition": "Wiring harness that carries power and control signals from the vehicle electrical system to the active grille shutter actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8807",
+      "name": "Active Hood Actuator Reinforcement Plate",
+      "definition": "Structural backing plate that reinforces the mounting point for a pedestrian-protection active hood lift actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8808",
+      "name": "Active Hood Lift Actuators",
+      "definition": "Actuator at the hood hinge that rapidly raises the rear of the hood during a pedestrian impact to create energy-absorbing clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8809",
+      "name": "Active Motor Mount Module Brackets",
+      "definition": "Mounting bracket that secures the electronic control module for an active engine mount system to the vehicle chassis or body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8810",
+      "name": "Active Noise Cancellation Module Covers",
+      "definition": "Protective cover or shield that guards the active noise cancellation control module against physical damage and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8811",
+      "name": "Active Noise Cancellation Modules",
+      "definition": "Electronic control module that processes cabin microphone signals and outputs phase-inverted audio to cancel engine and road noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8812",
+      "name": "Active Spoiler Control Module",
+      "definition": "Electronic control module that deploys and adjusts an active rear spoiler based on vehicle speed, braking, or driver input.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8813",
+      "name": "Active Sway Bar Fluid Level Sensors",
+      "definition": "Level sensor in a hydraulic active sway bar reservoir that monitors fluid level and alerts the control system when fluid is low.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8814",
+      "name": "Active Sway Bar Vent Hoses",
+      "definition": "Breather hose that vents air and relieves pressure from an active sway bar actuator or hydraulic reservoir while keeping out moisture and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0060",
+        "name": "Sway Bars & Braces"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8815",
+      "name": "Actuator Feed Limit Valve",
+      "definition": "Hydraulic spool valve in an automatic transmission valve body that regulates and limits supply oil pressure feeding shift and pressure control solenoids.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8816",
+      "name": "Adaptive Cruise Radar Covers",
+      "definition": "Radar-transparent exterior trim cover in the front bumper or grille that shields the adaptive cruise control radar sensor from debris and weather.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8817",
+      "name": "Add-On Blind Spot Mirrors",
+      "definition": "Small auxiliary convex mirror that attaches to a side view mirror to expand visibility in adjacent blind spots.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8818",
+      "name": "Adhesive Gun Cartridge Adapters",
+      "definition": "Conversion adapter that lets an adhesive dispensing gun accept a different cartridge size or mix ratio.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0144",
+        "name": "Hand & Power Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8819",
+      "name": "Adjustable Pedal Memory Module Plug",
+      "definition": "Replacement electrical connector or pigtail that plugs the vehicle wiring harness into the power-adjustable pedal memory control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8820",
+      "name": "Adjustable Pedal Motor Pigtail",
+      "definition": "Pre-wired electrical connector pigtail that delivers power from the vehicle harness to the drive motor of a power-adjustable pedal assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8821",
+      "name": "Adjustable Pedal Position Sensor Pigtail",
+      "definition": "Pre-wired electrical connector pigtail that links the vehicle harness to the travel position sensor on a power-adjustable pedal assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8822",
+      "name": "Aftertreatment Control Module Harness",
+      "definition": "Wiring harness that connects the diesel exhaust aftertreatment control module to its power supply, vehicle network, and emissions sensors or actuators.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8823",
+      "name": "Aftertreatment Fuel Dosing Module",
+      "definition": "Emissions dosing module that meters and regulates diesel fuel injected into the exhaust stream to support diesel particulate filter regeneration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8824",
+      "name": "Air Box Mounting Bracket",
+      "definition": "Support bracket that secures the air cleaner housing to the vehicle chassis, core support, or engine.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0007",
+        "name": "Air Boxes & Ducts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8825",
+      "name": "Air Brake Air Management Modules",
+      "definition": "Integrated control and distribution module that regulates, protects, and routes compressed air across the circuits of an air brake system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8826",
+      "name": "Air Brake Alcohol Feed Hoses",
+      "definition": "Hose that carries air brake antifreeze from an alcohol reservoir or evaporator into the air brake supply line to prevent moisture freeze-up.",
+      "synonyms": [
+        "Air Brake Alcohol Feed Hose"
+      ],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8827",
+      "name": "Air Brake Application Valve Covers",
+      "definition": "Protective cover or cap that encloses an air brake application valve housing to keep out dirt, moisture, and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8828",
+      "name": "Air Brake Application Valve Mounting Adapters",
+      "definition": "Mounting plate or adapter used to secure an air brake application (foot treadle) valve to the cab floor or firewall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8829",
+      "name": "Air Brake Application Valve Springs",
+      "definition": "Internal coil spring inside an air brake application valve that provides graduating resistance and returns the valve when the brake pedal is released.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8830",
+      "name": "Air Brake Balance Valves",
+      "definition": "Pneumatic valve that regulates and equalizes air pressure between air brake circuits or axles for balanced braking.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8831",
+      "name": "Air Brake Boosters",
+      "definition": "Pneumatic booster unit that uses compressed air pressure to multiply pedal force and assist brake actuation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8832",
+      "name": "Air Brake Chamber Clamp Rings",
+      "definition": "Formed steel band clamp that secures the two halves of an air brake chamber housing together and seals the internal diaphragm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8833",
+      "name": "Air Brake Chamber Stroke Sensors",
+      "definition": "Electronic sensor mounted on an air brake chamber that monitors pushrod travel to detect out-of-adjustment or dragging brakes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8834",
+      "name": "Air Brake Compressor Coolant Lines",
+      "definition": "Coolant supply or return hoses and lines that circulate engine coolant through a water-cooled air brake compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8835",
+      "name": "Air Brake Compressor Crankshaft Bearing Sleeves",
+      "definition": "Cylindrical bearing sleeve or bushing that supports and guides the crankshaft journal inside an air brake compressor housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8836",
+      "name": "Air Brake Compressor Discharge Fittings",
+      "definition": "High-temperature threaded or compression fitting that connects an air brake compressor outlet port to the compressed air discharge line.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8837",
+      "name": "Air Brake Compressor Drive Gears",
+      "definition": "Toothed gear mounted on an air brake compressor crankshaft that meshes with the engine gear train to drive the compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8838",
+      "name": "Air Brake Compressor Gaskets",
+      "definition": "Sealing gasket for an air brake compressor mounting flange, cylinder head, or housing joint to prevent air, oil, or coolant leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8839",
+      "name": "Air Brake Compressor Intake Hoses",
+      "definition": "Flexible suction hose that supplies filtered air from the engine intake system to the inlet port of an air brake compressor.",
+      "synonyms": [
+        "Air Brake Compressor Intake Hose"
+      ],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8840",
+      "name": "Air Brake Compressor Intake Valve Springs",
+      "definition": "Small return spring inside an air brake compressor cylinder head that seats and closes the inlet valve during the compression stroke.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8841",
+      "name": "Air Brake Compressor Main Bearings",
+      "definition": "Crankshaft main bearing that supports the rotating crankshaft inside an air brake compressor crankcase.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8842",
+      "name": "Air Brake Compressor Oil Line Fittings",
+      "definition": "Threaded fitting or adapter that connects an engine oil supply or return line to an air brake compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8843",
+      "name": "Air Brake Compressor Oil Lines",
+      "definition": "Oil feed or return hose or tube that supplies pressurized engine oil to lubricate an air brake compressor and drains it back to the crankcase.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8844",
+      "name": "Air Brake Compressor Rod Bearings",
+      "definition": "Connecting rod bearing shell that rides between the crankshaft journal and connecting rod inside an air brake compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8845",
+      "name": "Air Brake Compressor Safety Valve Kits",
+      "definition": "Service kit containing replacement spring, seat, and sealing parts to rebuild an air brake compressor pressure relief safety valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8846",
+      "name": "Air Brake Compressor Wrist Pins",
+      "definition": "Hardened steel pin that connects the piston to the connecting rod inside an air brake compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8847",
+      "name": "Air Brake Dryer Desiccant Retainers",
+      "definition": "Retainer plate or holder that secures the desiccant bed or cartridge inside an air brake dryer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8848",
+      "name": "Air Brake Dryer Seals",
+      "definition": "O-rings, gaskets, and seals that prevent air and moisture leaks at the housing, end cover, and internal passages of an air brake dryer.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8849",
+      "name": "Air Brake Gauge Lines",
+      "definition": "Air line or hose that carries brake system air pressure to the dashboard air pressure gauge.",
+      "synonyms": [
+        "Air Brake Gauge Line"
+      ],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8850",
+      "name": "Air Brake Governor Caps",
+      "definition": "Protective end cap or cover that shields the pressure adjustment mechanism on an air brake compressor governor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8851",
+      "name": "Air Brake Hold Valves",
+      "definition": "Valve that traps and maintains air pressure in an air brake circuit to keep the brakes applied until released.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8852",
+      "name": "Air Brake Hose Bracket Bolts",
+      "definition": "Threaded bolt or screw used to fasten an air brake hose support or coupling bracket to the frame or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8853",
+      "name": "Air Brake Hose Certification Labels",
+      "definition": "Compliance or approval identification label applied to an air brake hose assembly to verify regulatory certification.",
+      "synonyms": [
+        "Air Brake Hose Certification Label"
+      ],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8854",
+      "name": "Air Brake Hydraulic Adjuster Cylinders",
+      "definition": "Hydraulic cylinder that adjusts brake shoe or lining clearance in an air-over-hydraulic or heavy-duty air brake system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8855",
+      "name": "Air Brake Line Filters",
+      "definition": "Inline filter installed in an air brake line to trap dirt, scale, and debris before they reach valves or brake chambers.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8856",
+      "name": "Air Brake Line Fittings",
+      "definition": "Threaded, compression, or push-to-connect fittings and adapters that join air brake hoses, tubing, and pneumatic ports.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8857",
+      "name": "Air Brake Management Unit Mounts",
+      "definition": "Mounting bracket or support that secures an air brake management unit (AMU) to the vehicle frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8858",
+      "name": "Air Brake Management Unit Valves",
+      "definition": "Control valve or valve module for an air brake management unit (AMU) that regulates and distributes compressed air to brake circuits.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8859",
+      "name": "Air Brake Manifold Control Valves",
+      "definition": "Multi-function control valve integrated into a manifold body to route and regulate air pressure across brake circuits.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8860",
+      "name": "Air Brake Pressure Limiting Valves",
+      "definition": "Valve that reduces or caps the maximum air pressure delivered to a specific air brake circuit or axle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8861",
+      "name": "Air Brake Pressure Protection Valve Filters",
+      "definition": "Inlet filter screen or element that keeps dirt and debris out of an air brake pressure protection valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8862",
+      "name": "Air Brake Pressure Protection Valves",
+      "definition": "Valve that closes off auxiliary air circuits when pressure drops below a set threshold to preserve primary air brake pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8863",
+      "name": "Air Brake Pressure Relief Valves",
+      "definition": "Spring-loaded safety pop-off valve on an air tank, dryer, or compressor that vents excess pressure to protect the air brake system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8864",
+      "name": "Air Brake Pushrod Boots",
+      "definition": "Flexible dust boot that seals around an air brake chamber pushrod to keep dirt and moisture out of the actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8865",
+      "name": "Air Brake Quick Release Valves",
+      "definition": "Pneumatic valve near the wheels that rapidly vents air from brake chambers to speed up brake release.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8866",
+      "name": "Air Brake Relay Emergency Valves",
+      "definition": "Trailer air brake valve that relays reservoir air for faster service braking and automatically applies emergency brakes if supply pressure drops.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8867",
+      "name": "Air Brake Reservoir Valves",
+      "definition": "Valve mounted on an air brake storage tank to control charging, supply flow, or pressure protection at the reservoir.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8868",
+      "name": "Air Brake Shutoff Valves",
+      "definition": "Manual isolation valve in an air brake circuit that shuts off compressed air flow to a trailer line or subsystem.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8869",
+      "name": "Air Brake Solenoid Valves",
+      "definition": "Electrically actuated pneumatic valve that opens or closes compressed air passages in an air brake control circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8870",
+      "name": "Air Brake Tank Fill Valve Caps",
+      "definition": "Protective cap that covers an air brake reservoir charging valve to keep dirt and moisture out of the valve core.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8871",
+      "name": "Air Brake Tank Mounting U-Bolts",
+      "definition": "Threaded U-shaped bolt that clamps a cylindrical air brake reservoir tank to its mounting brackets or saddles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8872",
+      "name": "Air Brake Toggle Valves",
+      "definition": "Manual lever-operated air valve mounted on a dash or panel to switch compressed air flow in a brake or auxiliary circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8873",
+      "name": "Air Brake Valve Identification Plates",
+      "definition": "Labeled legend plate mounted at an air brake control valve or handle to mark its function and operating positions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8874",
+      "name": "Air Brake Valves",
+      "definition": "Pneumatic control valve that meters, directs, or exhausts compressed air pressure in a heavy-duty air brake system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8875",
+      "name": "Air Cleaner Breather Grommets",
+      "definition": "Rubber grommet that seals the crankcase breather hose or vent fitting opening in an air cleaner housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0007",
+        "name": "Air Boxes & Ducts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-8876",
+      "name": "Air Cleaner Flap Vacuum Motors",
+      "definition": "Vacuum diaphragm actuator on an air cleaner snorkel that opens and closes the flap door to blend warm and cool intake air.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0007",
+        "name": "Air Boxes & Ducts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8877",
+      "name": "Air Cleaner Temperature Sensor Retainers",
+      "definition": "Push-on retaining clip that secures a thermostatic temperature sensor or vacuum switch inside an air cleaner housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8878",
+      "name": "Air Cleaner Thermostatic Vacuum Switch",
+      "definition": "Bimetallic vacuum valve inside an air cleaner housing that regulates vacuum to the snorkel flap motor based on intake air temperature.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0007",
+        "name": "Air Boxes & Ducts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8879",
+      "name": "Air Compressor Receiver Tanks",
+      "definition": "Pressurized steel storage tank that holds compressed air for a shop air compressor system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8880",
+      "name": "Air Compressor Vibration Pads",
+      "definition": "Rubber isolation pad placed under a shop air compressor's feet or base to dampen vibration and reduce noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8881",
+      "name": "Air Deflector Actuator Brackets",
+      "definition": "Mounting bracket that secures an active air dam or radiator air deflector actuator motor to the front bumper or core support.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8882",
+      "name": "Air Deflector Mounting Kit",
+      "definition": "Set of brackets, clips, and mounting hardware used to attach an exterior rear liftgate, hatch, or window air deflector to the body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0081",
+        "name": "Wings & Spoilers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8883",
+      "name": "Air Disc Brake Adjuster Caps",
+      "definition": "Protective cap or plug that seals the manual adjuster port on an air disc brake caliper against water and road debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8884",
+      "name": "Air Disc Brake Calipers",
+      "definition": "Air-actuated disc brake caliper assembly for heavy-duty trucks and trailers that clamps pads against the rotor via a pneumatic chamber.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8885",
+      "name": "Air Dryer Backpressure Valves",
+      "definition": "Valve in a commercial air brake dryer that regulates backpressure to maintain proper airflow and desiccant purge operation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8886",
+      "name": "Air Dryer Purge Mufflers",
+      "definition": "Exhaust silencer mounted on an air brake dryer purge port to reduce noise when accumulated moisture and compressed air are vented.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8887",
+      "name": "Air Dryer Silencer Mounts",
+      "definition": "Mounting bracket or support that secures an air brake dryer exhaust silencer to the dryer housing or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8888",
+      "name": "Air Dryer Solenoids",
+      "definition": "Electrically actuated solenoid valve on an air brake dryer that controls airflow for the purge and regeneration cycle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8889",
+      "name": "Air Dryer Turbo Cutoff Valves",
+      "definition": "Valve in an air brake dryer that blocks compressor supply air during the purge cycle to prevent loss of turbocharger boost pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8890",
+      "name": "Air File Sanding Shoes",
+      "definition": "Replaceable backing plate that attaches to a pneumatic straight-line air file sander to clamp and support sanding sheets during bodywork.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0149",
+        "name": "Painting, Welding & Fabrication"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8891",
+      "name": "Air Filter Restriction Gauge Bracket",
+      "definition": "Mounting bracket that secures an air filter restriction indicator gauge to an air cleaner housing, firewall, or engine bay surface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0007",
+        "name": "Air Boxes & Ducts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8892",
+      "name": "Air Filter Restriction Gauge Fittings",
+      "definition": "Hose fittings, couplers, or adapters that connect an air filter restriction indicator gauge to an air cleaner housing or intake duct port.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0007",
+        "name": "Air Boxes & Ducts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8893",
+      "name": "Air Hammer Chisel Retainers",
+      "definition": "Retainer spring or quick-change chuck that threads onto a pneumatic air hammer barrel to hold chisels and bits in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0144",
+        "name": "Hand & Power Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-8894",
+      "name": "Air Hammer Tie Rod Sleeve Breakers",
+      "definition": "Pneumatic air hammer attachment shaped to engage and break loose seized steering tie rod adjusting sleeves during alignment service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8895",
+      "name": "Air Horn Compressor Wiring Harness",
+      "definition": "Pre-assembled wiring harness, typically with a relay and fuse protection, that supplies switched power to an air horn compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0155",
+        "name": "Horns & Alarms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8896",
+      "name": "Air Horn Hose",
+      "definition": "Pneumatic tubing or hose that carries compressed air between an air horn compressor, reservoir tank, valve, and horn trumpets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0155",
+        "name": "Horns & Alarms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8897",
+      "name": "Air Horn Manifold",
+      "definition": "Multi-port pneumatic distribution block that splits compressed air supply to multiple air horn trumpets, valves, or accessories.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0155",
+        "name": "Horns & Alarms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8898",
+      "name": "Air Horn Pressure Regulator",
+      "definition": "Inline pneumatic regulator that controls and stabilizes compressed air pressure supplied from a tank or compressor to an air horn system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0155",
+        "name": "Horns & Alarms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8899",
+      "name": "Air Horn Reservoir Tank",
+      "definition": "Pressurized air storage tank that holds compressed air from a compressor to supply high-volume airflow for operating air horns.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0155",
+        "name": "Horns & Alarms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8900",
+      "name": "Air Hose Extension Kits",
+      "definition": "Shop air hose kit with fittings used to extend the reach of a compressed air line from a compressor to tools or equipment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-8901",
+      "name": "Air Hose Hanger Slide Bar Isolator",
+      "definition": "Rubber or polymer cushion bushing fitted to a tractor-trailer air hose slide bar to dampen vibration and prevent metal wear or chafing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8902",
+      "name": "Air Hose Protective Sleeves",
+      "definition": "Abrasion-resistant sleeve or cover wrapped around a shop air compressor hose to protect it from wear, heat, and sharp surfaces.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8903",
+      "name": "Air Injection Pressure Regulators",
+      "definition": "Regulating valve in a secondary air injection system that controls the air pressure delivered from the smog pump to the exhaust or catalytic converter.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8904",
+      "name": "Air Injection Vacuum Delay Valves",
+      "definition": "Inline vacuum restrictor valve in a secondary air injection emissions circuit that delays vacuum actuation of the diverter or bypass valve during load changes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8905",
+      "name": "Air Injection Valve Mounting Flanges",
+      "definition": "Metal mounting flange or plate that secures a secondary air injection valve to the exhaust manifold, cylinder head, or air pipe.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8906",
+      "name": "Air Injection Valve O-Rings",
+      "definition": "Elastomer O-ring that seals the mounting joint of a secondary air injection control valve against air and exhaust leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8907",
+      "name": "Air Intake Tube Grommets",
+      "definition": "Rubber grommet that seals a sensor, breather, or pass-through port in an air intake tube or turbo inlet duct.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0004",
+        "name": "Intake Tubes & Hoses"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8908",
+      "name": "Air Line Filter Rebuild Kits",
+      "definition": "Service kit with replacement seals, O-rings, or filter components used to rebuild a shop compressed-air line filter.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8909",
+      "name": "Air Line FRL Mounting Bracket",
+      "definition": "Wall or panel mounting bracket that secures a shop compressed-air filter-regulator-lubricator (FRL) assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-8910",
+      "name": "Air Line Lockout Valve",
+      "definition": "Lockable shutoff and dump valve that isolates a compressed-air line and vents downstream pressure for safe servicing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8911",
+      "name": "Air Line Oiler Bowl Guards",
+      "definition": "Protective metal cage or shield fitted around the reservoir bowl of a compressed-air line lubricator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8912",
+      "name": "Air Line Oiler Bowl Seals",
+      "definition": "Replacement O-ring or gasket that seals the oil reservoir bowl to the body of a compressed-air line lubricator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8913",
+      "name": "Air Line Reducer Fittings",
+      "definition": "Threaded pneumatic adapter or reducing bushing that connects compressed-air line ports or fittings of different sizes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8914",
+      "name": "Air Locker Exhaust Valve",
+      "definition": "Purge valve that vents compressed air from an air-actuated locking differential circuit when the locker is disengaged.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8915",
+      "name": "Air Locker Seal Housing",
+      "definition": "Machined collar that holds the seals transferring compressed air from the supply line into a rotating air-actuated locking differential carrier.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8916",
+      "name": "Air Locker Solenoid Valves",
+      "definition": "Electric pneumatic solenoid valve that directs compressed air to engage an air-actuated locking differential and vents air to release it.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8917",
+      "name": "Air Locker Switch Bracket",
+      "definition": "Mounting bracket that secures the cab control switch for an air-actuated locking differential.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8918",
+      "name": "Air Management Unit Solenoids",
+      "definition": "Electro-pneumatic solenoid valve inside a vehicle air brake management unit (AMU) that regulates compressed air distribution.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8919",
+      "name": "Air Pan Foam Seals",
+      "definition": "Compressible foam seal that closes the gap between a carburetor air pan and the underside of the hood to channel cool outside air into the intake.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0007",
+        "name": "Air Boxes & Ducts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8920",
+      "name": "Air Parking Brake Control Valves",
+      "definition": "Dash-mounted push-pull pneumatic valve that applies and releases air-operated parking brakes on a commercial truck or tractor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8921",
+      "name": "Air Parking Brake DRL Cutoff Switch Pigtail",
+      "definition": "Replacement wiring connector pigtail for the air parking brake switch that disables daytime running lights when the parking brake is applied.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8922",
+      "name": "Air Parking Brake Valve Plug",
+      "definition": "Plug that seals an unused port or service opening on a dash-mounted air parking brake control valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8923",
+      "name": "Air Pressure Regulators",
+      "definition": "Adjustable valve installed on an air compressor outlet or shop air line to reduce and maintain steady working pressure for pneumatic tools.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-8924",
+      "name": "Air Regulator Knob Locks",
+      "definition": "Tamper-resistant clamp or locking collar that secures a compressed-air regulator knob to prevent unintended pressure adjustments.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-8925",
+      "name": "Air Regulator Panel Nuts",
+      "definition": "Threaded mounting nut that secures a compressed air regulator body through a panel or bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-8926",
+      "name": "Air Ride Compressor Filter Retainers",
+      "definition": "Clip, clamp, or retaining ring that secures the intake filter element or housing onto an air suspension compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8927",
+      "name": "Air Ride Compressor Filters",
+      "definition": "Intake filter element that keeps dust and debris out of an air suspension compressor pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8928",
+      "name": "Air Ride Compressor Rebuild Kits",
+      "definition": "Service kit with replacement seals, piston rings, gaskets, or wear parts to overhaul an air suspension compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8929",
+      "name": "Air Sander Inlet Tubes",
+      "definition": "Replacement air supply tube that channels compressed air into a pneumatic sander body.",
+      "synonyms": [
+        "Air Sander Inlet Tube"
+      ],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0144",
+        "name": "Hand & Power Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8930",
+      "name": "Air Sander Valve Springs",
+      "definition": "Return spring that closes the throttle air valve inside a pneumatic sander when the trigger is released.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0144",
+        "name": "Hand & Power Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-8931",
+      "name": "Air Seat Fittings",
+      "definition": "Pneumatic hose fittings and connectors that plumb compressed air lines to an air-ride suspension seat.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0096",
+        "name": "Seats & Mounts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8932",
+      "name": "Air Shock Lines",
+      "definition": "Flexible air tubing and fill hoses that connect air-adjustable shock absorbers to an inflation valve or compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0062",
+        "name": "Shocks & Struts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8933",
+      "name": "Air Spring Seals",
+      "definition": "O-rings and sealing rings that maintain an airtight seal at the end caps, bead, or ports of a suspension air spring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8934",
+      "name": "Air Suspension Compressor Mount Bushings",
+      "definition": "Vibration-damping rubber bushings or isolators that cushion an air suspension compressor on its mounting bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8935",
+      "name": "Air Suspension Compressor Pigtails",
+      "definition": "Pre-wired electrical connector plug used to repair or replace the wiring connection at an air suspension compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8936",
+      "name": "Air Suspension Emergency Buffer Kits",
+      "definition": "Temporary support blocks installed on the suspension to hold ride height and allow limp-home driving if an air spring loses pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8937",
+      "name": "Air Suspension Leveling Links",
+      "definition": "Linkage rod connecting the axle or control arm to a ride height sensor or leveling valve to regulate air suspension height.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8938",
+      "name": "Air Suspension Line Fittings",
+      "definition": "Pneumatic push-to-connect or compression fittings that join air supply lines to air springs, valves, tanks, or compressors.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8939",
+      "name": "Air Suspension Line Grommets",
+      "definition": "Protective rubber grommets that cushion and prevent chafing where air suspension tubing passes through frame or body holes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8940",
+      "name": "Air Suspension Lines",
+      "definition": "Tubing and supply hoses that carry compressed air between the compressor, valve block, tank, and air springs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8941",
+      "name": "Air Suspension Solenoid Seals",
+      "definition": "O-rings or sealing rings that prevent air leaks where a solenoid valve seats in an air spring or valve block.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8942",
+      "name": "Air Suspension Warning Light Bypass Kits",
+      "definition": "Electronic bypass module or resistor kit that disables the dashboard air-suspension fault light after converting to coil springs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8943",
+      "name": "Air Suspension Wear Pad Hardware",
+      "definition": "Mounting bolts, nuts, and washers used to secure wear pads or wear plates on an air suspension assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-8944",
+      "name": "Air Tank Drain Cable Brackets",
+      "definition": "Mounting bracket that secures the pull cable for an air brake reservoir drain valve to the chassis or frame rail.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
         "rv"
       ]
     }
