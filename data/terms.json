@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 12052,
+  "term_count": 12238,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -124391,7 +124391,8 @@
         "Transmission Valve Bore Plugs",
         "accumulator valve plug",
         "clutch regulator end plug",
-        "clutch piston exhaust valve plug"
+        "clutch piston exhaust valve plug",
+        "Transmission Valve Body End Plugs"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -180670,7 +180671,8 @@
       "synonyms": [
         "Transmission Range Switch Seal",
         "Neutral Start Switch Gasket",
-        "Inhibitor Switch Seal"
+        "Inhibitor Switch Seal",
+        "Transmission Range Sensor Seals"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -208842,7 +208844,8 @@
         "Neutral safety switch connector",
         "Gear position sensor plug",
         "Park neutral switch pigtail",
-        "Selector position switch connector"
+        "Selector position switch connector",
+        "Transmission Range Sensor Connectors"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -210480,7 +210483,8 @@
       "synonyms": [
         "Valve body spring clip",
         "Transmission valve spring retainer",
-        "Converter clutch valve spring clip"
+        "Converter clutch valve spring clip",
+        "Transmission Valve Body Spring Retainers"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -212120,7 +212124,8 @@
       "synonyms": [
         "Transmission dropping resistor",
         "Line pressure solenoid resistor",
-        "Transmission upshift resistor"
+        "Transmission upshift resistor",
+        "Transmission Line Pressure Resistor"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -212801,7 +212806,8 @@
       "synonyms": [
         "Band servo piston spring",
         "Servo apply spring",
-        "Servo piston return spring"
+        "Servo piston return spring",
+        "Transmission Servo Piston Springs"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -319175,6 +319181,3418 @@
       "subcategory": {
         "id": "FRS-C-0055",
         "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12053",
+      "name": "Transmission Connector Sleeve Seals",
+      "definition": "Seals and O-rings that fit around a transmission bulkhead or mechatronic electrical connector sleeve to prevent transmission fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12054",
+      "name": "Transmission Control Module Mounting Bolts",
+      "definition": "Threaded bolts or screws that secure the transmission control module to its mounting bracket, chassis, or transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12055",
+      "name": "Transmission Control Module Plugs",
+      "definition": "Multi-pin wiring harness connectors or pigtails that plug into the transmission control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12056",
+      "name": "Transmission Control Relays",
+      "definition": "Electrical relays that supply switched power to the transmission control module and shift solenoids.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12057",
+      "name": "Transmission Controlled Spark Switches",
+      "definition": "Transmission-mounted electrical switches that signal high-gear engagement to control distributor vacuum spark advance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12058",
+      "name": "Transmission Cooler Bypass Valve Seals",
+      "definition": "O-rings and gaskets that seal a transmission cooler thermal or pressure bypass valve body and ports against fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12059",
+      "name": "Transmission Cooler Line Compression Fittings",
+      "definition": "Compression-style fluid fittings that join or adapt metal transmission cooler lines to coolers, radiators, or mating tubing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12060",
+      "name": "Transmission Cooler Mounting Brackets",
+      "definition": "Brackets that mount and support a transmission oil cooler on the radiator core support, frame, or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12061",
+      "name": "Transmission Cooler Pumps",
+      "definition": "Auxiliary electric or mechanical pumps that circulate transmission or gearbox fluid through an external oil cooler.",
+      "synonyms": [
+        "Transmission Cooler Pump"
+      ],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12062",
+      "name": "Transmission Cooler Pump Mounting Clamps",
+      "definition": "Band or billet clamps that secure an external transmission oil cooler pump to a chassis rail, frame tube, or mounting surface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12063",
+      "name": "Transmission Dipstick Tube Adapters",
+      "definition": "Fittings or sleeves that adapt a transmission dipstick or filler tube to the fill port in the transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12064",
+      "name": "Transmission Dipstick Tube Brackets",
+      "definition": "Support brackets that anchor a transmission dipstick or filler tube to the bellhousing, engine, or firewall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12065",
+      "name": "Transmission Drum Spacer Rings",
+      "definition": "Internal spacer rings that set axial clearance and positioning for a clutch or reaction drum inside an automatic transmission.",
+      "synonyms": [
+        "Transmission Drum Spacer Ring"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12066",
+      "name": "Transmission Filter Bypass Valves",
+      "definition": "Pressure-relief valves that let transmission fluid bypass a restricted or cold filter to maintain fluid flow.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0111",
+        "name": "Fuel, Transmission & Coolant Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12067",
+      "name": "Transmission Filter Hoses",
+      "definition": "Fluid hoses that route automatic transmission fluid between the transmission and an external or inline transmission filter.",
+      "synonyms": [
+        "Transmission Filter Hose"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12068",
+      "name": "Transmission Filter Housing Seals",
+      "definition": "O-rings or gaskets that seal the cap, canister, or base of a transmission filter housing against fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0111",
+        "name": "Fuel, Transmission & Coolant Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12069",
+      "name": "Transmission Filter Housings",
+      "definition": "Canister or mount housings that enclose a replaceable transmission filter element and connect it to the fluid circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0111",
+        "name": "Fuel, Transmission & Coolant Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12070",
+      "name": "Transmission Filter Mounting Bolts",
+      "definition": "Threaded bolts or screws that secure an internal transmission filter to the valve body or fasten a transmission filter housing to its mount.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12071",
+      "name": "Transmission Filter Mounting Brackets",
+      "definition": "Support brackets that mount an external or remote transmission filter housing to the chassis, firewall, or transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0111",
+        "name": "Fuel, Transmission & Coolant Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12072",
+      "name": "Transmission Filter Retaining Clips",
+      "definition": "Retaining clip that secures an automatic transmission fluid filter to the valve body or transmission housing so it stays seated during operation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12073",
+      "name": "Transmission Filter Spacers",
+      "definition": "Spacer installed between the transmission valve body and fluid filter to extend the filter pickup lower into a deeper transmission pan.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0111",
+        "name": "Fuel, Transmission & Coolant Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12074",
+      "name": "Transmission Fluid Baffle",
+      "definition": "Internal plate inside a transmission case or pan that controls fluid slosh and windage to keep transmission fluid near the pickup and reduce aeration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12075",
+      "name": "Transmission Fluid Filler Caps",
+      "definition": "Removable cap or plug that seals the transmission fill port or filler tube to retain fluid and keep dirt and moisture out.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12076",
+      "name": "Transmission Fluid Level Control Valve",
+      "definition": "Internal valve that regulates automatic transmission fluid level by controlling fluid flow between the sump and auxiliary chambers.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12077",
+      "name": "Transmission Fluid Level Thermostats",
+      "definition": "Temperature-actuated valve in an automatic transmission that opens or closes as fluid warms up to regulate sump fluid level.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12078",
+      "name": "Transmission Fluid Reservoir",
+      "definition": "Tank or reservoir that stores transmission or gearbox fluid and supplies the lubrication or hydraulic circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12079",
+      "name": "Transmission Fluid Temperature Sensor Seals",
+      "definition": "O-ring, gasket, or crush seal that prevents fluid leaks where the transmission fluid temperature sensor mounts into the case or cooler line.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12080",
+      "name": "Transmission Fluid Temperature Switches",
+      "definition": "Temperature-actuated electrical switch mounted in the transmission or cooler circuit that opens or closes at a set fluid temperature to trigger a warning light, fan, or control input.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12081",
+      "name": "Transmission Gear Carrier Gaskets",
+      "definition": "Gasket that seals the mating joint between a transmission gear carrier housing and the transmission case to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12082",
+      "name": "Transmission Governor Bushings",
+      "definition": "Cylindrical sleeve bushing inside an automatic transmission that supports and aligns the rotating governor assembly or governor shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12083",
+      "name": "Transmission Governor Cover",
+      "definition": "Removable cover or cap on an automatic transmission case that encloses and seals the governor bore while allowing access for service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12084",
+      "name": "Transmission Governor Gear",
+      "definition": "Gear driven by the transmission output shaft that spins the automatic transmission governor assembly in proportion to vehicle speed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12085",
+      "name": "Transmission Governor Screen",
+      "definition": "Fine-mesh strainer screen installed in the automatic transmission governor oil passage to trap debris before it can jam the governor valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12086",
+      "name": "Transmission Governor Thrust Caps",
+      "definition": "End cap on the automatic transmission governor shaft that controls axial endplay and absorbs thrust loads as the governor rotates.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12087",
+      "name": "Transmission Governor Valve",
+      "definition": "Centrifugally actuated spool valve in a hydraulic automatic transmission that modulates governor fluid pressure with vehicle speed to control shift timing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12088",
+      "name": "Transmission Heat Shield Bolts",
+      "definition": "Threaded mounting bolts or screws that fasten a heat shield to the transmission case or adjacent underbody brackets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12089",
+      "name": "Transmission Heat Shields",
+      "definition": "Metal or insulated thermal barrier mounted near the transmission case or linkage to block radiant heat from nearby exhaust components.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12090",
+      "name": "Transmission Input Shaft Check Valve",
+      "definition": "One-way hydraulic check valve inside an automatic transmission input or turbine shaft that controls fluid direction and prevents drainback.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12091",
+      "name": "Transmission Input Shafts",
+      "definition": "Primary transmission shaft that transfers engine torque from the clutch or torque converter into the transmission gearset.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-12092",
+      "name": "Transmission Installation Kits",
+      "definition": "Bundled kit of mounting hardware, seals, and small components needed to install a transmission into a vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12093",
+      "name": "Transmission Intermediate Shaft",
+      "definition": "Internal transmission shaft that transfers torque between the input section, planetary gearsets or clutches, and the output shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12094",
+      "name": "Transmission Intermediate Shaft Seals",
+      "definition": "Sealing ring or oil seal fitted on a transmission intermediate shaft to contain fluid and maintain hydraulic pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12095",
+      "name": "Transmission Kickdown Cable Seals",
+      "definition": "Rubber grommet or O-ring seal that prevents fluid leaks where the kickdown or TV cable housing enters the transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12096",
+      "name": "Transmission Kickdown Linkage Bushings",
+      "definition": "Bushing or grommet at the pivot end of an automatic transmission kickdown rod that eliminates play and ensures smooth downshift actuation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12097",
+      "name": "Transmission Kickdown Shaft Seals",
+      "definition": "Lip seal or O-ring that seals the kickdown or throttle lever shaft where it passes through the automatic transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12098",
+      "name": "Transmission Kickdown Valve",
+      "definition": "Hydraulic spool valve in an automatic transmission valve body that routes fluid pressure to trigger a forced downshift under heavy throttle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12099",
+      "name": "Transmission Lifting Bracket Bolts",
+      "definition": "Threaded mounting bolts that secure a lifting bracket or lifting eye to a transmission housing during removal and installation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12100",
+      "name": "Transmission Lube Line Clips",
+      "definition": "Retaining clip or clamp that secures a transmission lubrication tube or oil line in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12101",
+      "name": "Transmission Lube Orifice Plugs",
+      "definition": "Calibrated metering plug installed in a transmission oil passage to regulate lubrication flow to internal bearings and gearsets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12102",
+      "name": "Transmission Mainshaft Bearing Adapters",
+      "definition": "Machined adapter sleeve or collar that fits a transmission mainshaft bearing to a specific shaft journal or case bore.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12103",
+      "name": "Transmission Manual Selector Valve",
+      "definition": "Hydraulic spool valve inside an automatic transmission valve body moved by the shifter linkage to direct line pressure for the selected shift position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12104",
+      "name": "Transmission Manual Valve Link",
+      "definition": "Internal metal link rod connecting the transmission manual selector lever to the manual valve inside the valve body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12105",
+      "name": "Transmission Manual Valve Link Springs",
+      "definition": "Small tension or retaining spring on the transmission manual valve link that keeps the link seated between the selector lever and manual valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12106",
+      "name": "Transmission Manual Valve Seals",
+      "definition": "Sealing ring or O-ring fitted to the transmission manual selector valve to prevent internal fluid leaks and hydraulic pressure loss.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12107",
+      "name": "Transmission Modulator Clip Hardware",
+      "definition": "Nuts and washers that secure a transmission modulator cable or vacuum line retaining clip.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12108",
+      "name": "Transmission Modulator Pins",
+      "definition": "Small pushrods or pins that transmit movement from a transmission vacuum modulator to the modulator valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12109",
+      "name": "Transmission Modulator Vacuum Lines",
+      "definition": "Rigid tubes or hoses that route engine intake vacuum to an automatic transmission vacuum modulator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12110",
+      "name": "Transmission Modulator Valve Caps",
+      "definition": "End caps or covers that enclose and seal a transmission modulator valve bore or modulator assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12111",
+      "name": "Transmission Mount Insulators",
+      "definition": "Rubber or polyurethane cushions that isolate transmission vibration and noise from the crossmember and chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12112",
+      "name": "Transmission Mount Sleeves",
+      "definition": "Metal inner sleeves fitted inside transmission mount bushings to guide the mounting bolt and prevent over-compression.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12113",
+      "name": "Transmission Mount Spacers",
+      "definition": "Spacer blocks or plates fitted between a transmission mount and the crossmember or case to adjust mount height and driveline angle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12114",
+      "name": "Transmission Mount Springs",
+      "definition": "Support springs used in spring-style transmission mounts to carry gearbox weight and absorb driveline movement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12115",
+      "name": "Transmission Oil Feed Orifices",
+      "definition": "Calibrated restrictor orifices installed in transmission oil passages to meter fluid flow and pressure to lubrication or control circuits.",
+      "synonyms": [
+        "Transmission Oil Feed Orifice"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12116",
+      "name": "Transmission Oil Filler Tubes",
+      "definition": "Tubes routed from the transmission case or pan to an accessible fill point for adding transmission fluid and guiding a dipstick.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12117",
+      "name": "Transmission Oil Pickup Tube Fittings",
+      "definition": "Fluid connectors that join a transmission oil pickup tube to the oil pump inlet or case passage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12118",
+      "name": "Transmission Oil Pump Line Fittings",
+      "definition": "Fluid fittings that connect pressurized oil lines or tubes to a transmission oil pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12119",
+      "name": "Transmission Oil Pump Motors",
+      "definition": "Electric motors that drive an auxiliary or electric transmission oil pump to circulate fluid and maintain hydraulic pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12120",
+      "name": "Transmission Oil Pump Pickup Tubes",
+      "definition": "Suction tubes that draw transmission fluid from the pan or sump into the transmission oil pump inlet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12121",
+      "name": "Transmission Oil Pump Relays",
+      "definition": "Electrical relays that switch operating current to an electric transmission oil pump motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12122",
+      "name": "Transmission Oil Pump Repair Sleeves",
+      "definition": "Thin metal wear sleeves pressed onto a scored transmission oil pump shaft or hub to restore a smooth sealing surface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12123",
+      "name": "Transmission Oil Pump Retainers",
+      "definition": "Retaining plates, collars, or rings that hold a transmission oil pump assembly or its internal components in position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12124",
+      "name": "Transmission Oil Pump Rotors",
+      "definition": "Rotating pumping elements inside a transmission oil pump that pressurize and circulate automatic transmission fluid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12125",
+      "name": "Transmission Oil Tube Return Springs",
+      "definition": "Springs that seat, tension, or return a transmission oil lubrication tube or fluid pipe assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12126",
+      "name": "Transmission Output Flange Lock Plates",
+      "definition": "Metal locking plates that engage the transmission output flange nut or bolts to keep the companion flange from loosening.",
+      "synonyms": [
+        "Transmission Output Flange Lock Plate"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12127",
+      "name": "Transmission Output Shaft",
+      "definition": "The splined rear shaft of a transmission that delivers torque out to the driveshaft or transfer case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12128",
+      "name": "Transmission Output Shaft Seal Retainer",
+      "definition": "A plate or housing ring that holds the rear output shaft oil seal in place in the transmission tailhousing or case.",
+      "synonyms": [
+        "Transmission Output Shaft Seal Retainers"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12129",
+      "name": "Transmission Output Speed Sensor Pigtail",
+      "definition": "A short wired connector harness used to repair or replace the electrical plug for a transmission output speed sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12130",
+      "name": "Transmission Overdrive Relay",
+      "definition": "An electrical relay that switches power to the transmission overdrive solenoid or control circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12131",
+      "name": "Transmission Pan Brackets",
+      "definition": "Mounting brackets that bolt to the transmission fluid pan flange to support shift cables, linkages, or cooler lines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12132",
+      "name": "Transmission Pan Magnet Seal",
+      "definition": "A seal or gasket that seats or seals a magnet assembly or magnetic insert in a transmission fluid pan.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12133",
+      "name": "Transmission Pan Spacers",
+      "definition": "Spacer plates fitted between the transmission case and fluid pan to increase sump depth, provide internal clearance, or control gasket compression.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12134",
+      "name": "Transmission Park Gear",
+      "definition": "A notched gear on the transmission output shaft that engages the parking pawl to lock the drivetrain in Park.",
+      "synonyms": [
+        "Transmission Park Gears"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12135",
+      "name": "Transmission Planetary Carrier Center Support",
+      "definition": "An internal support housing anchored in an automatic transmission case that locates and supports the planetary carrier assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12136",
+      "name": "Transmission Planetary Gear Cover",
+      "definition": "A cover plate or shroud that encloses or shields a planetary gearset inside a transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12137",
+      "name": "Transmission Planetary Pin Retainers",
+      "definition": "Retaining clips or locks that keep the pinion gear shafts secured inside a transmission planetary carrier.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12138",
+      "name": "Transmission Planetary Ring Gear",
+      "definition": "An internally toothed outer gear in an automatic transmission planetary gearset that meshes with the planet pinions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12139",
+      "name": "Transmission Planetary Ring Gear Spacers",
+      "definition": "Precision spacers or shims inside a transmission that align the planetary ring gear and set axial endplay.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12140",
+      "name": "Transmission Pressure Boost Valve",
+      "definition": "A hydraulic spool valve in an automatic transmission pump or valve body that raises line pressure under load or in reverse.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12141",
+      "name": "Transmission Pressure Gauge",
+      "definition": "Instrument gauge that measures and displays automatic transmission hydraulic fluid pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12142",
+      "name": "Transmission Pressure Regulator Spacers",
+      "definition": "Calibration spacers installed with the pressure regulator valve spring inside a transmission to adjust hydraulic line pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12143",
+      "name": "Transmission Pressure Regulator Washers",
+      "definition": "Precision shim or seat washers fitted with the transmission pressure regulator valve spring to tune spring preload and line pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12144",
+      "name": "Transmission Pressure Solenoid Filter Retainers",
+      "definition": "Clips or holders that secure the fine fluid filter screen on a transmission pressure control solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12145",
+      "name": "Transmission Pressure Test Port Plugs",
+      "definition": "Threaded plugs that seal the hydraulic pressure tap ports on a transmission case during normal operation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12146",
+      "name": "Transmission Pressure Valve Spring Retainers",
+      "definition": "Retainers that seat and hold pressure regulator or relief valve springs inside a transmission valve body or oil pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12147",
+      "name": "Transmission PTO Cover Gaskets",
+      "definition": "Gasket that seals the power take-off (PTO) cover plate to the transmission case to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12148",
+      "name": "Transmission PTO Cover Plates",
+      "definition": "Metal cover plate that bolts over an unused power take-off (PTO) opening on a transmission housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12149",
+      "name": "Transmission Pump Bleed Orifice",
+      "definition": "Metered orifice or restrictor in an automatic transmission oil pump that vents trapped air and bleeds excess fluid pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12150",
+      "name": "Transmission Pump Bolts",
+      "definition": "Threaded bolts that secure the oil pump assembly to the automatic transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12151",
+      "name": "Transmission Pump Bushings",
+      "definition": "Pressed-in sleeve bushing inside the transmission oil pump body that supports and centers the torque converter hub.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12152",
+      "name": "Transmission Pump Check Valve",
+      "definition": "One-way valve in the transmission oil pump circuit that prevents reverse ATF flow and converter drainback.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12153",
+      "name": "Transmission Pump Cover",
+      "definition": "Machined cover half or stator-support plate that bolts to the transmission oil pump body to enclose the pumping elements and route pressurized fluid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12154",
+      "name": "Transmission Pump Housing",
+      "definition": "Main machined casting of a transmission oil pump that houses the pumping rotor or gears, front seal, and pump bushing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12155",
+      "name": "Transmission Pump Priming Springs",
+      "definition": "Coil spring in a variable-displacement transmission oil pump that biases the pump slide for initial fluid priming and line pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12156",
+      "name": "Transmission Pump Relief Valve Rivets",
+      "definition": "Retaining rivet that secures the pressure relief valve assembly inside a transmission oil pump housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12157",
+      "name": "Transmission Pump Slide Pivot Pins",
+      "definition": "Hardened pivot pin inside a variable-displacement transmission oil pump that serves as the hinge point for the pump slide.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12158",
+      "name": "Transmission Pump Slide Seals",
+      "definition": "Seal that rides along a variable-displacement transmission pump slide to isolate hydraulic control pressure inside the pump body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12159",
+      "name": "Transmission Pump Sprocket Cover",
+      "definition": "Protective cover or guard that encloses the drive sprocket of a chain-driven transmission oil pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12160",
+      "name": "Transmission Pump Stator Support Bolts",
+      "definition": "Threaded bolts that fasten the stator shaft support to the transmission oil pump housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12161",
+      "name": "Transmission Pump Vane Rings",
+      "definition": "Hardened steel support rings on either side of a transmission vane pump rotor that hold the vanes outward against the pump slide.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12162",
+      "name": "Transmission Range Actuator Coupler",
+      "definition": "Mechanical coupling that connects the transmission range shift actuator to the transmission selector shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12163",
+      "name": "Transmission Range Selector Valves",
+      "definition": "Pneumatic or hydraulic control valves that direct air or fluid pressure to shift a multi-range transmission between high and low gear ranges.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12164",
+      "name": "Transmission Range Shift Air Valves",
+      "definition": "Pneumatic slave valve mounted on a heavy-duty transmission that directs compressed air to the range cylinder to shift between high and low ranges.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12165",
+      "name": "Transmission Reaction Valve Pins",
+      "definition": "Precision pin that links or retains a reaction valve inside an automatic transmission valve body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12166",
+      "name": "Transmission Rear Seal Housing Gaskets",
+      "definition": "Gasket that seals the rear output seal housing or retainer to the transmission case to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12167",
+      "name": "Transmission Relief Valve Spring Retainers",
+      "definition": "Retainer that holds the pressure relief valve spring in place inside a transmission pump or valve body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12168",
+      "name": "Transmission Reverse Boost Valves",
+      "definition": "Hydraulic valve in an automatic transmission pump that increases line pressure during reverse engagement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12169",
+      "name": "Transmission Ring Gear Bushings",
+      "definition": "Sleeve bushing pressed into a transmission planetary ring gear to support rotating shafts and reduce wear.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12170",
+      "name": "Transmission Ring Gear Flange",
+      "definition": "Mounting or drive flange that couples a planetary ring gear to a shaft, hub, or carrier inside a transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12171",
+      "name": "Transmission Ring Gear Hub",
+      "definition": "Splined central hub that links a transmission planetary ring gear to a shaft or clutch drum.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12172",
+      "name": "Transmission Sensor Mounting Bolts",
+      "definition": "Threaded bolts that secure external transmission sensors, such as range, gear position, or speed sensors, to the transmission housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12173",
+      "name": "Transmission Servo Cover Bolts",
+      "definition": "Threaded bolt or screw that fastens the band servo cover to an automatic transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12174",
+      "name": "Transmission Servo Cover Plugs",
+      "definition": "Plug or cap that seals an access port or bore on an automatic transmission band servo cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12175",
+      "name": "Transmission Servo Piston Washers",
+      "definition": "Thrust, spacer, or cushion washer fitted to an automatic transmission band servo piston to control clearance and wear.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12176",
+      "name": "Transmission Servo Spring Retainers",
+      "definition": "Retainer that seats and holds the return or cushion spring on an automatic transmission band servo piston.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12177",
+      "name": "Transmission Shift Rails",
+      "definition": "Internal sliding shaft inside a manual transmission that carries and moves a shift fork to engage gears.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12178",
+      "name": "Transmission Shift Shaft Retainers",
+      "definition": "Retainer clip, pin, or plate that holds the selector or manual shift shaft in position inside a transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12179",
+      "name": "Transmission Shifter Block-Off Plates",
+      "definition": "Bolt-on cover plate that seals an unused shifter opening or shift tower port on a transmission housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12180",
+      "name": "Transmission Solenoid Filter Plate",
+      "definition": "Screened plate mounted between a transmission valve body and solenoid assembly to strain debris from fluid entering the solenoids.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12181",
+      "name": "Transmission Solenoid Mounting Bracket",
+      "definition": "Bracket that secures shift or pressure-control solenoids to an automatic transmission valve body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12182",
+      "name": "Transmission Solenoid Retainers",
+      "definition": "Clips or retainer plates that secure shift and pressure control solenoids in a transmission valve body or case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12183",
+      "name": "Transmission Solenoid Seals",
+      "definition": "O-rings and seals that prevent hydraulic fluid leaks between transmission solenoids and the valve body or case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12184",
+      "name": "Transmission Speed Sensor Seals",
+      "definition": "O-rings or seals that seal a transmission speed sensor in the housing bore to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12185",
+      "name": "Transmission Stator Support Bushings",
+      "definition": "Sleeve bushings pressed into an automatic transmission stator support shaft to support the input shaft and maintain oil clearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12186",
+      "name": "Transmission Stator Support Gaskets",
+      "definition": "Gaskets that seal the mating surface between the stator support and the automatic transmission front pump housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12187",
+      "name": "Transmission Sun Gear Bushings",
+      "definition": "Sleeve bushings fitted inside an automatic transmission planetary sun gear to reduce wear and maintain shaft alignment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12188",
+      "name": "Transmission Synchro Rings",
+      "definition": "Friction blocker rings in a manual transmission synchronizer assembly that match gear and shaft speeds for smooth shifting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12189",
+      "name": "Transmission Synchro Sleeves",
+      "definition": "Splined sliding sleeves moved by the shift fork to engage a gear with the synchronizer hub in a manual transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12190",
+      "name": "Transmission Synchro Springs",
+      "definition": "Retaining springs inside a manual transmission synchronizer hub that press the synchro keys against the sliding sleeve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12191",
+      "name": "Transmission Tail Housing",
+      "definition": "Rear extension housing bolted to a transmission case that encloses the output shaft and holds the rear bushing and seal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12192",
+      "name": "Transmission Tailshaft Service Plugs",
+      "definition": "Temporary plugs inserted into a transmission tail housing after driveshaft removal to prevent fluid from leaking during service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12193",
+      "name": "Transmission Temperature Sensor Connectors",
+      "definition": "Electrical harness connectors and repair pigtails that connect the vehicle wiring harness to a transmission fluid temperature sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12194",
+      "name": "Transmission Throttle Valve",
+      "definition": "Valve body spool valve that regulates automatic transmission line pressure and shift points based on throttle input.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12195",
+      "name": "Transmission Thrust Washer Retainers",
+      "definition": "Retaining locks or clips that secure a thrust washer in place on a transmission shaft or gear assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12196",
+      "name": "Transmission to Transfer Case Adapter",
+      "definition": "Adapter housing bolted between a transmission and a transfer case to mate their bolt patterns and enclose the coupling shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12197",
+      "name": "Transmission Torque Damper Housing",
+      "definition": "Outer housing that encloses and protects a transmission torsional torque damper assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12198",
+      "name": "Transmission Torque Signal Damping Valve",
+      "definition": "Automatic transmission valve body valve that smooths hydraulic torque signal pressure fluctuations for consistent shift pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12199",
+      "name": "Transmission Torque Strut Brackets",
+      "definition": "Mounting brackets that secure a transmission torque strut or dogbone mount between the gearbox and subframe to control drivetrain movement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12200",
+      "name": "Transmission Transfer Pump Pickup Seals",
+      "definition": "O-rings or seals between a transmission or transfer case oil pump inlet and its pickup tube or strainer to prevent air leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12201",
+      "name": "Transmission Transfer Shafts",
+      "definition": "Internal transmission or transaxle shaft that transfers torque between the main gearset and the transfer or final drive gears.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12202",
+      "name": "Transmission TV Cable Link",
+      "definition": "Small connecting link or rod that joins the throttle valve (kickdown) cable to the transmission's internal throttle valve lever.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12203",
+      "name": "Transmission TV Cable Seal",
+      "definition": "Rubber grommet or O-ring that seals the throttle valve (kickdown) cable housing where it enters the transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12204",
+      "name": "Transmission Vacuum Modulator Seals",
+      "definition": "O-ring or seal placed between the vacuum modulator valve and the automatic transmission case to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12205",
+      "name": "Transmission Valve Body Connector",
+      "definition": "Pass-through electrical socket or bulkhead adapter plug linking the external wiring harness to the transmission valve body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12206",
+      "name": "Transmission Valve Body Cover",
+      "definition": "Bolted housing plate or lid on the transmission case that encloses and protects the hydraulic valve body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12207",
+      "name": "Transmission Valve Body Cover Gaskets",
+      "definition": "Gasket or molded seal installed between the valve body cover plate and the transmission case to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12208",
+      "name": "Transmission Valve Body Seal Kits",
+      "definition": "Matched set of O-rings, gaskets, and tube seals for resealing an automatic transmission valve body during service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12209",
+      "name": "Transmission Valve Body Sleeve Seals",
+      "definition": "O-rings or sealing sleeves that seal the mechatronic connector sleeve or fluid passages between the valve body and transmission case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12210",
+      "name": "Transmission Vibration Damper Brackets",
+      "definition": "Mounting bracket that secures an external dynamic vibration damper weight to the transmission housing to reduce driveline NVH.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12211",
+      "name": "Transmission Wiring Harness Bracket Bolts",
+      "definition": "Mounting bolt that fastens a transmission wiring harness support bracket to the transmission case or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12212",
+      "name": "Transmission Wiring Harness Brackets",
+      "definition": "Support bracket that mounts and secures the transmission wiring harness or connector plug to the gearbox housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12213",
+      "name": "Transmission Wiring Harness Clips",
+      "definition": "Retaining clip that routes and secures the transmission wiring loom to brackets or the gearbox case.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12214",
+      "name": "Travel Document Holder",
+      "definition": "Protective pouch or organizer case for storing vehicle registration, permits, maps, and travel paperwork.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12215",
+      "name": "Truck Air Brake Compressors",
+      "definition": "Engine-driven compressor that supplies pressurized air to charge the air tanks and actuate a heavy-duty truck's air brake system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12216",
+      "name": "Truck Bed Cover Side Rails",
+      "definition": "Left and right mounting rails clamped along pickup bed walls to support, latch, or guide a tonneau cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12217",
+      "name": "Truck Bed Grab Handle Hardware",
+      "definition": "Bolts, nuts, and mounting fasteners used to attach a pickup bed entry grab handle to the truck bed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12218",
+      "name": "Truck Bed Grab Handles",
+      "definition": "Assist handle mounted near the rear of a pickup bed to give a secure handhold when climbing into the cargo area.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12219",
+      "name": "Truck Bed Lid Hinge Hardware",
+      "definition": "Bolts, rivets, washers, and related fasteners used to attach a pickup truck bed lid or tonneau cover hinge.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12220",
+      "name": "Truck Bed Panel Seals",
+      "definition": "Rubber gaskets or weatherstripping that seal seams and joints between pickup truck bed and bedside panels against water and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12221",
+      "name": "Truck Bed Side Panel Brackets",
+      "definition": "Structural support brackets that brace and secure a pickup truck bedside panel to the bed floor or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12222",
+      "name": "Truck Cab Mount Springs",
+      "definition": "Support springs in a truck cab suspension system that cushion and isolate the cab from frame vibration and road shock.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12223",
+      "name": "Truck Cap Bulb Seals",
+      "definition": "Bulb-profile rubber weatherstripping seals that close the gap between a truck cap or camper shell and the pickup bed rails or hatch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12224",
+      "name": "Truck Fairing Fuel Door Springs",
+      "definition": "Hinge springs that hold a truck side-fairing fuel access door open or tensioned closed.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12225",
+      "name": "Truck Fairing Latch Studs",
+      "definition": "Striker studs or latch pins mounted on a truck side or chassis fairing to engage the fairing latch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12226",
+      "name": "Truck Frame Deck Plates",
+      "definition": "Slip-resistant metal catwalk panels bolted across truck frame rails behind the cab to provide a standing surface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12227",
+      "name": "Truck Fuel Tank Step Shield Hardware",
+      "definition": "Bolts, nuts, and mounting fasteners used to secure a step guard or shield onto a truck fuel tank.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12228",
+      "name": "Truck Liftgate Ramp Assist Springs",
+      "definition": "Counterbalance springs that assist in lifting and folding a truck liftgate platform or loading ramp.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12229",
+      "name": "Truck Sleeper Wiring Harnesses",
+      "definition": "Pre-assembled wiring looms that supply electrical power and control circuits to a semi-truck sleeper berth.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12230",
+      "name": "Truck Step Mounting Brackets",
+      "definition": "Heavy-duty support brackets that attach running boards, nerf bars, side steps, or bed steps to a truck frame or rocker panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12231",
+      "name": "Truck Tool Box Latch Strikers",
+      "definition": "Metal striker plates or catches mounted on a truck tool box body to engage the lid latch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12232",
+      "name": "Truck Topper Solid Panels",
+      "definition": "Windowless replacement side or enclosure panels for a pickup truck topper or camper shell.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12233",
+      "name": "Truck Upfitter Wiring Connectors",
+      "definition": "Electrical plugs and pigtails that connect auxiliary equipment wiring to a truck's factory upfitter or body-builder harness.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12234",
+      "name": "Trunk Floor Access Panel Hardware",
+      "definition": "Clips, screws, spacers, and related fasteners that secure a trunk floor or spare-tire access cover panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12235",
+      "name": "Trunk Floor Cover Brackets",
+      "definition": "Support and retaining brackets that hold a trunk or cargo floor cover panel in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12236",
+      "name": "Trunk Lid Alignment Kits",
+      "definition": "Sets of shims, wedges, stops, or adjustment hardware used to center and level a trunk lid within the rear body opening.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12237",
+      "name": "Trunk Lid Bump Stop Brackets",
+      "definition": "Mounting brackets that hold rubber bump stops or buffers to cushion and support a closed trunk lid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12238",
+      "name": "Trunk Lid Torsion Bar Brackets",
+      "definition": "Anchor and retaining brackets that hold trunk lid torsion bars under tension to assist in opening and supporting the decklid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
       },
       "vehicle_types": [
         "car",
