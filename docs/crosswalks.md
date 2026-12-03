@@ -5,3 +5,11 @@
 - A term with no good Shopify category has no `shopify` and no `google` link. That is better than a wrong link.
 - Never invent ids. Never republish the full Google taxonomy here.
 - When Shopify releases a new version: update the ids and paths from the new release, check the crosswalk again, bump `shopify_taxonomy_version`, and run `validate.py`.
+
+
+# Marketplace mappings
+
+Optional sidecar files in `data/mappings/{amazon,ebay,meta,microsoft}` link FR SPORT terms to official marketplace categories. The explorer already reads these files when present. They are not stored as fields on `data/terms.json`.
+
+- **Microsoft Advertising:** official product taxonomy linked from Microsoft Advertising docs (`Taxonomy.en-US.txt` in the published taxonomy zip). Each mapping stores the official numeric `id` when the official file has one, and the official full `path`. Some official rows have a path but no id; those mappings omit `id` and do not invent one. Version metadata is in the sidecar file. A term with no good official category is left out of the file.
+- Amazon, eBay, and Meta sidecars will use the same pattern once those official trees are reviewed and shipped.
