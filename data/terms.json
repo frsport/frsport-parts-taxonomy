@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 9729,
+  "term_count": 9922,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -42216,7 +42216,8 @@
       "synonyms": [
         "Brake Vacuum Pumps",
         "Electric Brake Vacuum Pump",
-        "Auxiliary Brake Vacuum Pump"
+        "Auxiliary Brake Vacuum Pump",
+        "Diesel Vacuum Pumps"
       ],
       "category": {
         "id": "FRS-C-0067",
@@ -135888,7 +135889,8 @@
         "DPF Delta-P Sensor Hose & Tube",
         "Dpf Pressure Sensor Line",
         "Particulate Filter Pressure Pipe",
-        "DPF Pressure Sensing Tube"
+        "DPF Pressure Sensing Tube",
+        "DPF Pressure Sensor Hose"
       ],
       "category": {
         "id": "FRS-C-0015",
@@ -165105,7 +165107,8 @@
         "Door Lock Linkage Clips",
         "Door Lock Rod Retainers",
         "Lock Rod Guide Bushings",
-        "Door Lock Rod Grommets"
+        "Door Lock Rod Grommets",
+        "Door Latch Rod Clips"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -178819,7 +178822,8 @@
       "synonyms": [
         "Door contact plate plug",
         "Door pillar contact connector",
-        "Door contact pin block"
+        "Door contact pin block",
+        "Door Jamb Contact Plate Connectors"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -237936,7 +237940,8 @@
       "name": "Door Latch Cable",
       "definition": "Mechanical control cable that connects a door handle or lock actuator to the door latch mechanism.",
       "synonyms": [
-        "Latch Cable"
+        "Latch Cable",
+        "Door Release Cables"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -274880,6 +274885,3651 @@
         "light_truck",
         "hd_truck",
         "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9730",
+      "name": "DEF Control Module Brackets",
+      "definition": "Mounting bracket that secures the diesel exhaust fluid (SCR) control module to the vehicle body or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9731",
+      "name": "DEF Control Module Mounting Bolts",
+      "definition": "Threaded fasteners that secure the diesel exhaust fluid (SCR) control module to its mounting bracket or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9732",
+      "name": "DEF Dosing Pressure Sensor",
+      "definition": "Pressure sensor that monitors diesel exhaust fluid line pressure to regulate SCR dosing delivery.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9733",
+      "name": "DEF Filler Neck Brackets",
+      "definition": "Support bracket that mounts and stabilizes the diesel exhaust fluid filler neck to the body or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9734",
+      "name": "DEF Filters",
+      "definition": "Service filter that removes contaminants from diesel exhaust fluid before it enters the SCR pump and injector.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9735",
+      "name": "DEF Injector Brackets",
+      "definition": "Mounting bracket that holds the diesel exhaust fluid dosing injector in position on the exhaust system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9736",
+      "name": "DEF Injector Clamps",
+      "definition": "Retaining clamp that secures the diesel exhaust fluid dosing injector to its exhaust pipe mounting bung.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9737",
+      "name": "DEF Injector Gasket",
+      "definition": "Flat heat-resistant gasket installed between the diesel exhaust fluid injector flange and the exhaust pipe boss to prevent exhaust leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9738",
+      "name": "DEF Injector Mounting Bolts",
+      "definition": "Threaded fasteners that bolt the diesel exhaust fluid dosing injector to its exhaust pipe mounting flange or bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9739",
+      "name": "DEF Injector Pigtails",
+      "definition": "Replacement electrical connector with wire leads for repairing the wiring connection to a diesel exhaust fluid dosing injector.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9740",
+      "name": "DEF Injector Seals",
+      "definition": "O-ring or nozzle seal that seals the diesel exhaust fluid injector tip or fluid interface against urea and exhaust leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9741",
+      "name": "DEF Level Sensor Seals",
+      "definition": "Gasket or O-ring that seals the diesel exhaust fluid level sensor assembly to the DEF tank opening.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9742",
+      "name": "DEF Line Grommets",
+      "definition": "Protective pass-through grommet that cushions and seals a diesel exhaust fluid supply line where it passes through a panel or bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9743",
+      "name": "DEF Line Support Brackets",
+      "definition": "Retaining bracket that routes and secures diesel exhaust fluid supply or return lines along the chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9744",
+      "name": "DEF Pump Lock Rings",
+      "definition": "Retaining lock ring that twists or clamps into place to secure the diesel exhaust fluid supply pump module in the tank.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9745",
+      "name": "DEF Pump Pigtail",
+      "definition": "Replacement electrical connector with wire leads for repairing the wiring harness connection at a diesel exhaust fluid supply pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9746",
+      "name": "DEF Pump Seal Kits",
+      "definition": "Assortment of gaskets and O-rings used to reseal a diesel exhaust fluid supply pump during service or reinstallation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9747",
+      "name": "DEF Supply Pump",
+      "definition": "Electric pump that draws diesel exhaust fluid from the tank and pressurizes it for delivery to the SCR dosing injector.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9748",
+      "name": "DEF Tank Drain Hose Caps",
+      "definition": "Closure cap that seals the end of a diesel exhaust fluid tank drain hose to prevent leaks and contamination.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9749",
+      "name": "DEF Tank Heater Seal",
+      "definition": "Gasket or O-ring that seals the diesel exhaust fluid tank heater module against the tank housing to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9750",
+      "name": "DEF Tank Level Sensor",
+      "definition": "Measures the diesel exhaust fluid level inside the DEF tank and signals the engine control module or dash display when fluid is low.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9751",
+      "name": "DEF Tank Level Sensor Pigtail",
+      "definition": "Replacement wiring connector with short wire leads that splices into the harness to plug into the DEF tank level sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9752",
+      "name": "DEF Tank Mounting Brackets",
+      "definition": "Structural bracket or support that secures the diesel exhaust fluid reservoir tank to the vehicle frame or underbody.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9753",
+      "name": "DEF Tank Seals",
+      "definition": "Gasket or O-ring that seals the pump module, heater, or access flange on a diesel exhaust fluid tank to prevent leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9754",
+      "name": "DEF Temperature Sensor",
+      "definition": "Measures diesel exhaust fluid temperature in the tank or line so the emissions control system can regulate DEF heating and dosing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9755",
+      "name": "Defroster Grid Repair Kits",
+      "definition": "Kit with conductive paint or adhesive used to repair broken heating lines or detached tabs on a heated window defroster grid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9756",
+      "name": "Defroster Module Pigtails",
+      "definition": "Replacement wiring connector with short wire leads that splices into the harness to plug into the window defroster control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9757",
+      "name": "Defroster Switch Bezels",
+      "definition": "Interior trim bezel that frames and finishes the window defroster switch opening on the dash or console.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9758",
+      "name": "Defroster Switch Pigtails",
+      "definition": "Replacement wiring connector with short wire leads that splices into the harness to plug into the window defroster switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9759",
+      "name": "Diagnostic Port Dust Caps",
+      "definition": "Protective cap or cover that snaps or threads onto an OBD or diagnostic data link port to keep out dust and moisture when not in use.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9760",
+      "name": "Diagnostic Port Mounting Brackets",
+      "definition": "Mounting bracket, plate, or holder that secures the OBD or diagnostic data link connector under the dash or panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9761",
+      "name": "Diagnostic Pressure Transducers",
+      "definition": "Diagnostic pressure probe that converts cylinder, fuel, vacuum, or exhaust pressure into a voltage waveform for reading on an oscilloscope.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9762",
+      "name": "Diesel Aftertreatment Display Module",
+      "definition": "Dash or remote electronic display that shows diesel DPF regeneration status, DEF alerts, and aftertreatment system warnings.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9763",
+      "name": "Diesel Cigar Hoses",
+      "definition": "Bulged rubber diesel fuel return hose that dampens pressure pulsations between the injection pump or filter and the tank return line.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9764",
+      "name": "Diesel Cold Advance Solenoid",
+      "definition": "Electrically actuated solenoid valve on a mechanical diesel injection pump that advances fuel injection timing during cold starts and warm-up.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0032",
+        "name": "Fuel Pumps"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9765",
+      "name": "Diesel Compression Tester Adapters",
+      "definition": "Threaded or clamped tool adapter that installs into a diesel glow plug hole or injector bore to connect a compression tester gauge.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9766",
+      "name": "Diesel Fuel Conditioning Module Cover Gaskets",
+      "definition": "Gasket or seal for the manifold cover plate on a diesel fuel conditioning module housing to prevent fuel leaks and air intrusion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0032",
+        "name": "Fuel Pumps"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9767",
+      "name": "Diesel Fuel Conditioning Modules",
+      "definition": "Integrated diesel fuel supply unit combining the electric lift pump, primary fuel filter, water separator, and heater in one housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0032",
+        "name": "Fuel Pumps"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9768",
+      "name": "Diesel Fuel Filter Bleed Screws",
+      "definition": "Threaded vent screw or plug in a diesel fuel filter housing that is loosened to bleed trapped air after filter service or priming.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0108",
+        "name": "Filters & Fluids"
+      },
+      "subcategory": {
+        "id": "FRS-C-0111",
+        "name": "Fuel, Transmission & Coolant Filters"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9769",
+      "name": "Diesel Fuel Module Drain Valves",
+      "definition": "Drain valve threaded into a diesel fuel conditioning module or lift pump housing to bleed trapped water and sediment from the fuel separator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0032",
+        "name": "Fuel Pumps"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9770",
+      "name": "Diesel Fuel Priming Switch",
+      "definition": "Electrical switch that energizes an electric diesel primer or lift pump to purge air and prime the fuel system after service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9771",
+      "name": "Diesel Fuel Rail Emulsion Tubes",
+      "definition": "Internal perforated distribution tube inside a diesel fuel rail that stabilizes fuel flow and dampens pressure pulses across injector ports.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0033",
+        "name": "Fuel Rails & Pressure Regulators"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9772",
+      "name": "Diesel Fuel Rail Plugs",
+      "definition": "High-pressure threaded sealing plug installed in a diesel common-rail end bore or pressure relief port to cap the rail and maintain rail pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0033",
+        "name": "Fuel Rails & Pressure Regulators"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9773",
+      "name": "Diesel Fuel Thermostat Seals",
+      "definition": "O-ring or housing gasket that seals a diesel fuel thermostat valve to prevent fuel leaks and air intrusion in the return or preheater circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9774",
+      "name": "Diesel Fuel Thermostats",
+      "definition": "Temperature-controlled valve in a diesel fuel circuit that routes warm return fuel back to the filter in cold weather to prevent gelling and back to the tank once warm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9775",
+      "name": "Diesel Hand Primer Pumps",
+      "definition": "Manually operated plunger or diaphragm pump on a diesel filter head or injection pump used to draw fuel and bleed air from the fuel system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0032",
+        "name": "Fuel Pumps"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9776",
+      "name": "Diesel HPOP Fittings",
+      "definition": "High-pressure hydraulic fittings and connectors for a HEUI diesel high-pressure oil pump (HPOP), sealing pump outlets and oil branch tubes that actuate injectors.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0041",
+        "name": "Oil System"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9777",
+      "name": "Diesel ICP Sensor",
+      "definition": "Pressure sensor on a HEUI diesel high-pressure oil rail that reports injection control oil pressure to the ECM to regulate injector actuation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9778",
+      "name": "Diesel Injection Pump Gear Bolts",
+      "definition": "Retaining bolt that secures the drive gear or sprocket to the shaft of a diesel fuel injection pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9779",
+      "name": "Diesel Injection Pump Shield",
+      "definition": "Protective cover or heat shield mounted over a diesel fuel injection pump to guard the pump housing and lines from heat, debris, or impact.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0032",
+        "name": "Fuel Pumps"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9780",
+      "name": "Diesel Injector Crossover Tubes",
+      "definition": "High-pressure fuel connector tube passing through a diesel cylinder head to bridge the external fuel line directly to the injector inlet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0031",
+        "name": "Injectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9781",
+      "name": "Diesel Injector Hard Lines",
+      "definition": "Formed rigid steel high-pressure fuel line that carries metered diesel fuel from the injection pump or common rail to an injector.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9782",
+      "name": "Diesel Injector Roller Pin",
+      "definition": "Hardened cylindrical axle pin that supports the cam follower roller actuating a mechanical diesel unit injector.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0031",
+        "name": "Injectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9783",
+      "name": "Diesel Prechamber Heat Shields",
+      "definition": "Thermal barrier washer seated at the base of an indirect-injection diesel prechamber or injector bore to insulate the nozzle from combustion heat.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9784",
+      "name": "Diesel Prechamber Retaining Rings",
+      "definition": "Threaded lock ring or splined collar that clamps and retains a precombustion chamber inside an indirect-injection diesel cylinder head.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9785",
+      "name": "Diesel Prechamber Sealing Ring",
+      "definition": "Crush washer or sealing ring fitted between a diesel precombustion chamber and the cylinder head to seal combustion gases and coolant passages.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9786",
+      "name": "Diesel Pump Driver Relocation Kit",
+      "definition": "Relocation kit with a remote heatsink, extension harness, and mounting hardware to move a diesel injection pump driver (PMD) away from engine heat.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0032",
+        "name": "Fuel Pumps"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9787",
+      "name": "Diff Lock Actuator Bracket",
+      "definition": "Mounting bracket that secures an electric or pneumatic differential locker actuator motor to the axle or differential housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-9788",
+      "name": "Diff Lock Relay",
+      "definition": "Electrical relay that switches power to engage or disengage a locking differential actuator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9789",
+      "name": "Diff Lock Vacuum Check Valve",
+      "definition": "One-way valve in a locking differential vacuum line that maintains vacuum to keep the locker engaged.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9790",
+      "name": "Diff Lock Vacuum Pump Mount",
+      "definition": "Mounting bracket that secures the vacuum pump for a vacuum-actuated locking differential to the chassis or axle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9791",
+      "name": "Differential Breather Filters",
+      "definition": "Vent filter fitted to a differential or axle housing breather to equalize internal pressure while keeping water and dirt out of the gear oil.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-9792",
+      "name": "Differential Carrier Bearing Cap",
+      "definition": "Bolted cap that clamps a differential carrier side bearing into its housing saddle to hold ring and pinion alignment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9793",
+      "name": "Differential Carrier Gaskets",
+      "definition": "Gasket that seals the mounting flange between a drop-out differential carrier (third member) and the axle housing to prevent gear oil leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9794",
+      "name": "Differential Carrier Gear Bushings",
+      "definition": "Sleeve bushing inside a differential carrier that supports and reduces wear on internal side or pinion gears.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9795",
+      "name": "Differential Clutch Pressure Line",
+      "definition": "High-pressure hydraulic line that carries fluid from the pump to actuate an active differential clutch pack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9796",
+      "name": "Differential Clutch Pump Line Fittings",
+      "definition": "Hydraulic adapter fitting that connects and seals the pressure line at a differential clutch pump or housing port.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9797",
+      "name": "Differential Control Module Connector",
+      "definition": "Electrical plug or wiring pigtail that links the vehicle harness to an electronic differential control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9798",
+      "name": "Differential Controller",
+      "definition": "Electronic control module that regulates torque split or locking engagement in an electronically controlled differential.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9799",
+      "name": "Differential Controller Bracket",
+      "definition": "Mounting bracket that secures an electronic differential control module to the chassis or cabin structure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9800",
+      "name": "Differential Cooler Line Bracket",
+      "definition": "Support bracket or retainer that holds differential oil cooler hoses or hard lines along the underbody.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9801",
+      "name": "Differential Cooler Mount",
+      "definition": "Mounting bracket that secures a differential oil cooler core to the vehicle chassis or subframe.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9802",
+      "name": "Differential Cooler Mounting Kit",
+      "definition": "Hardware and bracket kit used to mount a differential oil cooler to the vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9803",
+      "name": "Differential Cross Pin Retaining Bolts",
+      "definition": "Threaded lock bolt that screws into a differential carrier to hold the spider gear cross pin in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9804",
+      "name": "Differential Cross-Shaft Retaining Pins",
+      "definition": "Roll pin or lock pin driven into a differential carrier to keep the pinion cross-shaft from sliding out.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-9805",
+      "name": "Differential Drop Kits",
+      "definition": "Spacer and hardware kit that lowers a front differential housing on lifted vehicles to reduce CV axle operating angles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9806",
+      "name": "Differential Fluid Exchange Adapters",
+      "definition": "Service machine fitting that connects a fluid exchanger to a differential fill or drain port for gear oil service.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9807",
+      "name": "Differential Lock Actuator Motor",
+      "definition": "Electric motor that drives a locking differential actuator to engage or disengage the axle lock.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9808",
+      "name": "Differential Lock Actuator Seals",
+      "definition": "Gaskets or O-rings that seal a differential lock actuator or motor to the differential housing against gear oil leaks and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-9809",
+      "name": "Differential Locker Actuators",
+      "definition": "Electric, solenoid, or pneumatic actuator assemblies that engage and disengage a locking differential mechanism.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-9810",
+      "name": "Differential Mount Heat Shield",
+      "definition": "Thermal shield installed near a differential carrier mount or bushing to protect it from exhaust heat.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9811",
+      "name": "Differential Oil Cooler Seals",
+      "definition": "Gaskets or O-rings that seal a differential oil cooler and its fluid ports or connections to prevent gear oil leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9812",
+      "name": "Differential Oil Filter Adapter Washers",
+      "definition": "Washers used with a differential oil filter adapter mounting bolt or fitting to distribute load or seal the joint.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9813",
+      "name": "Differential Oil Pump Grommets",
+      "definition": "Elastomer grommets that cushion, mount, or seal a differential oil pump or its lines at the housing or bracket.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9814",
+      "name": "Differential Oil Pump Line",
+      "definition": "Hose or rigid fluid line that carries gear oil between the differential housing, lubrication pump, and circulation passages.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9815",
+      "name": "Differential Position Switches",
+      "definition": "Electrical switches on a differential or axle housing that detect locker or shift position for the indicator lamp or control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9816",
+      "name": "Differential Pump Connectors",
+      "definition": "Electrical plugs or wiring pigtails that connect the vehicle harness to a differential oil pump or AWD clutch pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9817",
+      "name": "Differential Temperature Gauge",
+      "definition": "Instrument gauge that displays differential gear oil temperature from a differential temperature sender.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0026",
+        "name": "Gauges & Instrumentation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9818",
+      "name": "Digital Radio Antenna Receiver Modules",
+      "definition": "Electronic receiver modules that process digital radio antenna signals for the vehicle audio system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0142",
+        "name": "Audio, Video & Navigation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9819",
+      "name": "Dipstick Flange Repair Kits",
+      "definition": "Repair kits containing a replacement flange adapter, seals, and hardware to fix a leaking oil pan dipstick tube mount.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0041",
+        "name": "Oil System"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9820",
+      "name": "Dipstick Tube Retainers",
+      "definition": "Brackets, clips, or clamps that secure the engine oil dipstick guide tube to the block, cylinder head, or manifold.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0041",
+        "name": "Oil System"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9821",
+      "name": "Disc Brake Metering Valves",
+      "definition": "Hydraulic hold-off valves in disc/drum brake systems that briefly delay front disc pressure so rear drum shoes engage first.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9822",
+      "name": "Disposable Toilet Seat Covers",
+      "definition": "Single-use paper sanitary covers placed over toilet seats in shop restrooms, RVs, or portable camp toilets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9823",
+      "name": "Distributor Cap Spacers",
+      "definition": "Spacer rings or adapters placed between an ignition distributor housing and cap to adjust clearance or adapt cap fitment.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0103",
+        "name": "Ignition"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9824",
+      "name": "Distributor Drive Coupler",
+      "definition": "Mechanical coupling that connects the ignition distributor shaft to the camshaft or drive shaft to transmit rotation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0103",
+        "name": "Ignition"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9825",
+      "name": "Distributor Rotor Mounts",
+      "definition": "Mounting brackets or holders that secure and position the ignition rotor on the distributor shaft or advance mechanism.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0103",
+        "name": "Ignition"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9826",
+      "name": "Distributor Vent Kit",
+      "definition": "Kit of breather hoses, fittings, and filters that vents moisture and ozone out of an ignition distributor housing or cap.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0103",
+        "name": "Ignition"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-9827",
+      "name": "Docking Light Bulbs",
+      "definition": "Replacement bulbs for boat and RV docking lamps that illuminate the area around the vehicle during low-speed maneuvering.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0093",
+        "name": "Bulbs & Ballasts"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9828",
+      "name": "Door Ajar Circuit Diodes",
+      "definition": "One-way electrical diodes wired into door jamb switch circuits to prevent current backfeed between door ajar indicators and dome light circuits.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9829",
+      "name": "Door Ajar Warning Relay",
+      "definition": "Electrical relay that triggers the dash warning indicator or chime when a door jamb switch signals an unlatched door.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9830",
+      "name": "Door Armrest Covers",
+      "definition": "Replacement upholstery or protective covers that fit over interior door panel armrests.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9831",
+      "name": "Door Bump Stop Gaskets",
+      "definition": "Sealing gaskets installed between a door bump stop pad and the door or jamb to block moisture and cushion contact.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9832",
+      "name": "Door Carrier Plate Seals",
+      "definition": "Perimeter gaskets that seal the inner door module carrier plate against the door shell to keep water out of the cabin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9833",
+      "name": "Door Check Arm Covers",
+      "definition": "Protective boots or covers fitted over a door check arm where it enters the door shell to keep out dirt and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9834",
+      "name": "Door Check Strap Gaskets",
+      "definition": "Sealing gaskets mounted between a door check strap assembly and the door shell to block water and dust intrusion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9835",
+      "name": "Door Drain Plugs",
+      "definition": "Rubber or plastic plugs fitted into drainage or access holes along the lower edge of a door shell.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9836",
+      "name": "Door Edge Guards",
+      "definition": "Protective trim strips or moldings installed along the outer edge of a door to prevent paint chips and impact dings.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9837",
+      "name": "Door Handle Springs",
+      "definition": "Return springs that hold a door handle or release lever under tension and snap it back to the resting position after use.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9838",
+      "name": "Door Hinge Conversion Kits",
+      "definition": "Aftermarket hinge assemblies and hardware kits used to convert factory doors to an alternate hinge style or opening motion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9839",
+      "name": "Door Hinge Covers",
+      "definition": "Protective or cosmetic caps that fit over exposed door hinges to shield them from weather and finish the exterior appearance.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9840",
+      "name": "Door Hinge Gaskets",
+      "definition": "Gaskets or mounting pads placed between a door hinge and the door or body pillar to seal out moisture and protect paint.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9841",
+      "name": "Door Hinge Mounting Brackets",
+      "definition": "Structural brackets or backing plates that reinforce and anchor door hinges to the body pillar or door frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9842",
+      "name": "Door Hinge Pin Bushings",
+      "definition": "Replacement wear sleeves pressed into door hinge bores to support the pivot pin and eliminate door sag.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9843",
+      "name": "Door Hinge Repair Kits",
+      "definition": "Rebuild kits combining replacement hinge pins, bushings, and retainers to restore worn or sagging door hinges.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9844",
+      "name": "Door Hinge Spring Compressor",
+      "definition": "Specialty service tool designed to safely compress and install or remove heavy-tension door hinge springs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9845",
+      "name": "Door Hinge Springs",
+      "definition": "Heavy-tension springs mounted inside a door hinge assembly to provide detent resistance and hold the door open.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9846",
+      "name": "Door Impact Beam Mounts",
+      "definition": "Internal door brackets that secure the side-impact intrusion beam to the door structure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9847",
+      "name": "Door Jamb Striker Repair Panels",
+      "definition": "Stamped metal patch and reinforcement panels mounted to a cracked or rusted door jamb to restore a solid mounting surface for the door latch striker.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9848",
+      "name": "Door Jamb Switch Boots",
+      "definition": "Flexible rubber covers fitted over a door jamb pin switch plunger to keep moisture, dirt, and debris out of the switch contacts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9849",
+      "name": "Door Jamb Switch Connectors",
+      "definition": "Electrical plug housings and short pigtails that connect the body wiring to a door jamb or courtesy light switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9850",
+      "name": "Door Jamb Switch Wiring Harnesses",
+      "definition": "Pre-terminated wire sub-harnesses that route power and ground between a door jamb pin switch and the interior lighting or body wiring harness.",
+      "synonyms": [
+        "Door Jamb Switch Wiring Harness"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9851",
+      "name": "Door Latch Cable Clips",
+      "definition": "Small plastic or metal retainer clips that hold a door handle or lock release cable securely to the latch assembly or door panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9852",
+      "name": "Door Latch Cable Repair Kits",
+      "definition": "Replacement cable ends, ferrules, and hardware kits used to repair frayed or broken door latch release cables without replacing the full cable assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9853",
+      "name": "Door Latch Gaskets",
+      "definition": "Shaped rubber, foam, or fiber seals fitted between the door latch assembly and the door shell to block moisture and dust while cushioning the mounting surface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9854",
+      "name": "Door Latch Guide Bushings",
+      "definition": "Rubber or plastic guide bushings that align the door latch during closure and cushion vibration to prevent door rattle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9855",
+      "name": "Door Latch Mounting Brackets",
+      "definition": "Metal support brackets that secure and position a door latch or catch assembly inside the door structure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9856",
+      "name": "Door Latch Reinforcement Plates",
+      "definition": "Metal backing and repair plates installed at the door latch mounting area to strengthen cracked or fatigued door shell sheet metal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9857",
+      "name": "Door Latch Security Shields",
+      "definition": "Metal anti-theft guards mounted around the door latch and lock linkage inside the door to block prying, lock punching, and unauthorized entry.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9858",
+      "name": "Door Lift Assist Springs",
+      "definition": "Torsion or counterbalance springs that offset door weight to make heavy or upward-opening vehicle doors easier to lift and control.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9859",
+      "name": "Door Lift Struts",
+      "definition": "Gas-charged lift supports that assist opening and hold upward-opening or hinged vehicle doors securely in the open position.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9860",
+      "name": "Door Lock Actuator Cables",
+      "definition": "Flexible operating cables that link a door lock actuator or lock control to the door latch to mechanically lock and unlock the door.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9861",
+      "name": "Door Lock Actuator Covers",
+      "definition": "Protective housing covers or caps fitted over a power door lock actuator to shield the motor and gears from water and debris inside the door.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9862",
+      "name": "Door Lock Actuator Seals",
+      "definition": "Rubber or foam gaskets that seal a power door lock actuator housing or mounting flange against moisture and dampen operating vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9863",
+      "name": "Door Lock Cylinder Alarm Switch Connectors",
+      "definition": "Electrical connector plugs and pigtails that link the door wiring harness to the key-cylinder switch used to arm or disarm the vehicle alarm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9864",
+      "name": "Door Lock Cylinder Caps",
+      "definition": "Protective and cosmetic caps that fit over an exterior door lock cylinder or keyhole to shield the barrel from dirt and weather.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9865",
+      "name": "Door Lock Cylinder Retaining Clips",
+      "definition": "Spring-steel clips that secure a door or liftgate lock cylinder barrel into the outer body panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9866",
+      "name": "Door Lock Knob Bezels",
+      "definition": "Trim rings fitted into the interior door panel around the lock knob or pull pin opening to guide the knob and finish the cutout.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9867",
+      "name": "Door Lock Linkage Rods",
+      "definition": "Formed metal rods inside the door that mechanically connect the lock cylinder, actuator, or lock knob to the door latch assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9868",
+      "name": "Door Lock Position Sensors",
+      "definition": "Sensors that detect whether a door lock mechanism is locked or unlocked and send status feedback to the central locking or body control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9869",
+      "name": "Door Lock Rebuild Kits",
+      "definition": "Service kits containing replacement internal components such as tumblers, springs, cams, or retainers used to repair a worn or damaged door lock assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9870",
+      "name": "Door Lock Rod Bushings",
+      "definition": "Small plastic or nylon pivot bushings fitted into latch or lock levers to cushion the lock rod end and eliminate linkage play.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9871",
+      "name": "Door Lock Rod Sleeves",
+      "definition": "Tubular foam, rubber, or plastic sleeves fitted over door lock linkage rods to dampen vibration and prevent rattling against the door panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9872",
+      "name": "Door Lock Tumbler Springs",
+      "definition": "Small coil springs inside a door lock cylinder that bias the lock wafers or tumblers into engagement until the key aligns them.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9873",
+      "name": "Door Module Carrier Plates",
+      "definition": "Stamped metal or molded composite inner door panels that bolt to the door shell to mount the window regulator, speaker, and door hardware.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9874",
+      "name": "Door Panel Spacers",
+      "definition": "Plastic, rubber, or foam spacers placed between the interior door trim panel and the inner door frame to set clearance and support panel mounting points.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9875",
+      "name": "Door Pillar Reinforcement Seals",
+      "definition": "Rubber or foam seals fitted at the door or B-pillar reinforcement structure to block water, dust, and wind noise from entering the pillar cavity and cabin.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9876",
+      "name": "Door Repair Panels",
+      "definition": "Stamped steel partial sheet-metal patch panels welded into rusted or damaged sections of a vehicle door, commonly along the lower edge.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9877",
+      "name": "Door Sill Light Wiring Harnesses",
+      "definition": "Dedicated electrical wiring looms that connect illuminated door sill plates to the vehicle's interior lighting or body power circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9878",
+      "name": "Door Sill Wiring Covers",
+      "definition": "Protective plastic covers or channel guards mounted along the door sill and rocker area to shield body wiring harnesses from abrasion and pinching.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9879",
+      "name": "Door Striker Cover Pads",
+      "definition": "Foam or rubber backing pads fitted behind a door latch striker cover to cushion the cover, protect jamb paint, and prevent rattling.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9880",
+      "name": "Door Striker Covers",
+      "definition": "Snap-on plastic or metal trim covers that fit over the door jamb latch striker plate and mounting bolts to conceal hardware and protect against corrosion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9881",
+      "name": "Door Striker Plate Gaskets",
+      "definition": "Thin sealing gaskets placed between the door latch striker plate and the door jamb to keep out moisture and prevent metal-to-paint chafing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9882",
+      "name": "Door Switch Retaining Clips",
+      "definition": "Metal or plastic mounting clips that retain a door lock or door jamb switch securely in its trim bezel or panel opening.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9883",
+      "name": "Door Warning Reflectors",
+      "definition": "Passive red or amber safety reflectors mounted on the inside edge of a vehicle door panel to alert approaching traffic when the door is open.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0091",
+        "name": "Tail Lights & Signals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9884",
+      "name": "Door Window Alignment Pins",
+      "definition": "Guide pins that position and locate door window glass within the regulator carrier or window track.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9885",
+      "name": "Door Window Sunshade Bezels",
+      "definition": "Interior trim bezels that frame the door panel slot where a retractable side window sunshade extends.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9886",
+      "name": "Door Wiring Harness Connectors",
+      "definition": "Electrical plug connectors that link a vehicle door wiring harness to the body harness or door circuits.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9887",
+      "name": "Door-Mounted Cup Holders",
+      "definition": "Beverage holders that mount to an interior door panel or door pocket to secure cups and bottles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9888",
+      "name": "Double Cardan Centering Ball Seals",
+      "definition": "Grease and dust seals that protect the centering ball socket inside a double Cardan driveshaft joint.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9889",
+      "name": "DPF Burner Flame Sensor",
+      "definition": "Sensor that detects flame presence and heat in a diesel particulate filter regeneration burner.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9890",
+      "name": "DPF Control Module Brackets",
+      "definition": "Mounting brackets that secure a diesel particulate filter control module to the vehicle body or frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9891",
+      "name": "DPF Control Module Mounting Bolts",
+      "definition": "Mounting bolts used to fasten a diesel particulate filter control module or its bracket to the vehicle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9892",
+      "name": "DPF Control Module Pigtail",
+      "definition": "Replacement electrical connector with wire leads that plugs into a diesel particulate filter control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9893",
+      "name": "DPF Delete Pipe",
+      "definition": "Straight-through exhaust pipe section that replaces the diesel particulate filter for off-road or competition use.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0018",
+        "name": "Exhaust Pipes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9894",
+      "name": "DPF Doser Fuel Line",
+      "definition": "Fuel supply line that delivers diesel fuel to the exhaust hydrocarbon doser injector for DPF regeneration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9895",
+      "name": "DPF Doser Fuel Shutoff Valve",
+      "definition": "Shutoff valve that controls and isolates diesel fuel flow to the DPF regeneration doser injector.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9896",
+      "name": "DPF Fuel Doser Control Module",
+      "definition": "Electronic control unit that regulates diesel fuel dosing into the exhaust for DPF regeneration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9897",
+      "name": "DPF Fuel Doser Gasket",
+      "definition": "High-temperature gasket that seals the mounting flange between the DPF fuel doser injector and the exhaust pipe.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9898",
+      "name": "DPF Pressure Sensor Pigtail",
+      "definition": "Replacement electrical connector with wire leads that plugs into a DPF differential pressure sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9899",
+      "name": "DPF Regen Switch",
+      "definition": "Cab-mounted switch used to manually initiate or inhibit a parked diesel particulate filter regeneration cycle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9900",
+      "name": "DPF Regeneration Fuel Injector",
+      "definition": "Exhaust-mounted fuel dosing injector that sprays diesel fuel into the exhaust stream to raise temperature for DPF regeneration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9901",
+      "name": "DPF Warning Light Connector",
+      "definition": "Electrical harness plug that connects wiring to the dash-mounted diesel particulate filter warning light.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9902",
+      "name": "Drag Link End",
+      "definition": "Threaded ball-joint end that connects a steering drag link to the pitman arm or steering knuckle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9903",
+      "name": "Drag Link Rebuild Kit",
+      "definition": "Service kit containing replacement seats, springs, dust seals, and hardware to refurbish worn steering drag link socket ends.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9904",
+      "name": "Drag Racing Timer Switches",
+      "definition": "Programmable time-delay switches that trigger shifts, transbrakes, or auxiliary race circuits at preset elapsed intervals after launch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9905",
+      "name": "Drill-Powered Transfer Pump",
+      "definition": "Compact fluid transfer pump driven by a standard power drill chuck to siphon or pump oil, coolant, water, or other shop liquids.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9906",
+      "name": "Drive Belt Length Gauge",
+      "definition": "Shop measuring tool used to check the outside length and profile width of V-belts and serpentine belts for replacement sizing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0145",
+        "name": "Diagnostics & Measuring"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9907",
+      "name": "Drive Belt Tension Sensors",
+      "definition": "Electronic sensors that monitor accessory drive belt tension and signal the control module when tension drops or slip occurs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9908",
+      "name": "Drive Chain Repair Links",
+      "definition": "Clip-style or rivet-style connecting links used to join, shorten, or replace damaged sections in a powersports roller drive chain.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0125",
+        "name": "Engines & Drivetrain"
+      },
+      "vehicle_types": [
+        "motorcycle",
+        "scooter",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-9909",
+      "name": "Drive Mode Selector Switches",
+      "definition": "Cabin switches or rotary dials that let the driver change powertrain, steering, and suspension calibration modes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9910",
+      "name": "Drive Mode Switch Connectors",
+      "definition": "Replacement electrical harness plugs and pigtails that mate the vehicle wiring loom to the drive mode selector switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9911",
+      "name": "Drive Motor Temperature Sensors",
+      "definition": "Thermistors or thermal probes that measure electric traction motor stator and winding temperatures for inverter thermal protection.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9912",
+      "name": "Driveline Parking Brake Drums",
+      "definition": "Brake drums mounted on a transmission or transfer case output shaft that engage parking brake shoes to lock the driveline.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9913",
+      "name": "Driveline Parking Brake Rotors",
+      "definition": "Brake discs mounted on a transmission or transfer case output flange that clamp with a mechanical parking brake caliper to hold the driveline.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-9914",
+      "name": "Driver Airbag Connectors",
+      "definition": "Replacement SRS wiring plugs and pigtails that connect the clockspring harness to the steering wheel driver airbag inflator.",
+      "synonyms": [
+        "Driver Airbag Connector"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9915",
+      "name": "Driver Alert Seat Vibration Motors",
+      "definition": "Haptic electric vibration motors mounted in the driver seat cushion to alert the driver to lane departure or collision warnings.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0096",
+        "name": "Seats & Mounts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9916",
+      "name": "Driver Bit Adapters",
+      "definition": "Tool adapters that couple ratchets, impact wrenches, or power drills to hex-shank screwdriver and fastener driver bits.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0144",
+        "name": "Hand & Power Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle"
+      ]
+    },
+    {
+      "id": "FRS-T-9917",
+      "name": "Driver Memory Modules",
+      "definition": "Electronic control modules that store and recall preset driver seat, mirror, and steering column positions.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9918",
+      "name": "Driver Monitoring Module Connectors",
+      "definition": "Replacement electrical harness plugs and pigtails that connect the vehicle wiring loom to the driver attention monitoring module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9919",
+      "name": "Driveshaft Carrier Bearing Covers",
+      "definition": "Protective covers and dust shields that enclose a two-piece driveshaft center support bearing to keep out dirt and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9920",
+      "name": "Driveshaft Flange O-Rings",
+      "definition": "Elastomer O-ring seals fitted at the driveshaft companion or output flange joint to prevent lubricant leaks along the mating face or splines.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9921",
+      "name": "Driveshaft Guard Mounting Kit",
+      "definition": "Brackets, clamps, and mounting hardware packaged to attach a driveshaft guard or safety loop to the underbody or crossmember.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-9922",
+      "name": "Driveshaft Pilot Adapters",
+      "definition": "Machined centering rings or flange adapters that match differing pilot bore diameters between a driveshaft and a pinion or output flange.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
       ]
     }
   ]
