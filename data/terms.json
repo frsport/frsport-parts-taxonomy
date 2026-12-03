@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 12432,
+  "term_count": 12518,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -124215,7 +124215,8 @@
         "Wiring Harness Retainer Clips",
         "Engine harness clips",
         "Wiring loom retainers",
-        "Harness routing clips"
+        "Harness routing clips",
+        "Wiring Harness Retaining Clips"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -136014,7 +136015,8 @@
       "definition": "A support made to anchor the wiring harness holds it in its installed position, excluding the mounted component and loose fasteners.",
       "synonyms": [
         "Headlight Harness Mounting Bracket",
-        "Wire Loom Support Bracket"
+        "Wire Loom Support Bracket",
+        "Wiring Harness Mounting Brackets"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -183497,7 +183499,8 @@
       "synonyms": [
         "Harness Diode",
         "Inline Blocking Diode",
-        "Automotive Circuit Diode"
+        "Automotive Circuit Diode",
+        "Wiring Harness Diode"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -214100,7 +214103,8 @@
         "Washer Bottle",
         "Headlight Washer Reservoir",
         "Windshield Washer Tank",
-        "Windshield Washer Fluid Reservoir"
+        "Windshield Washer Fluid Reservoir",
+        "Windshield Washer Fluid Tanks"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -326376,6 +326380,1675 @@
         "motorcycle",
         "atv_utv",
         "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12433",
+      "name": "Wheel Speed Sensor Mounting Brackets",
+      "definition": "Bracket that holds a wheel speed or ABS sensor in alignment with the tone ring or hub.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12434",
+      "name": "Wheel Speed Sensor O-Rings",
+      "definition": "Sealing O-ring that fits around a wheel speed or ABS sensor bore to block moisture, dirt, and fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12435",
+      "name": "Wheel Weight Box Holders",
+      "definition": "Wall- or balancer-mounted holder that secures a dispenser carton of adhesive wheel weights during tire balancing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0148",
+        "name": "Storage & Organization"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12436",
+      "name": "Wheelhouse Reinforcement Panels",
+      "definition": "Sheet-metal reinforcement plate that strengthens the inner wheelhouse and fender arch structure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12437",
+      "name": "Wheelhouse Seals",
+      "definition": "Rubber or foam seal between the inner wheelhouse and adjacent body panels that blocks water, mud, and road debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12438",
+      "name": "Winch Bearings",
+      "definition": "Replacement bearing that supports smooth rotation of the cable drum or drive shaft inside a winch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12439",
+      "name": "Winch Brake Springs",
+      "definition": "Internal spring in a winch brake mechanism that applies tension to hold the load when the motor stops.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12440",
+      "name": "Winch Cable Drums",
+      "definition": "Rotating cylindrical spool inside a winch that winds and stores steel cable or synthetic rope under load.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12441",
+      "name": "Winch Drum Supports",
+      "definition": "End housing or support bracket that holds the winch drum in alignment and anchors the winch to its mount.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12442",
+      "name": "Winch Fairlead Adapter Plates",
+      "definition": "Adapter plate that converts bolt patterns or spacing so a roller or hawse fairlead fits a different bumper or winch mount.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12443",
+      "name": "Winch Fairlead Covers",
+      "definition": "Protective cover or guard that fits over a roller or hawse fairlead to shield the fairlead and line from weather and debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-12444",
+      "name": "Winch Fairlead Mount",
+      "definition": "Mounting bracket or plate that attaches a roller or hawse fairlead to a bumper or winch carrier.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12445",
+      "name": "Winch Gearbox Housings",
+      "definition": "Outer housing that encloses and protects a winch's planetary gear train and freespool clutch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12446",
+      "name": "Winch Power Cutoff Kits",
+      "definition": "Disconnect switch or solenoid kit that isolates main battery power to a winch when it is not in use.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12447",
+      "name": "Winch Ring Gears",
+      "definition": "Internally toothed outer ring gear that drives the planetary reduction stage inside a winch gearbox.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12448",
+      "name": "Winch Seal Kits",
+      "definition": "Set of replacement seals, gaskets, and O-rings used to reseal a winch motor, drum, and gearbox against water and dirt.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ]
+    },
+    {
+      "id": "FRS-T-12449",
+      "name": "Winch Solenoid Mount",
+      "definition": "Mounting bracket or plate used to install or relocate a winch solenoid or contactor control pack.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12450",
+      "name": "Winch Thermal Cutoff Switch",
+      "definition": "Temperature-activated protection switch that interrupts winch power when the motor overheats.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-12451",
+      "name": "Winch Wiring Boots",
+      "definition": "Insulating rubber or vinyl boot that covers winch motor, solenoid, or power cable terminals to prevent shorts and corrosion.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0118",
+        "name": "Winches & Recovery"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12452",
+      "name": "Windage Tray Gasket",
+      "definition": "Gasket that seals an oil pan windage tray between the engine block and oil pan to prevent oil leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12453",
+      "name": "Window Crank Adapters",
+      "definition": "Splined adapter that fits a manual window crank handle to a window regulator shaft with a different spline pattern or length.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12454",
+      "name": "Window Crank Shaft Seals",
+      "definition": "Seal or gasket fitted around a manual window regulator shaft behind the door panel to block drafts, dust, and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12455",
+      "name": "Window Crank Springs",
+      "definition": "Conical tension spring installed behind a manual window crank handle and escutcheon to hold the trim snug against the door panel and prevent rattle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12456",
+      "name": "Window Deflector Brackets",
+      "definition": "Mounting brackets that secure exterior window wind or rain deflectors to the window frame or door channel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12457",
+      "name": "Window Defroster Modules",
+      "definition": "Electronic control module that regulates power and automatic shutoff timing for a heated window defroster grid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12458",
+      "name": "Window Frame Panels",
+      "definition": "Stamped body sheet-metal panel that forms the structural opening and mounting flange around a vehicle window, such as a rear cab glass surround.",
+      "synonyms": [
+        "Window Frame Panel"
+      ],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0086",
+        "name": "Fenders, Doors & Mirrors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12459",
+      "name": "Window Glass Lift Struts",
+      "definition": "Gas-charged lift support struts that assist in opening and holding up hinged window glass, such as liftgate glass, roof glass, or pop-out quarter windows.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12460",
+      "name": "Window Glass Mounting Pads",
+      "definition": "Rubber or elastomer cushion pads placed between window glass and its frame or brackets to isolate vibration and prevent cracking.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12461",
+      "name": "Window Molding Connectors",
+      "definition": "Exterior trim joint clips that cover and join the seam where two sections of windshield or rear window reveal molding meet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12462",
+      "name": "Window Motor Drive Gears",
+      "definition": "Internal replacement drive gear inside a power window lift motor that transfers rotation from the motor worm shaft to the window regulator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12463",
+      "name": "Window Regulator Covers",
+      "definition": "Protective cover or splash shield fitted over a window regulator mechanism, gear housing, or drum to keep out water and debris.",
+      "synonyms": [
+        "Window Regulator Cover"
+      ],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12464",
+      "name": "Window Regulator Gaskets",
+      "definition": "Seal or gasket installed between a window regulator mounting plate or housing and the inner door panel to prevent water leaks and vibration noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12465",
+      "name": "Window Regulator Lift Arms",
+      "definition": "Pivoting metal lever or scissor arm on a window regulator that raises and lowers the door glass along its track.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12466",
+      "name": "Window Regulator Repair Kits",
+      "definition": "Kit of replacement wear parts—such as cables, guide clips, rollers, or pulleys—used to rebuild an existing window regulator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12467",
+      "name": "Window Regulator Sector Gears",
+      "definition": "Curved, toothed gear plate on a scissor-style window regulator that meshes with the drive pinion to pivot the lift arm and move the glass.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12468",
+      "name": "Window Sunshade Control Modules",
+      "definition": "Electronic control module that manages power, switch inputs, and travel limits for a motorized vehicle window sunshade.",
+      "synonyms": [
+        "Window Sunshade Control Module"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12469",
+      "name": "Window Sunshade Motors",
+      "definition": "Electric drive motor that extends and retracts a motorized interior rear or side window sunshade.",
+      "synonyms": [
+        "Window Sunshade Motor"
+      ],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12470",
+      "name": "Window Tint Tool Kits",
+      "definition": "Set of specialty hand tools—such as squeegees, scrapers, and trimming blades—used to apply or remove automotive window tint film.",
+      "synonyms": [
+        "Window Tint Tool Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12471",
+      "name": "Window Washer Hoses",
+      "definition": "Flexible tubing that routes washer fluid from the washer pump to the windshield or rear window spray nozzles.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12472",
+      "name": "Windshield Adjuster Arms",
+      "definition": "Hinged or sliding support arms that hold a swing-out or tilt-open windshield frame at an adjustable angle.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12473",
+      "name": "Windshield Cowl Trim Molding",
+      "definition": "Exterior finishing trim strip along the base of the windshield and wiper cowl that covers and seals the transition gap.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12474",
+      "name": "Windshield Crack Sensor Pigtails",
+      "definition": "Pre-wired electrical connector pigtails used to repair or splice the harness connection for a windshield crack or glass-breakage sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12475",
+      "name": "Windshield Cutout Wire Handles",
+      "definition": "Handheld T-grips that clamp onto steel cutout wire so technicians can saw through urethane adhesive when removing a bonded windshield.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0146",
+        "name": "Vehicle Service Tools"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12476",
+      "name": "Windshield Defroster Fans",
+      "definition": "Auxiliary dash- or cab-mounted electric fans that direct airflow across the windshield to clear fog, condensation, and frost.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12477",
+      "name": "Windshield Defroster Power Module",
+      "definition": "Electronic power control module that regulates and delivers high-current electrical power to a heated windshield defroster grid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12478",
+      "name": "Windshield Frame Covers",
+      "definition": "Protective or decorative exterior trim covers that fit over the outer windshield frame surround.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12479",
+      "name": "Windshield Frame Hinges",
+      "definition": "Pivot hinges that attach a fold-down or swing-out windshield frame to the vehicle cowl or body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "atv_utv"
+      ]
+    },
+    {
+      "id": "FRS-T-12480",
+      "name": "Windshield Heater Relay",
+      "definition": "Electromechanical switching relay that supplies high-current power to a heated windshield or wiper de-icer circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12481",
+      "name": "Windshield Hinge Covers",
+      "definition": "Decorative or protective trim caps that fit over exposed exterior windshield frame hinges.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12482",
+      "name": "Windshield Molding Joint Covers",
+      "definition": "Small exterior trim clips or caps that bridge and conceal the seam where two sections of windshield reveal molding meet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12483",
+      "name": "Windshield Rain Sensor Covers",
+      "definition": "Plastic housing covers mounted on the windshield behind the rearview mirror to enclose and conceal the rain sensor and its wiring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12484",
+      "name": "Windshield Washer Module Pigtails",
+      "definition": "Pre-wired electrical connector pigtails used to replace or repair the wiring harness plug for a windshield washer control module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12485",
+      "name": "Windshield Washer Pedal Pads",
+      "definition": "Rubber grip pads that fit over floor-mounted foot-operated windshield washer pump pedals or switches.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0099",
+        "name": "Shift Knobs & Pedals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12486",
+      "name": "Wing End Plates",
+      "definition": "Vertical aerodynamic plates mounted on the outer tips of a rear wing to reduce tip vortices and improve downforce efficiency.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0081",
+        "name": "Wings & Spoilers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12487",
+      "name": "Wing Nuts",
+      "definition": "Threaded nuts with two protruding wing-shaped tabs that allow hand tightening and loosening without tools.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12488",
+      "name": "Wiper Arm Tension Springs",
+      "definition": "Coil or helper tension springs on a windshield wiper arm that maintain downward pressure to keep the wiper blade against the glass.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12489",
+      "name": "Wiper Blade Connector Covers",
+      "definition": "Snap-on plastic caps that cover and finish the mechanical attachment joint where a wiper blade connects to the wiper arm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12490",
+      "name": "Wiper Blade Wind Deflectors",
+      "definition": "Aerodynamic spoiler that clips onto a wiper blade or arm to press the blade against the windshield at highway speeds.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12491",
+      "name": "Wiper Cutoff Switches",
+      "definition": "Safety interlock switch that cuts power to the wiper motor when the hood, liftgate, or glass is open.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12492",
+      "name": "Wiper Drive Cables",
+      "definition": "Flexible steel drive cable that transmits motion from the wiper motor to the wiper pivots in cable-driven wiper systems.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12493",
+      "name": "Wiper Drive Gears",
+      "definition": "Internal reduction or output gear inside a wiper motor or transmission that drives the wiper linkage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12494",
+      "name": "Wiper Linkage Bushings",
+      "definition": "Plastic or nylon pivot bushing that cushions and retains the joints between wiper transmission rods and arms.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12495",
+      "name": "Wiper Motor Brush Springs",
+      "definition": "Small tension spring inside a wiper motor that holds a carbon brush firmly against the armature commutator.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12496",
+      "name": "Wiper Motor Circuit Breakers",
+      "definition": "Resettable overload circuit breaker that protects the wiper motor circuit from excess current when the blades stall.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12497",
+      "name": "Wiper Motor Diodes",
+      "definition": "One-way electrical diode in a wiper motor circuit that blocks voltage backfeed and suppresses inductive spikes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12498",
+      "name": "Wiper Motor Park Switches",
+      "definition": "Switch on or inside a wiper motor that keeps the motor running until the blades return to the parked position after shutoff.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12499",
+      "name": "Wiper Motor Rebuild Kits",
+      "definition": "Service kit with replacement wear parts such as gears, brushes, bearings, or seals to overhaul a wiper motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12500",
+      "name": "Wiper Motor Wiring Harnesses",
+      "definition": "Dedicated wiring loom and connector assembly that links the vehicle electrical system to the windshield wiper motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12501",
+      "name": "Wiper Pivot Bezels",
+      "definition": "Trim collar or escutcheon that surrounds the wiper pivot shaft where it passes through the cowl panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12502",
+      "name": "Wireless Charger Mounting Cushions",
+      "definition": "Rubber or foam isolator pad that cushions and secures an in-console wireless phone charger module against vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12503",
+      "name": "Wireless Phone Charger Modules",
+      "definition": "In-vehicle inductive charging module installed in a console or dash pocket to wirelessly charge a mobile phone.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12504",
+      "name": "Wireless Phone Charger Wiring Connectors",
+      "definition": "Electrical plug or pigtail connector that links the vehicle wiring harness to a wireless phone charger module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12505",
+      "name": "Wireless Phone Charger Wiring Harnesses",
+      "definition": "Dedicated wiring harness that supplies power and signal connections from the cabin harness to a wireless phone charger module.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12506",
+      "name": "Wiring Connector Heat Shields",
+      "definition": "Insulated or reflective guard fitted over an electrical harness plug to protect it from exhaust or engine heat.",
+      "synonyms": [
+        "Wiring Connector Heat Shield"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12507",
+      "name": "Wiring Harness Ground Bolts",
+      "definition": "Threaded bolt or screw that secures a wiring harness ground lug to the vehicle chassis, body, or engine block.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12508",
+      "name": "Wiring Harness Retaining Nuts",
+      "definition": "Threaded nuts that secure wiring harness brackets, looms, or clamps to mounting studs.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12509",
+      "name": "Work Light Backing Plates",
+      "definition": "Reinforcement plates placed behind a panel or mounting surface to support a vehicle work or utility light.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0094",
+        "name": "Auxiliary & Work Lights"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12510",
+      "name": "Work Light Bulbs",
+      "definition": "Replacement bulbs for vehicle-mounted work, utility, and implement lights.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0093",
+        "name": "Bulbs & Ballasts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12511",
+      "name": "Work Light Housings",
+      "definition": "Outer enclosures that hold and protect the bulb, reflector, and lens of a vehicle-mounted work or utility light.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0094",
+        "name": "Auxiliary & Work Lights"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12512",
+      "name": "Work Light Mounting Brackets",
+      "definition": "Brackets that mount auxiliary work lights or floodlights to a vehicle body, bumper, rack, or roll bar.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0094",
+        "name": "Auxiliary & Work Lights"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv",
+        "marine",
+        "rv"
+      ]
+    },
+    {
+      "id": "FRS-T-12513",
+      "name": "Shop Light Replacement Bulbs",
+      "definition": "Replacement bulbs for portable garage work lights and shop trouble lights.",
+      "synonyms": [
+        "Work Light Replacement Bulb"
+      ],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0147",
+        "name": "Lifting & Shop Equipment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
+      ]
+    },
+    {
+      "id": "FRS-T-12514",
+      "name": "Work Van Extension Cord Holders",
+      "definition": "Wall- or bulkhead-mounted brackets that keep extension cords coiled and secured inside a work van.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12515",
+      "name": "Work Van Hard Hat Holders",
+      "definition": "Wall- or bulkhead-mounted brackets that hold and store a hard hat or safety helmet inside a work van.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0120",
+        "name": "Cargo & Camping"
+      },
+      "vehicle_types": [
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12516",
+      "name": "Yaw Rate Sensor Covers",
+      "definition": "Protective shields or covers that guard a stability-control yaw rate sensor from debris, moisture, and impact.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12517",
+      "name": "Yaw Rate Sensor Pigtails",
+      "definition": "Replacement electrical connectors with short wire leads that splice into a harness to plug into a yaw rate sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-12518",
+      "name": "Zip Tie Mounts",
+      "definition": "Adhesive-backed or screw-down anchor pads that hold zip ties to route and secure wires, cables, or hoses.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "scooter",
+        "atv_utv",
+        "snowmobile",
+        "pwc",
+        "marine",
+        "rv",
+        "bicycle_ebike"
       ]
     }
   ]
