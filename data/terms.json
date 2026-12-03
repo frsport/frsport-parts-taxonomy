@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 8020,
+  "term_count": 8162,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -745,7 +745,8 @@
         "Charge Pipe & Intercooler Piping",
         "Intercooler Pipe",
         "Boost Pipe Kit",
-        "Intercooler Charge Pipe"
+        "Intercooler Charge Pipe",
+        "Intercooler Cold Side Charge Pipe"
       ],
       "category": {
         "id": "FRS-C-0001",
@@ -1199,7 +1200,8 @@
       "synonyms": [
         "Turbo Downpipe",
         "Catted Downpipe",
-        "Catless Downpipe"
+        "Catless Downpipe",
+        "Exhaust Manifold Down Pipe"
       ],
       "category": {
         "id": "FRS-C-0015",
@@ -3917,7 +3919,8 @@
       "name": "Steering Shaft",
       "definition": "A steering shaft transmits steering wheel rotation toward the steering gear.",
       "synonyms": [
-        "Drift Angle Kit & Steering Shaft"
+        "Drift Angle Kit & Steering Shaft",
+        "Intermediate Steering Shaft"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -6423,7 +6426,8 @@
         "Tonneau & Truck Bed Cover",
         "Roll-Up Bed Cover",
         "Truck Bed Covers",
-        "Retractable Tonneau Cover"
+        "Retractable Tonneau Cover",
+        "Tri-Fold Tonneau Cover"
       ],
       "category": {
         "id": "FRS-C-0115",
@@ -23538,7 +23542,8 @@
       "definition": "These filter elements remove debris passing through the power steering circuit, excluding pumps, compressors and line fittings.",
       "synonyms": [
         "Inline Power Steering Filter",
-        "Magnetic Power Steering Filter"
+        "Magnetic Power Steering Filter",
+        "Steering Filter"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -24675,7 +24680,8 @@
         "Adjustable Lateral Links",
         "Lateral Arm Assembly",
         "Lateral link",
-        "Alignment Camber Lateral Link"
+        "Alignment Camber Lateral Link",
+        "Alignment Camber Toe Lateral Link"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -26828,7 +26834,8 @@
         "Camber & Caster Ball Joints",
         "Offset Ball Joints",
         "Camber Ball Joints",
-        "Caster/Camber Ball Joint"
+        "Caster/Camber Ball Joint",
+        "Alignment Caster Camber Ball Joint"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -43807,7 +43814,8 @@
       "synonyms": [
         "Wheel Cylinder Repair Kits",
         "Wheel Cylinder Seal Kits",
-        "Wheel Cylinder Cup & Boot Kits"
+        "Wheel Cylinder Cup & Boot Kits",
+        "Drum Brake Wheel Cylinder Repair Kit"
       ],
       "category": {
         "id": "FRS-C-0067",
@@ -45010,7 +45018,8 @@
         "Intake Plenum Gaskets",
         "Upper Intake Manifold Gasket",
         "Plenum Gasket Set",
-        "Intake Collector Gasket"
+        "Intake Collector Gasket",
+        "Fuel Injection Plenum Gasket"
       ],
       "category": {
         "id": "FRS-C-0036",
@@ -52906,7 +52915,8 @@
       "definition": "This term covers sensors reporting steering angle to vehicle control systems, excluding steering wheel clock springs without sensing capability.",
       "synonyms": [
         "Steering Position Sensor",
-        "Clockspring Angle Sensor"
+        "Clockspring Angle Sensor",
+        "Stability Control Steering Angle Sensor"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -66758,7 +66768,8 @@
       "synonyms": [
         "Fuel Sender Retaining Rings",
         "Fuel Pump Lock Ring",
-        "Fuel Sending Unit Retaining Ring"
+        "Fuel Sending Unit Retaining Ring",
+        "Pump Lock Ring"
       ],
       "category": {
         "id": "FRS-C-0029",
@@ -93471,7 +93482,8 @@
         "Nitrous Oxide Kits",
         "Nitrous Kit",
         "Wet & Dry Nitrous System",
-        "Direct Port & Plate N2O Kit"
+        "Direct Port & Plate N2O Kit",
+        "Spray Bar Nitrous Kit"
       ],
       "category": {
         "id": "FRS-C-0029",
@@ -109931,7 +109943,8 @@
       "synonyms": [
         "Starter Power Cable",
         "Solenoid-to-Starter Cable",
-        "Positive Starter Motor Lead"
+        "Positive Starter Motor Lead",
+        "Switch to Starter Cable"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -143147,7 +143160,8 @@
       "synonyms": [
         "Power Steering Assist Control Valves",
         "steering ram control valve",
-        "hydraulic steering directional valve"
+        "hydraulic steering directional valve",
+        "Steering Control Valve"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -150034,7 +150048,8 @@
       "name": "Connecting Rod",
       "definition": "A Connecting Rod is the part shoppers and mechanics know by that name, filed under Crankshaft, Pistons & Rods, excluding related hardware and assemblies sold separately.",
       "synonyms": [
-        "Connecting Rods"
+        "Connecting Rods",
+        "H-Beam Connecting Rods"
       ],
       "category": {
         "id": "FRS-C-0036",
@@ -228159,7 +228174,9 @@
       "id": "FRS-T-7297",
       "name": "Hose Ends",
       "definition": "Fittings that attach directly to the end of a flexible hose to terminate it and connect to an AN, threaded, or mating port, excluding hose end finishers and bulk hose.",
-      "synonyms": [],
+      "synonyms": [
+        "Tube Seal Hose End"
+      ],
       "category": {
         "id": "FRS-C-0029",
         "name": "Fuel System"
@@ -237958,7 +237975,8 @@
       "name": "Sway Bar Chassis Mount Bushing Kit",
       "definition": "Replacement bushing kit that secures a sway bar to the vehicle chassis or subframe while allowing the bar to pivot.",
       "synonyms": [
-        "Swaybar Chassis Mount Bush Kit"
+        "Swaybar Chassis Mount Bush Kit",
+        "Bar Chassis Mount Bushing Kit"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -238252,7 +238270,9 @@
       "id": "FRS-T-7838",
       "name": "End Link Kit",
       "definition": "Packaged set of stabilizer bar end links, bushings, and mounting hardware that connects a sway bar to the suspension.",
-      "synonyms": [],
+      "synonyms": [
+        "Anti-Roll End Link Kit"
+      ],
       "category": {
         "id": "FRS-C-0057",
         "name": "Suspension & Steering"
@@ -238364,7 +238384,9 @@
       "id": "FRS-T-7844",
       "name": "Drive Belt Idler Pulley",
       "definition": "Fixed bearing-mounted pulley that guides and routes an engine accessory drive belt without applying spring tension.",
-      "synonyms": [],
+      "synonyms": [
+        "A/C Drive Belt Idler Pulley"
+      ],
       "category": {
         "id": "FRS-C-0036",
         "name": "Engine"
@@ -239970,7 +239992,9 @@
       "id": "FRS-T-7931",
       "name": "Fuel Injection Throttle Switch",
       "definition": "Electrical switch on the throttle body that signals closed-throttle (idle) or wide-open-throttle position to the fuel injection control unit.",
-      "synonyms": [],
+      "synonyms": [
+        "Injection Throttle Switch"
+      ],
       "category": {
         "id": "FRS-C-0029",
         "name": "Fuel System"
@@ -241632,6 +241656,2600 @@
       "subcategory": {
         "id": "FRS-C-0012",
         "name": "Blow Off Valves"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8021",
+      "name": "A/C Compressor Bypass Pulley",
+      "definition": "An idler pulley and bracket assembly that bolts in place of a removed A/C compressor so the original drive belt can remain in use.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8022",
+      "name": "Air Cleaner Mount",
+      "definition": "A bracket or rubber isolator mount that secures and supports the air cleaner housing on the engine or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0007",
+        "name": "Air Boxes & Ducts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8023",
+      "name": "Air Cleaner Mounting Gasket",
+      "definition": "A sealing gasket placed between the air cleaner base and the carburetor or throttle body to keep unfiltered air out of the intake.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8024",
+      "name": "Air Diversion Plate",
+      "definition": "A panel mounted across the top of the radiator support to block air bypass and channel airflow through the radiator core.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0044",
+        "name": "Radiators & Fans"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8025",
+      "name": "Alternator Clutch Pulley",
+      "definition": "A one-way overrunning pulley on the alternator shaft that lets the rotor freewheel during deceleration to reduce belt vibration and noise.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0104",
+        "name": "Batteries, Starters & Alternators"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8026",
+      "name": "Angle Lock Kit",
+      "definition": "A front steering and suspension upgrade kit with modified knuckles, arms, and linkage that increases maximum steering lock angle for drifting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8027",
+      "name": "Banjo Hose End",
+      "definition": "A low-profile ring-style hose end fitting that attaches to flexible fuel, oil, or brake hose and fastens to a port with a banjo bolt.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8028",
+      "name": "Brake Low Frequency Noise Damper",
+      "definition": "A weighted vibration damper mounted to a disc brake caliper or bracket to suppress low-frequency brake groan and squeal.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8029",
+      "name": "Carrier Shim Kit",
+      "definition": "An assortment of precision shims used to set differential carrier bearing preload and ring-and-pinion gear backlash.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8030",
+      "name": "Close Ratio Gear Kit",
+      "definition": "A matched set of manual transmission gears with closer ratio spacing to minimize engine RPM drop between shifts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8031",
+      "name": "Differential Bushing Kit",
+      "definition": "A set of replacement mounting bushings that secure the differential housing to the subframe or chassis to limit drivetrain movement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8032",
+      "name": "Differential Carrier Gear Kit",
+      "definition": "An internal differential gear set—typically side gears, spider pinion gears, washers, and cross pin—used to rebuild the differential carrier.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8033",
+      "name": "EGR Tube Gasket",
+      "definition": "A high-temperature flange gasket that seals the exhaust gas recirculation (EGR) tube connection to the manifold, intake, or EGR valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8034",
+      "name": "Engine Torque Damper",
+      "definition": "A compact shock-style brace linking the engine to the chassis to reduce engine flex and rocking under acceleration and shifting.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0042",
+        "name": "Blocks, Mounts & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8035",
+      "name": "Intercooler Piping Kit",
+      "definition": "A set of charge pipes, typically with couplers and clamps, that routes pressurized intake air between the turbocharger, intercooler, and throttle body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0011",
+        "name": "Intercoolers & Charge Pipes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8036",
+      "name": "Mass Air Flow Sensor Connector",
+      "definition": "A replacement wiring harness connector pigtail keyed to plug into a vehicle's mass air flow (MAF) sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8037",
+      "name": "Purge Solenoid",
+      "definition": "An electronically controlled EVAP valve that meters fuel vapors from the charcoal canister into the engine intake manifold to be burned.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8038",
+      "name": "Radiator Insulator",
+      "definition": "Rubber or polyurethane cushion pad that isolates a radiator from its mounting brackets and absorbs chassis vibration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0044",
+        "name": "Radiators & Fans"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8039",
+      "name": "Secondary Air Injection Control Valve",
+      "definition": "Emissions valve that regulates fresh airflow from the secondary air injection pump into the exhaust stream during cold starts.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8040",
+      "name": "Shift Motor",
+      "definition": "Electric actuator motor that shifts gears in an electric-shift powersports transmission.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0125",
+        "name": "Engines & Drivetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8041",
+      "name": "Shock & Strut Bumper Bellow Service Kit",
+      "definition": "Service kit containing a jounce bumper and protective bellow to cushion full suspension travel and shield a shock or strut shaft from debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0062",
+        "name": "Shocks & Struts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8042",
+      "name": "Solenoid Bracket",
+      "definition": "Mounting bracket that secures a solenoid to the engine, intake, or chassis.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8043",
+      "name": "Swing Arm Bearing Kit",
+      "definition": "Replacement bearing, bushing, and seal kit used to rebuild the rear suspension swing arm pivot on a motorcycle or ATV.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0124",
+        "name": "Suspension, Wheels & Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8044",
+      "name": "Toe Control Arm Bushing Kit",
+      "definition": "Replacement bushing kit for the pivot joints of a suspension toe control arm to maintain proper toe alignment and reduce play.",
+      "synonyms": [
+        "Toe Control Arm Inner Bushing Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8045",
+      "name": "Trailing Arm Bushing Kit",
+      "definition": "A set of replacement pivot bushings and sleeves that mount a suspension trailing arm to the chassis or spindle.",
+      "synonyms": [
+        "Trailing Arm Upper Bushing Kit",
+        "Trailing Arm Lower Bushing Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8046",
+      "name": "Transmission Oil Cooler Tube",
+      "definition": "Rigid metal fluid line that carries automatic transmission fluid between the transmission and the transmission oil cooler.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8047",
+      "name": "Transmission Pressure Control Solenoid",
+      "definition": "Electronically controlled hydraulic solenoid in an automatic transmission valve body that regulates fluid line pressure according to load and shift demands.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8048",
+      "name": "Universal Joint Yoke",
+      "definition": "Forked driveshaft yoke that retains a universal joint to transfer torque between a driveshaft and a mating drivetrain shaft or flange.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8049",
+      "name": "A/C Pipe",
+      "definition": "Rigid metal refrigerant line that routes pressurized refrigerant between air conditioning system components.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8050",
+      "name": "A/C Refrigerant Hose",
+      "definition": "Flexible high-pressure barrier hose that carries refrigerant between air conditioning components while absorbing engine movement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8051",
+      "name": "HVAC Blend Door Repair Kit",
+      "definition": "Replacement blend door and hardware kit used to repair a broken temperature-mixing door inside the cabin HVAC housing.",
+      "synonyms": [
+        "Blend Door Repair Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8052",
+      "name": "Brake Booster Line",
+      "definition": "Vacuum line or hose assembly that supplies vacuum from the intake manifold or vacuum pump to the power brake booster.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8053",
+      "name": "Carburetor Adapter",
+      "definition": "Adapter plate or fitting used to mate a carburetor to a different intake manifold flange bolt pattern or fuel line connection.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8054",
+      "name": "Copper Washer",
+      "definition": "Soft copper sealing washer that compresses under a bolt, nut, banjo fitting, or drain plug to prevent fluid leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8055",
+      "name": "Differential End Yoke",
+      "definition": "Splined yoke mounted on a differential pinion shaft that connects the driveshaft universal joint to the differential.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0052",
+        "name": "Differentials & Gears"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8056",
+      "name": "Exhaust Crossover Pipe",
+      "definition": "Exhaust pipe section that connects the left and right exhaust banks to equalize pressure pulses or merge exhaust flow.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0018",
+        "name": "Exhaust Pipes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8057",
+      "name": "Hood Cable",
+      "definition": "A steel cable assembly that releases a hood latch or limits how far a tilting hood opens.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8058",
+      "name": "Fuel Inlet Fitting",
+      "definition": "A threaded fitting that connects a fuel supply line to the inlet port of a carburetor, fuel pump, or fuel rail.",
+      "synonyms": [
+        "Inlet Fitting"
+      ],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8059",
+      "name": "PCV Valve Grommet",
+      "definition": "A rubber grommet pressed into a valve cover or breather port to mount and seal a PCV valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8060",
+      "name": "Pillowball Upper Mounts",
+      "definition": "Spherical-bearing upper mounts that replace rubber shock or strut top mounts to reduce deflection and sharpen suspension response.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0062",
+        "name": "Shocks & Struts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8061",
+      "name": "Rack Bellows Kit",
+      "definition": "A replacement kit containing rubber accordion boots and clamps that seal the ends of a steering rack against dirt and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8062",
+      "name": "Shock Absorber Bushing Kit",
+      "definition": "A set of replacement mounting bushings and sleeves that isolate and secure a shock absorber eyelet or stem.",
+      "synonyms": [
+        "Shock Absorber Lower Bushing Kit",
+        "Shock Absorber Upper Bushing Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8063",
+      "name": "Tailgate Lock Actuator Motor",
+      "definition": "An electric actuator motor that engages and releases the lock mechanism on a tailgate or liftgate.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8064",
+      "name": "Top End Piston Kit",
+      "definition": "A powersports engine rebuild kit bundling a piston, rings, wrist pin, circlips, and top-end gaskets to service the upper cylinder.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0125",
+        "name": "Engines & Drivetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8065",
+      "name": "Transmission Shift Rod Bushing",
+      "definition": "A wear bushing that cushions and guides the shift rod in a transmission shifter linkage to reduce play.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0053",
+        "name": "Shifters & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8066",
+      "name": "Wheel Bearing Dust Cap",
+      "definition": "A pressed-in metal or plastic cap that covers the center of a wheel hub to retain grease and keep dirt and moisture out of the wheel bearing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8067",
+      "name": "4WD Indicator Light Switch",
+      "definition": "A switch mounted on the transfer case or front axle that closes a circuit to illuminate the dashboard 4WD indicator when four-wheel drive is engaged.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8068",
+      "name": "A/C Compressor Cut-Out Relay",
+      "definition": "An electrical relay that disengages power to the A/C compressor clutch under heavy engine load, pressure fault, or ECU cut-out command.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8069",
+      "name": "Auto Trans Clutch Plate",
+      "definition": "An internal friction or steel plate used inside a clutch pack of an automatic transmission to engage gears.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8070",
+      "name": "Balance Shaft Seal",
+      "definition": "A lip oil seal that prevents engine oil from leaking where an engine balance shaft passes through the front cover or block.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8071",
+      "name": "Sway Bar Link Bushings",
+      "definition": "Rubber or polyurethane bushings that isolate and pivot the sway bar end link connections to reduce play and noise.",
+      "synonyms": [
+        "Bar Link Bushings"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8072",
+      "name": "Center Console Cover",
+      "definition": "A fitted fabric, vinyl, or leather cover that slips over the center console lid to protect or restyle the armrest surface.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0095",
+        "name": "Interior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0100",
+        "name": "Dash, Console & Trim"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8073",
+      "name": "Control Arm with Ball Joint",
+      "definition": "A suspension control arm supplied as a complete assembly with a pre-installed ball joint to connect the steering knuckle or hub to the frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0061",
+        "name": "Control Arms & Alignment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8074",
+      "name": "Diesel Injection Control Pressure Sensor",
+      "definition": "An engine-mounted sensor that measures high-pressure oil or injection control pressure on a diesel engine and reports it to the PCM to regulate injector operation.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8075",
+      "name": "Double Cardan CV Flange Yoke",
+      "definition": "A specialized driveshaft flange yoke built for a double-cardan constant-velocity joint, coupling the CV head and centering assembly to a companion flange.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8076",
+      "name": "Exhaust Gas Differential Pressure Sensor",
+      "definition": "A sensor that measures the exhaust pressure difference across a diesel particulate filter so the ECU can monitor soot load and trigger regeneration.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8077",
+      "name": "Exhaust Stack Pipe Cover",
+      "definition": "A protective cover or shield fitted onto a vertical exhaust stack pipe to guard against heat contact or keep rain and debris out.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0018",
+        "name": "Exhaust Pipes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8078",
+      "name": "Frame Shackle Bushing Kit",
+      "definition": "A kit of replacement rubber or polyurethane bushings for mounting leaf spring shackles to the vehicle frame.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8079",
+      "name": "Grille Bracket",
+      "definition": "A mounting bracket that secures and aligns the front grille to the header panel, radiator support, or bumper.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0085",
+        "name": "Bumpers & Grilles"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8080",
+      "name": "Hood Seal",
+      "definition": "A rubber weatherstrip seal fitted along the hood perimeter or cowl edge to block water, dust, and engine bay air from entering.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8081",
+      "name": "Leaf Spring Axle U-Bolt Plate",
+      "definition": "A heavy steel clamping plate that distributes U-bolt clamping force to secure a leaf spring pack to the axle housing.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8082",
+      "name": "Push Rod Tube Seal",
+      "definition": "An elastomeric ring or gasket that seals the ends of an engine pushrod tube between the crankcase and cylinder head to prevent oil leaks.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8083",
+      "name": "Pushrod Cup End",
+      "definition": "A hardened cup-shaped tip installed on the end of a custom pushrod to mate with a ball-end rocker arm or lifter.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8084",
+      "name": "Drive Shaft Flange Kit",
+      "definition": "A replacement kit containing a driveshaft flange and its associated mounting hardware or seals to couple the driveshaft to the transmission or differential.",
+      "synonyms": [
+        "Shaft Flange Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8085",
+      "name": "Starter Switch",
+      "definition": "A momentary or ignition-circuit electrical switch that sends power to the starter solenoid to crank the engine.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8086",
+      "name": "Power Steering Reservoir Line Hose",
+      "definition": "A fluid hose that carries power steering fluid between the fluid reservoir and the power steering pump or return circuit.",
+      "synonyms": [
+        "Steering Reservoir Line Hose"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8087",
+      "name": "Thermostat Housing O-Ring",
+      "definition": "Rubber ring seal that prevents coolant leaks between the thermostat housing and engine block or water outlet.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0046",
+        "name": "Water Pumps & Thermostats"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8088",
+      "name": "Throttle Position Sensor Connector",
+      "definition": "Replacement wiring pigtail plug that connects the vehicle harness to the throttle position sensor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8089",
+      "name": "Timing Crankshaft Gear",
+      "definition": "Toothed gear or sprocket on the crankshaft nose that drives the timing belt or chain.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8090",
+      "name": "Trailer Brake Control Module",
+      "definition": "Electronic control unit that regulates power output to a towed trailer's electric brakes.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8091",
+      "name": "Transfer Case Mount",
+      "definition": "Rubber-isolated bracket or bushing that supports the transfer case on the chassis crossmember.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8092",
+      "name": "Transmission Oil Cooler Line Connector",
+      "definition": "Fluid fitting or quick-connect coupling that seals a transmission oil cooler line to the transmission or cooler.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8093",
+      "name": "Turbocharger Actuator",
+      "definition": "Electronic or pneumatic actuator that adjusts turbocharger vanes or wastegate position to regulate boost pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0009",
+        "name": "Turbochargers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8094",
+      "name": "Variable Timing Spool Valve Filter",
+      "definition": "Mesh oil screen that keeps debris out of the engine's variable valve timing spool valve or solenoid.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8095",
+      "name": "Water Circulating Pump",
+      "definition": "Auxiliary electric pump that circulates engine coolant through the heater core, turbo, or cooling circuit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0046",
+        "name": "Water Pumps & Thermostats"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8096",
+      "name": "Water Injection System Kit",
+      "definition": "Complete kit with pump, nozzle, controller, and lines that injects water or water-methanol into the intake to cool charge air and reduce knock.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0030",
+        "name": "Fuel Injection & Flex Fuel"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8097",
+      "name": "Wheel Bearing O-Ring",
+      "definition": "Rubber ring seal fitted to a wheel bearing or hub assembly to retain grease and keep out water and grit.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0064",
+        "name": "Wheel Bearings & Hubs"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8098",
+      "name": "Axle Shaft Universal Joint",
+      "definition": "Cross-and-bearing universal joint that connects inner and outer axle shafts so front drive wheels can steer while transmitting torque.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8099",
+      "name": "Axle Spindle Seal",
+      "definition": "Lip seal installed on the axle spindle to retain bearing grease and keep dirt and water out of the axle shaft joint.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8100",
+      "name": "Sway Bar Quick Disconnect End Link",
+      "definition": "Pin-release sway bar end link that lets off-road drivers disconnect the sway bar for extra suspension articulation.",
+      "synonyms": [
+        "Bar Quick Disconnect End Link"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0060",
+        "name": "Sway Bars & Braces"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8101",
+      "name": "Brake Booster Check Valve",
+      "definition": "One-way vacuum valve mounted in the brake booster or vacuum line to maintain boost reserve when manifold vacuum drops.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0072",
+        "name": "Hydraulics & Controls"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8102",
+      "name": "Cooling Fan Motor Connector",
+      "definition": "Replacement wiring pigtail plug that connects the vehicle harness to the electric radiator cooling fan motor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8103",
+      "name": "CV Joint Installation Kit",
+      "definition": "Service kit with boot, clamps, grease, and retaining hardware needed to install or reassemble a CV joint.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8104",
+      "name": "Drum Brake Adjusting Lever Return Spring",
+      "definition": "Small coil spring inside a drum brake assembly that pulls the self-adjusting lever back against the star wheel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0073",
+        "name": "Drums & Parking Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8105",
+      "name": "Exhaust Hanger Mount Kit",
+      "definition": "Matched set of rubber or polyurethane exhaust hangers for supporting and stabilizing a vehicle's exhaust system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8106",
+      "name": "Fan Pulley Bracket",
+      "definition": "Engine-mounted bracket with an integrated bearing hub that supports the cooling fan pulley and fan clutch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0044",
+        "name": "Radiators & Fans"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8107",
+      "name": "Fog Light Relay",
+      "definition": "Electromagnetic relay that switches power to the fog light circuit when triggered by the fog light switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8108",
+      "name": "Headlight Adjusting Motor",
+      "definition": "Small electric actuator motor mounted to a headlight assembly to adjust vertical beam aim and leveling.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0089",
+        "name": "Lighting"
+      },
+      "subcategory": {
+        "id": "FRS-C-0090",
+        "name": "Headlights"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8109",
+      "name": "Headlight Relay",
+      "definition": "Electromagnetic relay that switches high-current power to the headlight circuit when energized by the headlight switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8110",
+      "name": "Interior Panel Retainer",
+      "definition": "Push-in plastic or metal clip fastener that secures interior trim and door panels to the vehicle body.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8111",
+      "name": "Liftgate Lock Actuator",
+      "definition": "Electric motor or solenoid actuator that remotely locks and unlocks the rear liftgate latch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8112",
+      "name": "Door Lock Rod Clip",
+      "definition": "Retaining clip that secures a metal door lock linkage rod to the latch, lock cylinder, or handle lever.",
+      "synonyms": [
+        "Lock Rod Clip"
+      ],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8113",
+      "name": "Master Cylinder Half-Clamp",
+      "definition": "Split mounting clamp half that secures a handlebar-mounted motorcycle or powersports master cylinder to the handlebar.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0124",
+        "name": "Suspension, Wheels & Brakes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8114",
+      "name": "Rocker Panel Molding Retainer",
+      "definition": "Plastic or metal clip fastener that attaches exterior rocker panel trim molding to the lower body sill.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8115",
+      "name": "Secondary Air Injection Hose",
+      "definition": "Air line or molded hose that routes pressurized air from the secondary air injection pump to the emissions valve or exhaust manifold.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8116",
+      "name": "Secondary Air Injection Relay",
+      "definition": "Electrical relay controlled by the engine computer to switch power to the secondary air injection pump.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8117",
+      "name": "Turn Signal Relay",
+      "definition": "Timed flasher relay that pulses electrical current to blink the turn signals and hazard lights at a steady rate.",
+      "synonyms": [
+        "Signal Relay"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8118",
+      "name": "Spring Eye Bushing Kit",
+      "definition": "Replacement bushing set that fits inside the looped eye ends of a leaf spring to isolate the spring from the chassis or shackle.",
+      "synonyms": [
+        "Spring Rear Eye Bushing Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8119",
+      "name": "Steering Rack Socket End",
+      "definition": "Ball-and-socket joint that threads onto the steering rack bar to connect and articulate the tie rod linkage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8120",
+      "name": "Sway Bar Mount Kit",
+      "definition": "Kit of brackets and mounting hardware used to attach and support a sway bar on the chassis or subframe.",
+      "synonyms": [
+        "Swaybar Mount Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0060",
+        "name": "Sway Bars & Braces"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8121",
+      "name": "Tail Light Harness",
+      "definition": "Electrical wiring harness with connectors and bulb sockets that supplies power and ground to a tail light assembly.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8122",
+      "name": "Tailgate Release Switch",
+      "definition": "Electrical pushbutton or touchpad switch that triggers the tailgate or liftgate latch actuator to open.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0106",
+        "name": "Switches, Relays & Modules"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8123",
+      "name": "Timing Idler Sprocket",
+      "definition": "Toothed idler gear that guides and supports an engine timing chain between primary and secondary sprockets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0040",
+        "name": "Timing & Belt Drive"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8124",
+      "name": "Transfer Case Actuator",
+      "definition": "Electric or vacuum actuator mounted on a transfer case that shifts drive modes such as 2WD, 4WD High, and 4WD Low.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8125",
+      "name": "Transmission Valve Body Solenoid",
+      "definition": "Electromagnetic hydraulic valve inside an automatic transmission valve body that regulates fluid pressure to control gear shifts and clutch engagement.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0055",
+        "name": "Transmissions & Transfer Cases"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8126",
+      "name": "Trunk Lock Vacuum Actuator",
+      "definition": "Vacuum-operated actuator that locks and unlocks a vehicle trunk latch as part of a pneumatic central locking system.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8127",
+      "name": "Turbocharger Bypass Valve",
+      "definition": "Recirculating boost relief valve that routes excess compressed air back ahead of the turbocharger inlet when the throttle closes to prevent compressor surge.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0012",
+        "name": "Blow Off Valves"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8128",
+      "name": "Up-Pipe Kit",
+      "definition": "Kit of exhaust up-pipes, gaskets, and hardware that routes exhaust gas from the exhaust manifolds to the turbocharger turbine inlet.",
+      "synonyms": [
+        "Uppipe Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0018",
+        "name": "Exhaust Pipes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8129",
+      "name": "A/C Compressor Clutch Hub",
+      "definition": "Drive hub mounted on the A/C compressor shaft that clamps against the belt pulley when the clutch coil is energized to drive the compressor.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8130",
+      "name": "A/C Compressor Connector",
+      "definition": "Replacement electrical wiring pigtail connector that links the vehicle harness to the A/C compressor clutch or control valve.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8131",
+      "name": "A/C High Side Pressure Switch",
+      "definition": "Refrigerant pressure switch on the high-pressure A/C line that monitors discharge pressure to cycle the compressor clutch or engage cooling fans.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8132",
+      "name": "Auto Trans Oil Cooler Hose",
+      "definition": "Fluid hose that carries automatic transmission fluid between the transmission and the radiator or auxiliary transmission oil cooler.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0047",
+        "name": "Oil & Transmission Coolers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8133",
+      "name": "Axle Bracket",
+      "definition": "Mounting bracket that supports and locates an intermediate CV axle shaft carrier bearing or axle-mounted component.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0050",
+        "name": "Drivetrain"
+      },
+      "subcategory": {
+        "id": "FRS-C-0054",
+        "name": "Axles & Driveshafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8134",
+      "name": "Back Up Light Connector",
+      "definition": "Replacement electrical wiring pigtail connector that links the vehicle harness to a reverse light socket or backup lamp switch.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8135",
+      "name": "Sway Bar Link Bushing Kit",
+      "definition": "Replacement set of rubber or polyurethane bushings and hardware used to rebuild sway bar end links.",
+      "synonyms": [
+        "Bar Link Bushing Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8136",
+      "name": "HVAC Blower Fan Hose",
+      "definition": "Flexible air duct hose connected to a cabin HVAC blower motor housing to route heating, ventilation, or motor-cooling airflow.",
+      "synonyms": [
+        "Blower Fan Hose"
+      ],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0049",
+        "name": "Cabin Heating & Ventilation"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8137",
+      "name": "Brake Caliper Housing",
+      "definition": "Main cast body of a disc brake caliper that houses the hydraulic piston(s) and fluid passages, supplied without the mounting bracket or pads.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8138",
+      "name": "Carburetor Accelerator Linkage Kit",
+      "definition": "Kit of throttle rods, levers, springs, and fittings that connects the accelerator pedal or cable to a carburetor throttle arm.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8139",
+      "name": "Crank Bearing Kit",
+      "definition": "Kit of replacement crankshaft bearings and oil seals used to rebuild a powersports motorcycle, ATV, or UTV engine bottom end.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0125",
+        "name": "Engines & Drivetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8140",
+      "name": "Crank Position Sensor",
+      "definition": "Magnetic or Hall-effect sensor that measures crankshaft rotational speed and position for the ECU to control ignition timing and fuel injection.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8141",
+      "name": "Diesel Fuel Injector Line",
+      "definition": "High-pressure or return fuel line that routes diesel fuel to or from a diesel fuel injector.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8142",
+      "name": "Diesel Particulate Sensor",
+      "definition": "Exhaust sensor that measures soot and particulate levels downstream of a diesel particulate filter for emissions monitoring.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8143",
+      "name": "Door Latch Actuator",
+      "definition": "Electric motor assembly that locks, unlocks, or releases a vehicle door latch mechanism.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0087",
+        "name": "Locks & Window Mechanisms"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8144",
+      "name": "Exhaust Muffler Clamp",
+      "definition": "Band or U-bolt clamp that secures and seals the pipe joint at an exhaust muffler.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0021",
+        "name": "Mounting & Sealing"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8145",
+      "name": "Fuel Bowl Kit",
+      "definition": "Replacement carburetor fuel bowl assembly with hardware for holding and metering fuel before the jets.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0035",
+        "name": "Carburetors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8146",
+      "name": "Intercooler Hose & Clamp Kit",
+      "definition": "Set of silicone or rubber intercooler boots and heavy-duty clamps for sealing charge-air pipe connections.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0011",
+        "name": "Intercoolers & Charge Pipes"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8147",
+      "name": "Molding Clip",
+      "definition": "Plastic or metal retaining clip that fastens exterior or interior body molding to a vehicle panel.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8148",
+      "name": "Oil Filter Flange Gasket",
+      "definition": "Gasket that seals the mounting flange between the oil filter housing or adapter and the engine block.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0039",
+        "name": "Gaskets & Seals"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8149",
+      "name": "Oil Temperature Sender",
+      "definition": "Thermal sending unit that measures engine oil temperature and sends a signal to a gauge or warning light.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0105",
+        "name": "Sensors & Senders"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8150",
+      "name": "PCV Vent Hose",
+      "definition": "Crankcase ventilation hose that routes blow-by vapors between the valve cover, PCV valve, and intake tract.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8151",
+      "name": "Piston Lock Ring",
+      "definition": "Retaining clip that seats in a groove in the piston boss to hold the piston pin in place.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0037",
+        "name": "Crankshaft, Pistons & Rods"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8152",
+      "name": "Piston Pin",
+      "definition": "Hardened steel cylindrical pin that connects a piston to the small end of a connecting rod.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0037",
+        "name": "Crankshaft, Pistons & Rods"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8153",
+      "name": "Spring Shackle Bushing Kit",
+      "definition": "Replacement bushing set for the pivot points of a leaf spring shackle.",
+      "synonyms": [
+        "Spring Shackle Upper Bushing Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0063",
+        "name": "Bushings, Air Springs & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8154",
+      "name": "Steering Column Intermediate Shaft",
+      "definition": "Jointed shaft that connects the steering column to the steering gear or rack-and-pinion input shaft.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0066",
+        "name": "Steering Columns & Shafts"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8155",
+      "name": "Steering Damper Bracket",
+      "definition": "Mounting bracket that attaches a steering damper to the frame, axle, or steering linkage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8156",
+      "name": "Coolant Temperature Sensor Connector",
+      "definition": "Replacement wiring pigtail and plug housing that connects the engine harness to a coolant temperature sensor.",
+      "synonyms": [
+        "Temperature Sensor Connector"
+      ],
+      "category": {
+        "id": "FRS-C-0102",
+        "name": "Electrical & Electronics"
+      },
+      "subcategory": {
+        "id": "FRS-C-0107",
+        "name": "Wiring & Connectors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8157",
+      "name": "Tie Rod Dust Boot",
+      "definition": "Flexible rubber or polyurethane boot that covers a tie rod end ball joint to retain grease and keep out dirt and moisture.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8158",
+      "name": "Tonneau Cover Adapter Kit",
+      "definition": "Brackets and mounting hardware used to adapt a tonneau cover to truck bed rails or fit bed racks and accessories alongside a tonneau cover.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0115",
+        "name": "Off-Road & Towing"
+      },
+      "subcategory": {
+        "id": "FRS-C-0156",
+        "name": "Truck Beds & Covers"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8159",
+      "name": "TPMS Valve",
+      "definition": "Replacement valve stem assembly that mounts a TPMS sensor to the wheel rim and seals the tire inflation passage.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0074",
+        "name": "Wheels & Tires"
+      },
+      "subcategory": {
+        "id": "FRS-C-0079",
+        "name": "Tire Valves & Pressure Sensors"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8160",
+      "name": "Turbocharger Boost Control Valve",
+      "definition": "ECU-controlled solenoid valve that modulates pressure or vacuum to the turbocharger wastegate actuator to regulate boost pressure.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8161",
+      "name": "Vapor Canister Purge Valve Hose",
+      "definition": "Preformed EVAP hose that routes captured fuel vapors between the charcoal canister, purge valve, and intake manifold.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0015",
+        "name": "Exhaust & Emissions"
+      },
+      "subcategory": {
+        "id": "FRS-C-0020",
+        "name": "Catalytic Converters & Emissions"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "id": "FRS-T-8162",
+      "name": "Washer Fluid Reservoir Cap",
+      "definition": "Plastic cap that seals the filler neck of the windshield washer fluid reservoir to prevent spills and keep out debris.",
+      "synonyms": [],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0088",
+        "name": "Glass, Wipers & Trim"
       },
       "vehicle_types": [
         "car",
