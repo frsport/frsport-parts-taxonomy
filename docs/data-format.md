@@ -21,7 +21,7 @@ Names are unique among the children of one parent. A subcategory such as Accesso
 | `id` | Permanent FR SPORT part ID. |
 | `name` | The plain name a shopper or mechanic uses. Active terms have unique names across the entire taxonomy, ignoring case. |
 | `definition` | A short description of the kind of product that belongs here. Describe what the item is and what distinguishes it from similar products. |
-| `synonyms` | An array of alternate names, including former primary names. Each synonym appears once, ignoring case. Use an empty array if there are none. A maker's own wording (for example "HPS Cold Air Intake") stays in this array so it remains searchable, and is tagged `brand:<name>` in `data/synonym-sources.json` so the site can list it as a brand name rather than a general synonym. |
+| `synonyms` | An array of alternate names, including former primary names. Each synonym appears once, ignoring case. Use an empty array if there are none. A maker's own wording (for example "HPS Cold Air Intake") stays in this array so it remains searchable, and is tagged `brand:<name>` in `data/synonym-sources.json` so the site can list it as a brand name rather than a general synonym. The array order is the published rank: common mechanic names first, brand or rare variants last. |
 | `category` | An object with the exact `id` and `name` of the active top category. |
 | `subcategory` | An object with the exact `id` and `name` of an active subcategory whose `parent_id` is the term's category ID. |
 | `vehicle_types` | An array of applicable types from the list below. An empty array is available for products such as shop supplies. |
