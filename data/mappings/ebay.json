@@ -1,0 +1,2915 @@
+{
+  "source": "eBay US category structure effective June 2026, official public CSV",
+  "source_url": "https://ir.ebaystatic.com/cr/v/c01/US_New_Structure_Jun2026.csv",
+  "taxonomy_version": "US structure effective June 2026",
+  "date": "December 2, 2026",
+  "mappings": [
+    {
+      "frs_id": "FRS-T-0001",
+      "ebay": {
+        "id": "133206",
+        "category_id": "133206",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Induction > Cold Air Intake",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0006",
+      "ebay": {
+        "id": "36474",
+        "category_id": "36474",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Intake Manifolds",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0010",
+      "ebay": {
+        "id": "33558",
+        "category_id": "33558",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Throttle Bodies",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0018",
+      "ebay": {
+        "id": "33742",
+        "category_id": "33742",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Turbos, Superchargers & Intercoolers > Turbos & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0020",
+      "ebay": {
+        "id": "33741",
+        "category_id": "33741",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Turbos, Superchargers & Intercoolers > Superchargers & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0021",
+      "ebay": {
+        "id": "262073",
+        "category_id": "262073",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Turbos, Superchargers & Intercoolers > Intercoolers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0033",
+      "ebay": {
+        "id": "33634",
+        "category_id": "33634",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Clamps, Flanges, Hangers & Hardware",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0036",
+      "ebay": {
+        "id": "33632",
+        "category_id": "33632",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Manifolds & Headers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0039",
+      "ebay": {
+        "id": "33636",
+        "category_id": "33636",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Mufflers & Resonators",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0040",
+      "ebay": {
+        "id": "33633",
+        "category_id": "33633",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Exhaust Pipes & Tips",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0041",
+      "ebay": {
+        "id": "33629",
+        "category_id": "33629",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Catalytic Converters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0043",
+      "ebay": {
+        "id": "33666",
+        "category_id": "33666",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Exhaust Gaskets",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0058",
+      "ebay": {
+        "id": "33554",
+        "category_id": "33554",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Fuel Injection Parts > Fuel Injectors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0059",
+      "ebay": {
+        "id": "33555",
+        "category_id": "33555",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Fuel Pumps & Sending Units",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0062",
+      "ebay": {
+        "id": "133198",
+        "category_id": "133198",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Fuel Systems > Fuel Pressure Regulators",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0063",
+      "ebay": {
+        "id": "175568",
+        "category_id": "175568",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Fuel Systems > Fuel Cells",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0064",
+      "ebay": {
+        "id": "133199",
+        "category_id": "133199",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Fuel Systems > Hoses, Lines & Fittings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0066",
+      "ebay": {
+        "id": "33623",
+        "category_id": "33623",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Pistons & Rings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0067",
+      "ebay": {
+        "id": "33619",
+        "category_id": "33619",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Engine Bearings",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0069",
+      "ebay": {
+        "id": "262140",
+        "category_id": "262140",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Valvetrain Components > Valve Guides, Springs & Parts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0075",
+      "ebay": {
+        "id": "262135",
+        "category_id": "262135",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Timing Components & Kits > Timing Chains",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0076",
+      "ebay": {
+        "id": "262134",
+        "category_id": "262134",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Timing Components & Kits > Timing Belts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0078",
+      "ebay": {
+        "id": "38657",
+        "category_id": "38657",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Oil Pans",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0081",
+      "ebay": {
+        "id": "33602",
+        "category_id": "33602",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Radiators",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0085",
+      "ebay": {
+        "id": "33604",
+        "category_id": "33604",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Water Pumps",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0086",
+      "ebay": {
+        "id": "46095",
+        "category_id": "46095",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Engine Oil Coolers & Lines",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0087",
+      "ebay": {
+        "id": "61864",
+        "category_id": "61864",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Condensers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0089",
+      "ebay": {
+        "id": "262241",
+        "category_id": "262241",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Clutch Parts & Kits > Clutch Kits",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0091",
+      "ebay": {
+        "id": "33732",
+        "category_id": "33732",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Flywheels & Flexplates",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0095",
+      "ebay": {
+        "id": "33729",
+        "category_id": "33729",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > CV Joints, Boots & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0096",
+      "ebay": {
+        "id": "262243",
+        "category_id": "262243",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > CV Axle Assemblies",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0097",
+      "ebay": {
+        "id": "262258",
+        "category_id": "262258",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Transmission & Drivetrain Mounts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0099",
+      "ebay": {
+        "id": "175545",
+        "category_id": "175545",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Chassis, Suspension & Brakes > Coilovers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0104",
+      "ebay": {
+        "id": "33590",
+        "category_id": "33590",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Shocks, Struts & Assemblies",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0106",
+      "ebay": {
+        "id": "262228",
+        "category_id": "262228",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Shock & Strut Mounts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0108",
+      "ebay": {
+        "id": "262229",
+        "category_id": "262229",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Steering & Suspension Bushings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0110",
+      "ebay": {
+        "id": "262230",
+        "category_id": "262230",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Steering Knuckles",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0111",
+      "ebay": {
+        "id": "33593",
+        "category_id": "33593",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Tie Rods & Steering Linkages",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0112",
+      "ebay": {
+        "id": "33588",
+        "category_id": "33588",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Power Steering Pumps",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0113",
+      "ebay": {
+        "id": "262225",
+        "category_id": "262225",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Power Steering Hoses",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0116",
+      "ebay": {
+        "id": "57357",
+        "category_id": "57357",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Brake Pads",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0117",
+      "ebay": {
+        "id": "174020",
+        "category_id": "174020",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Brake Pad Wear Sensors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0118",
+      "ebay": {
+        "id": "33564",
+        "category_id": "33564",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Brake Disc Rotors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0119",
+      "ebay": {
+        "id": "33563",
+        "category_id": "33563",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Calipers & Brackets",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0121",
+      "ebay": {
+        "id": "61739",
+        "category_id": "61739",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Brake Shoes",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0122",
+      "ebay": {
+        "id": "179679",
+        "category_id": "179679",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Wheels, Tires & Parts > Wheels",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0124",
+      "ebay": {
+        "id": "179680",
+        "category_id": "179680",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Wheels, Tires & Parts > Tires",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0133",
+      "ebay": {
+        "id": "33646",
+        "category_id": "33646",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Hoods > Hood Panels",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0136",
+      "ebay": {
+        "id": "33644",
+        "category_id": "33644",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Panels > Fenders",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0138",
+      "ebay": {
+        "id": "33706",
+        "category_id": "33706",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Window Motors & Regulators",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0139",
+      "ebay": {
+        "id": "179852",
+        "category_id": "179852",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Wipers & Washers > Wiper Blades & Refills",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0140",
+      "ebay": {
+        "id": "33710",
+        "category_id": "33710",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Headlight Assemblies",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0141",
+      "ebay": {
+        "id": "33716",
+        "category_id": "33716",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Tail Light Assemblies",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0142",
+      "ebay": {
+        "id": "33709",
+        "category_id": "33709",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Fog Light Assemblies",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0143",
+      "ebay": {
+        "id": "172517",
+        "category_id": "172517",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Light Bulbs & LEDs",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0148",
+      "ebay": {
+        "id": "175570",
+        "category_id": "175570",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Interior > Racing Harnesses",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0150",
+      "ebay": {
+        "id": "261271",
+        "category_id": "261271",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Helmet Accessories",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0151",
+      "ebay": {
+        "id": "177106",
+        "category_id": "177106",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Motorcycle & Powersports Gear > Racing & Riding Suits",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0152",
+      "ebay": {
+        "id": "33704",
+        "category_id": "33704",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Steering Wheels & Horn Buttons",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0156",
+      "ebay": {
+        "id": "174072",
+        "category_id": "174072",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Spark Plugs",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0158",
+      "ebay": {
+        "id": "262180",
+        "category_id": "262180",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Distributor Caps",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0159",
+      "ebay": {
+        "id": "262183",
+        "category_id": "262183",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Ignition Coils",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0164",
+      "ebay": {
+        "id": "63276",
+        "category_id": "63276",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Oxygen Sensors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0167",
+      "ebay": {
+        "id": "262222",
+        "category_id": "262222",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Starters, Alternators, ECUs & Wiring > Relays",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0168",
+      "ebay": {
+        "id": "262159",
+        "category_id": "262159",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Horns",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0169",
+      "ebay": {
+        "id": "33661",
+        "category_id": "33661",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Oil Filters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0173",
+      "ebay": {
+        "id": "33660",
+        "category_id": "33660",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Fuel Filters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0176",
+      "ebay": {
+        "id": "175551",
+        "category_id": "175551",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Chassis, Suspension & Brakes > Brake Fluid",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0177",
+      "ebay": {
+        "id": "43994",
+        "category_id": "43994",
+        "path": "eBay Motors > Automotive Tools & Supplies > Hand Tools > Wrenches",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0180",
+      "ebay": {
+        "id": "33585",
+        "category_id": "33585",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Chassis, Suspension & Brakes > Lift Kits & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0205",
+      "ebay": {
+        "id": "33692",
+        "category_id": "33692",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Ignition Wires & Coil Boots",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0226",
+      "ebay": {
+        "id": "174070",
+        "category_id": "174070",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Glow Plugs",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0230",
+      "ebay": {
+        "id": "262185",
+        "category_id": "262185",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Ignition Modules",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0235",
+      "ebay": {
+        "id": "262136",
+        "category_id": "262136",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Timing Components & Kits > Timing Covers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0260",
+      "ebay": {
+        "id": "33616",
+        "category_id": "33616",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Crankshafts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0291",
+      "ebay": {
+        "id": "33624",
+        "category_id": "33624",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Valvetrain Components > Rocker Arms & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0297",
+      "ebay": {
+        "id": "33617",
+        "category_id": "33617",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Cylinder Heads",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0308",
+      "ebay": {
+        "id": "262140",
+        "category_id": "262140",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Valvetrain Components > Valve Guides, Springs & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0311",
+      "ebay": {
+        "id": "33690",
+        "category_id": "33690",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Distributors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0313",
+      "ebay": {
+        "id": "33603",
+        "category_id": "33603",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Thermostats & Housings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0314",
+      "ebay": {
+        "id": "173950",
+        "category_id": "173950",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Hoses, Lines & Pipes",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0342",
+      "ebay": {
+        "id": "33640",
+        "category_id": "33640",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Bumpers & Components > Bumpers & Reinforcements",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0343",
+      "ebay": {
+        "id": "262154",
+        "category_id": "262154",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Guards & Protection > Grille Guards & Light Protectors",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0345",
+      "ebay": {
+        "id": "262166",
+        "category_id": "262166",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Panels > Body Side & Quarter Panels",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0358",
+      "ebay": {
+        "id": "262166",
+        "category_id": "262166",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Panels > Body Side & Quarter Panels",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0366",
+      "ebay": {
+        "id": "36475",
+        "category_id": "36475",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Auto Performance Parts > Body Kits",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0367",
+      "ebay": {
+        "id": "121985",
+        "category_id": "121985",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Accessory Lighting > Warning Lights",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0374",
+      "ebay": {
+        "id": "179850",
+        "category_id": "179850",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Doors, Trunk Lids & Hatches > Doors & Door Skins",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0397",
+      "ebay": {
+        "id": "178006",
+        "category_id": "178006",
+        "path": "eBay Motors > Parts & Accessories > Motorcycle & Scooter Parts & Accessories > Handlebars, Grips & Controls > Grips, Covers & Pads",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0398",
+      "ebay": {
+        "id": "33643",
+        "category_id": "33643",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Emblems & Ornaments",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0399",
+      "ebay": {
+        "id": "50455",
+        "category_id": "50455",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Guards & Protection > Splash Guards & Mud Flaps",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0400",
+      "ebay": {
+        "id": "262157",
+        "category_id": "262157",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Hoods > Hood Scoops & Vents",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0413",
+      "ebay": {
+        "id": "262172",
+        "category_id": "262172",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Roofs, Tops & Sunroofs > Sunroofs & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0420",
+      "ebay": {
+        "id": "33696",
+        "category_id": "33696",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Door Panels",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0424",
+      "ebay": {
+        "id": "262167",
+        "category_id": "262167",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Panels > Fuel Doors & Components",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0431",
+      "ebay": {
+        "id": "262152",
+        "category_id": "262152",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Frame Rails & Subframes",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0433",
+      "ebay": {
+        "id": "263149",
+        "category_id": "263149",
+        "path": "eBay Motors > Parts & Accessories > Motorcycle & Scooter Parts & Accessories > Guards & Protection > Fork Guards & Covers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0471",
+      "ebay": {
+        "id": "33656",
+        "category_id": "33656",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Doors, Trunk Lids & Hatches > Hatches & Trunk Lids",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0476",
+      "ebay": {
+        "id": "180039",
+        "category_id": "180039",
+        "path": "eBay Motors > Automotive Tools & Supplies > Shop Equipment & Supplies > Fender Covers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0483",
+      "ebay": {
+        "id": "174084",
+        "category_id": "174084",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Cargo Covers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0486",
+      "ebay": {
+        "id": "262157",
+        "category_id": "262157",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Hoods > Hood Scoops & Vents",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0488",
+      "ebay": {
+        "id": "179851",
+        "category_id": "179851",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Doors, Trunk Lids & Hatches > Door Handles",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0489",
+      "ebay": {
+        "id": "33647",
+        "category_id": "33647",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Doors, Trunk Lids & Hatches > Liftgates",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0510",
+      "ebay": {
+        "id": "33650",
+        "category_id": "33650",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Running Boards & Step Bars",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0529",
+      "ebay": {
+        "id": "262217",
+        "category_id": "262217",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Racks & Cargo Carriers > Cargo Bars",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0530",
+      "ebay": {
+        "id": "33640",
+        "category_id": "33640",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Bumpers & Components > Bumpers & Reinforcements",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0533",
+      "ebay": {
+        "id": "184629",
+        "category_id": "184629",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Towing Parts & Accessories > Towing Accessories > Hitch Pins & Locks",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0535",
+      "ebay": {
+        "id": "262178",
+        "category_id": "262178",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Truck Beds & Parts > Tailgates",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0566",
+      "ebay": {
+        "id": "38658",
+        "category_id": "38658",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Bumpers & Components > Air Dams",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0579",
+      "ebay": {
+        "id": "185017",
+        "category_id": "185017",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > Electronic Accessories > Head Up Displays (HUDs)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0627",
+      "ebay": {
+        "id": "33582",
+        "category_id": "33582",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Leaf & Coil Springs",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0631",
+      "ebay": {
+        "id": "262228",
+        "category_id": "262228",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Shock & Strut Mounts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0632",
+      "ebay": {
+        "id": "33592",
+        "category_id": "33592",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Sway Bars, Links & Bushings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0633",
+      "ebay": {
+        "id": "33592",
+        "category_id": "33592",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Sway Bars, Links & Bushings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0634",
+      "ebay": {
+        "id": "33587",
+        "category_id": "33587",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Pitman & Idler Arms",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0661",
+      "ebay": {
+        "id": "33582",
+        "category_id": "33582",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Leaf & Coil Springs",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0673",
+      "ebay": {
+        "id": "262227",
+        "category_id": "262227",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Radius, Swing & Trailing Arms",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0676",
+      "ebay": {
+        "id": "33593",
+        "category_id": "33593",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Tie Rods & Steering Linkages",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0704",
+      "ebay": {
+        "id": "263041",
+        "category_id": "263041",
+        "path": "eBay Motors > Parts & Accessories > Motorcycle & Scooter Parts & Accessories > Suspension & Handling > Swingarms",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0713",
+      "ebay": {
+        "id": "174090",
+        "category_id": "174090",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Suspension Component Replacement Kits",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0741",
+      "ebay": {
+        "id": "263033",
+        "category_id": "263033",
+        "path": "eBay Motors > Parts & Accessories > Motorcycle & Scooter Parts & Accessories > Suspension & Handling > Fork Suspension & Parts > Fork Springs",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0813",
+      "ebay": {
+        "id": "262221",
+        "category_id": "262221",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Starters, Alternators, ECUs & Wiring > Fuses & Fuse Boxes",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0814",
+      "ebay": {
+        "id": "33577",
+        "category_id": "33577",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Starters, Alternators, ECUs & Wiring > Voltage Regulators",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0859",
+      "ebay": {
+        "id": "262259",
+        "category_id": "262259",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Transmission Control Modules",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0910",
+      "ebay": {
+        "id": "184652",
+        "category_id": "184652",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > Dash Cams, Alarms & Security > Remote Start System Kits",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0989",
+      "ebay": {
+        "id": "179847",
+        "category_id": "179847",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Starters, Alternators, ECUs & Wiring > Wiring Harnesses, Cables & Connectors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0993",
+      "ebay": {
+        "id": "262252",
+        "category_id": "262252",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Driveshafts & Parts > Driveshaft Bearings & U-Joints",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-0998",
+      "ebay": {
+        "id": "262247",
+        "category_id": "262247",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Differentials, Assemblies & Parts > Differential Rebuild Kits",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1015",
+      "ebay": {
+        "id": "33728",
+        "category_id": "33728",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Axle Housings & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1032",
+      "ebay": {
+        "id": "262231",
+        "category_id": "262231",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Steering Stabilizers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1036",
+      "ebay": {
+        "id": "33732",
+        "category_id": "33732",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Flywheels & Flexplates",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1065",
+      "ebay": {
+        "id": "46103",
+        "category_id": "46103",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Transmission Rebuild Kits",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1073",
+      "ebay": {
+        "id": "63692",
+        "category_id": "63692",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Torque Converters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1115",
+      "ebay": {
+        "id": "177948",
+        "category_id": "177948",
+        "path": "eBay Motors > Parts & Accessories > Motorcycle & Scooter Parts & Accessories > Transmission & Drivetrain > Clutch Parts & Kits > Clutch Covers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1143",
+      "ebay": {
+        "id": "61265",
+        "category_id": "61265",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Clutch Parts & Kits > Clutch Cables",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1223",
+      "ebay": {
+        "id": "33566",
+        "category_id": "33566",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Master Cylinders",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1251",
+      "ebay": {
+        "id": "174021",
+        "category_id": "174021",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Brake Boosters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1265",
+      "ebay": {
+        "id": "33571",
+        "category_id": "33571",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Wheel Cylinders",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1293",
+      "ebay": {
+        "id": "262085",
+        "category_id": "262085",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > ABS Control Modules",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1315",
+      "ebay": {
+        "id": "33556",
+        "category_id": "33556",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Fuel Tanks & Filler Necks",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1401",
+      "ebay": {
+        "id": "263091",
+        "category_id": "263091",
+        "path": "eBay Motors > Parts & Accessories > Motorcycle & Scooter Parts & Accessories > Handlebars, Grips & Controls > Throttle Controls",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1466",
+      "ebay": {
+        "id": "33700",
+        "category_id": "33700",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Pedal Assemblies, Pads & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1474",
+      "ebay": {
+        "id": "33704",
+        "category_id": "33704",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Steering Wheels & Horn Buttons",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1485",
+      "ebay": {
+        "id": "33587",
+        "category_id": "33587",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Pitman & Idler Arms",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1488",
+      "ebay": {
+        "id": "174093",
+        "category_id": "174093",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Steering Columns",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1524",
+      "ebay": {
+        "id": "33607",
+        "category_id": "33607",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > EGR Parts & Valves",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1577",
+      "ebay": {
+        "id": "262214",
+        "category_id": "262214",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Accessory Lighting > Wheel & Underbody Lights",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1579",
+      "ebay": {
+        "id": "262206",
+        "category_id": "262206",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Daytime Running Lights",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1584",
+      "ebay": {
+        "id": "174062",
+        "category_id": "174062",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Reflectors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1609",
+      "ebay": {
+        "id": "262208",
+        "category_id": "262208",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > License Plate Light Assemblies",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1626",
+      "ebay": {
+        "id": "33717",
+        "category_id": "33717",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Turn Signal Light Assemblies",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1661",
+      "ebay": {
+        "id": "179527",
+        "category_id": "179527",
+        "path": "eBay Motors > Automotive Tools & Supplies > Hand Tools > Sockets & Socket Sets",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1667",
+      "ebay": {
+        "id": "179485",
+        "category_id": "179485",
+        "path": "eBay Motors > Automotive Tools & Supplies > Diagnostic Service Tools > Timing Lights",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1670",
+      "ebay": {
+        "id": "61117",
+        "category_id": "61117",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > Cabin Air Filters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1693",
+      "ebay": {
+        "id": "179517",
+        "category_id": "179517",
+        "path": "eBay Motors > Automotive Tools & Supplies > Shop Equipment & Supplies > Shop Supplies > Shop Towels",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1699",
+      "ebay": {
+        "id": "179471",
+        "category_id": "179471",
+        "path": "eBay Motors > Automotive Tools & Supplies > Battery Testers & Chargers > Chargers & Jump Starters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1707",
+      "ebay": {
+        "id": "179508",
+        "category_id": "179508",
+        "path": "eBay Motors > Automotive Tools & Supplies > Shop Equipment & Supplies > Fluid Transfer Pumps",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1761",
+      "ebay": {
+        "id": "179471",
+        "category_id": "179471",
+        "path": "eBay Motors > Automotive Tools & Supplies > Battery Testers & Chargers > Chargers & Jump Starters",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1771",
+      "ebay": {
+        "id": "179467",
+        "category_id": "179467",
+        "path": "eBay Motors > Automotive Tools & Supplies > Automotive Repair Kits > Windshield Repair Kits & Tools",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1774",
+      "ebay": {
+        "id": "175628",
+        "category_id": "175628",
+        "path": "Clothing, Shoes & Accessories > Specialty > Uniforms & Work Clothing > Aprons",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1778",
+      "ebay": {
+        "id": "179466",
+        "category_id": "179466",
+        "path": "eBay Motors > Automotive Tools & Supplies > Automotive Repair Kits > Tire Repair Kits & Tools",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1790",
+      "ebay": {
+        "id": "179446",
+        "category_id": "179446",
+        "path": "eBay Motors > Automotive Tools & Supplies > Auto Tool Boxes & Storage > Tool Storage Organizers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1797",
+      "ebay": {
+        "id": "179454",
+        "category_id": "179454",
+        "path": "eBay Motors > Automotive Tools & Supplies > Automotive Care & Detailing > Mitts, Bonnets & Buffing Pads",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1852",
+      "ebay": {
+        "id": "46095",
+        "category_id": "46095",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Engine Oil Coolers & Lines",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1893",
+      "ebay": {
+        "id": "33557",
+        "category_id": "33557",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Air Intake & Fuel Sensors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1906",
+      "ebay": {
+        "id": "61523",
+        "category_id": "61523",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Advanced Driver Assistance Systems > Parking Assistance > Parking Sensors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1924",
+      "ebay": {
+        "id": "33557",
+        "category_id": "33557",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Air Intake & Fuel Sensors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1979",
+      "ebay": {
+        "id": "33603",
+        "category_id": "33603",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Thermostats & Housings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-1985",
+      "ebay": {
+        "id": "262120",
+        "category_id": "262120",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Fan Clutches",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2009",
+      "ebay": {
+        "id": "262119",
+        "category_id": "262119",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Fan Blades",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2029",
+      "ebay": {
+        "id": "33543",
+        "category_id": "33543",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Compressors & Clutches",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2033",
+      "ebay": {
+        "id": "262081",
+        "category_id": "262081",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > Heater Cores",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2036",
+      "ebay": {
+        "id": "33547",
+        "category_id": "33547",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Evaporators",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2039",
+      "ebay": {
+        "id": "33543",
+        "category_id": "33543",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Compressors & Clutches",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2043",
+      "ebay": {
+        "id": "33544",
+        "category_id": "33544",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Hoses & Fittings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2048",
+      "ebay": {
+        "id": "262074",
+        "category_id": "262074",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Expansion Valves",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2052",
+      "ebay": {
+        "id": "262080",
+        "category_id": "262080",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > Heater Control Valves",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2078",
+      "ebay": {
+        "id": "33627",
+        "category_id": "33627",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Valvetrain Components > Rocker & Valve Covers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2084",
+      "ebay": {
+        "id": "33620",
+        "category_id": "33620",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Engine Rebuild Kits",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2146",
+      "ebay": {
+        "id": "262174",
+        "category_id": "262174",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Spare Tire Carriers & Covers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2155",
+      "ebay": {
+        "id": "180123",
+        "category_id": "180123",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Wheels, Tires & Parts > Wheel Hub Caps, Center Caps & Trim Rings > Rim Protectors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2159",
+      "ebay": {
+        "id": "262174",
+        "category_id": "262174",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Spare Tire Carriers & Covers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2166",
+      "ebay": {
+        "id": "43961",
+        "category_id": "43961",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Wheels, Tires & Parts > Wheel Hub Caps, Center Caps & Trim Rings > Wheel Center Caps",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2187",
+      "ebay": {
+        "id": "179852",
+        "category_id": "179852",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Wipers & Washers > Wiper Blades & Refills",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2191",
+      "ebay": {
+        "id": "174113",
+        "category_id": "174113",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Wipers & Washers > Wiper Arms",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2242",
+      "ebay": {
+        "id": "46102",
+        "category_id": "46102",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Sun Visors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2246",
+      "ebay": {
+        "id": "63691",
+        "category_id": "63691",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Storage & Organizers > Cup Holders",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2249",
+      "ebay": {
+        "id": "33702",
+        "category_id": "33702",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Seats, Parts & Accessories > Seat Covers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2261",
+      "ebay": {
+        "id": "262191",
+        "category_id": "262191",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Dash Panels & Glove Boxes > Dash Panels",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2262",
+      "ebay": {
+        "id": "33698",
+        "category_id": "33698",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Dash Panels & Glove Boxes > Glove Boxes, Doors & Latches",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2263",
+      "ebay": {
+        "id": "177078",
+        "category_id": "177078",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Visors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2264",
+      "ebay": {
+        "id": "261271",
+        "category_id": "261271",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Helmet Accessories",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2265",
+      "ebay": {
+        "id": "177084",
+        "category_id": "177084",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Helmet Parts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2266",
+      "ebay": {
+        "id": "177084",
+        "category_id": "177084",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Helmet Parts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2267",
+      "ebay": {
+        "id": "177084",
+        "category_id": "177084",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Helmet Parts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2268",
+      "ebay": {
+        "id": "177084",
+        "category_id": "177084",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Helmet Parts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2297",
+      "ebay": {
+        "id": "179449",
+        "category_id": "179449",
+        "path": "eBay Motors > Automotive Tools & Supplies > Automotive Care & Detailing > Bug & Tar Removers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2307",
+      "ebay": {
+        "id": "174077",
+        "category_id": "174077",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Shift Knobs",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2309",
+      "ebay": {
+        "id": "174079",
+        "category_id": "174079",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Handbrake & Shift Boots",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2317",
+      "ebay": {
+        "id": "52638",
+        "category_id": "52638",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > License Plates & Frames",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2367",
+      "ebay": {
+        "id": "179676",
+        "category_id": "179676",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > Terminals & Wiring > Terminals & Connectors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2374",
+      "ebay": {
+        "id": "262161",
+        "category_id": "262161",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Side View Mirrors > Mirror Assemblies",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2381",
+      "ebay": {
+        "id": "173832",
+        "category_id": "173832",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Towing Parts & Accessories > Towing Mirrors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2405",
+      "ebay": {
+        "id": "180144",
+        "category_id": "180144",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Towing Parts & Accessories > Tow Bars & Poles",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2413",
+      "ebay": {
+        "id": "33570",
+        "category_id": "33570",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Towing Parts & Accessories > Trailer Brake Controllers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2425",
+      "ebay": {
+        "id": "50458",
+        "category_id": "50458",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Seats, Parts & Accessories > Seat Belt Shoulder Pads",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2426",
+      "ebay": {
+        "id": "33725",
+        "category_id": "33725",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Interior Safety > Seat Belts & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2452",
+      "ebay": {
+        "id": "173831",
+        "category_id": "173831",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Racks & Cargo Carriers > Straps & Tie-Downs",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2454",
+      "ebay": {
+        "id": "33639",
+        "category_id": "33639",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Antennas",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2459",
+      "ebay": {
+        "id": "79067",
+        "category_id": "79067",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Racks & Cargo Carriers > Ski & Snowboard Racks",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2460",
+      "ebay": {
+        "id": "50426",
+        "category_id": "50426",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Automotive Accessories & Merchandise > Caps & Hats",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2462",
+      "ebay": {
+        "id": "50456",
+        "category_id": "50456",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Car & Truck Covers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2463",
+      "ebay": {
+        "id": "263146",
+        "category_id": "263146",
+        "path": "eBay Motors > Parts & Accessories > Motorcycle & Scooter Parts & Accessories > Guards & Protection > Motorcycle & Scooter Covers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2483",
+      "ebay": {
+        "id": "177115",
+        "category_id": "177115",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Motorcycle & Powersports Gear > Boots & Shoes",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2497",
+      "ebay": {
+        "id": "179428",
+        "category_id": "179428",
+        "path": "eBay Motors > Automotive Tools & Supplies > Auto Paints & Supplies > Automotive Paint Kits",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2498",
+      "ebay": {
+        "id": "179430",
+        "category_id": "179430",
+        "path": "eBay Motors > Automotive Tools & Supplies > Auto Paints & Supplies > Automotive Primers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2504",
+      "ebay": {
+        "id": "261280",
+        "category_id": "261280",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Automotive Accessories & Merchandise > Backpacks & Bags",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2508",
+      "ebay": {
+        "id": "179663",
+        "category_id": "179663",
+        "path": "eBay Motors > Automotive Tools & Supplies > Hand Tools > Pliers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2512",
+      "ebay": {
+        "id": "183513",
+        "category_id": "183513",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Protective Gear > Neck Braces & Supports",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2514",
+      "ebay": {
+        "id": "177116",
+        "category_id": "177116",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Motorcycle & Powersports Gear > Gloves",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2545",
+      "ebay": {
+        "id": "179525",
+        "category_id": "179525",
+        "path": "eBay Motors > Automotive Tools & Supplies > Hand Tools > Screwdrivers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2546",
+      "ebay": {
+        "id": "261282",
+        "category_id": "261282",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Automotive Accessories & Merchandise > Cups & Mugs",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2554",
+      "ebay": {
+        "id": "261280",
+        "category_id": "261280",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Automotive Accessories & Merchandise > Backpacks & Bags",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2564",
+      "ebay": {
+        "id": "177121",
+        "category_id": "177121",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Motorcycle & Powersports Gear > Socks",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2565",
+      "ebay": {
+        "id": "174119",
+        "category_id": "174119",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > In-Car Entertainment > Car Stereos & Head Units",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2591",
+      "ebay": {
+        "id": "179681",
+        "category_id": "179681",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Wheels, Tires & Parts > Wheel & Tire Packages",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2632",
+      "ebay": {
+        "id": "177080",
+        "category_id": "177080",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Balaclavas, Masks & Tubes",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2639",
+      "ebay": {
+        "id": "262152",
+        "category_id": "262152",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Frame Rails & Subframes",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2650",
+      "ebay": {
+        "id": "33645",
+        "category_id": "33645",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Grilles",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2672",
+      "ebay": {
+        "id": "261271",
+        "category_id": "261271",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Helmets & Accessories > Helmet Accessories",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2680",
+      "ebay": {
+        "id": "261280",
+        "category_id": "261280",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Automotive Accessories & Merchandise > Backpacks & Bags",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2686",
+      "ebay": {
+        "id": "262251",
+        "category_id": "262251",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Driveshafts & Parts > Driveshafts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2687",
+      "ebay": {
+        "id": "262075",
+        "category_id": "262075",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Pressure Switches",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2696",
+      "ebay": {
+        "id": "183513",
+        "category_id": "183513",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Protective Gear > Neck Braces & Supports",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2697",
+      "ebay": {
+        "id": "33615",
+        "category_id": "33615",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Engines",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2761",
+      "ebay": {
+        "id": "171115",
+        "category_id": "171115",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Automatic Transmission",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2787",
+      "ebay": {
+        "id": "262166",
+        "category_id": "262166",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Panels > Body Side & Quarter Panels",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2792",
+      "ebay": {
+        "id": "33683",
+        "category_id": "33683",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Glass & Window Parts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2836",
+      "ebay": {
+        "id": "262207",
+        "category_id": "262207",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Headlight Ballasts & Igniters",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2865",
+      "ebay": {
+        "id": "33684",
+        "category_id": "33684",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Glass & Window Parts > Auto Glass",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2949",
+      "ebay": {
+        "id": "33613",
+        "category_id": "33613",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Engine Blocks",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2955",
+      "ebay": {
+        "id": "262184",
+        "category_id": "262184",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Ignition Condensers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-2956",
+      "ebay": {
+        "id": "262186",
+        "category_id": "262186",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Ignition Points",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3032",
+      "ebay": {
+        "id": "261282",
+        "category_id": "261282",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Automotive Accessories & Merchandise > Cups & Mugs",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3070",
+      "ebay": {
+        "id": "33610",
+        "category_id": "33610",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Secondary Air & Smog Pumps",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3164",
+      "ebay": {
+        "id": "33726",
+        "category_id": "33726",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3214",
+      "ebay": {
+        "id": "179671",
+        "category_id": "179671",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > In-Car Entertainment > Speakers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3224",
+      "ebay": {
+        "id": "169358",
+        "category_id": "169358",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > Terminals & Wiring > Fuses & Fuse Holders",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3274",
+      "ebay": {
+        "id": "262256",
+        "category_id": "262256",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Transfer Cases",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3388",
+      "ebay": {
+        "id": "169391",
+        "category_id": "169391",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > Electronic Accessories > Power Inverters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3398",
+      "ebay": {
+        "id": "50427",
+        "category_id": "50427",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Automotive Accessories & Merchandise > Badges, Patches & Pins",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3399",
+      "ebay": {
+        "id": "179516",
+        "category_id": "179516",
+        "path": "eBay Motors > Automotive Tools & Supplies > Shop Equipment & Supplies > Shop Supplies > Body Fillers & Putties",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3444",
+      "ebay": {
+        "id": "122154",
+        "category_id": "122154",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Wheels, Tires & Parts > Wheel Spacers, Adapters & Hub Centric Rings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3448",
+      "ebay": {
+        "id": "56421",
+        "category_id": "56421",
+        "path": "eBay Motors > Parts & Accessories > Apparel, Protective Gear & Merchandise > Automotive Accessories & Merchandise > Banners & Flags",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3540",
+      "ebay": {
+        "id": "33653",
+        "category_id": "33653",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Towing Parts & Accessories > Trailer Hitches",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3739",
+      "ebay": {
+        "id": "61259",
+        "category_id": "61259",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Throttle Cables & Linkages",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3741",
+      "ebay": {
+        "id": "178004",
+        "category_id": "178004",
+        "path": "eBay Motors > Parts & Accessories > Motorcycle & Scooter Parts & Accessories > Handlebars, Grips & Controls > Clutch Levers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3767",
+      "ebay": {
+        "id": "175617",
+        "category_id": "175617",
+        "path": "eBay Motors > Parts & Accessories > Performance & Racing Parts > Racing Equipment > Lap Timers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-3901",
+      "ebay": {
+        "id": "262215",
+        "category_id": "262215",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Racks & Cargo Carriers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4008",
+      "ebay": {
+        "id": "177710",
+        "category_id": "177710",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Interior Safety > Airbags",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4048",
+      "ebay": {
+        "id": "262238",
+        "category_id": "262238",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Axles",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4070",
+      "ebay": {
+        "id": "33640",
+        "category_id": "33640",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Bumpers & Components > Bumpers & Reinforcements",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4071",
+      "ebay": {
+        "id": "262146",
+        "category_id": "262146",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Bumpers & Components > Bumper Inserts & Covers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4080",
+      "ebay": {
+        "id": "33563",
+        "category_id": "33563",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Calipers & Brackets",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4083",
+      "ebay": {
+        "id": "33550",
+        "category_id": "33550",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Carburetors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4085",
+      "ebay": {
+        "id": "33697",
+        "category_id": "33697",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Floor Mats, Carpets & Cargo Liners",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4098",
+      "ebay": {
+        "id": "262170",
+        "category_id": "262170",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Roofs, Tops & Sunroofs > Convertible Tops & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4107",
+      "ebay": {
+        "id": "38728",
+        "category_id": "38728",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Advanced Driver Assistance Systems > Cruise Control Components",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4114",
+      "ebay": {
+        "id": "262245",
+        "category_id": "262245",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Differentials, Assemblies & Parts > Differential Assemblies",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4132",
+      "ebay": {
+        "id": "33615",
+        "category_id": "33615",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Engines",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4137",
+      "ebay": {
+        "id": "50454",
+        "category_id": "50454",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Engine Mounts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4139",
+      "ebay": {
+        "id": "33630",
+        "category_id": "33630",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Exhaust System Kits",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4145",
+      "ebay": {
+        "id": "33633",
+        "category_id": "33633",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exhaust & Emission Systems > Exhaust Pipes & Tips",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4177",
+      "ebay": {
+        "id": "33556",
+        "category_id": "33556",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Fuel Tanks & Filler Necks",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4200",
+      "ebay": {
+        "id": "262207",
+        "category_id": "262207",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Headlight Ballasts & Igniters",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4207",
+      "ebay": {
+        "id": "174080",
+        "category_id": "174080",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Headliners & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4208",
+      "ebay": {
+        "id": "262200",
+        "category_id": "262200",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Seats, Parts & Accessories > Headrests",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4217",
+      "ebay": {
+        "id": "262083",
+        "category_id": "262083",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > HVAC Vent Actuators",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4221",
+      "ebay": {
+        "id": "33675",
+        "category_id": "33675",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Gauges > Instrument Clusters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4224",
+      "ebay": {
+        "id": "33712",
+        "category_id": "33712",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Interior Light Assemblies",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4229",
+      "ebay": {
+        "id": "53908",
+        "category_id": "53908",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > Dash Cams, Alarms & Security > Car Keys, Fobs & Remotes",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4237",
+      "ebay": {
+        "id": "33647",
+        "category_id": "33647",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Doors, Trunk Lids & Hatches > Liftgates",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4243",
+      "ebay": {
+        "id": "33715",
+        "category_id": "33715",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Side Marker Light Assemblies",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4245",
+      "ebay": {
+        "id": "33699",
+        "category_id": "33699",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Rear View Mirrors",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4250",
+      "ebay": {
+        "id": "46095",
+        "category_id": "46095",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Engine Oil Coolers & Lines",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4290",
+      "ebay": {
+        "id": "33579",
+        "category_id": "33579",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4299",
+      "ebay": {
+        "id": "262171",
+        "category_id": "262171",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Roofs, Tops & Sunroofs > Hardtops, Roof Panels & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4305",
+      "ebay": {
+        "id": "33701",
+        "category_id": "33701",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Seats, Parts & Accessories > Seats",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4313",
+      "ebay": {
+        "id": "33736",
+        "category_id": "33736",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Shifters, Cables & Linkages",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4318",
+      "ebay": {
+        "id": "33638",
+        "category_id": "33638",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Spoilers & Wings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4331",
+      "ebay": {
+        "id": "33593",
+        "category_id": "33593",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Steering & Suspension > Tie Rods & Steering Linkages",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4334",
+      "ebay": {
+        "id": "33653",
+        "category_id": "33653",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Towing Parts & Accessories > Trailer Hitches",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4345",
+      "ebay": {
+        "id": "33744",
+        "category_id": "33744",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Wheels, Tires & Parts > Wheel Hub Caps, Center Caps & Trim Rings > Wheel Hub Caps & Trim Rings",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4352",
+      "ebay": {
+        "id": "33626",
+        "category_id": "33626",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Vacuum Pumps",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4361",
+      "ebay": {
+        "id": "33706",
+        "category_id": "33706",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Interior Parts & Accessories > Window Motors & Regulators",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4368",
+      "ebay": {
+        "id": "179847",
+        "category_id": "179847",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Starters, Alternators, ECUs & Wiring > Wiring Harnesses, Cables & Connectors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4370",
+      "ebay": {
+        "id": "262148",
+        "category_id": "262148",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Exterior Parts & Accessories > Doors, Trunk Lids & Hatches > Door Seals",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4378",
+      "ebay": {
+        "id": "38771",
+        "category_id": "38771",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > In-Car Entertainment > Subwoofers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4380",
+      "ebay": {
+        "id": "174121",
+        "category_id": "174121",
+        "path": "eBay Motors > Parts & Accessories > In-Car Technology, GPS & Security > Dash Cams, Alarms & Security > Dash Cams",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4395",
+      "ebay": {
+        "id": "262181",
+        "category_id": "262181",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Ignition Systems & Components > Distributor Rotors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4406",
+      "ebay": {
+        "id": "262205",
+        "category_id": "262205",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Lighting & Lamps > Center & Third Brake Light Assemblies",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4415",
+      "ebay": {
+        "id": "177699",
+        "category_id": "177699",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Starters, Alternators, ECUs & Wiring > Starter Motors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4438",
+      "ebay": {
+        "id": "179847",
+        "category_id": "179847",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Starters, Alternators, ECUs & Wiring > Wiring Harnesses, Cables & Connectors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4457",
+      "ebay": {
+        "id": "33564",
+        "category_id": "33564",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Brake Disc Rotors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4458",
+      "ebay": {
+        "id": "33565",
+        "category_id": "33565",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Brakes & Brake Parts > Brake Drums",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4486",
+      "ebay": {
+        "id": "262095",
+        "category_id": "262095",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Electric, Hybrid & PHEV Specific Parts > Batteries, BMS & Fuel Cells > Battery Management Systems (BMS)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4490",
+      "ebay": {
+        "id": "177706",
+        "category_id": "177706",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Electric, Hybrid & PHEV Specific Parts > Converters & Inverters",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4501",
+      "ebay": {
+        "id": "262060",
+        "category_id": "262060",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Accessory Belts > Belts",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4511",
+      "ebay": {
+        "id": "262124",
+        "category_id": "262124",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Connecting Rods & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4533",
+      "ebay": {
+        "id": "33601",
+        "category_id": "33601",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Coolant Hoses",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4537",
+      "ebay": {
+        "id": "174030",
+        "category_id": "174030",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Expansion & Overflow Tanks",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4543",
+      "ebay": {
+        "id": "6778",
+        "category_id": "6778",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engines & Engine Parts > Oil Pumps & Parts",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4552",
+      "ebay": {
+        "id": "33659",
+        "category_id": "33659",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Air Filters",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4573",
+      "ebay": {
+        "id": "262241",
+        "category_id": "262241",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Transmission & Drivetrain > Clutch Parts & Kits > Clutch Kits",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4575",
+      "ebay": {
+        "id": "262120",
+        "category_id": "262120",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Engine Cooling Components > Fan Clutches",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4605",
+      "ebay": {
+        "id": "33543",
+        "category_id": "33543",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Compressors & Clutches",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4609",
+      "ebay": {
+        "id": "262074",
+        "category_id": "262074",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air Conditioning & Heating > A/C Expansion Valves",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-4626",
+      "ebay": {
+        "id": "179847",
+        "category_id": "179847",
+        "path": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Starters, Alternators, ECUs & Wiring > Wiring Harnesses, Cables & Connectors",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-6098",
+      "ebay": {
+        "id": "179478",
+        "category_id": "179478",
+        "path": "eBay Motors > Automotive Tools & Supplies > Diagnostic Service Tools > Electrical Testers, Test Leads",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-6105",
+      "ebay": {
+        "id": "179483",
+        "category_id": "179483",
+        "path": "eBay Motors > Automotive Tools & Supplies > Diagnostic Service Tools > Multimeters & Analyzers",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-6139",
+      "ebay": {
+        "id": "179526",
+        "category_id": "179526",
+        "path": "eBay Motors > Automotive Tools & Supplies > Hand Tools > Slide Hammers",
+        "confidence": "high"
+      }
+    },
+    {
+      "frs_id": "FRS-T-6169",
+      "ebay": {
+        "id": "179515",
+        "category_id": "179515",
+        "path": "eBay Motors > Automotive Tools & Supplies > Shop Equipment & Supplies > Wheel Alignment Systems/Tools",
+        "confidence": "medium"
+      }
+    },
+    {
+      "frs_id": "FRS-T-6223",
+      "ebay": {
+        "id": "63695",
+        "category_id": "63695",
+        "path": "eBay Motors > Automotive Tools & Supplies > Shop Equipment & Supplies > Brake Lathes",
+        "confidence": "high"
+      }
+    }
+  ]
+}
