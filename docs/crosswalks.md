@@ -15,3 +15,9 @@ Optional sidecar files in `data/mappings/{amazon,ebay,meta,microsoft}` link FR S
 - **Meta / Facebook:** official U.S. English Facebook product category list (`fb_product_category`). Each mapping stores the official numeric `id` (also as `category_id`) and official `path` under a `facebook` / `meta_commerce` object. Apparel and shop merchandise are not mapped to car parts unless the item is truly a vehicle accessory. A term with no good official category is left out of the file.
 - **eBay:** official US category structure effective June 2026 (public CSV from eBay’s Category Changes page). Each mapping stores the official Cat ID as `id` and `category_id`, plus the official `path`, under an `ebay` object. Test, wholesale, salvage, and “Other …” catch-alls are not used. A term with no unique official leaf, or one Gemini left unsure, is left out of the file rather than mapped to a broad branch parent.
 - Amazon sidecars will use the same pattern once an official Product Type or browse-node tree can be obtained without inventing ids.
+
+# Supplier crosswalks
+
+Optional sidecar files in `data/crosswalks/{turn14,motorstate}` link FR SPORT terms to official supplier category or department names. The explorer already reads these files when present. They are not stored as fields on `data/terms.json`.
+
+- **Turn 14 Distribution:** official public line-card departments from [turn14.com/linecard.php](https://turn14.com/linecard.php) (retrieved December 2, 2026). Each mapping stores the official department name as `branch` and `path`, plus a confidence value, under a `turn14` object. No official public numeric part-type or category code list was available, so no ids are stored or invented. A term with no unique official department, or one Gemini left unsure, is left out of the file.
