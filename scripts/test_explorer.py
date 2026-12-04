@@ -274,6 +274,47 @@ class ExplorerBuildTest(unittest.TestCase):
         self.assertIn("name 'Wrong Name' does not match FRS-T-0003", joined)
         self.assertIn("unsupported relation 'sibling'", joined)
 
+    def test_validate_100pct_quality_guards(self):
+        import validate
+        cats_root = {
+            'name': 'FR SPORT Parts Taxonomy', 'version': 'test', 'license': 'MIT',
+            'homepage': 'https://taxonomy.frsport.com',
+            'repository': 'https://github.com/frsport/frsport-parts-taxonomy',
+            'term_count': 3, 'category_count': 2,
+            'shopify_taxonomy_version': '2026-08', 'google_taxonomy_version': '2021-09-21',
+            'google_mapping_source': 'Shopify',
+            'categories': [
+                {'id': 'FRS-C-0001', 'level': 1, 'name': 'Cooling', 'parent_id': None, 'description': 'Cooling.'},
+                {'id': 'FRS-C-0002', 'level': 2, 'name': 'AC', 'parent_id': 'FRS-C-0001', 'description': 'AC.'},
+            ],
+        }
+        cat_ref = {'id': 'FRS-C-0001', 'name': 'Cooling'}
+        sub_ref = {'id': 'FRS-C-0002', 'name': 'AC'}
+        terms_root = {
+            **{k: v for k, v in cats_root.items() if k != 'categories'},
+            'terms': [
+                {'id': 'FRS-T-0001', 'name': 'A/C Compressor',
+                 'definition': 'Compresses refrigerant. Filed under Cooling > AC.',
+                 'synonyms': ['Def Tank'], 'category': cat_ref, 'subcategory': sub_ref,
+                 'vehicle_types': ['car']},
+                {'id': 'FRS-T-0002', 'name': 'Def Tanks',
+                 'definition': 'Stores diesel exhaust fluid in that system.',
+                 'synonyms': [], 'category': cat_ref, 'subcategory': sub_ref,
+                 'vehicle_types': ['car']},
+                {'id': 'FRS-T-0003', 'name': 'Other Part',
+                 'definition': 'Stores diesel exhaust fluid in that system.',
+                 'synonyms': [], 'category': cat_ref, 'subcategory': sub_ref,
+                 'vehicle_types': ['car']},
+            ],
+        }
+        joined = '\n'.join(validate.validate(terms_root, cats_root))
+        self.assertIn('use "AC" instead of A/C', joined)
+        self.assertIn('fix acronym casing', joined)
+        self.assertIn('redundant "Filed under" suffix', joined)
+        self.assertIn('unresolved placeholder definition', joined)
+        self.assertIn('duplicate definition with FRS-T-0002', joined)
+        self.assertIn("synonym 'Def Tank' collides with canonical name of FRS-T-0002", joined)
+
 
 if __name__ == '__main__':
     unittest.main()

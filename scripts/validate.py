@@ -331,8 +331,15 @@ def check_related_terms(terms, errors):
             )
 
 
+BAD_AC_NAME = re.compile(r'\bA\s*/\s*C\b', re.I)
+BAD_ACRONYM_CASE = re.compile(r'\b(Def|Cv|Tbi|Nox)\b')
+DEF_PLACEHOLDER = re.compile(r'know by that name|\bthat (?:part|system|assembly)\.$', re.I)
+
+
 def check_terms(terms, cats, errors):
     names = {}
+    collision_owners = {}
+    defs_seen = {}
     for tid, row in terms.items():
         synonyms = text_list(row, 'synonyms', tid, errors)
         name = normalized(row['name']) if has_text(row.get('name')) else ''
@@ -351,10 +358,28 @@ def check_terms(terms, cats, errors):
         if name in names:
             errors.append(f'{tid}: duplicate canonical name with {names[name]}')
         names[name] = tid
-        if not has_text(row.get('definition')):
+        ck = collision_key(row['name'])
+        if ck and ck not in collision_owners:
+            collision_owners[ck] = tid
+        if has_text(row.get('name')):
+            if BAD_AC_NAME.search(row['name']):
+                errors.append(f'{tid}: use "AC" instead of A/C in canonical name ({row["name"]!r})')
+            if BAD_ACRONYM_CASE.search(row['name']):
+                errors.append(f'{tid}: fix acronym casing in canonical name ({row["name"]!r})')
+        definition = row.get('definition')
+        if not has_text(definition):
             errors.append(f'{tid}: definition must be a nonempty string')
-        elif 'know by that name' in row['definition']:
-            errors.append(f'{tid}: circular placeholder definition')
+        else:
+            if 'know by that name' in definition:
+                errors.append(f'{tid}: circular placeholder definition')
+            elif DEF_PLACEHOLDER.search(definition):
+                errors.append(f'{tid}: unresolved placeholder definition')
+            if 'Filed under ' in definition:
+                errors.append(f'{tid}: definition contains redundant "Filed under" suffix')
+            if definition in defs_seen:
+                errors.append(f'{tid}: duplicate definition with {defs_seen[definition]}')
+            else:
+                defs_seen[definition] = tid
         for s in synonyms:
             if SALVAGE_JUNK.search(s):
                 errors.append(f'{tid}: synonym contains salvage-yard UI text ({s!r})')
@@ -379,7 +404,7 @@ def check_terms(terms, cats, errors):
             if not has_text(s):
                 continue
             sn = normalized(s)
-            owner = names.get(sn)
+            owner = names.get(sn) or collision_owners.get(collision_key(s))
             if owner and owner != tid:
                 errors.append(f'{tid}: synonym {s!r} collides with canonical name of {owner}')
 
