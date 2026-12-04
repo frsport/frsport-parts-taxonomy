@@ -284,6 +284,31 @@ def mappings_html(node, metadata, sidecar_mappings):
     return body
 
 
+RELATION_LABELS = {
+    'part_of': 'Part of',
+    'has_part': 'Includes',
+    'paired_with': 'Paired with',
+}
+RELATION_ORDER = {'part_of': 0, 'has_part': 1, 'paired_with': 2}
+
+
+def related_terms_html(entries):
+    valid = [e for e in entries if isinstance(e, dict) and e.get('id') and e.get('name')]
+    ordered = sorted(
+        valid,
+        key=lambda e: (RELATION_ORDER.get(e.get('relation'), 9), e['name'].casefold(), e['id']),
+    )
+    items = []
+    for entry in ordered:
+        rel_label = RELATION_LABELS.get(entry.get('relation'), label(str(entry.get('relation') or 'Related')))
+        meta = f'{rel_label} · {entry["id"]}'
+        items.append(
+            f'<li><a href="{node_href(entry)}"><span class="child-name">{escape(entry["name"])}</span>'
+            f'<span class="child-meta">{escape(meta)}</span></a></li>'
+        )
+    return '<ul class="detail-children">' + ''.join(items) + '</ul>' if items else ''
+
+
 def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None, sidecar_mappings=None):
     counts = counts or {}
     term = node['id'].startswith('FRS-T-')
@@ -299,6 +324,10 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
         title = 'Part types' if ancestors else 'Subcategories'
         links = child_links(children, counts) if children else '<p class="detail-empty">No entries listed.</p>'
         body += section(f'{title} ({len(children):,})', links)
+    elif node.get('related_terms'):
+        related = related_terms_html(node['related_terms'])
+        if related:
+            body += section('Related part types', related)
     entries = node.get('synonyms') or []
     general = [e for e in entries if not is_brand_synonym(e)]
     brand = [e for e in entries if is_brand_synonym(e)]

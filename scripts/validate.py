@@ -279,6 +279,58 @@ def check_name_collisions(terms, errors):
 SALVAGE_JUNK = re.compile(r'see also|display w/?o? image|\(TPI\)|Rad and Con mtd|\band Misc\.', re.I)
 
 
+RELATION_RECIPROCALS = {
+    'has_part': 'part_of',
+    'part_of': 'has_part',
+    'paired_with': 'paired_with',
+}
+
+
+def check_related_terms(terms, errors):
+    links = {}
+    for tid, row in terms.items():
+        if 'merged_into' in row or 'related_terms' not in row:
+            continue
+        items = row['related_terms']
+        if not isinstance(items, list) or not items:
+            errors.append(f'{tid}: related_terms must be a nonempty array')
+            continue
+        seen = set()
+        for idx, item in enumerate(items):
+            if not isinstance(item, dict) or set(item) != {'id', 'name', 'relation'}:
+                errors.append(f'{tid}.related_terms[{idx}]: must contain exactly id, name and relation')
+                continue
+            target_id, target_name, rel = item['id'], item['name'], item['relation']
+            if not isinstance(rel, str) or rel not in RELATION_RECIPROCALS:
+                errors.append(f'{tid}.related_terms[{idx}]: unsupported relation {rel!r}')
+                continue
+            if not isinstance(target_id, str) or target_id not in terms:
+                errors.append(f'{tid}.related_terms[{idx}]: unknown target id {target_id!r}')
+                continue
+            if target_id == tid:
+                errors.append(f'{tid}.related_terms[{idx}]: cannot link a term to itself')
+                continue
+            target = terms[target_id]
+            if 'merged_into' in target:
+                errors.append(f'{tid}.related_terms[{idx}]: target {target_id} is retired')
+                continue
+            if target_name != target.get('name'):
+                errors.append(f'{tid}.related_terms[{idx}]: name {target_name!r} does not match {target_id} ({target.get("name")!r})')
+                continue
+            if target_id in seen:
+                errors.append(f'{tid}.related_terms[{idx}]: duplicate link to {target_id}')
+                continue
+            seen.add(target_id)
+            links[(tid, target_id)] = rel
+    for (tid, target_id), rel in links.items():
+        expected = RELATION_RECIPROCALS[rel]
+        actual = links.get((target_id, tid))
+        if actual != expected:
+            errors.append(
+                f'{tid}: related_terms link {rel} -> {target_id} requires reciprocal {expected} on {target_id}'
+            )
+
+
 def check_terms(terms, cats, errors):
     names = {}
     for tid, row in terms.items():
@@ -295,7 +347,7 @@ def check_terms(terms, cats, errors):
                     if name not in {normalized(label) for label in labels if has_text(label)}:
                         errors.append(f'{tid}: canonical term must preserve the old name')
             continue
-        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes', 'weight_lb'})
+        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes', 'weight_lb', 'related_terms'})
         if name in names:
             errors.append(f'{tid}: duplicate canonical name with {names[name]}')
         names[name] = tid
@@ -343,6 +395,7 @@ def validate(terms_root, cats_root):
                     errors.append(f'{field} must equal {count} including redirects')
     check_categories(cats, errors)
     check_terms(terms, cats, errors)
+    check_related_terms(terms, errors)
     check_name_collisions(terms, errors)
     return errors
 

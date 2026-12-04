@@ -101,6 +101,13 @@ for t in terms:
         rows.append(('Position', ', '.join(e(value) for value in positions)))
     if weight := t.get('weight_lb'):
         rows.append(('Normal weight', f'{weight["mean"]:g} lb (normal range {weight["min"]:g}–{weight["max"]:g} lb)'))
+    if related := t.get('related_terms'):
+        rel_labels = {'part_of': 'Part of', 'has_part': 'Includes', 'paired_with': 'Paired with'}
+        rel_order = {'part_of': 0, 'has_part': 1, 'paired_with': 2}
+        ordered_rel = sorted(related, key=lambda r: (rel_order.get(r['relation'], 9), r['name'].casefold(), r['id']))
+        rows.append(('Related part types', ''.join(
+            f'<a class="pill" href="../{r["id"]}/">{e(r["name"])} ({e(rel_labels.get(r["relation"], r["relation"]))})</a>'
+            for r in ordered_rel)))
     s = t.get('shopify')
     rows.append(('Shopify category', f'{e(s["path"])}<br><code>{e(s["gid"])}</code>' if s else '<span class="mut">Not mapped yet</span>'))
     g = t.get('google')

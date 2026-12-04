@@ -39,6 +39,13 @@
         "mean": 11.0,
         "max": 20.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0170",
+          "name": "Engine Air Filter",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-23",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-23",
@@ -729,6 +736,28 @@
         "mean": 22.0,
         "max": 45.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0028",
+          "name": "Blow Off Valve",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0037",
+          "name": "Downpipe",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0021",
+          "name": "Intercooler",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0029",
+          "name": "Wastegate",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-6",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
@@ -808,6 +837,13 @@
         "mean": 20.0,
         "max": 38.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0019",
+          "name": "Turbocharger",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-22",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-22",
@@ -1076,6 +1112,13 @@
         "mean": 1.8,
         "max": 3.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0019",
+          "name": "Turbocharger",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-6",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
@@ -1113,6 +1156,13 @@
         "mean": 3.0,
         "max": 6.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0019",
+          "name": "Turbocharger",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-6",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
@@ -1409,6 +1459,13 @@
         "mean": 12.0,
         "max": 22.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0019",
+          "name": "Turbocharger",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-8-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-8-4",
@@ -3378,6 +3435,13 @@
         "mean": 11.0,
         "max": 20.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-2029",
+          "name": "AC Compressor",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-3-2",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3-2",
@@ -3460,6 +3524,28 @@
         "mean": 26.0,
         "max": 45.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0090",
+          "name": "Clutch Disc",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-2592",
+          "name": "Clutch Pressure Plates",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-1045",
+          "name": "Throwout Bearing",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0091",
+          "name": "Flywheel",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19-2",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19-2",
@@ -3497,6 +3583,23 @@
         "mean": 6.0,
         "max": 12.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0089",
+          "name": "Clutch Kit",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-2592",
+          "name": "Clutch Pressure Plates",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0091",
+          "name": "Flywheel",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19-14",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19-14",
@@ -3541,6 +3644,18 @@
         "mean": 24.0,
         "max": 42.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0090",
+          "name": "Clutch Disc",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0089",
+          "name": "Clutch Kit",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19-13",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19-13",
@@ -3664,7 +3779,8 @@
       "name": "CV Boot",
       "definition": "A CV boot kit supplies a flexible joint cover and may include its clamps and grease, excluding the drive joint or axle shaft itself.",
       "synonyms": [
-        "CV Boot Kit"
+        "CV Boot Kit",
+        "CV Joint Boot"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -3694,6 +3810,18 @@
         "mean": 0.6,
         "max": 2.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0096",
+          "name": "CV Axle",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-1022",
+          "name": "CV Joints",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19-12",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19-12",
@@ -3714,7 +3842,10 @@
         "CV Shaft",
         "CV Half Shaft",
         "Axle Shaft",
-        "CV Axles"
+        "CV Axles",
+        "CV Axle Shaft",
+        "Extended Travel CV Axle Shaft",
+        "Extreme Climate CV Axle Shaft"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -3743,6 +3874,28 @@
         "mean": 18.0,
         "max": 32.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0095",
+          "name": "CV Boot",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-1022",
+          "name": "CV Joints",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-7533",
+          "name": "Inner CV Axle Shaft",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0109",
+          "name": "Wheel Hub Assembly",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19-1",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19-1",
@@ -3959,6 +4112,18 @@
         "mean": 16.0,
         "max": 32.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0632",
+          "name": "Sway Bar Bushings",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0633",
+          "name": "Sway Bar End Links",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17",
@@ -4062,6 +4227,23 @@
         "mean": 9.0,
         "max": 20.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7387",
+          "name": "Control Arm and Ball Joint Assembly",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0636",
+          "name": "Ball Joint",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0628",
+          "name": "Control Arm Bushings",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17",
@@ -4158,6 +4340,18 @@
         "mean": 11.0,
         "max": 22.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0627",
+          "name": "Coil Springs",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0106",
+          "name": "Strut Mount",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17-6",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17-6",
@@ -4202,6 +4396,13 @@
         "mean": 1.0,
         "max": 3.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0105",
+          "name": "Struts",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17-10",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17-10",
@@ -4352,6 +4553,23 @@
         "mean": 9.0,
         "max": 18.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-4355",
+          "name": "Wheel Bearing",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-4481",
+          "name": "Wheel Studs",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0096",
+          "name": "CV Axle",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-20-4-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-20-4-4",
@@ -4412,19 +4630,14 @@
     {
       "id": "FRS-T-0111",
       "name": "Tie Rod End",
-      "definition": "A steering joint at either end of a tie rod that transfers steering motion and permits the linkage to pivot.",
+      "definition": "An outer ball-joint steering linkage end that threads onto the inner tie rod or adjusting sleeve and bolts into the steering knuckle so the wheel pivots smoothly, excluding inner tie rods sold separately.",
       "synonyms": [
-        "Tie Rod Ends",
-        "Tie Rod End & Inner Tie Rod",
-        "Outer Tie Rod",
-        "Inner Tie Rod",
-        "Steering Tie Rod End",
-        "Steering Tie Rod End Extended Life with Weathershield",
         "Outer Tie Rod End",
+        "Outer Tie Rod",
+        "Tie Rod Ends",
+        "Steering Tie Rod End",
         "Tie Rod End, Outer",
-        "Inner Tie Rod End",
-        "Tie Rod End, Inner",
-        "Rack End"
+        "Steering Tie Rod End Extended Life with Weathershield"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -4442,10 +4655,9 @@
       ],
       "attributes": {
         "position": [
+          "Outer",
           "Left",
-          "Right",
-          "Inner",
-          "Outer"
+          "Right"
         ]
       },
       "weight_lb": {
@@ -4453,6 +4665,33 @@
         "mean": 1.5,
         "max": 3.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-4331",
+          "name": "Tie Rod",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-7712",
+          "name": "Inner Tie Rod",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0680",
+          "name": "Tie Rod Adjusting Sleeves",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-2692",
+          "name": "Tie Rod End Boots",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-1542",
+          "name": "Tie Rod Tubes",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4-7",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4-7",
@@ -4606,6 +4845,23 @@
         "mean": 60.0,
         "max": 100.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0119",
+          "name": "Brake Caliper",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0116",
+          "name": "Brake Pads",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0118",
+          "name": "Brake Rotors",
+          "relation": "has_part"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-1",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-1",
@@ -4669,6 +4925,28 @@
         "mean": 4.5,
         "max": 8.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0115",
+          "name": "Big Brake Kit",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-7386",
+          "name": "Brake Kit",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0119",
+          "name": "Brake Caliper",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0118",
+          "name": "Brake Rotors",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-1-7",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-1-7",
@@ -4765,6 +5043,23 @@
         "mean": 19.0,
         "max": 38.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0115",
+          "name": "Big Brake Kit",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-7386",
+          "name": "Brake Kit",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0116",
+          "name": "Brake Pads",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-1-8",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-1-8",
@@ -4816,6 +5111,28 @@
         "mean": 10.5,
         "max": 22.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0115",
+          "name": "Big Brake Kit",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-7386",
+          "name": "Brake Kit",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-1277",
+          "name": "Brake Caliper Brackets",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0116",
+          "name": "Brake Pads",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-1",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-1",
@@ -5617,6 +5934,13 @@
         "mean": 5.0,
         "max": 10.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-4361",
+          "name": "Window Motor",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-21-2",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-21-2",
@@ -5712,6 +6036,18 @@
         "mean": 7.5,
         "max": 15.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-1607",
+          "name": "Headlight Bulbs",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0143",
+          "name": "Light Bulbs",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-12-2",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-12-2",
@@ -5760,6 +6096,13 @@
         "mean": 4.5,
         "max": 9.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-3226",
+          "name": "Third Brake Light",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-12",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-12",
@@ -5864,6 +6207,13 @@
         "mean": 0.2,
         "max": 0.6
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0140",
+          "name": "Headlight",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-12",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-12",
@@ -6342,6 +6692,18 @@
         "mean": 0.7,
         "max": 2.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0159",
+          "name": "Ignition Coil",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0157",
+          "name": "Spark Plug Wires",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-14-5",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-14-5",
@@ -6381,6 +6743,18 @@
         "mean": 2.0,
         "max": 4.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0159",
+          "name": "Ignition Coil",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0156",
+          "name": "Spark Plugs",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-6-5-3",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6-5-3",
@@ -6462,6 +6836,18 @@
         "mean": 1.2,
         "max": 3.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0157",
+          "name": "Spark Plug Wires",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0156",
+          "name": "Spark Plugs",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-14",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-14",
@@ -6906,6 +7292,13 @@
         "mean": 1.0,
         "max": 2.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0001",
+          "name": "Cold Air Intake",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-23-1",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-23-1",
@@ -8763,6 +9156,18 @@
         "mean": 0.2,
         "max": 0.8
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7808",
+          "name": "Front Crankshaft Seal Set",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0318",
+          "name": "Rear Main Seal Housing",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-6",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
@@ -12468,6 +12873,18 @@
         "mean": 1.0,
         "max": 3.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7869",
+          "name": "Thermostat with Housing",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-1979",
+          "name": "Thermostat",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-6",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
@@ -12657,6 +13074,13 @@
         "mean": 4.5,
         "max": 12.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0219",
+          "name": "Rear Main Seal",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-6",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
@@ -25003,6 +25427,13 @@
         "mean": 28.0,
         "max": 55.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0105",
+          "name": "Struts",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17-2",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17-2",
@@ -25058,6 +25489,18 @@
         "mean": 0.6,
         "max": 2.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7387",
+          "name": "Control Arm and Ball Joint Assembly",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0103",
+          "name": "Control Arm",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17-7",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17-7",
@@ -25226,6 +25669,13 @@
         "mean": 0.6,
         "max": 2.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0101",
+          "name": "Sway Bar",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17-7",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17-7",
@@ -25282,6 +25732,13 @@
         "mean": 2.0,
         "max": 4.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0101",
+          "name": "Sway Bar",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17-8",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17-8",
@@ -25320,6 +25777,13 @@
         "mean": 5.0,
         "max": 15.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0676",
+          "name": "Steering Linkage Kits",
+          "relation": "part_of"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
@@ -25412,6 +25876,18 @@
         "mean": 1.8,
         "max": 4.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7387",
+          "name": "Control Arm and Ball Joint Assembly",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0103",
+          "name": "Control Arm",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17-1",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17-1",
@@ -26966,6 +27442,33 @@
         "mean": 3.5,
         "max": 12.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-1461",
+          "name": "Drag Links",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0634",
+          "name": "Idler Arms",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-1485",
+          "name": "Pitman Arms",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0751",
+          "name": "Steering Center Links",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-4331",
+          "name": "Tie Rod",
+          "relation": "has_part"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
@@ -27103,7 +27606,9 @@
         "Drag Link Adjusting Sleeve",
         "Tie Rod Adjusting Sleeve",
         "Steering Adjusting Sleeve",
-        "Turnbuckle Steering Sleeve"
+        "Turnbuckle Steering Sleeve",
+        "Steering Tie Rod End Adjusting Sleeve",
+        "Tie Rod End Adjusting Sleeve"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -27123,6 +27628,23 @@
         "mean": 0.6,
         "max": 2.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-4331",
+          "name": "Tie Rod",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-7712",
+          "name": "Inner Tie Rod",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0111",
+          "name": "Tie Rod End",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
@@ -29919,6 +30441,13 @@
         "mean": 2.25,
         "max": 7.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0676",
+          "name": "Steering Linkage Kits",
+          "relation": "part_of"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
@@ -40392,6 +40921,18 @@
         "mean": 3.0,
         "max": 10.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0096",
+          "name": "CV Axle",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0095",
+          "name": "CV Boot",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19-11",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19-11",
@@ -41245,6 +41786,13 @@
         "mean": 1.5,
         "max": 4.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0089",
+          "name": "Clutch Kit",
+          "relation": "part_of"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19-16",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19-16",
@@ -50277,7 +50825,8 @@
         "Caliper Mounting Plates",
         "Brake Caliper Carriers",
         "Caliper Anchor Brackets",
-        "Disc Brake Caliper Brackets"
+        "Disc Brake Caliper Brackets",
+        "Caliper Bracket"
       ],
       "category": {
         "id": "FRS-C-0067",
@@ -50299,6 +50848,13 @@
         "mean": 1.0,
         "max": 3.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0119",
+          "name": "Brake Caliper",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-1-3",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-1-3",
@@ -57422,6 +57978,13 @@
         "mean": 2.25,
         "max": 7.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0676",
+          "name": "Steering Linkage Kits",
+          "relation": "part_of"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4-8",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4-8",
@@ -57544,6 +58107,23 @@
         "mean": 24.0,
         "max": 42.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7712",
+          "name": "Inner Tie Rod",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-1543",
+          "name": "Steering Rack Boots",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-4331",
+          "name": "Tie Rod",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4-5",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4-5",
@@ -58382,6 +58962,13 @@
         "mean": 5.0,
         "max": 15.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0676",
+          "name": "Steering Linkage Kits",
+          "relation": "part_of"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
@@ -60516,6 +61103,18 @@
         "mean": 2.0,
         "max": 6.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-4331",
+          "name": "Tie Rod",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0111",
+          "name": "Tie Rod End",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
@@ -60553,6 +61152,18 @@
         "mean": 0.6,
         "max": 2.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7712",
+          "name": "Inner Tie Rod",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-1464",
+          "name": "Steering Rack",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4-5",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4-5",
@@ -63081,6 +63692,13 @@
         "mean": 0.1,
         "max": 0.45
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0140",
+          "name": "Headlight",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-12-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-12-4",
@@ -77679,6 +78297,18 @@
         "mean": 0.5,
         "max": 1.2
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7869",
+          "name": "Thermostat with Housing",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0313",
+          "name": "Thermostat Housing",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-22-3",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-22-3",
@@ -79609,6 +80239,28 @@
         "mean": 15.0,
         "max": 24.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-2039",
+          "name": "AC Compressor Clutch",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0087",
+          "name": "AC Condenser",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-2036",
+          "name": "AC Evaporator",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-2030",
+          "name": "AC Receiver Drier",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-3-1",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3-1",
@@ -79651,6 +80303,13 @@
         "mean": 9.0,
         "max": 24.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-2029",
+          "name": "AC Compressor",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-3",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3",
@@ -79894,6 +80553,13 @@
         "mean": 6.0,
         "max": 12.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-2029",
+          "name": "AC Compressor",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-3-3",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3-3",
@@ -80014,6 +80680,13 @@
         "mean": 1.8,
         "max": 6.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-2029",
+          "name": "AC Compressor",
+          "relation": "part_of"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-3",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3",
@@ -102147,6 +102820,18 @@
         "mean": 1.0,
         "max": 3.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0089",
+          "name": "Clutch Kit",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0090",
+          "name": "Clutch Disc",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19-15",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19-15",
@@ -105882,7 +106567,8 @@
         "Tie Rod End Dust Boots",
         "Outer Tie Rod Grease Boots",
         "Tie Rod Ball Joint Dust Seals",
-        "Tie Rod Boots"
+        "Tie Rod Boots",
+        "Tie Rod Dust Boot"
       ],
       "category": {
         "id": "FRS-C-0057",
@@ -105903,6 +106589,18 @@
         "mean": 0.6,
         "max": 2.25
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-4331",
+          "name": "Tie Rod",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-0111",
+          "name": "Tie Rod End",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-17",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17",
@@ -113174,6 +113872,13 @@
         "mean": 5.0,
         "max": 15.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-7856",
+          "name": "Front Sprocket",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-19",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19",
@@ -126235,6 +126940,13 @@
         "mean": 1.2,
         "max": 2.75
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0141",
+          "name": "Tail Light",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-12-7",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-12-7",
@@ -164733,8 +165445,13 @@
     {
       "id": "FRS-T-4331",
       "name": "Tie Rod",
-      "definition": "A threaded steering linkage rod that connects the steering rack or center link to the steering knuckle.",
-      "synonyms": [],
+      "definition": "A complete steering tie rod or tie rod assembly that links the steering rack or center link to the steering knuckle to set toe and turn the wheels; see Inner Tie Rod and Tie Rod End for individual inner or outer replacements.",
+      "synonyms": [
+        "Tie Rods",
+        "Tie Rod Assembly",
+        "Steering Tie Rod",
+        "Tie Rod End & Inner Tie Rod"
+      ],
       "category": {
         "id": "FRS-C-0057",
         "name": "Suspension & Steering"
@@ -164748,11 +165465,56 @@
         "light_truck",
         "hd_truck"
       ],
-      "weight_lb": {
-        "min": 0.6,
-        "mean": 2.25,
-        "max": 7.0
+      "attributes": {
+        "position": [
+          "Inner",
+          "Outer",
+          "Left",
+          "Right"
+        ]
       },
+      "weight_lb": {
+        "min": 1.2,
+        "mean": 3.0,
+        "max": 7.5
+      },
+      "related_terms": [
+        {
+          "id": "FRS-T-0676",
+          "name": "Steering Linkage Kits",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-7712",
+          "name": "Inner Tie Rod",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0680",
+          "name": "Tie Rod Adjusting Sleeves",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0111",
+          "name": "Tie Rod End",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-2692",
+          "name": "Tie Rod End Boots",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-1542",
+          "name": "Tie Rod Tubes",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-1464",
+          "name": "Steering Rack",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-4-7",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4-7",
@@ -165371,6 +166133,13 @@
         "mean": 2.0,
         "max": 5.0
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0109",
+          "name": "Wheel Hub Assembly",
+          "relation": "part_of"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-20-4-4",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-20-4-4",
@@ -165527,6 +166296,13 @@
         "mean": 2.25,
         "max": 4.5
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0138",
+          "name": "Window Regulator",
+          "relation": "paired_with"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-21",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-21",
@@ -168440,6 +169216,13 @@
         "mean": 0.1,
         "max": 0.45
       },
+      "related_terms": [
+        {
+          "id": "FRS-T-0109",
+          "name": "Wheel Hub Assembly",
+          "relation": "part_of"
+        }
+      ],
       "shopify": {
         "id": "vp-1-4-20-4-2",
         "gid": "gid://shopify/TaxonomyCategory/vp-1-4-20-4-2",
@@ -170483,7 +171266,7 @@
       "id": "FRS-T-4563",
       "name": "Rack End",
       "synonyms": [],
-      "merged_into": "FRS-T-0111"
+      "merged_into": "FRS-T-7712"
     },
     {
       "id": "FRS-T-4564",
@@ -262202,7 +262985,24 @@
         "min": 1.0,
         "mean": 3.5,
         "max": 12.0
-      }
+      },
+      "related_terms": [
+        {
+          "id": "FRS-T-0119",
+          "name": "Brake Caliper",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0116",
+          "name": "Brake Pads",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0118",
+          "name": "Brake Rotors",
+          "relation": "has_part"
+        }
+      ]
     },
     {
       "id": "FRS-T-7387",
@@ -262230,7 +263030,24 @@
         "min": 1.5,
         "mean": 5.0,
         "max": 16.0
-      }
+      },
+      "related_terms": [
+        {
+          "id": "FRS-T-0636",
+          "name": "Ball Joint",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0103",
+          "name": "Control Arm",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0628",
+          "name": "Control Arm Bushings",
+          "relation": "has_part"
+        }
+      ]
     },
     {
       "id": "FRS-T-7388",
@@ -262265,28 +263082,11 @@
     {
       "id": "FRS-T-7389",
       "name": "CV Axle Shaft",
-      "definition": "Complete constant-velocity half-shaft assembly with inner and outer CV joints and boots that transmits torque from the differential or transaxle to the wheel hub.",
       "synonyms": [
         "Extended Travel CV Axle Shaft",
         "Extreme Climate CV Axle Shaft"
       ],
-      "category": {
-        "id": "FRS-C-0050",
-        "name": "Drivetrain"
-      },
-      "subcategory": {
-        "id": "FRS-C-0054",
-        "name": "Axles & Driveshafts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ],
-      "weight_lb": {
-        "min": 1.5,
-        "mean": 5.0,
-        "max": 15.0
-      }
+      "merged_into": "FRS-T-0096"
     },
     {
       "id": "FRS-T-7390",
@@ -263705,25 +264505,8 @@
     {
       "id": "FRS-T-7453",
       "name": "Steering Tie Rod End Adjusting Sleeve",
-      "definition": "A threaded sleeve joining inner and outer tie rod ends that rotates to adjust front-end toe alignment.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0057",
-        "name": "Suspension & Steering"
-      },
-      "subcategory": {
-        "id": "FRS-C-0065",
-        "name": "Steering Gear & Linkage"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ],
-      "weight_lb": {
-        "min": 0.15,
-        "mean": 0.6,
-        "max": 2.25
-      }
+      "merged_into": "FRS-T-0680"
     },
     {
       "id": "FRS-T-7454",
@@ -263827,25 +264610,8 @@
     {
       "id": "FRS-T-7458",
       "name": "CV Joint Boot",
-      "definition": "Flexible protective boot that seals a constant-velocity axle joint to retain grease and block dirt and moisture.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0050",
-        "name": "Drivetrain"
-      },
-      "subcategory": {
-        "id": "FRS-C-0054",
-        "name": "Axles & Driveshafts"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ],
-      "weight_lb": {
-        "min": 0.15,
-        "mean": 0.6,
-        "max": 2.25
-      }
+      "merged_into": "FRS-T-0095"
     },
     {
       "id": "FRS-T-7459",
@@ -265501,7 +266267,14 @@
         "min": 1.5,
         "mean": 5.0,
         "max": 15.0
-      }
+      },
+      "related_terms": [
+        {
+          "id": "FRS-T-0096",
+          "name": "CV Axle",
+          "relation": "paired_with"
+        }
+      ]
     },
     {
       "id": "FRS-T-7534",
@@ -266978,25 +267751,8 @@
     {
       "id": "FRS-T-7598",
       "name": "Caliper Bracket",
-      "definition": "A mounting bracket that bolts to the steering knuckle or axle flange to support a floating brake caliper and hold the brake pads in alignment over the rotor.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0067",
-        "name": "Brakes"
-      },
-      "subcategory": {
-        "id": "FRS-C-0071",
-        "name": "Calipers & Hardware"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ],
-      "weight_lb": {
-        "min": 0.25,
-        "mean": 1.0,
-        "max": 3.25
-      }
+      "merged_into": "FRS-T-1277"
     },
     {
       "id": "FRS-T-7599",
@@ -269570,11 +270326,78 @@
     },
     {
       "id": "FRS-T-7712",
-      "name": "Inner Tie Rod End",
+      "name": "Inner Tie Rod",
+      "definition": "The straight inner steering rod with an enclosed ball-and-socket joint that threads onto the steering rack bar inside the rack boot and connects to the outer tie rod end, excluding outer tie rod ends sold separately.",
       "synonyms": [
-        "Tie Rod End, Inner"
+        "Inner Tie Rod End",
+        "Inner Tie Rods",
+        "Tie Rod End, Inner",
+        "Rack End",
+        "Steering Rack End",
+        "Steering Rack Socket End"
       ],
-      "merged_into": "FRS-T-0111"
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0065",
+        "name": "Steering Gear & Linkage"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv"
+      ],
+      "attributes": {
+        "position": [
+          "Inner",
+          "Left",
+          "Right"
+        ]
+      },
+      "weight_lb": {
+        "min": 0.8,
+        "mean": 1.8,
+        "max": 3.8
+      },
+      "related_terms": [
+        {
+          "id": "FRS-T-4331",
+          "name": "Tie Rod",
+          "relation": "part_of"
+        },
+        {
+          "id": "FRS-T-1464",
+          "name": "Steering Rack",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-1543",
+          "name": "Steering Rack Boots",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0680",
+          "name": "Tie Rod Adjusting Sleeves",
+          "relation": "paired_with"
+        },
+        {
+          "id": "FRS-T-0111",
+          "name": "Tie Rod End",
+          "relation": "paired_with"
+        }
+      ],
+      "shopify": {
+        "id": "vp-1-4-4-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls > Steering Tie Rods"
+      },
+      "google": {
+        "id": "8235",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      }
     },
     {
       "id": "FRS-T-7713",
@@ -271586,25 +272409,8 @@
     {
       "id": "FRS-T-7799",
       "name": "Tie Rod End Adjusting Sleeve",
-      "definition": "Internally threaded metal sleeve that connects inner and outer tie rod ends and turns to adjust front wheel toe.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0057",
-        "name": "Suspension & Steering"
-      },
-      "subcategory": {
-        "id": "FRS-C-0065",
-        "name": "Steering Gear & Linkage"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ],
-      "weight_lb": {
-        "min": 0.15,
-        "mean": 0.6,
-        "max": 2.25
-      }
+      "merged_into": "FRS-T-0680"
     },
     {
       "id": "FRS-T-7800",
@@ -271819,7 +272625,14 @@
         "min": 0.25,
         "mean": 1.0,
         "max": 3.5
-      }
+      },
+      "related_terms": [
+        {
+          "id": "FRS-T-0219",
+          "name": "Rear Main Seal",
+          "relation": "paired_with"
+        }
+      ]
     },
     {
       "id": "FRS-T-7809",
@@ -272873,7 +273686,14 @@
         "min": 1.0,
         "mean": 3.25,
         "max": 9.75
-      }
+      },
+      "related_terms": [
+        {
+          "id": "FRS-T-2881",
+          "name": "Rear Sprockets",
+          "relation": "paired_with"
+        }
+      ]
     },
     {
       "id": "FRS-T-7857",
@@ -273172,7 +273992,19 @@
         "min": 0.2,
         "mean": 1.0,
         "max": 3.5
-      }
+      },
+      "related_terms": [
+        {
+          "id": "FRS-T-1979",
+          "name": "Thermostat",
+          "relation": "has_part"
+        },
+        {
+          "id": "FRS-T-0313",
+          "name": "Thermostat Housing",
+          "relation": "has_part"
+        }
+      ]
     },
     {
       "id": "FRS-T-7870",
@@ -278848,25 +279680,8 @@
     {
       "id": "FRS-T-8119",
       "name": "Steering Rack Socket End",
-      "definition": "Ball-and-socket joint that threads onto the steering rack bar to connect and articulate the tie rod linkage.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0057",
-        "name": "Suspension & Steering"
-      },
-      "subcategory": {
-        "id": "FRS-C-0065",
-        "name": "Steering Gear & Linkage"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ],
-      "weight_lb": {
-        "min": 0.8,
-        "mean": 3.25,
-        "max": 10.0
-      }
+      "merged_into": "FRS-T-7712"
     },
     {
       "id": "FRS-T-8120",
@@ -279751,25 +280566,8 @@
     {
       "id": "FRS-T-8157",
       "name": "Tie Rod Dust Boot",
-      "definition": "Flexible rubber or polyurethane boot that covers a tie rod end ball joint to retain grease and keep out dirt and moisture.",
       "synonyms": [],
-      "category": {
-        "id": "FRS-C-0057",
-        "name": "Suspension & Steering"
-      },
-      "subcategory": {
-        "id": "FRS-C-0065",
-        "name": "Steering Gear & Linkage"
-      },
-      "vehicle_types": [
-        "car",
-        "light_truck"
-      ],
-      "weight_lb": {
-        "min": 0.15,
-        "mean": 0.6,
-        "max": 2.25
-      }
+      "merged_into": "FRS-T-2692"
     },
     {
       "id": "FRS-T-8158",

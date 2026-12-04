@@ -174,6 +174,106 @@ class ExplorerBuildTest(unittest.TestCase):
         self.assertIn('salvage-yard UI text', joined)
         self.assertIn('collides with canonical name', joined)
 
+    def test_related_terms_render_on_term_pages(self):
+        cats = [{'id': 'FRS-C-0001', 'name': 'Suspension & Steering', 'level': 1, 'parent_id': None},
+                {'id': 'FRS-C-0002', 'name': 'Steering Gear & Linkage', 'level': 2, 'parent_id': 'FRS-C-0001'}]
+        terms = [
+            {'id': 'FRS-T-0001', 'name': 'Tie Rod', 'definition': 'Complete steering tie rod.',
+             'category': cats[0], 'subcategory': cats[1], 'synonyms': [], 'vehicle_types': ['car'],
+             'related_terms': [
+                 {'id': 'FRS-T-0002', 'name': 'Inner Tie Rod', 'relation': 'has_part'},
+                 {'id': 'FRS-T-0003', 'name': 'Tie Rod End', 'relation': 'has_part'},
+             ]},
+            {'id': 'FRS-T-0002', 'name': 'Inner Tie Rod', 'definition': 'Inner rack-side tie rod.',
+             'category': cats[0], 'subcategory': cats[1], 'synonyms': [], 'vehicle_types': ['car'],
+             'related_terms': [
+                 {'id': 'FRS-T-0003', 'name': 'Tie Rod End', 'relation': 'paired_with'},
+                 {'id': 'FRS-T-0001', 'name': 'Tie Rod', 'relation': 'part_of'},
+             ]},
+            {'id': 'FRS-T-0003', 'name': 'Tie Rod End', 'definition': 'Outer ball-joint tie rod end.',
+             'category': cats[0], 'subcategory': cats[1], 'synonyms': [], 'vehicle_types': ['car']},
+        ]
+        pages = {}
+        with TemporaryDirectory() as directory:
+            build_explorer(pages.__setitem__, {'version': 'test', 'terms': terms}, {'categories': cats}, directory)
+        inner = pages['t/FRS-T-0002/index.html']
+        self.assertIn('Related part types', inner)
+        self.assertIn('href="/t/FRS-T-0001/"', inner)
+        self.assertIn('Part of · FRS-T-0001', inner)
+        self.assertIn('Paired with · FRS-T-0003', inner)
+        # part_of should render before paired_with
+        self.assertLess(inner.index('Part of · FRS-T-0001'), inner.index('Paired with · FRS-T-0003'))
+        parent = pages['t/FRS-T-0001/index.html']
+        self.assertIn('Includes · FRS-T-0002', parent)
+        self.assertNotIn('Related part types', pages['t/FRS-T-0003/index.html'])
+        self.assertNotIn('Related part types', pages['c/FRS-C-0001/index.html'])
+
+    def test_validate_related_terms(self):
+        import validate
+        cats_root = {
+            'name': 'FR SPORT Parts Taxonomy', 'version': 'test', 'license': 'MIT',
+            'homepage': 'https://taxonomy.frsport.com',
+            'repository': 'https://github.com/frsport/frsport-parts-taxonomy',
+            'term_count': 4, 'category_count': 2,
+            'shopify_taxonomy_version': '2026-08', 'google_taxonomy_version': '2021-09-21',
+            'google_mapping_source': 'Shopify',
+            'categories': [
+                {'id': 'FRS-C-0001', 'level': 1, 'name': 'Suspension', 'parent_id': None, 'description': 'Suspension.'},
+                {'id': 'FRS-C-0002', 'level': 2, 'name': 'Steering', 'parent_id': 'FRS-C-0001', 'description': 'Steering.'},
+            ],
+        }
+        base = {k: v for k, v in cats_root.items() if k != 'categories'}
+        cat_ref = {'id': 'FRS-C-0001', 'name': 'Suspension'}
+        sub_ref = {'id': 'FRS-C-0002', 'name': 'Steering'}
+
+        # Valid reciprocal graph passes cleanly
+        valid_terms = {
+            **base,
+            'terms': [
+                {'id': 'FRS-T-0001', 'name': 'Tie Rod', 'definition': 'Complete tie rod.', 'synonyms': [],
+                 'category': cat_ref, 'subcategory': sub_ref, 'vehicle_types': ['car'],
+                 'related_terms': [{'id': 'FRS-T-0002', 'name': 'Inner Tie Rod', 'relation': 'has_part'}]},
+                {'id': 'FRS-T-0002', 'name': 'Inner Tie Rod', 'definition': 'Inner tie rod.', 'synonyms': ['Rack End'],
+                 'category': cat_ref, 'subcategory': sub_ref, 'vehicle_types': ['car'],
+                 'related_terms': [
+                     {'id': 'FRS-T-0001', 'name': 'Tie Rod', 'relation': 'part_of'},
+                     {'id': 'FRS-T-0003', 'name': 'Tie Rod End', 'relation': 'paired_with'},
+                 ]},
+                {'id': 'FRS-T-0003', 'name': 'Tie Rod End', 'definition': 'Outer tie rod end.', 'synonyms': [],
+                 'category': cat_ref, 'subcategory': sub_ref, 'vehicle_types': ['car'],
+                 'related_terms': [{'id': 'FRS-T-0002', 'name': 'Inner Tie Rod', 'relation': 'paired_with'}]},
+                {'id': 'FRS-T-0004', 'name': 'Rack End', 'synonyms': [], 'merged_into': 'FRS-T-0002'},
+            ],
+        }
+        self.assertEqual(validate.validate(valid_terms, cats_root), [])
+
+        # Broken graph catches missing reciprocal, retired target, self-link, mismatched name, bad relation
+        broken_terms = {
+            **base,
+            'terms': [
+                {'id': 'FRS-T-0001', 'name': 'Tie Rod', 'definition': 'Complete tie rod.', 'synonyms': [],
+                 'category': cat_ref, 'subcategory': sub_ref, 'vehicle_types': ['car'],
+                 'related_terms': [
+                     {'id': 'FRS-T-0002', 'name': 'Inner Tie Rod', 'relation': 'has_part'},
+                     {'id': 'FRS-T-0001', 'name': 'Tie Rod', 'relation': 'paired_with'},
+                     {'id': 'FRS-T-0004', 'name': 'Rack End', 'relation': 'paired_with'},
+                     {'id': 'FRS-T-0003', 'name': 'Wrong Name', 'relation': 'paired_with'},
+                 ]},
+                {'id': 'FRS-T-0002', 'name': 'Inner Tie Rod', 'definition': 'Inner tie rod.', 'synonyms': ['Rack End'],
+                 'category': cat_ref, 'subcategory': sub_ref, 'vehicle_types': ['car'],
+                 'related_terms': [{'id': 'FRS-T-0003', 'name': 'Tie Rod End', 'relation': 'sibling'}]},
+                {'id': 'FRS-T-0003', 'name': 'Tie Rod End', 'definition': 'Outer tie rod end.', 'synonyms': [],
+                 'category': cat_ref, 'subcategory': sub_ref, 'vehicle_types': ['car']},
+                {'id': 'FRS-T-0004', 'name': 'Rack End', 'synonyms': [], 'merged_into': 'FRS-T-0002'},
+            ],
+        }
+        joined = '\n'.join(validate.validate(broken_terms, cats_root))
+        self.assertIn('requires reciprocal part_of on FRS-T-0002', joined)
+        self.assertIn('cannot link a term to itself', joined)
+        self.assertIn('target FRS-T-0004 is retired', joined)
+        self.assertIn("name 'Wrong Name' does not match FRS-T-0003", joined)
+        self.assertIn("unsupported relation 'sibling'", joined)
+
 
 if __name__ == '__main__':
     unittest.main()
