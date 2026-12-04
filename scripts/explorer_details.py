@@ -8,7 +8,7 @@ VEHICLE_NAMES = {
     'car': 'Car', 'light_truck': 'Light truck', 'hd_truck': 'Heavy-duty truck',
     'motorcycle': 'Motorcycle', 'scooter': 'Scooter', 'atv_utv': 'ATV / UTV',
     'snowmobile': 'Snowmobile', 'pwc': 'Personal watercraft', 'marine': 'Marine',
-    'rv': 'RV', 'bicycle_ebike': 'Bicycle / e-bike',
+    'rv': 'RV', 'bicycle_ebike': 'Bicycle / e-bike', 'non_vehicle': 'Non-vehicle',
 }
 MARKETPLACES = {
     'shopify': 'Shopify', 'google': 'Google Shopping', 'ebay': 'eBay',
@@ -129,8 +129,13 @@ def attributes_html(node):
                  for a in attrs if isinstance(a, dict) and (a.get('name') or a.get('key'))}
     attrs = dict(attrs)
     for field in ('position', 'position_values', 'positions', 'vehicle_types'):
-        if present(node.get(field)):
-            attrs['position' if field.startswith('position') else field] = node[field]
+        value = node.get(field)
+        if field == 'vehicle_types' and field in node:
+            # Categories have no vehicle_types field; only terms do. An empty
+            # array on a term still means non-vehicle.
+            attrs[field] = value if present(value) else ['non_vehicle']
+        elif present(value):
+            attrs['position' if field.startswith('position') else field] = value
     rows = [(label(k), display_value(v, k)) for k, v in attrs.items() if present(v)]
     return fields(rows) if rows else '<p class="detail-empty">No attributes listed.</p>'
 

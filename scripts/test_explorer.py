@@ -84,6 +84,48 @@ class ExplorerBuildTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Invalid redirect target'):
             explorer_tree([{'id': 'FRS-T-0001', 'name': 'Pads', 'merged_into': 'FRS-T-0002'}], [])
 
+    def test_non_vehicle_label(self):
+        cats = [{'id': 'FRS-C-0141', 'name': 'Apparel & Shop Merchandise', 'level': 1, 'parent_id': None},
+                {'id': 'FRS-C-0152', 'name': 'Clothing', 'level': 2, 'parent_id': 'FRS-C-0141'}]
+        term = {'id': 'FRS-T-2470', 'name': 'Sweatshirts', 'definition': 'A casual sweatshirt.',
+                'category': cats[0], 'subcategory': cats[1], 'synonyms': [],
+                'vehicle_types': ['non_vehicle']}
+        pages = {}
+        with TemporaryDirectory() as directory:
+            build_explorer(pages.__setitem__, {'version': 'test', 'terms': [term]}, {'categories': cats}, directory)
+        detail = pages['t/FRS-T-2470/index.html']
+        self.assertIn('Non-vehicle', detail)
+        self.assertNotIn('Light truck', detail)
+        self.assertNotIn('Not set', detail)
+
+    def test_empty_vehicle_types_display_as_non_vehicle(self):
+        cats = [{'id': 'FRS-C-0141', 'name': 'Apparel & Shop Merchandise', 'level': 1, 'parent_id': None},
+                {'id': 'FRS-C-0152', 'name': 'Clothing', 'level': 2, 'parent_id': 'FRS-C-0141'}]
+        term = {'id': 'FRS-T-2470', 'name': 'Sweatshirts', 'definition': 'A casual sweatshirt.',
+                'category': cats[0], 'subcategory': cats[1], 'synonyms': [],
+                'vehicle_types': []}
+        pages = {}
+        with TemporaryDirectory() as directory:
+            build_explorer(pages.__setitem__, {'version': 'test', 'terms': [term]}, {'categories': cats}, directory)
+        detail = pages['t/FRS-T-2470/index.html']
+        self.assertIn('Non-vehicle', detail)
+        self.assertNotIn('No attributes listed', detail)
+
+    def test_category_pages_do_not_get_non_vehicle_fallback(self):
+        cats = [{'id': 'FRS-C-0001', 'name': 'Air Intake & Boost', 'level': 1, 'parent_id': None},
+                {'id': 'FRS-C-0002', 'name': 'Intake Kits', 'level': 2, 'parent_id': 'FRS-C-0001'}]
+        term = {'id': 'FRS-T-0001', 'name': 'Cold Air Intake', 'definition': 'An intake kit.',
+                'category': cats[0], 'subcategory': cats[1], 'synonyms': [],
+                'vehicle_types': ['car']}
+        pages = {}
+        with TemporaryDirectory() as directory:
+            build_explorer(pages.__setitem__, {'version': 'test', 'terms': [term]}, {'categories': cats}, directory)
+        for path in ('c/FRS-C-0001/index.html', 'c/FRS-C-0002/index.html'):
+            self.assertNotIn('Non-vehicle', pages[path])
+            self.assertNotIn('Vehicle types', pages[path])
+        self.assertIn('Car', pages['t/FRS-T-0001/index.html'])
+        self.assertNotIn('Non-vehicle', pages['t/FRS-T-0001/index.html'])
+
 
 if __name__ == '__main__':
     unittest.main()
