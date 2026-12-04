@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 VT = {'car', 'light_truck', 'hd_truck', 'motorcycle', 'scooter', 'atv_utv',
-      'snowmobile', 'pwc', 'marine', 'rv', 'bicycle_ebike'}
+      'snowmobile', 'pwc', 'marine', 'rv', 'bicycle_ebike', 'non_vehicle'}
 POSITIONS = {'Front', 'Rear', 'Left', 'Right', 'Upper', 'Lower', 'Inner', 'Outer'}
 TERM_KEYS = {'id', 'name', 'definition', 'synonyms', 'category', 'subcategory', 'vehicle_types'}
 CAT_KEYS = {'id', 'level', 'name', 'parent_id', 'description'}
@@ -281,9 +281,12 @@ def check_terms(terms, cats, errors):
         if not has_text(row.get('definition')):
             errors.append(f'{tid}: definition must be a nonempty string')
         check_term_path(row, cats, errors)
-        unknown = set(text_list(row, 'vehicle_types', tid, errors)) - VT
+        types = text_list(row, 'vehicle_types', tid, errors)
+        unknown = set(types) - VT
         if unknown:
             errors.append(f'{tid}: unknown vehicle types {sorted(unknown)}')
+        if 'non_vehicle' in types and len(types) != 1:
+            errors.append(f'{tid}: non_vehicle cannot be combined with other vehicle types')
         if 'attributes' in row:
             check_attributes(row, errors)
         check_links(row, errors)

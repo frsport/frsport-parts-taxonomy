@@ -152,6 +152,8 @@ def content_pages(context):
             """
             <details open><summary>Does a vehicle tag tell me a part fits?</summary>
             <p>A tag such as Motorcycle tells you where a type of part is used.
+            A Non-vehicle tag means the product is not a vehicle part, for example
+            apparel or shop merchandise.
             To choose a particular part, check the manufacturer’s fitment details for
             the year, make, model and configuration.</p></details>
             <details><summary>What’s the difference between a term and a synonym?</summary>

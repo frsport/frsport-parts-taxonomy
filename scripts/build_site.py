@@ -22,7 +22,7 @@ cats = [c for c in C['categories'] if 'merged_into' not in c]
 e = lambda s: html.escape(str(s), quote=True)
 VT = {'car': 'Car', 'light_truck': 'Light truck', 'hd_truck': 'Heavy-duty truck', 'motorcycle': 'Motorcycle',
       'scooter': 'Scooter', 'atv_utv': 'ATV / UTV', 'snowmobile': 'Snowmobile', 'pwc': 'Personal watercraft',
-      'marine': 'Marine', 'rv': 'RV', 'bicycle_ebike': 'Bicycle / e-bike'}
+      'marine': 'Marine', 'rv': 'RV', 'bicycle_ebike': 'Bicycle / e-bike', 'non_vehicle': 'Non-vehicle'}
 import re, sys
 REPO = 'https://github.com/frsport/frsport-parts-taxonomy'
 if T.get('repository') != REPO: sys.exit('ABORT: unexpected repository URL in data')
@@ -93,7 +93,7 @@ for t in terms:
     category_path = f'<a href="../../c/{category["id"]}/">{e(category["name"])}</a> › <a href="../../c/{subcategory["id"]}/">{e(subcategory["name"])}</a>'
     rows = [('ID', f'<code>{t["id"]}</code>'),
             ('Synonyms', ''.join(f'<span class="pill">{e(s)}</span>' for s in t['synonyms'] if s.casefold() not in BRAND_SYN.get(t['id'], set())) or '<span class="mut">None yet</span>'),
-            ('Vehicle types', ''.join(f'<span class="pill">{e(VT.get(v, v))}</span>' for v in t['vehicle_types']) or '<span class="mut">Not set</span>')]
+            ('Vehicle types', ''.join(f'<span class="pill">{e(VT.get(v, v))}</span>' for v in (t['vehicle_types'] or ['non_vehicle'])))]
     brand_pills = ''.join(f'<span class="pill">{e(s)}</span>' for s in t['synonyms'] if s.casefold() in BRAND_SYN.get(t['id'], set()))
     if brand_pills:
         rows.append(('Brand names', brand_pills))

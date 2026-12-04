@@ -37,7 +37,7 @@ If a suggestion depends on licensed data, describe the shopper-facing wording on
 - `common_name`: one best shopper or mechanic name
 - `synonyms`: other common wordings, if any
 - `family` and `group`: must already exist in the public tree; do not invent new families or groups in a term PR (propose a tree change in a separate issue first)
-- `vehicle_types`: only these tags, and only those the part type can fit: `car`, `light_truck`, `hd_truck`, `motorcycle`, `scooter`, `atv_utv`, `snowmobile`, `pwc`, `marine`, `rv`, `bicycle_ebike`
+- `vehicle_types`: only these tags, and only those the part type can fit: `car`, `light_truck`, `hd_truck`, `motorcycle`, `scooter`, `atv_utv`, `snowmobile`, `pwc`, `marine`, `rv`, `bicycle_ebike`. Use `non_vehicle` alone for products that are not vehicle parts, such as apparel or shop merchandise.
 - `shopify_path` / `shopify_id`: an official Shopify Standard Product Taxonomy path and short id (for example `vp-1-4-1-1`). Do not invent Shopify IDs. If you are not sure, leave the id empty and tell us the path you considered
 - `google_path` / `google_id`: only from Shopify’s MIT-licensed Shopify-to-Google crosswalk for the same Shopify category. Do not invent Google IDs
 
