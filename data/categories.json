@@ -588,9 +588,9 @@
     {
       "id": "FRS-C-0086",
       "level": 2,
-      "name": "Fenders, Doors & Mirrors",
+      "name": "Body Panels, Doors & Mirrors",
       "parent_id": "FRS-C-0080",
-      "description": "Fenders, doors, rocker panels and quarter panels form the sides of the body, where side mirrors and their mounts also attach."
+      "description": "Fenders, doors, cab panels, quarter panels, rocker panels, floor pans, wheelhouses and side mirrors."
     },
     {
       "id": "FRS-C-0087",
@@ -789,9 +789,9 @@
     {
       "id": "FRS-C-0115",
       "level": 1,
-      "name": "Off-Road & Towing",
+      "name": "Truck, Off-Road, Towing & RV",
       "parent_id": null,
-      "description": "Trail protection, recovery equipment, towing parts and equipment for carrying cargo or camping."
+      "description": "Pickup truck bed parts, trail protection, recovery gear, towing equipment, cargo racks and RV supplies."
     },
     {
       "id": "FRS-C-0116",
@@ -837,17 +837,13 @@
     },
     {
       "id": "FRS-C-0122",
-      "level": 2,
       "name": "ATV & UTV Parts",
-      "parent_id": "FRS-C-0121",
-      "description": "Clutch kits for ATVs and side-by-sides change how the drivetrain engages and delivers power."
+      "merged_into": "FRS-C-0125"
     },
     {
       "id": "FRS-C-0123",
-      "level": 2,
       "name": "Motorcycle & Scooter Parts",
-      "parent_id": "FRS-C-0121",
-      "description": "Motorcycle and scooter equipment ranges from replacement exhaust systems and quickshifters to fitted covers."
+      "merged_into": "FRS-C-0126"
     },
     {
       "id": "FRS-C-0124",

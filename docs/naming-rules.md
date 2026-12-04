@@ -4,10 +4,11 @@ Use the name someone would ask for at the counter. A shopper looking for a Batte
 
 ## Choosing a primary name
 
-- Start with the part a customer receives. A caliper, a caliper bracket and a caliper rebuild kit are three purchases. Call a set a kit when the pieces are sold together for one job.
-- Use familiar wording and natural singulars or plurals. Cams, Valve Stem Seals, Freeze Plugs and Brake Booster are examples. Retain technical words that distinguish a particular component, such as a plenum or a reluctor wheel.
-- Compare candidates against actual product descriptions and common search wording. When both names identify the same item, use search evidence to choose between them. Keep abbreviations and alternate names as synonyms.
-- A loose part and a complete assembly can look and function differently. Give each a definition that helps someone decide where a listing belongs. A mixed group can be narrowed using product evidence. Keep its former primary name searchable.
+- Start with what the customer sees in the box. Products under one term should look like the same kind of part and fall within a close normal weight range (`weight_lb`), so reference shipping weights stay reliable and outliers stand out. A caliper, a caliper bracket and a caliper rebuild kit are three separate purchases. Call a set a kit when the pieces are sold together for one job.
+- Use plain, people-centric car terms with no supplier, salvage-yard or OEM jargon. Write what shoppers type into a search box: `AC Compressor` (not `A/C Compressor`), `Engine Computer` (not `Powertrain Control Module`), `Third Brake Light` (not `Center High Mount Stop Light`), `Trunk Lid` (not `Deck Lid Assembly`), and `Liftgate` (not `Back Door`). Keep acronyms, alternate spellings and technical names in `synonyms`.
+- Match natural shopper search popularity for singular vs. plural rather than forcing one rule everywhere: `Brake Pads`, `Bucket Seats`, `Floor Mats`, `Wiper Blades` and `Lug Nuts` are naturally plural, while `AC Compressor`, `Headlight`, `Tail Light`, `Seat Belt`, `Driveshaft` and `Brake Booster` are naturally singular. Keep the alternate form searchable as a synonym.
+- Use standard US everyday spellings (`AC` without a slash, `Tail Light`, `Fog Light`, `Seat Belt`, `Driveshaft`, `Light` over `Lamp`, `Transmission` over `Gearbox`, `Gas` over `Petrol`, `Molded` over `Moulded`). Avoid inverted catalog commas (`Oil Pump, Engine`), awkward slashes (`Radio / Cd`), and raw salvage-yard notes (`see also`, `display w image`).
+- A loose part and a complete assembly can look and function differently. Give each a clear, non-circular definition that helps someone decide where a listing belongs. Keep former primary names searchable.
 
 ## Position
 

@@ -20,7 +20,18 @@ LABELS = {
     **MARKETPLACES, **SUPPLIERS, 'id': 'ID', 'gid': 'Global ID',
     'category_id': 'Category ID', 'source_url': 'Source URL', 'url': 'URL',
     'vehicle_types': 'Vehicle types', 'position_values': 'Position',
+    'weight_lb': 'Normal weight',
 }
+
+
+def format_weight_lb(value):
+    if not isinstance(value, dict):
+        return None
+    lo, mid, hi = value.get('min'), value.get('mean'), value.get('max')
+    if lo is None or mid is None or hi is None:
+        return None
+    fmt = lambda n: f'{n:g}'
+    return f'{fmt(mid)} lb (normal range {fmt(lo)}–{fmt(hi)} lb)'
 
 
 def label(key):
@@ -97,6 +108,10 @@ def as_list(value):
 
 def display_value(value, key=''):
     """Values in a public attribute or mapping can be scalars, lists or records."""
+    if key == 'weight_lb' and isinstance(value, dict):
+        formatted = format_weight_lb(value)
+        if formatted:
+            return escape(formatted)
     if isinstance(value, dict):
         return fields([(label(k), display_value(v, k)) for k, v in value.items() if present(v)])
     if isinstance(value, list):
@@ -128,7 +143,7 @@ def attributes_html(node):
         attrs = {a.get('name') or a.get('key'): a.get('values', a.get('value'))
                  for a in attrs if isinstance(a, dict) and (a.get('name') or a.get('key'))}
     attrs = dict(attrs)
-    for field in ('position', 'position_values', 'positions', 'vehicle_types'):
+    for field in ('position', 'position_values', 'positions', 'vehicle_types', 'weight_lb'):
         value = node.get(field)
         if field == 'vehicle_types' and field in node:
             # Categories have no vehicle_types field; only terms do. An empty

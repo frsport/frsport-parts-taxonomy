@@ -99,6 +99,8 @@ for t in terms:
         rows.append(('Brand names', brand_pills))
     if positions := t.get('attributes', {}).get('position'):
         rows.append(('Position', ', '.join(e(value) for value in positions)))
+    if weight := t.get('weight_lb'):
+        rows.append(('Normal weight', f'{weight["mean"]:g} lb (normal range {weight["min"]:g}–{weight["max"]:g} lb)'))
     s = t.get('shopify')
     rows.append(('Shopify category', f'{e(s["path"])}<br><code>{e(s["gid"])}</code>' if s else '<span class="mut">Not mapped yet</span>'))
     g = t.get('google')

@@ -126,6 +126,54 @@ class ExplorerBuildTest(unittest.TestCase):
         self.assertIn('Car', pages['t/FRS-T-0001/index.html'])
         self.assertNotIn('Non-vehicle', pages['t/FRS-T-0001/index.html'])
 
+    def test_weight_lb_renders_on_term_pages_only(self):
+        cats = [{'id': 'FRS-C-0001', 'name': 'Brakes', 'level': 1, 'parent_id': None},
+                {'id': 'FRS-C-0002', 'name': 'Pads & Rotors', 'level': 2, 'parent_id': 'FRS-C-0001'}]
+        term = {'id': 'FRS-T-0001', 'name': 'Brake Pads', 'definition': 'Friction pads that grip the brake rotor.',
+                'category': cats[0], 'subcategory': cats[1], 'synonyms': [],
+                'vehicle_types': ['car'], 'weight_lb': {'min': 2, 'mean': 4.5, 'max': 8.5}}
+        pages = {}
+        with TemporaryDirectory() as directory:
+            build_explorer(pages.__setitem__, {'version': 'test', 'terms': [term]}, {'categories': cats}, directory)
+        detail = pages['t/FRS-T-0001/index.html']
+        self.assertIn('Normal weight', detail)
+        self.assertIn('4.5 lb (normal range 2–8.5 lb)', detail)
+        self.assertNotIn('Normal weight', pages['c/FRS-C-0001/index.html'])
+
+    def test_validate_weight_and_quality_checks(self):
+        import validate
+        cats_root = {
+            'name': 'FR SPORT Parts Taxonomy', 'version': 'test', 'license': 'MIT',
+            'homepage': 'https://taxonomy.frsport.com',
+            'repository': 'https://github.com/frsport/frsport-parts-taxonomy',
+            'term_count': 2, 'category_count': 2,
+            'shopify_taxonomy_version': '2026-08', 'google_taxonomy_version': '2021-09-21',
+            'google_mapping_source': 'Shopify',
+            'categories': [
+                {'id': 'FRS-C-0001', 'level': 1, 'name': 'Brakes', 'parent_id': None, 'description': 'Brakes.'},
+                {'id': 'FRS-C-0002', 'level': 2, 'name': 'Pads', 'parent_id': 'FRS-C-0001', 'description': 'Pads.'},
+            ],
+        }
+        terms_root = {
+            **{k: v for k, v in cats_root.items() if k != 'categories'},
+            'terms': [
+                {'id': 'FRS-T-0001', 'name': 'Brake Pads', 'definition': 'Friction pads.',
+                 'synonyms': ['Brake Rotors'], 'category': {'id': 'FRS-C-0001', 'name': 'Brakes'},
+                 'subcategory': {'id': 'FRS-C-0002', 'name': 'Pads'}, 'vehicle_types': ['car'],
+                 'weight_lb': {'min': 10, 'mean': 5, 'max': 8}},
+                {'id': 'FRS-T-0002', 'name': 'Brake Rotors',
+                 'definition': 'A Brake Rotors is the part shoppers and mechanics know by that name.',
+                 'synonyms': ['Rotor (see also Hub)'], 'category': {'id': 'FRS-C-0001', 'name': 'Brakes'},
+                 'subcategory': {'id': 'FRS-C-0002', 'name': 'Pads'}, 'vehicle_types': ['car']},
+            ],
+        }
+        errors = validate.validate(terms_root, cats_root)
+        joined = '\n'.join(errors)
+        self.assertIn('weight_lb must satisfy', joined)
+        self.assertIn('circular placeholder definition', joined)
+        self.assertIn('salvage-yard UI text', joined)
+        self.assertIn('collides with canonical name', joined)
+
 
 if __name__ == '__main__':
     unittest.main()

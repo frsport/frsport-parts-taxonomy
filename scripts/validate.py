@@ -225,6 +225,24 @@ def check_attributes(row, errors):
         errors.append(f'{tid}: position must contain one or more supported position values')
 
 
+def _is_number(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def check_weight(row, errors):
+    weight = row['weight_lb']
+    tid = row['id']
+    if not isinstance(weight, dict) or set(weight) != {'min', 'mean', 'max'}:
+        errors.append(f'{tid}: weight_lb must contain exactly min, mean and max')
+        return
+    lo, mid, hi = weight['min'], weight['mean'], weight['max']
+    if not (_is_number(lo) and _is_number(mid) and _is_number(hi)):
+        errors.append(f'{tid}: weight_lb values must be numbers')
+        return
+    if not (0 < lo <= mid <= hi <= 5000):
+        errors.append(f'{tid}: weight_lb must satisfy 0 < min <= mean <= max <= 5000')
+
+
 def check_links(row, errors):
     for key, fields in (('shopify', {'id', 'gid', 'path'}), ('google', {'id', 'path'})):
         if key not in row:
@@ -258,6 +276,9 @@ def check_name_collisions(terms, errors):
             keys[key] = tid
 
 
+SALVAGE_JUNK = re.compile(r'see also|display w/?o? image|\(TPI\)|Rad and Con mtd|\band Misc\.', re.I)
+
+
 def check_terms(terms, cats, errors):
     names = {}
     for tid, row in terms.items():
@@ -274,12 +295,17 @@ def check_terms(terms, cats, errors):
                     if name not in {normalized(label) for label in labels if has_text(label)}:
                         errors.append(f'{tid}: canonical term must preserve the old name')
             continue
-        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes'})
+        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes', 'weight_lb'})
         if name in names:
             errors.append(f'{tid}: duplicate canonical name with {names[name]}')
         names[name] = tid
         if not has_text(row.get('definition')):
             errors.append(f'{tid}: definition must be a nonempty string')
+        elif 'know by that name' in row['definition']:
+            errors.append(f'{tid}: circular placeholder definition')
+        for s in synonyms:
+            if SALVAGE_JUNK.search(s):
+                errors.append(f'{tid}: synonym contains salvage-yard UI text ({s!r})')
         check_term_path(row, cats, errors)
         types = text_list(row, 'vehicle_types', tid, errors)
         unknown = set(types) - VT
@@ -289,7 +315,21 @@ def check_terms(terms, cats, errors):
             errors.append(f'{tid}: non_vehicle cannot be combined with other vehicle types')
         if 'attributes' in row:
             check_attributes(row, errors)
+        if 'weight_lb' in row:
+            check_weight(row, errors)
         check_links(row, errors)
+
+    # Ensure active synonyms do not collide with another active term's canonical name
+    for tid, row in terms.items():
+        if 'merged_into' in row:
+            continue
+        for s in row.get('synonyms') or []:
+            if not has_text(s):
+                continue
+            sn = normalized(s)
+            owner = names.get(sn)
+            if owner and owner != tid:
+                errors.append(f'{tid}: synonym {s!r} collides with canonical name of {owner}')
 
 
 def validate(terms_root, cats_root):
