@@ -47,7 +47,27 @@
 
   function normalize(value) {
     return value.normalize('NFKD').toLowerCase().replace(/\p{M}/gu, '')
-      .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+      .replace(/\ba\s*\/\s*c\b/g, 'ac')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ')
+      .replace(/\btail lights?\b/g, 'taillight')
+      .replace(/\bhead lights?\b/g, 'headlight')
+      .replace(/\bfog lights?\b/g, 'foglight')
+      .replace(/\bseat belts?\b/g, 'seatbelt')
+      .replace(/\bdrive shafts?\b/g, 'driveshaft')
+      .replace(/\bair bags?\b/g, 'airbag')
+      .replace(/\bsun shades?\b/g, 'sunshade')
+      .replace(/\bsub frames?\b/g, 'subframe')
+      .replace(/\bpush rods?\b/g, 'pushrod')
+      .replace(/\bair flow\b/g, 'airflow')
+      .trim();
+  }
+
+  function singularizeToken(token) {
+    if (token.length <= 3 || /(?:ss|us|is)$/.test(token)) return token;
+    if (token.endsWith('ies') && token.length > 4) return token.slice(0, -3) + 'y';
+    if (/(?:ches|shes|xes|zes)$/.test(token)) return token.slice(0, -2);
+    if (token.endsWith('s')) return token.slice(0, -1);
+    return token;
   }
 
   function canonical(id) {
@@ -141,29 +161,31 @@
   }
 
   // Prefer exact names and aliases, then prefixes and phrases before scattered words.
-  function rank(field, query, tokens) {
+  function rank(field, query, tokens, singularTokens) {
     if (field === query) return 0;
     if (field.startsWith(query)) return 2;
     if (field.includes(query)) return 4;
     if (tokens.every(token => field.includes(token))) return 6;
+    if (singularTokens.every(token => field.includes(token))) return 7;
     return Infinity;
   }
 
   function findMatches(query) {
     if (!query) return [];
     const tokens = query.split(' ');
+    const singularTokens = tokens.map(singularizeToken);
     const results = [];
     for (const entry of entries.values()) {
-      let score = rank(entry.name, query, tokens);
+      let score = rank(entry.name, query, tokens, singularTokens);
       let alias = '';
       for (const [key, word] of entry.words) {
-        const aliasScore = rank(key, query, tokens) + 1;
+        const aliasScore = rank(key, query, tokens, singularTokens) + 1;
         if (aliasScore < score) {
           score = aliasScore;
           alias = word;
         }
       }
-      if (score === Infinity && tokens.every(token => entry.allWords.includes(token))) score = 8;
+      if (score === Infinity && singularTokens.every(token => entry.allWords.includes(token))) score = 9;
       if (score !== Infinity) results.push({ entry, score, alias });
     }
     return results.sort((a, b) => a.score - b.score || collator.compare(a.entry.name, b.entry.name)

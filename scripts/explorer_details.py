@@ -20,7 +20,18 @@ LABELS = {
     **MARKETPLACES, **SUPPLIERS, 'id': 'ID', 'gid': 'Global ID',
     'category_id': 'Category ID', 'source_url': 'Source URL', 'url': 'URL',
     'vehicle_types': 'Vehicle types', 'position_values': 'Position',
+    'weight_lb': 'Normal weight',
 }
+
+
+def format_weight_lb(value):
+    if not isinstance(value, dict):
+        return None
+    lo, mid, hi = value.get('min'), value.get('mean'), value.get('max')
+    if lo is None or mid is None or hi is None:
+        return None
+    fmt = lambda n: f'{n:g}'
+    return f'{fmt(mid)} lb (normal range {fmt(lo)}–{fmt(hi)} lb)'
 
 
 def label(key):
@@ -97,6 +108,10 @@ def as_list(value):
 
 def display_value(value, key=''):
     """Values in a public attribute or mapping can be scalars, lists or records."""
+    if key == 'weight_lb' and isinstance(value, dict):
+        formatted = format_weight_lb(value)
+        if formatted:
+            return escape(formatted)
     if isinstance(value, dict):
         return fields([(label(k), display_value(v, k)) for k, v in value.items() if present(v)])
     if isinstance(value, list):
@@ -128,7 +143,7 @@ def attributes_html(node):
         attrs = {a.get('name') or a.get('key'): a.get('values', a.get('value'))
                  for a in attrs if isinstance(a, dict) and (a.get('name') or a.get('key'))}
     attrs = dict(attrs)
-    for field in ('position', 'position_values', 'positions', 'vehicle_types'):
+    for field in ('position', 'position_values', 'positions', 'vehicle_types', 'weight_lb'):
         value = node.get(field)
         if field == 'vehicle_types' and field in node:
             # Categories have no vehicle_types field; only terms do. An empty
@@ -269,6 +284,31 @@ def mappings_html(node, metadata, sidecar_mappings):
     return body
 
 
+RELATION_LABELS = {
+    'part_of': 'Part of',
+    'has_part': 'Includes',
+    'paired_with': 'Paired with',
+}
+RELATION_ORDER = {'part_of': 0, 'has_part': 1, 'paired_with': 2}
+
+
+def related_terms_html(entries):
+    valid = [e for e in entries if isinstance(e, dict) and e.get('id') and e.get('name')]
+    ordered = sorted(
+        valid,
+        key=lambda e: (RELATION_ORDER.get(e.get('relation'), 9), e['name'].casefold(), e['id']),
+    )
+    items = []
+    for entry in ordered:
+        rel_label = RELATION_LABELS.get(entry.get('relation'), label(str(entry.get('relation') or 'Related')))
+        meta = f'{rel_label} · {entry["id"]}'
+        items.append(
+            f'<li><a href="{node_href(entry)}"><span class="child-name">{escape(entry["name"])}</span>'
+            f'<span class="child-meta">{escape(meta)}</span></a></li>'
+        )
+    return '<ul class="detail-children">' + ''.join(items) + '</ul>' if items else ''
+
+
 def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None, sidecar_mappings=None):
     counts = counts or {}
     term = node['id'].startswith('FRS-T-')
@@ -284,6 +324,10 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
         title = 'Part types' if ancestors else 'Subcategories'
         links = child_links(children, counts) if children else '<p class="detail-empty">No entries listed.</p>'
         body += section(f'{title} ({len(children):,})', links)
+    elif node.get('related_terms'):
+        related = related_terms_html(node['related_terms'])
+        if related:
+            body += section('Related part types', related)
     entries = node.get('synonyms') or []
     general = [e for e in entries if not is_brand_synonym(e)]
     brand = [e for e in entries if is_brand_synonym(e)]

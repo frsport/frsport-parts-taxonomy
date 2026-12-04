@@ -225,6 +225,24 @@ def check_attributes(row, errors):
         errors.append(f'{tid}: position must contain one or more supported position values')
 
 
+def _is_number(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def check_weight(row, errors):
+    weight = row['weight_lb']
+    tid = row['id']
+    if not isinstance(weight, dict) or set(weight) != {'min', 'mean', 'max'}:
+        errors.append(f'{tid}: weight_lb must contain exactly min, mean and max')
+        return
+    lo, mid, hi = weight['min'], weight['mean'], weight['max']
+    if not (_is_number(lo) and _is_number(mid) and _is_number(hi)):
+        errors.append(f'{tid}: weight_lb values must be numbers')
+        return
+    if not (0 < lo <= mid <= hi <= 5000):
+        errors.append(f'{tid}: weight_lb must satisfy 0 < min <= mean <= max <= 5000')
+
+
 def check_links(row, errors):
     for key, fields in (('shopify', {'id', 'gid', 'path'}), ('google', {'id', 'path'})):
         if key not in row:
@@ -258,8 +276,70 @@ def check_name_collisions(terms, errors):
             keys[key] = tid
 
 
+SALVAGE_JUNK = re.compile(r'see also|display w/?o? image|\(TPI\)|Rad and Con mtd|\band Misc\.', re.I)
+
+
+RELATION_RECIPROCALS = {
+    'has_part': 'part_of',
+    'part_of': 'has_part',
+    'paired_with': 'paired_with',
+}
+
+
+def check_related_terms(terms, errors):
+    links = {}
+    for tid, row in terms.items():
+        if 'merged_into' in row or 'related_terms' not in row:
+            continue
+        items = row['related_terms']
+        if not isinstance(items, list) or not items:
+            errors.append(f'{tid}: related_terms must be a nonempty array')
+            continue
+        seen = set()
+        for idx, item in enumerate(items):
+            if not isinstance(item, dict) or set(item) != {'id', 'name', 'relation'}:
+                errors.append(f'{tid}.related_terms[{idx}]: must contain exactly id, name and relation')
+                continue
+            target_id, target_name, rel = item['id'], item['name'], item['relation']
+            if not isinstance(rel, str) or rel not in RELATION_RECIPROCALS:
+                errors.append(f'{tid}.related_terms[{idx}]: unsupported relation {rel!r}')
+                continue
+            if not isinstance(target_id, str) or target_id not in terms:
+                errors.append(f'{tid}.related_terms[{idx}]: unknown target id {target_id!r}')
+                continue
+            if target_id == tid:
+                errors.append(f'{tid}.related_terms[{idx}]: cannot link a term to itself')
+                continue
+            target = terms[target_id]
+            if 'merged_into' in target:
+                errors.append(f'{tid}.related_terms[{idx}]: target {target_id} is retired')
+                continue
+            if target_name != target.get('name'):
+                errors.append(f'{tid}.related_terms[{idx}]: name {target_name!r} does not match {target_id} ({target.get("name")!r})')
+                continue
+            if target_id in seen:
+                errors.append(f'{tid}.related_terms[{idx}]: duplicate link to {target_id}')
+                continue
+            seen.add(target_id)
+            links[(tid, target_id)] = rel
+    for (tid, target_id), rel in links.items():
+        expected = RELATION_RECIPROCALS[rel]
+        actual = links.get((target_id, tid))
+        if actual != expected:
+            errors.append(
+                f'{tid}: related_terms link {rel} -> {target_id} requires reciprocal {expected} on {target_id}'
+            )
+
+
+BAD_AC_NAME = re.compile(r'\bA\s*/\s*C\b', re.I)
+BAD_ACRONYM_CASE = re.compile(r'\b(Def|Cv|Tbi|Nox)\b')
+DEF_PLACEHOLDER = re.compile(r'know by that name|\bthat (?:part|system|assembly)\.$', re.I)
+
+
 def check_terms(terms, cats, errors):
     names = {}
+    collision_owners = {}
+    defs_seen = {}
     for tid, row in terms.items():
         synonyms = text_list(row, 'synonyms', tid, errors)
         name = normalized(row['name']) if has_text(row.get('name')) else ''
@@ -274,12 +354,35 @@ def check_terms(terms, cats, errors):
                     if name not in {normalized(label) for label in labels if has_text(label)}:
                         errors.append(f'{tid}: canonical term must preserve the old name')
             continue
-        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes'})
+        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes', 'weight_lb', 'related_terms'})
         if name in names:
             errors.append(f'{tid}: duplicate canonical name with {names[name]}')
         names[name] = tid
-        if not has_text(row.get('definition')):
+        ck = collision_key(row['name'])
+        if ck and ck not in collision_owners:
+            collision_owners[ck] = tid
+        if has_text(row.get('name')):
+            if BAD_AC_NAME.search(row['name']):
+                errors.append(f'{tid}: use "AC" instead of A/C in canonical name ({row["name"]!r})')
+            if BAD_ACRONYM_CASE.search(row['name']):
+                errors.append(f'{tid}: fix acronym casing in canonical name ({row["name"]!r})')
+        definition = row.get('definition')
+        if not has_text(definition):
             errors.append(f'{tid}: definition must be a nonempty string')
+        else:
+            if 'know by that name' in definition:
+                errors.append(f'{tid}: circular placeholder definition')
+            elif DEF_PLACEHOLDER.search(definition):
+                errors.append(f'{tid}: unresolved placeholder definition')
+            if 'Filed under ' in definition:
+                errors.append(f'{tid}: definition contains redundant "Filed under" suffix')
+            if definition in defs_seen:
+                errors.append(f'{tid}: duplicate definition with {defs_seen[definition]}')
+            else:
+                defs_seen[definition] = tid
+        for s in synonyms:
+            if SALVAGE_JUNK.search(s):
+                errors.append(f'{tid}: synonym contains salvage-yard UI text ({s!r})')
         check_term_path(row, cats, errors)
         types = text_list(row, 'vehicle_types', tid, errors)
         unknown = set(types) - VT
@@ -289,7 +392,21 @@ def check_terms(terms, cats, errors):
             errors.append(f'{tid}: non_vehicle cannot be combined with other vehicle types')
         if 'attributes' in row:
             check_attributes(row, errors)
+        if 'weight_lb' in row:
+            check_weight(row, errors)
         check_links(row, errors)
+
+    # Ensure active synonyms do not collide with another active term's canonical name
+    for tid, row in terms.items():
+        if 'merged_into' in row:
+            continue
+        for s in row.get('synonyms') or []:
+            if not has_text(s):
+                continue
+            sn = normalized(s)
+            owner = names.get(sn) or collision_owners.get(collision_key(s))
+            if owner and owner != tid:
+                errors.append(f'{tid}: synonym {s!r} collides with canonical name of {owner}')
 
 
 def validate(terms_root, cats_root):
@@ -303,6 +420,7 @@ def validate(terms_root, cats_root):
                     errors.append(f'{field} must equal {count} including redirects')
     check_categories(cats, errors)
     check_terms(terms, cats, errors)
+    check_related_terms(terms, errors)
     check_name_collisions(terms, errors)
     return errors
 

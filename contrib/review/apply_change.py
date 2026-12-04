@@ -45,6 +45,10 @@ def main(repo, change_path):
         old = t['name']; t['name'] = n
         t['synonyms'] = [s for s in t['synonyms'] if s.lower() != n.lower()]
         if ch.get('keep_old_as_synonym', True) and old.lower() not in (s.lower() for s in t['synonyms']): t['synonyms'].append(old)
+        for other in terms:
+            for ref in other.get('related_terms') or ():
+                if ref.get('id') == t['id']:
+                    ref['name'] = n
     elif op == 'add_term':
         n = clean(ch.get('name', ''))
         if not n or len(n) > 80: fail('bad name')
