@@ -40,7 +40,6 @@
 body { margin: 0; }
 button, input { font: inherit; }
 button, summary { cursor: pointer; }
-button, a, input, summary { -webkit-tap-highlight-color: transparent; }
 a { color: var(--accent); text-underline-offset: .18em; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 [hidden] { display: none !important; }
@@ -156,6 +155,8 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   width: .45rem;
   height: .45rem;
   margin-left: auto;
+  /* End-of-row icons share the list chevrons' inset. */
+  margin-right: .4rem;
   border: solid currentColor;
   border-width: 0 1.8px 1.8px 0;
   transform: translateY(-.15rem) rotate(45deg);
@@ -247,7 +248,9 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   font-size: var(--fs-xs);
   font-weight: 600;
 }
-#explorer-clear:hover { background: var(--selection); }
+@media (hover: hover) {
+  #explorer-clear:hover { background: var(--selection); }
+}
 /* Touch sizes: Clear fills the field's height, so the whole end of the field is its target, and its ring stays inside. */
 @media (max-width: 47.99em), (pointer: coarse) {
   #explorer-clear { align-self: stretch; min-height: 0; margin-right: 0; padding-inline: .9rem; }
@@ -289,7 +292,9 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   padding-left: .2rem;
   border-radius: var(--radius);
 }
-.tree-row:hover { background: var(--surface-hover); }
+@media (hover: hover) {
+  .tree-row:hover { background: var(--surface-hover); }
+}
 /* Toggles and leaf dots take the label's padding, size and line height, so each marker sits on the
    label's first line, centered on its cap height whatever the system font. */
 .tree-toggle, .tree-spacer {
@@ -306,7 +311,9 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   line-height: 1.35;
   text-align: center;
 }
-.tree-toggle:hover { background: var(--fr-hover-strong, #dcded4); }
+@media (hover: hover) {
+  .tree-toggle:hover { background: var(--fr-hover-strong, #dcded4); }
+}
 html:not(.js) .tree-toggle { visibility: hidden; }
 .tree-toggle::before, .detail-children a::after, .result-card::after {
   content: "";
@@ -339,7 +346,9 @@ html:not(.js) .tree-toggle { visibility: hidden; }
   overflow-wrap: anywhere;
   text-decoration: none;
 }
-.tree-link:hover { color: var(--accent); }
+@media (hover: hover) {
+  .tree-link:hover { color: var(--accent); }
+}
 /* Keyboard focus rings the whole row, chevron and label, inside the row's box. */
 .tree-row:has(.tree-link:focus-visible) { outline: 3px solid var(--focus); outline-offset: -3px; }
 .tree-row .tree-link:focus-visible { outline: 0; }
@@ -360,8 +369,10 @@ html:not(.js) .tree-toggle { visibility: hidden; }
   color: var(--ink);
   text-decoration: none;
 }
-.search-result:hover { background: var(--surface-hover); }
-.search-result[aria-current="page"]:hover { background: var(--selection); }
+@media (hover: hover) {
+  .search-result:hover { background: var(--surface-hover); }
+  .search-result[aria-current="page"]:hover { background: var(--selection); }
+}
 .result-name { font-size: var(--fs-sm); font-weight: 600; }
 .result-path, .result-match { color: var(--muted); font-size: var(--fs-xs); }
 .result-match { color: var(--text); }
@@ -440,7 +451,7 @@ html.js body:not(.explorer-landing) .tree-loading:has(+ #explorer-nav:not(.is-re
   vertical-align: baseline;
 }
 .id-tail { white-space: nowrap; }
-.detail-description { max-width: 36rem; margin-top: .85rem; color: var(--text); font-size: var(--fs-lg); line-height: 1.55; text-wrap: pretty; }
+.detail-description { max-width: var(--measure, 32rem); margin-top: .85rem; color: var(--text); font-size: var(--fs-lg); line-height: 1.55; text-wrap: pretty; }
 .detail-toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -508,11 +519,13 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   background: #fff;
   text-decoration: none;
 }
-.detail-children a:hover, .result-card:hover { border-color: var(--ink); }
-.detail-children a:hover .child-name, .result-card:hover .result-name {
-  color: var(--accent);
-  text-decoration: underline;
-  text-underline-offset: .16em;
+@media (hover: hover) {
+  .detail-children a:hover, .result-card:hover { border-color: var(--ink); }
+  .detail-children a:hover .child-name, .result-card:hover .result-name {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: .16em;
+  }
 }
 .detail-children a::after, .result-card::after {
   position: absolute;
@@ -520,7 +533,9 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   right: 1rem;
   color: var(--muted);
 }
-.detail-children a:hover::after, .result-card:hover::after { color: var(--accent); }
+@media (hover: hover) {
+  .detail-children a:hover::after, .result-card:hover::after { color: var(--accent); }
+}
 .child-name { font-size: var(--fs-md); font-weight: 600; line-height: 1.3; text-wrap: balance; }
 .child-meta { color: var(--muted); font: var(--fs-2xs)/1.4 var(--mono); }
 .child-count { font: var(--fs-xs)/1.45 var(--fr-sans, system-ui, sans-serif); }
@@ -546,6 +561,7 @@ html:not(.js) .list-filter > :not(.list-skip), html:not(.js) .list-filter:not(:h
   background: transparent;
   font-size: var(--fs-sm);
 }
+.list-filter-input:focus-visible { outline: 0; }
 .list-filter-input::placeholder { color: var(--muted); opacity: 1; }
 .list-filter-input::-webkit-search-cancel-button { display: none; }
 .list-filter-status { margin: 0; color: var(--muted); font-size: var(--fs-sm); }
@@ -683,9 +699,11 @@ html.list-ready .letter-groups:not(.is-open):not(.is-filtering) ~ .list-more { d
 .mapping-facts dd { min-width: 0; margin: 0; color: var(--ink); }
 .mapping-link { margin-top: .45rem; font-size: var(--fs-sm); }
 .mapping-link a { display: inline-block; padding-block: .15rem; }
-.mapping-link a:hover, .detail-description a:hover, .detail-fields a:hover, .mapping-facts a:hover, .detail-note a:hover, .landing-note a:hover {
-  color: var(--accent-dark);
-  text-decoration-thickness: 2px;
+@media (hover: hover) {
+  .mapping-link a:hover, .detail-description a:hover, .detail-fields a:hover, .mapping-facts a:hover, .detail-note a:hover, .landing-note a:hover {
+    color: var(--accent-dark);
+    text-decoration-thickness: 2px;
+  }
 }
 .mapping-source {
   display: grid;
@@ -696,7 +714,9 @@ html.list-ready .letter-groups:not(.is-open):not(.is-filtering) ~ .list-more { d
   line-height: 1.45;
 }
 .mapping-source a { color: inherit; }
-.mapping-source a:hover { color: var(--accent); }
+@media (hover: hover) {
+  .mapping-source a:hover { color: var(--accent); }
+}
 .mapping-record + .mapping-record { margin-top: .75rem; padding-top: .75rem; border-top: 1px dashed var(--line); }
 /* Records that are only a path read as a compact list. */
 .mapping-record:not(:has(> :not(.mapping-path))) + .mapping-record:not(:has(> :not(.mapping-path))) { margin-top: .45rem; padding-top: .45rem; }
@@ -730,6 +750,7 @@ html.list-ready .letter-groups:not(.is-open):not(.is-filtering) ~ .list-more { d
 
 @container (max-width: 36rem) {
   .mapping-row { grid-template-columns: minmax(0, 1fr); row-gap: .4rem; }
+  .list-filter .search-box { flex-basis: 100%; }
   .detail-fields > div { grid-template-columns: minmax(0, 1fr); gap: .2rem; }
 }
 
