@@ -275,9 +275,9 @@ def provenance_html(data):
     for key in ('taxonomy_version', 'version'):
         if present(data.get(key)):
             items.append(f'{escape(label(key))}: {escape(str(data[key]))}')
-    for key in ('source_date', 'date'):
+    for key, name in (('source_date', 'Source date'), ('date', 'Updated')):
         if present(data.get(key)):
-            items.append(escape(str(data[key])))
+            items.append(f'{name}: {escape(str(data[key]))}')
     if not items:
         return ''
     return '<p class="mapping-source">' + ''.join(f'<span>{item}</span>' for item in items) + '</p>'
@@ -316,12 +316,29 @@ def mapping_html(provider, record, metadata):
     return ''.join(parts)
 
 
+def distinct_records(records):
+    """Show a mapping once when two public files publish the same placement.
+
+    Records match when everything but the dates is the same; the first one listed is kept.
+    """
+    seen, kept = set(), []
+    for record in records:
+        if isinstance(record, dict):
+            key = repr(sorted((k, repr(v)) for k, v in record.items() if k not in ('date', 'source_date')))
+        else:
+            key = repr(record)
+        if key not in seen:
+            seen.add(key)
+            kept.append(record)
+    return kept
+
+
 def mappings_html(node, metadata, sidecar_mappings, term=True):
     marketplaces, suppliers = [], []
     for provider, records in node_mappings(node, sidecar_mappings).items():
         title = LABELS.get(provider, label(provider))
         values = ''.join(f'<div class="mapping-record">{mapping_html(provider, record, metadata.get(provider, {}))}</div>'
-                         for record in records)
+                         for record in distinct_records(records))
         card = f'<article class="detail-mapping"><h3>{escape(title)}</h3>{values}</article>'
         (suppliers if provider in SUPPLIERS else marketplaces).append(card)
     cards = '<div class="detail-mappings">{}</div>'
