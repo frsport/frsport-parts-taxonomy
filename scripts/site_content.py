@@ -13,6 +13,7 @@ GUIDES = {
     "about": "About",
     "license": "License & attribution",
     "contribute": "Contribute",
+    "suggest": "Suggest a change",
     "releases": "Release notes",
 }
 

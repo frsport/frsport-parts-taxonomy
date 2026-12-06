@@ -21,6 +21,10 @@
   document.addEventListener('click', event => {
     if (header.classList.contains('menu-open') && !header.contains(event.target)) setOpen(false);
   });
+  // A link to a place on the same page (Get the data on /releases/) closes the menu too.
+  menu.addEventListener('click', event => {
+    if (event.target.closest('a') && header.classList.contains('menu-open')) setOpen(false);
+  });
   menu.addEventListener('focusout', event => {
     if (!wide.matches && event.relatedTarget && !header.contains(event.relatedTarget)) setOpen(false);
   });

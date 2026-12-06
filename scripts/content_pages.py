@@ -235,10 +235,13 @@ def content_pages(context):
             </ul>
             <h2>Send an edit</h2>
             <p>Use a branch for one change. For a rename, keep the FRS ID and include
-            the old name as a synonym if people still use it. Run
-            <code>python3 scripts/validate.py</code> and <code>python3 scripts/build_site.py</code>,
-            then fill in the pull request template. FR SPORT reviews submissions and
-            Dung Nguyen merges approved changes.</p>
+            the old name as a synonym if people still use it. Then:</p>
+            <ol>
+              <li>Run <code>python3 scripts/validate.py</code>.</li>
+              <li>Run <code>python3 scripts/build_site.py</code>.</li>
+              <li>Fill in the pull request template.</li>
+            </ol>
+            <p>FR SPORT reviews submissions and Dung Nguyen merges approved changes.</p>
             <p><a href="{REPO}/blob/main/CONTRIBUTING.md">Read the contribution guide</a>
             or <a href="/search/">search existing terms</a>.</p>
             """,

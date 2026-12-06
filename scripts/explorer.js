@@ -43,6 +43,22 @@
     return element;
   }
 
+  // A result's place: each parent stays whole on a line, as in the breadcrumbs, and a
+  // subcategory says it is one, so a list of part types does not read as a single part type.
+  function pathLine(entry) {
+    const nodeKind = kind(entry.node);
+    if (nodeKind === 'category') return el('span', 'result-path', 'Top category');
+    const line = el('span', 'result-path');
+    if (nodeKind === 'subcategory') line.append('Subcategory · ');
+    entry.trail.forEach((name, index) => {
+      if (index) line.append(' ');
+      const part = el('span', 'path-seg', name);
+      if (index < entry.trail.length - 1) part.append('\u00a0›');
+      line.append(part);
+    });
+    return line;
+  }
+
   function idFromPath(path) {
     return path.match(/\/(?:t|c)\/(FRS-[TC]-\d+)\/?(?:index\.html)?$/)?.[1];
   }
@@ -90,8 +106,8 @@
       const parentId = canonical(node.parent_id)?.id || null;
       if (!children.has(parentId)) children.set(parentId, []);
       children.get(parentId).push(node);
-      const path = parents(node).map(parent => parent.name).join('\u00a0› ');
-      entries.set(node.id, { node, name: normalize(node.name), path, sources: [], words: new Map() });
+      const trail = parents(node).map(parent => parent.name);
+      entries.set(node.id, { node, name: normalize(node.name), path: trail.join('\u00a0› '), trail, sources: [], words: new Map() });
     }
     for (const list of children.values()) list.sort((a, b) => collator.compare(a.name, b.name));
     for (const node of nodes) entries.get(canonical(node.id)?.id)?.sources.push(node);
@@ -288,7 +304,7 @@
       link.tabIndex = -1;
       link.dataset.kind = kind(node);
       link.append(withBreaks(el('span', 'result-name'), node.name));
-      link.append(el('span', 'result-path', entry.path || 'Top category'));
+      link.append(pathLine(entry));
       if (alias) link.append(withBreaks(el('span', 'result-match'), `Matches “${alias}”`));
       item.append(link);
       list.append(item);
@@ -371,7 +387,7 @@
       const item = el('li');
       const link = nodeLink(entry.node, 'result-card');
       link.append(withBreaks(el('span', 'result-name'), entry.node.name));
-      link.append(el('span', 'result-path', entry.path || 'Top category'));
+      link.append(pathLine(entry));
       if (alias) link.append(withBreaks(el('span', 'result-match'), `Matches “${alias}”`));
       item.append(link);
       list.append(item);
@@ -435,17 +451,22 @@
     if (sidebar) sidebar.open = !smallScreen.matches || !activeId;
   }
 
-  // The part of the scrolling list a row can sit in without being covered: below the sticky head and its
-  // fade on wide screens, and above the fade at the foot of the list. The margins leave room for focus rings.
+  // The part of the scrolling list a row can sit in without being covered: below the head and its fade on
+  // wide screens (on short screens the head scrolls away), and above the fade at the foot of the list.
+  // The margins leave room for focus rings.
   function visibleBand(viewport) {
     const bounds = viewport.getBoundingClientRect();
     const wide = !smallScreen.matches;
-    const top = wide && panelHead ? panelHead.getBoundingClientRect().bottom + 18 : bounds.top + 6;
-    return { top, bottom: bounds.bottom - (wide ? 38 : 30) };
+    // The window's edges count too: on short screens the list runs past the fold until the page scrolls.
+    const shownTop = Math.max(bounds.top, 0) + 6;
+    const top = wide && panelHead ? Math.max(shownTop, panelHead.getBoundingClientRect().bottom + 18) : shownTop;
+    return { top, bottom: Math.min(bounds.bottom, innerHeight) - (wide ? 38 : 30) };
   }
 
   function setScrollPadding() {
-    if (panel && panelHead) panel.style.scrollPaddingTop = `${panelHead.offsetHeight + 18}px`;
+    if (!panel || !panelHead) return;
+    const sticky = getComputedStyle(panelHead).position === 'sticky';
+    panel.style.scrollPaddingTop = sticky ? `${panelHead.offsetHeight + 18}px` : '';
   }
 
   function showRow(row) {
@@ -620,6 +641,69 @@
     nav.querySelector(focusSelector)?.focus({ preventScroll: true });
   }
 
+  // A long child list (a compact A-Z list) filters in place: names and IDs, letters follow the matches.
+  function filterList(input) {
+    const section = input.closest('.detail-section');
+    if (!section) return;
+    const query = normalize(input.value);
+    const items = section.querySelectorAll('.compact-children li');
+    let shown = 0;
+    for (const item of items) {
+      const match = !query || normalize(item.textContent).includes(query);
+      item.hidden = !match;
+      if (match) shown++;
+    }
+    for (const group of section.querySelectorAll('.letter-group')) {
+      group.hidden = !group.querySelector('li:not([hidden])');
+      const jump = section.querySelector(`.letter-index a[href="#${group.querySelector('h3')?.id}"]`);
+      if (jump) jump.hidden = group.hidden;
+    }
+    const index = section.querySelector('.letter-index');
+    if (index) index.hidden = !shown;
+    // A filter searches the whole list, including entries a shortened list keeps behind Show all.
+    section.querySelector('.letter-groups')?.classList.toggle('is-filtering', Boolean(query));
+    const noun = input.dataset.noun || 'entries';
+    const status = section.querySelector('.list-filter-status');
+    if (status) status.textContent = query ? `${shown.toLocaleString()} of ${items.length.toLocaleString()} ${noun}` : '';
+    const empty = section.querySelector('.list-filter-empty');
+    if (empty) {
+      empty.hidden = Boolean(shown);
+      if (!shown) {
+        const all = el('a', '', 'search the whole taxonomy');
+        all.href = `${root}search/?q=${encodeURIComponent(input.value.trim())}`;
+        empty.replaceChildren(`No ${noun} here match “${input.value.trim()}”. Try other words or `, all, '.');
+      }
+    }
+  }
+
+  // Long child lists work without the tree: filter, Show all, and letters that open a shortened list.
+  function bindLists() {
+    detail.addEventListener('input', event => {
+      const input = event.target.closest('.list-filter-input');
+      if (input) filterList(input);
+    });
+    detail.addEventListener('keydown', event => {
+      const input = event.target.closest('.list-filter-input');
+      if (input && event.key === 'Escape' && input.value) {
+        event.preventDefault();
+        input.value = '';
+        filterList(input);
+      }
+    });
+    detail.addEventListener('click', event => {
+      const control = event.target.closest('.list-more, .letter-index a');
+      const list = control?.closest('.detail-section')?.querySelector('.letter-groups');
+      if (!list || list.classList.contains('is-open')) return;
+      // A letter's own link then scrolls to its group, now shown.
+      list.classList.add('is-open');
+      if (control.matches('.list-more')) {
+        control.setAttribute('aria-expanded', 'true');
+        list.querySelector('li.more a')?.focus();
+      }
+    });
+    document.documentElement.classList.add('list-ready');
+  }
+
   function bind() {
     search.addEventListener('input', searchChanged);
     search.form?.addEventListener('submit', event => {
@@ -792,5 +876,6 @@
     }
   }
   enableCopyActions();
+  bindLists();
   start();
 })();

@@ -59,7 +59,9 @@
   --rule-below: clamp(1.5rem, 1.15rem + 1.1vw, 2.1rem);
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* Every page shows the scrollbar where scrollbars take space, so pages and search results that grow taller
+   do not shift sideways. (scrollbar-gutter: stable would leave an empty strip where scrollbars are hidden.) */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overflow-y: scroll; }
 body {
   display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; margin: 0;
   font: var(--fs-md)/1.55 var(--fr-sans); color: var(--fr-ink); background: var(--fr-paper);
@@ -170,7 +172,7 @@ main[tabindex="-1"]:focus { outline: none; }
 .release-tag span { flex: none; height: 3px; width: 1.9rem; background: var(--fr-red); }
 .release-tag b { color: var(--fr-red); font-weight: 600; }
 .release-tag:hover b { text-decoration: underline; text-underline-offset: .2em; }
-.hero h1 { font-family: var(--fr-display-caps); font-size: min(clamp(4.2rem, 3.1rem + 4.45vw, 7.35rem), 18.5vw); text-transform: uppercase; line-height: .83; margin: 1.1rem 0 1.5rem; }
+.hero h1 { font-family: var(--fr-display-caps); font-size: min(clamp(4.2rem, 3.1rem + 4.45vw, 7.35rem), 18.5vw); text-transform: uppercase; line-height: .83; margin: 1.1rem 0 1.5rem; overflow-wrap: break-word; }
 .hero-copy > p { font-size: var(--fs-lg); max-width: 43ch; color: var(--fr-text); margin: 0 0 1.5rem; }
 .suggested { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: .85rem; font-size: var(--fs-sm); }
 .suggested span { margin-right: .2rem; color: var(--fr-muted); }
@@ -452,6 +454,8 @@ html:not(.js) .suggest-form > .frs-msg { display: none; }
   .menu-icon, .menu-icon::before, .menu-icon::after { forced-color-adjust: none; background: ButtonText; }
   .menu-open .menu-icon { background: transparent; }
   .eyebrow::before, .release-tag span, .detail-kind::before { forced-color-adjust: none; background: CanvasText; }
+  /* The red border and inset line are dropped in forced colors; underline the current item as the nav does. */
+  .fr-header a.get-data[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .3em; }
 }
 @media (prefers-reduced-motion: reduce) {
   .menu-icon::before, .menu-icon::after { transition: none; }

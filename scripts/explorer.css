@@ -190,6 +190,11 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   background: linear-gradient(var(--paper), transparent);
   pointer-events: none;
 }
+/* Short landscape screens: the panel's title and search scroll away with the tree, so more rows show. */
+@media (min-width: 48em) and (max-height: 34.99em) {
+  .browser-head { position: static; }
+  .browser-head::after { display: none; }
+}
 .browser-head h2 {
   margin-bottom: .85rem;
   font: 700 var(--fs-h3)/1.02 var(--display);
@@ -522,6 +527,78 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
 /* One line box for every card meta line, so one-line cards share one height. */
 .child-meta, .child-count, .result-card .result-path, .result-card .result-match { line-height: 1.2rem; }
 
+/* Long child lists: a filter, a row of letters, then one-line links by first letter in columns. */
+.list-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-bottom: .9rem; }
+.list-filter .search-box { flex: 0 1 22rem; min-width: min(100%, 14rem); }
+/* Without JavaScript there is no filter, but the link past the list stays. */
+html:not(.js) .list-filter > :not(.list-skip), html:not(.js) .list-filter:not(:has(.list-skip)) { display: none; }
+.list-skip { margin-left: auto; font-size: var(--fs-sm); }
+.list-filter-input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--control-h, 2.5rem);
+  padding: .5rem .75rem .5rem 2.35rem;
+  border: 0;
+  border-radius: inherit;
+  outline: 0;
+  color: var(--ink);
+  background: transparent;
+  font-size: var(--fs-sm);
+}
+.list-filter-input::placeholder { color: var(--muted); opacity: 1; }
+.list-filter-input::-webkit-search-cancel-button { display: none; }
+.list-filter-status { margin: 0; color: var(--muted); font-size: var(--fs-sm); }
+.list-filter-status:empty { display: none; }
+/* The letters wrap into rows of even length, so no letter sits alone on the last row. */
+.letter-index { line-height: 0; text-wrap: balance; }
+.letter-index a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.875rem;
+  height: 1.875rem;
+  margin: 0 .25rem .25rem 0;
+  vertical-align: top;
+  padding-inline: .35rem;
+  border: 1px solid var(--card-line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  background: #fff;
+  font: 600 var(--fs-xs)/1 var(--mono);
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .letter-index a:hover { border-color: var(--ink); color: var(--accent); }
+}
+.letter-group h3 {
+  margin: 1.5rem 0 .35rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid var(--line);
+  font: 700 var(--fs-h3)/1 var(--display);
+  letter-spacing: -.02em;
+}
+.compact-children { columns: 3 13rem; column-gap: 2rem; margin: 0; padding: 0; list-style: none; }
+.compact-children li { break-inside: avoid; }
+.compact-children a { display: block; padding-block: .3rem; color: var(--ink); line-height: 1.35; text-decoration: none; }
+.compact-children .child-name { font-size: var(--fs-sm); text-wrap: pretty; }
+.compact-children .child-meta { white-space: nowrap; }
+@media (hover: hover) {
+  .compact-children a:hover .child-name { color: var(--accent); text-decoration: underline; text-underline-offset: .16em; }
+}
+.list-filter-empty { margin: 0; color: var(--muted); font-size: var(--fs-sm); }
+/* A list over 100 opens on its first 60 entries once explorer.js is ready; Show all, a letter or the filter opens the rest. */
+.letter-groups ~ .list-more { display: none; }
+html.list-ready .letter-groups:not(.is-open):not(.is-filtering) .more { display: none; }
+html.list-ready .letter-groups:not(.is-open):not(.is-filtering) ~ .list-more { display: inline-flex; margin-top: 1.5rem; }
+@media (max-width: 47.99em), (pointer: coarse) {
+  /* 16px text, so iOS does not zoom the page when the filter gets focus. */
+  .list-filter-input { font-size: var(--fs-md); }
+  .letter-index a { min-width: 2.25rem; height: 2.25rem; }
+  .list-skip { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .compact-children a { display: flex; flex-wrap: wrap; align-items: center; column-gap: .4rem; min-height: 2.75rem; padding-block: .4rem; }
+}
+
 /* Attributes */
 .detail-fields > div {
   display: grid;
@@ -550,10 +627,12 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
 /* Synonyms */
 .detail-synonyms {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
   column-gap: 2rem;
   padding-top: 1px;
 }
+/* One synonym runs the full width, so its rules match the other sections. */
+.detail-synonyms > li:only-child { grid-column: 1 / -1; }
 .detail-synonyms > li {
   display: flex;
   flex-wrap: wrap;
@@ -585,6 +664,8 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
 .mapping-main { min-width: 0; }
 .mapping-path { color: var(--text); font-size: var(--fs-md); line-height: 1.45; }
 .mapping-path strong { color: var(--ink); font-weight: 600; }
+/* A path wraps between its segments, never inside one, unless a segment is wider than the line. */
+.path-seg { display: inline-block; max-width: 100%; }
 .path-sep { color: var(--muted); }
 .mapping-facts {
   display: flex;
@@ -705,8 +786,10 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   .detail-children, .result-cards { grid-template-columns: minmax(0, 1fr); gap: 0; border-top: 1px solid var(--line); }
   .detail-children a, .result-card { min-height: 3.4rem; padding: .6rem 2rem .6rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }
   .detail-children a::after, .result-card::after { right: .4rem; }
+  .letter-group h3 { margin-bottom: 0; }
+  .compact-children li { border-bottom: 1px solid var(--line); }
   .search-empty-actions { flex-direction: column; align-items: stretch; }
-  .search-results-main .show-more { width: 100%; }
+  .search-results-main .show-more, html.list-ready .letter-groups:not(.is-open):not(.is-filtering) ~ .list-more { width: 100%; }
 }
 
 @media (min-width: 48em) and (pointer: coarse) {
@@ -724,7 +807,9 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
 }
 @media (forced-colors: active) {
   .tree-link[aria-current], .search-result[aria-current] { text-decoration: underline; }
-  .detail-kind::before { forced-color-adjust: none; background: CanvasText; }
+  .detail-kind::before, .tree-spacer::before { forced-color-adjust: none; background: CanvasText; }
+  /* Without the accent bar, a filled row would cut the level's guide line; the underline marks it. */
+  .tree-row:has([aria-current="page"]) { background: transparent; }
 }
 
 @media print {
@@ -735,4 +820,5 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   #node-detail { padding: 0; }
   .detail-section h2, .detail-heading { break-after: avoid; }
   .mapping-row, .detail-fields > div, .detail-children li { break-inside: avoid; }
+  .list-filter, .letter-index { display: none; }
 }

@@ -1,6 +1,7 @@
 """Render the explorer's node details as static, linkable HTML."""
 from html import escape
 import re
+import unicodedata
 from urllib.parse import quote, urlsplit
 
 
@@ -74,15 +75,71 @@ def toolbar(node, ancestors, term):
     return f'<div class="detail-toolbar">{copy}{feedback}</div>'
 
 
-def child_links(children, counts):
-    items = []
-    for child in children:
-        term = child['id'].startswith('FRS-T-')
-        meta = child['id'] if term else quantity(counts.get(child['id'], 0), 'part type')
-        meta_class = 'child-meta' if term else 'child-meta child-count'
-        items.append(f'<li><a href="{node_href(child)}"><span class="child-name">{name_html(child["name"])}</span>'
-                     f'<span class="{meta_class}">{escape(meta)}</span></a></li>')
+# Lists longer than this read as a compact A-Z list instead of cards, so a large subcategory stays scannable.
+COMPACT_AFTER = 60
+# Lists longer than this open on their first COMPACT_SHOW entries; Show all, a letter or the filter
+# (explorer.js) reaches the rest. Without JavaScript the whole list shows.
+COLLAPSE_AFTER = 100
+COMPACT_SHOW = 60
+
+
+def child_meta(child, counts):
+    term = child['id'].startswith('FRS-T-')
+    meta = child['id'] if term else quantity(counts.get(child['id'], 0), 'part type')
+    return f'<span class="{"child-meta" if term else "child-meta child-count"}">{escape(meta)}</span>'
+
+
+def child_links(children, counts, title='Part types', skip=None):
+    if len(children) > COMPACT_AFTER:
+        return compact_links(children, counts, title, skip)
+    items = [f'<li><a href="{node_href(child)}"><span class="child-name">{name_html(child["name"])}</span>'
+             f'{child_meta(child, counts)}</a></li>' for child in children]
     return '<ul class="detail-children">' + ''.join(items) + '</ul>'
+
+
+def first_letter(name):
+    """The letter a name is listed under; digits and symbols share 0-9."""
+    char = unicodedata.normalize('NFKD', name.strip())[:1].upper()
+    return char if 'A' <= char <= 'Z' else '0\u20139'
+
+
+def compact_links(children, counts, title, skip=None):
+    """A long list: a filter (explorer.js), a row of letters, and one-line links grouped by first letter.
+    skip is (title, id) of the next section, which a link above the list jumps to."""
+    slug = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
+    noun = title.lower()
+    groups = {}
+    for child in children:
+        groups.setdefault(first_letter(child['name']), []).append(child)
+
+    def anchor(letter):
+        return f'{slug}-{"0-9" if len(letter) > 1 else letter.lower()}'
+
+    letters = ''.join(f'<a href="#{anchor(letter)}">{letter}</a>' for letter in groups)
+    collapse = len(children) > COLLAPSE_AFTER
+    blocks, listed = [], 0
+    for letter, items in groups.items():
+        group_more = ' more' if collapse and listed >= COMPACT_SHOW else ''
+        links = []
+        for child in items:
+            more = ' class="more"' if collapse and listed >= COMPACT_SHOW else ''
+            links.append(f'<li{more}><a href="{node_href(child)}"><span class="child-name">{name_html(child["name"])}</span> '
+                         f'{child_meta(child, counts)}</a></li>')
+            listed += 1
+        blocks.append(f'<div class="letter-group{group_more}"><h3 id="{anchor(letter)}">{letter}</h3>'
+                      f'<ul class="compact-children">{"".join(links)}</ul></div>')
+    show_all = (f'<button class="show-more list-more" type="button" aria-controls="{slug}-list" aria-expanded="false">'
+                f'Show all {len(children):,} {noun}</button>' if collapse else '')
+    finder = (f'<div class="list-filter"><label class="sr-only" for="{slug}-filter">Filter {noun} by name or ID</label>'
+              f'<div class="search-box"><input class="list-filter-input" id="{slug}-filter" type="search" '
+              f'placeholder="Filter {len(children):,} {noun}" autocomplete="off" spellcheck="false" '
+              f'data-noun="{escape(noun)}"></div>'
+              '<p class="list-filter-status" role="status" aria-live="polite"></p>'
+              + (f'<a class="list-skip" href="#{skip[1]}">Skip to {skip[0].lower()}<span aria-hidden="true">&nbsp;↓</span></a>'
+                 if skip else '') + '</div>')
+    return (f'{finder}<nav class="letter-index" aria-label="{escape(title)} by first letter">{letters}</nav>'
+            f'<div class="letter-groups" id="{slug}-list">{"".join(blocks)}</div>{show_all}'
+            '<p class="list-filter-empty" hidden></p>')
 
 
 # On a search URL, name the results before explorer.js loads, so the heading does not change under the reader.
@@ -352,8 +409,10 @@ def mapping_parts(provider, record, metadata):
     parts = []
     segments = path_segments(data['path']) if present(data.get('path')) else []
     if segments:
-        trail = ''.join(f'{escape(part)}<span class="path-sep" aria-hidden="true">&nbsp;› </span>' for part in segments[:-1])
-        parts.append(f'<p class="mapping-path">{trail}<strong>{escape(segments[-1])}</strong></p>')
+        # Each segment wraps as a whole, after its separator, as the breadcrumbs do.
+        trail = ''.join(f'<span class="path-seg">{escape(part)}<span class="path-sep" aria-hidden="true">&nbsp;›</span></span> '
+                        for part in segments[:-1])
+        parts.append(f'<p class="mapping-path">{trail}<strong class="path-seg">{escape(segments[-1])}</strong></p>')
     named = {part.casefold() for part in segments}
     rows = []
     for key, value in data.items():
@@ -464,18 +523,27 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
             content = display_value(re.sub(r"(?<=\w)'(?=\w)", '’', value) if isinstance(value, str) else value)
             heading += f'<div class="detail-description">{content}</div>'
     body = breadcrumbs(node, ancestors) + heading + toolbar(node, ancestors, term) + '</div>'
-    if not term:
-        title = 'Part types' if ancestors else 'Subcategories'
-        links = child_links(children, counts) if children else '<p class="detail-empty">No entries listed.</p>'
-        body += section(title, links, len(children))
+    rest = ''
     entries = node.get('synonyms') or []
     general = [e for e in entries if not is_brand_synonym(e)]
     brand = [e for e in entries if is_brand_synonym(e)]
     if term or general:
-        body += section('Synonyms', synonyms_html(general), len(general))
+        rest += section('Synonyms', synonyms_html(general), len(general))
     if brand:
-        body += section('Brand names', synonyms_html(brand), len(brand))
+        rest += section('Brand names', synonyms_html(brand), len(brand))
     attributes = attributes_html(node)
     if term or 'detail-empty' not in attributes:
-        body += section('Attributes', attributes)
-    return body + mappings_html(node, mapping_metadata or {}, sidecar_mappings or {}, term)
+        rest += section('Attributes', attributes)
+    rest += mappings_html(node, mapping_metadata or {}, sidecar_mappings or {}, term)
+    if not term:
+        title = 'Part types' if ancestors else 'Subcategories'
+        skip = None
+        after = re.match(r'<section class="detail-section"><h2>([^<]+)', rest)
+        if after and len(children) > COMPACT_AFTER:
+            # A long list gets a link past it to the next section, which gets an id for it.
+            target = re.sub(r'[^a-z0-9]+', '-', after.group(1).lower()).strip('-')
+            rest = rest.replace('<section class="detail-section">', f'<section class="detail-section" id="{target}">', 1)
+            skip = (after.group(1), target)
+        links = child_links(children, counts, title, skip) if children else '<p class="detail-empty">No entries listed.</p>'
+        body += section(title, links, len(children))
+    return body + rest
