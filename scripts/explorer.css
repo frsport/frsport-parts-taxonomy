@@ -339,6 +339,20 @@ html:not(.js) .tree-toggle { visibility: hidden; }
 #explorer-nav .show-more { width: 100%; margin-top: .8rem; }
 html.js body:not(.explorer-landing) #explorer-nav:not(.is-ready) { visibility: hidden; animation: explorer-reveal 0s 4s forwards; }
 @keyframes explorer-reveal { to { visibility: visible; } }
+/* On a slow connection a quiet note marks where the tree will be: from .6s, so a fast load never
+   flashes it, until the tree shows or the 4s fallback list does. It takes no space. */
+.tree-loading { display: none; }
+html.js body:not(.explorer-landing) .tree-loading:has(+ #explorer-nav:not(.is-ready)) {
+  display: block;
+  height: 0;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  transform: translateY(.85rem);
+  visibility: hidden;
+  animation: explorer-reveal 0s .6s forwards, explorer-conceal 0s 4s forwards;
+}
+@keyframes explorer-conceal { to { visibility: hidden; } }
 
 /* Detail pane */
 #node-detail {
@@ -372,6 +386,8 @@ html.js body:not(.explorer-landing) #explorer-nav:not(.is-ready) { visibility: h
   font: 700 var(--fs-h1)/1 var(--display);
   letter-spacing: -.02em;
 }
+/* A search for one long word keeps the word on one line on phones. */
+#node-detail h1[data-long] { font-size: min(var(--fs-h1), 9vw); }
 .detail-meta {
   display: flex;
   flex-wrap: wrap;

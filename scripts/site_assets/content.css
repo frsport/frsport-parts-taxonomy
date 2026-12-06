@@ -5,6 +5,13 @@
   font-weight: 700;
   font-display: optional;
 }
+/* Barlow loads with font-display: optional, so a first visit can render headings in a local face.
+   These faces scale that face to Barlow's width and keep its baseline, so headings wrap the same
+   way either way. Capitals run wider than lower case, so uppercase display text has its own faces. */
+@font-face { font-family: "Barlow Fallback Narrow"; src: local("Arial Narrow Bold"), local("ArialNarrow-Bold"); font-weight: 700; size-adjust: 91%; ascent-override: 109.9%; descent-override: 22%; line-gap-override: 0%; }
+@font-face { font-family: "Barlow Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Neue Bold"), local("HelveticaNeue-Bold"), local("Helvetica Bold"), local("Helvetica-Bold"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Roboto Bold"), local("Roboto-Bold"); font-weight: 700; size-adjust: 74%; ascent-override: 135.1%; descent-override: 27%; line-gap-override: 0%; }
+@font-face { font-family: "Barlow Caps Fallback Narrow"; src: local("Arial Narrow Bold"), local("ArialNarrow-Bold"); font-weight: 700; size-adjust: 82%; ascent-override: 122%; descent-override: 24.4%; line-gap-override: 0%; }
+@font-face { font-family: "Barlow Caps Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Neue Bold"), local("HelveticaNeue-Bold"), local("Helvetica Bold"), local("Helvetica-Bold"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Roboto Bold"), local("Roboto-Bold"); font-weight: 700; size-adjust: 67%; ascent-override: 149.3%; descent-override: 29.9%; line-gap-override: 0%; }
 :root {
   --fr-ink: #20231f;
   --fr-text: #3a4038;
@@ -23,7 +30,8 @@
   --fr-strip-rule: #575d52; /* dividers on the dark release strip */
   --fr-focus: #006997;
   --fr-radius: 2px;
-  --fr-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --fr-display: "Barlow Condensed", "Barlow Fallback Narrow", "Barlow Fallback", "Arial Narrow", sans-serif;
+  --fr-display-caps: "Barlow Condensed", "Barlow Caps Fallback Narrow", "Barlow Caps Fallback", "Arial Narrow", sans-serif;
   --fr-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --fr-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   /* One type scale for every page. Display sizes use the condensed face. */
@@ -66,21 +74,28 @@ main[tabindex="-1"]:focus { outline: none; }
   background: #fff; color: var(--fr-ink); font: 600 var(--fs-sm)/1.2 var(--fr-sans);
   text-decoration: none; white-space: nowrap; cursor: pointer;
 }
-.btn:hover, .fr-header a.get-data:hover, .menu-toggle:hover, .action-link:hover, .detail-actions [data-copy]:hover, .show-more:hover {
-  background: var(--fr-ink); color: #fff;
+/* Hover colors only where a pointer hovers: a tap on a touch screen would leave the button looking pressed. */
+@media (hover: hover) {
+  .btn:hover, .fr-header a.get-data:hover, .menu-toggle:hover, .action-link:hover, .detail-actions [data-copy]:hover, .show-more:hover {
+    background: var(--fr-ink); color: #fff;
+  }
 }
 .frs-btn, .part-search button { border: 1px solid var(--fr-red); background: var(--fr-red); color: #fff; }
-.frs-btn:hover, .part-search button:hover { border-color: var(--fr-red-dark); background: var(--fr-red-dark); color: #fff; }
+@media (hover: hover) {
+  .frs-btn:hover, .part-search button:hover { border-color: var(--fr-red-dark); background: var(--fr-red-dark); color: #fff; }
+}
 
 /* Header */
 .fr-header { position: relative; z-index: 4; background: #fff; border-bottom: 1px solid var(--fr-rule); }
-.fr-header .shell { display: flex; align-items: center; gap: 1.5rem; min-height: 4.8rem; }
+.fr-header .shell { display: flex; align-items: center; gap: clamp(1rem, 3vw - 1.25rem, 1.5rem); min-height: 4.8rem; }
 .fr-header a, .fr-footer a { color: inherit; }
 .fr-brand { display: inline-flex; flex: 0 1 auto; min-width: 0; align-items: center; gap: .9rem; min-height: 2.75rem; color: inherit; text-decoration: none; white-space: nowrap; }
-.fr-logo { display: block; height: 2rem; width: auto; }
+/* Logo heights are capped in pixels: a larger default text size enlarges the text, not the mark. */
+.fr-logo { display: block; height: min(2rem, 32px); width: auto; }
 .brand-title { padding-left: .9rem; border-left: 1px solid var(--fr-rule); font-size: var(--fs-sm); font-weight: 600; line-height: 1.3; white-space: normal; }
-.site-menu { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: 1.5rem; min-width: 0; }
-.fr-header nav { display: flex; align-items: center; gap: 1.4rem; margin-inline: auto; }
+.site-menu { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: clamp(1rem, 3vw - 1.25rem, 1.5rem); min-width: 0; }
+/* The gaps close up just above the Menu breakpoint, so wider text (WCAG text spacing) still fits. */
+.fr-header nav { display: flex; align-items: center; gap: clamp(.9rem, 4.5vw - 2.6rem, 1.4rem); margin-inline: auto; }
 .fr-header nav a { padding: .45rem 0; font-size: var(--fs-sm); font-weight: 600; white-space: nowrap; text-decoration: none; }
 .fr-header nav a:hover, .fr-header nav a[aria-current] { color: var(--fr-red); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .4em; }
 .fr-header a.get-data[aria-current] { background: var(--fr-ink); color: #fff; }
@@ -97,7 +112,7 @@ main[tabindex="-1"]:focus { outline: none; }
 /* Footer */
 .fr-footer { border-top: 1px solid var(--fr-rule); background: #fff; }
 .footer-grid { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .85rem 2rem; padding-block: 1.75rem 2rem; }
-.fr-footer .fr-logo { height: 1.7rem; }
+.fr-footer .fr-logo { height: min(1.7rem, 27.2px); }
 .fr-footer nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem 1.65rem; }
 .fr-footer nav a { gap: .3em; padding: .35rem 0; font-size: var(--fs-sm); font-weight: 600; text-decoration: none; }
 .fr-footer a:hover { color: var(--fr-red); text-decoration: underline; text-underline-offset: .25em; }
@@ -133,7 +148,7 @@ main[tabindex="-1"]:focus { outline: none; }
 .release-tag span { flex: none; height: 3px; width: 1.9rem; background: var(--fr-red); }
 .release-tag b { color: var(--fr-red); font-weight: 600; }
 .release-tag:hover b { text-decoration: underline; text-underline-offset: .2em; }
-.hero h1 { font-size: clamp(4.2rem, 3.1rem + 4.45vw, 7.35rem); text-transform: uppercase; line-height: .83; margin: 1.1rem 0 1.5rem; }
+.hero h1 { font-family: var(--fr-display-caps); font-size: min(clamp(4.2rem, 3.1rem + 4.45vw, 7.35rem), 21vw); text-transform: uppercase; line-height: .83; margin: 1.1rem 0 1.5rem; }
 .hero-copy > p { font-size: var(--fs-lg); max-width: 43ch; color: var(--fr-text); margin: 0 0 1.5rem; }
 .suggested { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: .85rem; font-size: var(--fs-sm); }
 .suggested span { margin-right: .2rem; color: var(--fr-muted); }
@@ -249,6 +264,9 @@ main[tabindex="-1"]:focus { outline: none; }
 /* Suggest form (contrib/widget/suggest.js fills #frs-suggest) */
 .suggest-form { margin-block: 1.6rem 2.2rem; padding: 1.4rem 1.5rem 1.5rem; border: 1px solid var(--fr-line); border-radius: var(--fr-radius); background: #fff; line-height: 1.55; }
 .suggest-form:empty { display: none; }
+.suggest-form[aria-busy="true"] > .frs-msg { visibility: hidden; }
+html:not(.js) .suggest-form > .frs-msg { display: none; }
+.suggest-about { margin-block: 1.25rem 0; font-weight: 600; }
 .suggest-form:has(> .frs-msg.is-note) { padding: 0; border: 0; background: none; }
 .suggest-form > .frs-msg.is-note { margin: 0; }
 .suggest-form > :first-child, .suggest-form > div > :first-child { margin-top: 0; }
@@ -297,15 +315,12 @@ main[tabindex="-1"]:focus { outline: none; }
   .guide-rail h2 { grid-column: 1 / -1; }
   .reading .guide-rail a { display: flex; align-items: center; width: auto; min-height: 2.75rem; padding-block: .3rem; border-bottom: 1px solid var(--fr-rule); }
   .channels { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .channels .text-link { white-space: normal; }
 }
 @media (max-width: 900px) {
   :root { --gutter: 1.375rem; }
   .section-intro { align-items: start; flex-direction: column; gap: .4rem; }
   .section-intro p { max-width: none; }
-  .hero { grid-template-columns: minmax(0, 1fr); gap: 1.7rem; }
-  .hero-copy > p { max-width: 48ch; }
-  .specimen { width: min(100%, 33rem); }
-  .plate { aspect-ratio: 1.95; }
   .category-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: minmax(0, 1fr); }
   .fr-footer nav { justify-content: flex-start; }
@@ -316,17 +331,22 @@ main[tabindex="-1"]:focus { outline: none; }
 }
 @media (max-width: 767px) {
   .detail-crumbs ol { margin-bottom: 1.1rem; }
+  /* The hero keeps two columns down to tablet width, then stacks. */
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 1.7rem; }
+  .hero-copy > p { max-width: 48ch; }
+  .specimen { width: min(100%, 33rem); }
+  .plate { aspect-ratio: 1.95; }
 }
 @media (max-width: 680px) {
   :root { --gutter: 1rem; }
   .fr-header .shell { min-height: 4rem; gap: 1rem; }
-  .fr-logo { height: 1.6rem; }
+  .fr-logo { height: min(1.6rem, 25.6px); }
   .fr-brand { gap: .6rem; }
   .brand-title { padding-left: .6rem; font-size: var(--fs-xs); }
   .hero { padding-block: 2.1rem 2rem; }
   .hero h1 { margin-top: .9rem; }
   .hero-copy > p { margin-bottom: 1.15rem; }
-  .fr-footer .fr-logo { height: 1.45rem; }
+  .fr-footer .fr-logo { height: min(1.45rem, 23.2px); }
   .specimen { --specimen-inset: .9rem; }
   .specimen-caption { padding-block: .6rem; }
   .specimen-caption strong { font-size: var(--fs-h3); }
@@ -345,21 +365,34 @@ main[tabindex="-1"]:focus { outline: none; }
 @media (max-width: 520px) {
   .menu-toggle { width: 2.75rem; padding: 0; }
   .menu-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .fr-logo { height: 1.45rem; }
-  .fr-footer nav { display: grid; grid-template-columns: repeat(2, max-content); column-gap: 2.5rem; }
-  .fr-footer .fr-logo { height: 1.3rem; }
+  .fr-logo { height: min(1.45rem, 23.2px); }
+  .fr-footer nav { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); column-gap: min(2.5rem, 8vw); }
+  .fr-footer .fr-logo { height: min(1.3rem, 20.8px); }
   .category-list { grid-template-columns: minmax(0, 1fr); }
   .home-page .category-list a { min-height: 3.4rem; padding-block: .6rem; }
 }
 @media (max-width: 389px) {
   .fr-header .shell { gap: .75rem; }
-  .fr-logo, .fr-footer .fr-logo { height: 1.3rem; }
+  .fr-logo, .fr-footer .fr-logo { height: min(1.3rem, 20.8px); }
   .fr-brand { gap: .5rem; }
   .brand-title { padding-left: .5rem; font-size: var(--fs-2xs); }
   .part-search button { padding-inline: .75rem; }
 }
+@media (max-width: 359px) {
+  /* The placeholder keeps its full width beside the button. */
+  .part-search { gap: .5rem; }
+  .part-search button > span { display: none; }
+}
 @media (max-width: 351px) {
-  .fr-logo, .fr-footer .fr-logo { height: 1.15rem; }
+  .fr-logo, .fr-footer .fr-logo { height: min(1.15rem, 18.4px); }
+}
+/* Narrow for the text size (a phone with large default text, or zoomed in): the header keeps the
+   logo and the Menu button, and long inline code may wrap. */
+@media (max-width: 17.99em) {
+  .fr-header .brand-title { display: none; }
+}
+@media (max-width: 400px) {
+  .prose code { white-space: normal; overflow-wrap: anywhere; }
 }
 @media (forced-colors: active) {
   .menu-icon, .menu-icon::before, .menu-icon::after { forced-color-adjust: none; background: ButtonText; }

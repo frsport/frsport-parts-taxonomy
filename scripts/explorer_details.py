@@ -42,11 +42,16 @@ def section(title, content, count=None):
     return f'<section class="detail-section"><h2>{escape(title)}{counter}</h2>{content}</section>'
 
 
+def name_html(name):
+    """A name joined by slashes (Motor/Resistor/Connector) may wrap after a slash, not mid-word."""
+    return escape(name).replace('/', '/<wbr>')
+
+
 def breadcrumbs(node, ancestors):
     parts = ['<li><a href="/explorer/">Explorer</a></li>']
     for parent in ancestors:
-        parts.append(f'<li><a href="{node_href(parent)}">{escape(parent["name"])}</a></li>')
-    parts.append(f'<li><span aria-current="page">{escape(node["name"])}</span></li>')
+        parts.append(f'<li><a href="{node_href(parent)}">{name_html(parent["name"])}</a></li>')
+    parts.append(f'<li><span aria-current="page">{name_html(node["name"])}</span></li>')
     return '<nav aria-label="Breadcrumb" class="detail-crumbs"><ol>' + ''.join(parts) + '</ol></nav>'
 
 
@@ -75,14 +80,17 @@ def child_links(children, counts):
         term = child['id'].startswith('FRS-T-')
         meta = child['id'] if term else quantity(counts.get(child['id'], 0), 'part type')
         meta_class = 'child-meta' if term else 'child-meta child-count'
-        items.append(f'<li><a href="{node_href(child)}"><span class="child-name">{escape(child["name"])}</span>'
+        items.append(f'<li><a href="{node_href(child)}"><span class="child-name">{name_html(child["name"])}</span>'
                      f'<span class="{meta_class}">{escape(meta)}</span></a></li>')
     return '<ul class="detail-children">' + ''.join(items) + '</ul>'
 
 
 # On a search URL, name the results before explorer.js loads, so the heading does not change under the reader.
-QUERY_TITLE = ('<script>(function(){var q=(new URLSearchParams(location.search).get("q")||"").trim();'
-               'if(q)document.getElementById("landing-title").textContent="Results for \\u201c"+q+"\\u201d"})()</script>')
+QUERY_TITLE = ('<script>(function(){var q=(new URLSearchParams(location.search).get("q")||"").trim();if(!q)return;'
+               'var h=document.getElementById("landing-title");h.textContent="Results for \\u201c";'
+               'q.split("/").forEach(function(p,i){if(i)h.append("/",document.createElement("wbr"));if(p)h.append(p)});'
+               'h.append("\\u201d");if(q.split(/[\\s/]+/).some(function(w){return w.length>12}))h.setAttribute("data-long","")'
+               '})()</script>')
 
 
 # Searches that show what the box understands: names, plural forms and shop shorthand.
@@ -352,7 +360,7 @@ def mapping_parts(provider, record, metadata):
             continue
         if key == 'category_id' and value == data.get('id'):
             continue
-        if key in ('branch', 'category', 'subcategory', 'name', 'category_name') and str(value).casefold() in named:
+        if key in NAMED_BY_PATH and str(value).casefold() in named:
             continue
         rows.append((label(key), display_value(value, key)))
     if rows:
@@ -364,6 +372,10 @@ def mapping_parts(provider, record, metadata):
             url = f'https://shopify.github.io/product-taxonomy/releases/{release}/?categoryId={short_id}'
             parts.append(f'<p class="mapping-link"><a href="{url}">View this category on Shopify</a></p>')
     return ''.join(parts), provenance_html(data)
+
+
+# A branch, category or name that the path already shows is not repeated beside it.
+NAMED_BY_PATH = ('branch', 'category', 'subcategory', 'name', 'category_name')
 
 
 def mapping_html(provider, record, metadata):
@@ -397,12 +409,15 @@ def provider_row(provider, records, metadata):
 def distinct_records(records):
     """Show a mapping once when two public files publish the same placement.
 
-    Records match when everything but the dates is the same; the first one listed is kept.
+    Records match when everything shown but the dates is the same; the first one listed is kept.
     """
     seen, kept = set(), []
     for record in records:
         if isinstance(record, dict):
-            key = repr(sorted((k, repr(v)) for k, v in record.items() if k not in ('date', 'source_date')))
+            path = record.get('path')
+            named = {part.casefold() for part in path_segments(path)} if present(path) else set()
+            key = repr(sorted((k, repr(v)) for k, v in record.items() if k not in ('date', 'source_date')
+                              and not (k in NAMED_BY_PATH and str(v).casefold() in named)))
         else:
             key = repr(record)
         if key not in seen:
@@ -412,20 +427,23 @@ def distinct_records(records):
 
 
 def mappings_html(node, metadata, sidecar_mappings, term=True):
+    """Marketplace and supplier rows. Each section counts the placements it lists, not the providers."""
     marketplaces, suppliers = [], []
+    placed = {'marketplaces': 0, 'suppliers': 0}
     for provider, records in node_mappings(node, sidecar_mappings).items():
-        row = provider_row(provider, records, metadata.get(provider, {}))
-        (suppliers if provider in SUPPLIERS else marketplaces).append(row)
+        group = 'suppliers' if provider in SUPPLIERS else 'marketplaces'
+        placed[group] += len(distinct_records(records))
+        (suppliers if group == 'suppliers' else marketplaces).append(provider_row(provider, records, metadata.get(provider, {})))
     cards = '<div class="mapping-list">{}</div>'
     body = ''
     if marketplaces:
-        body += section('Marketplace mappings', cards.format(''.join(marketplaces)), len(marketplaces))
+        body += section('Marketplace mappings', cards.format(''.join(marketplaces)), placed['marketplaces'])
     elif term:
         body += section('Marketplace mappings', '<p class="detail-empty">No marketplace mappings published.</p>')
     if suppliers:
-        note = ('<p class="detail-note">Supplier matches are approximate. Check the branch '
-                'and name pattern against the part you are classifying.</p>')
-        body += section('Supplier matches', note + cards.format(''.join(suppliers)), len(suppliers))
+        note = ('<p class="detail-note">Supplier matches are approximate. Check the supplier branch against '
+                'the part you are classifying. <a href="/suppliers/">How supplier matching works</a>.</p>')
+        body += section('Supplier matches', note + cards.format(''.join(suppliers)), placed['suppliers'])
     return body
 
 
@@ -436,11 +454,13 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
     meta = f'<code class="detail-id">{escape(node["id"])}</code>'
     if not term:
         meta += f'<span>{quantity(counts.get(node["id"], 0), "part type")}</span>'
-    heading = (f'<div class="detail-heading"><p class="detail-kind">{kind}</p><h1>{escape(node["name"])}</h1>'
+    heading = (f'<div class="detail-heading"><p class="detail-kind">{kind}</p><h1>{name_html(node["name"])}</h1>'
                f'<p class="detail-meta">{meta}</p>')
     for key in ('definition', 'description'):
         if present(node.get(key)) and (key == 'definition' or node[key] != node.get('definition')):
-            content = display_value(node[key])
+            value = node[key]
+            # Prose gets typographic apostrophes (driver’s seat); the data keeps its plain ones.
+            content = display_value(re.sub(r"(?<=\w)'(?=\w)", '’', value) if isinstance(value, str) else value)
             heading += f'<div class="detail-description">{content}</div>'
     body = breadcrumbs(node, ancestors) + heading + toolbar(node, ancestors, term) + '</div>'
     if not term:

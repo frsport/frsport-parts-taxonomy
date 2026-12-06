@@ -34,6 +34,15 @@
     return element;
   }
 
+  // A name joined by slashes (Motor/Resistor/Connector) may wrap after a slash, not mid-word.
+  function withBreaks(element, text) {
+    text.split('/').forEach((part, index) => {
+      if (index) element.append('/', document.createElement('wbr'));
+      if (part) element.append(part);
+    });
+    return element;
+  }
+
   function idFromPath(path) {
     return path.match(/\/(?:t|c)\/(FRS-[TC]-\d+)\/?(?:index\.html)?$/)?.[1];
   }
@@ -100,7 +109,9 @@
         if (key && key !== entry.name && !entry.words.has(key)) entry.words.set(key, word);
       }
     }
-    entry.allWords = [entry.name, ...entry.words.keys(), normalize(entry.path)].join(' | ');
+    // IDs stay out of the spread-word fallback: every ID holds the word t, which would match any query with a lone t.
+    const names = Array.from(entry.words.keys()).filter(key => !/^frs [tc] \d+$/.test(key));
+    entry.allWords = ` ${[entry.name, ...names, normalize(entry.path)].join(' | ')} `;
   }
 
   // Synonyms load after the tree, as { id: [synonym, ...] }.
@@ -151,7 +162,7 @@
       }
       const link = nodeLink(node, 'tree-link');
       link.tabIndex = -1;
-      link.textContent = node.name;
+      withBreaks(link, node.name);
       row.append(link);
       item.append(row);
       if (open && children.has(node.id)) item.append(treeList(node.id));
@@ -160,34 +171,91 @@
     return list;
   }
 
-  // Prefer exact names and aliases, then prefixes and phrases before scattered words.
-  function rank(field, query, tokens) {
-    if (field === query) return 0;
-    if (field.startsWith(query)) return 2;
-    if (field.includes(query)) return 4;
-    if (tokens.every(token => field.includes(token))) return 6;
-    return Infinity;
+  // How well one normalized field matches the query: 0 is the name itself, Infinity is no match.
+  // Exact names come first, then prefixes, phrases from the start of a word, all words from their
+  // starts, then the same inside words (light in Headlights). A one-letter word, such as the C in
+  // A/C or the O in O-ring, stays with its neighbor and matches only a whole word, so 1/2 does not
+  // match every name with a 1 and a 2. With loose set, a one-letter last word may start a word, as
+  // when someone is still typing.
+  function matcher(query, loose) {
+    const tokens = query.split(' ');
+    const last = tokens.length - 1;
+    const units = [];
+    for (let i = 0; i <= last; i++) {
+      let unit = tokens[i];
+      while (tokens[i].length === 1 && i < last) unit += ` ${tokens[++i]}`;
+      if (unit.length === 1 && units.length) units[units.length - 1] += ` ${unit}`;
+      else units.push(unit);
+    }
+    const end = tokens[last].length === 1 && !loose ? ' ' : '';
+    const phrase = ` ${query}${end}`;
+    const starts = units.map((unit, index) => ` ${unit}${index === units.length - 1 ? end : ''}`);
+    // A unit whose first word has three letters or more may also match inside a word.
+    const inside = starts.map(unit => (unit.slice(1).split(' ')[0].length >= 3 ? unit.slice(1) : unit));
+    const within = tokens[0].length >= 3 ? phrase.slice(1) : '';
+    const level = field => {
+      const padded = ` ${field} `;
+      if (field === query) return 0;
+      if (padded.startsWith(phrase)) return 1;
+      if (padded.includes(phrase)) return 2;
+      if (starts.every(unit => padded.includes(unit))) return 3;
+      if (within && padded.includes(within)) return 4;
+      if (inside.every(unit => padded.includes(unit))) return 5;
+      return Infinity;
+    };
+    level.spread = text => inside.every(unit => text.includes(unit));
+    level.whole = field => ` ${field} `.includes(` ${query} `);
+    return level;
   }
 
-  function findMatches(query) {
-    if (!query) return [];
-    const tokens = query.split(' ');
+  // A name scores twice its level and a synonym, ID or former name one more. Words spread across
+  // the names and the path score last.
+  function collect(query, loose) {
+    const level = matcher(query, loose);
     const results = [];
     for (const entry of entries.values()) {
-      let score = rank(entry.name, query, tokens);
+      let score = 2 * level(entry.name);
+      let field = entry.name;
       let alias = '';
       for (const [key, word] of entry.words) {
-        const aliasScore = rank(key, query, tokens) + 1;
+        const aliasScore = 2 * level(key) + 1;
         if (aliasScore < score) {
           score = aliasScore;
+          field = key;
           alias = word;
         }
       }
-      if (score === Infinity && tokens.every(token => entry.allWords.includes(token))) score = 8;
-      if (score !== Infinity) results.push({ entry, score, alias });
+      if (score === Infinity && level.spread(entry.allWords)) {
+        score = 12;
+        field = '';
+      }
+      if (score !== Infinity) results.push({ entry, score, alias, whole: Boolean(field) && level.whole(field) });
     }
-    return results.sort((a, b) => a.score - b.score || collator.compare(a.entry.name, b.entry.name)
-      || Number(kind(b.entry.node) === 'term') - Number(kind(a.entry.node) === 'term'));
+    return results;
+  }
+
+  const kindOrder = { category: 0, subcategory: 1, term: 2 };
+
+  function findMatches(text) {
+    const query = normalize(text);
+    if (!query) return [];
+    let results = collect(query, false);
+    // A letter typed after a space, with no close match, is probably the start of a word: brake p.
+    // A letter after punctuation is part of shorthand, so A/T does not match every A… T… name.
+    if (/(?:^|\s)[\p{L}\p{N}]$/u.test(text.trim()) && !results.some(result => result.score <= 5)) {
+      const strict = new Map(results.map(result => [result.entry, result]));
+      for (const result of collect(query, true)) {
+        const kept = strict.get(result.entry);
+        if (!kept || result.score < kept.score) strict.set(result.entry, result);
+      }
+      results = Array.from(strict.values());
+    }
+    // Ties: categories before part types, whole words before parts of words, then shorter, more general names.
+    return results.sort((a, b) => a.score - b.score
+      || kindOrder[kind(a.entry.node)] - kindOrder[kind(b.entry.node)]
+      || Number(b.whole) - Number(a.whole)
+      || a.entry.node.name.length - b.entry.node.name.length
+      || collator.compare(a.entry.name, b.entry.name));
   }
 
   function emptyState(query, compact) {
@@ -197,7 +265,7 @@
       title.setAttribute('role', 'status');
       box.append(title);
     }
-    box.append(el('p', '', 'Try a shorter name, another spelling, or a part ID.'));
+    box.append(el('p', '', 'Try a shorter name, another spelling or a part ID.'));
     const actions = el('p', 'search-empty-actions');
     if (!compact) {
       const browse = el('a', 'btn', 'Browse all categories');
@@ -219,9 +287,9 @@
       const link = nodeLink(node, 'search-result');
       link.tabIndex = -1;
       link.dataset.kind = kind(node);
-      link.append(el('span', 'result-name', node.name));
+      link.append(withBreaks(el('span', 'result-name'), node.name));
       link.append(el('span', 'result-path', entry.path || 'Top category'));
-      if (alias && alias !== node.id) link.append(el('span', 'result-match', `Matches “${alias}”`));
+      if (alias) link.append(withBreaks(el('span', 'result-match'), `Matches “${alias}”`));
       item.append(link);
       list.append(item);
     }
@@ -249,6 +317,14 @@
     return activeId ? null : detail.querySelector('#search-results');
   }
 
+  // The results heading, built as the landing page's early script builds it, so it does not change on load.
+  function queryTitle(title, query) {
+    title.replaceChildren('Results for “');
+    withBreaks(title, query);
+    title.append('”');
+    title.toggleAttribute('data-long', query.split(/[\s/]+/).some(word => word.length > 12));
+  }
+
   function renderMain(main, query) {
     document.documentElement.classList.remove('has-query');
     if (!main) return;
@@ -261,12 +337,15 @@
     if (!query) {
       main.hidden = true;
       if (browse) browse.hidden = false;
-      if (title) title.textContent = pageTitle;
+      if (title) {
+        title.textContent = pageTitle;
+        title.removeAttribute('data-long');
+      }
       document.title = `${pageTitle} | FR SPORT Parts Taxonomy`;
       return;
     }
-    matches = findMatches(normalize(query));
-    if (title) title.textContent = `Results for “${query}”`;
+    matches = findMatches(query);
+    if (title) queryTitle(title, query);
     document.title = `Results for ${query} | FR SPORT Parts Taxonomy`;
     if (browse) browse.hidden = true;
     main.hidden = false;
@@ -285,9 +364,9 @@
     for (const { entry, alias } of matches.slice(0, resultLimit)) {
       const item = el('li');
       const link = nodeLink(entry.node, 'result-card');
-      link.append(el('span', 'result-name', entry.node.name));
+      link.append(withBreaks(el('span', 'result-name'), entry.node.name));
       link.append(el('span', 'result-path', entry.path || 'Top category'));
-      if (alias && alias !== entry.node.id) link.append(el('span', 'result-match', `Matches “${alias}”`));
+      if (alias) link.append(withBreaks(el('span', 'result-match'), `Matches “${alias}”`));
       item.append(link);
       list.append(item);
     }
@@ -311,7 +390,7 @@
     if (clear) clear.hidden = !search.value;
     if (heading) heading.textContent = searching ? 'Search results' : 'Browse categories';
     if (searching) {
-      matches = findMatches(normalize(search.value));
+      matches = findMatches(search.value);
       status.textContent = `${matches.length.toLocaleString()} ${matches.length === 1 ? 'match' : 'matches'}`;
       renderResults();
     } else {

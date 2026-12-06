@@ -46,9 +46,13 @@
     var root = document.getElementById('frs-suggest');
     if (!root) return;
     var params = new URLSearchParams(location.search);
-    var msg = el('p', { id: 'frs-msg', role: 'status', 'class': 'frs-msg' });
+    // The page may ship the fallback note in #frs-msg, hidden while aria-busy is set, so nothing moves
+    // when the API is unavailable.
+    var msg = document.getElementById('frs-msg');
+    if (!msg) { msg = el('p', { id: 'frs-msg', role: 'status', 'class': 'frs-msg' }); root.appendChild(msg); }
     var step1 = el('div'), step2 = el('div');
-    root.appendChild(msg); root.appendChild(step1); root.appendChild(step2);
+    root.appendChild(step1); root.appendChild(step2);
+    function ready() { root.removeAttribute('aria-busy'); }
     // kind: 'error', 'ok' or 'note' (styled in /assets/content.css)
     function say(t, bad, kind) { msg.textContent = t || ''; msg.className = 'frs-msg is-' + (kind || (bad ? 'error' : 'ok')); }
     var fieldCount = 0;
@@ -146,8 +150,10 @@
     }
     fetch('/api/config').then(function (r) { return r.json(); }).then(function (c) { cfg = c; return fetch('/api/me', { credentials: 'same-origin' }); })
       .then(function (r) { return r.json(); }).then(function (m) {
+        say('');
         if (m.verified) { say('Signed in as ' + m.email + '.'); showProposalStep(); } else showEmailStep();
-      }).catch(function () { say('The online form is not available right now. Use one of the GitHub links below instead.', false, 'note'); });
+        ready();
+      }).catch(function () { say('The online form is not available right now. Use one of the GitHub links below instead.', false, 'note'); ready(); });
   }
   function init() { addLinks(); form(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

@@ -41,13 +41,17 @@ def attribution(release, license_name):
         <p>FR SPORT’s code uses the <a href="/data/LICENSE.txt">MIT License</a>.
         Shopify’s category data and its Shopify-to-Google crosswalk carry Shopify’s
         MIT terms. When redistributing that material, include the Shopify copyright and
-        permission notice. <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">Get the full upstream notice</a>.</p>
+        permission notice. <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">Read our NOTICE file</a>.</p>
         <p>The site uses Barlow Condensed for headings.
         <a href="/assets/Barlow-LICENSE.txt">Read the font license</a>.</p>"""
 
 
 def and_list(items):
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def or_list(items):
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " or " + items[-1]
 
 
 def channel_items(channels, terms):
@@ -100,6 +104,12 @@ def content_pages(context):
         links = [f'<a href="/{kind}/{escape(item["id"])}/">{escape(item["name"])}</a>'
                  for kind, item in parts]
         example_path = f'<p>Follow this path in the current release.<br>{" › ".join(links)}</p>'
+    channel_names = ["Shopify", "Google Shopping"] + [escape(name) for name, _ in context.get("channels") or []]
+    suppliers = context.get("suppliers") or []
+    supplier_coverage = ""
+    if suppliers:
+        supplier_coverage = ("This release matches "
+                             + and_list([f"{count:,} terms to {escape(name)}" for name, count in suppliers]) + ". ")
     return {
         "about": (
             "Why FR SPORT built this",
@@ -119,9 +129,9 @@ def content_pages(context):
             recognizably the same kind of thing. A brake pad and a brake pad shim each
             earn their own term because they do different jobs.</p>
             <p>When the same part goes in two places, record position as a detail.
-            A set of rear brake pads belongs under <strong>Brake Pads</strong>, with
+            A set of rear brake pads belongs under <a href="/t/FRS-T-0116/">Brake Pads</a>, with
             <strong>Rear</strong> as its position. Keep the position word when it names
-            a distinct component, as in <strong>Front Pipe</strong> for an exhaust.</p>
+            a distinct component, as in <a href="/t/FRS-T-0130/">Front Splitter</a>.</p>
             <h2>Room for the whole shop</h2>
             <p>Cars and trucks share a lot of parts language with motorcycles, mopeds,
             off-road rigs, race cars and bicycles. Our scope also includes what keeps
@@ -161,7 +171,7 @@ def content_pages(context):
               vehicle fitment on the product record.</li>
             </ol>
             <h2>Connect your store</h2>
-            <p>Look up the term’s Shopify or Google Shopping mapping when preparing a
+            <p>Look up the term’s {or_list(channel_names)} mapping when preparing a
             channel feed. Several FRS terms can share a broader channel category.
             Use the published channel ID where it fits your item and review any blanks.</p>
             <p>For a bulk import, match products to IDs in the
@@ -189,7 +199,7 @@ def content_pages(context):
             <p>If the only difference is the side of the vehicle, use one term and
             record Left or Right as the product’s position. Keep words such as “front”
             in a name when the whole phrase identifies a distinct component, as it does
-            for an exhaust front pipe.</p></details>
+            for a <a href="/t/FRS-T-0130/">front splitter</a>.</p></details>
             <details><summary>What happens if a name changes?</summary>
             <p>The part keeps its permanent FRS ID through a rename. Store the ID with
             your SKU, and use the term data from your chosen release to display its
@@ -238,7 +248,7 @@ def content_pages(context):
             "See what is in this build, download the release files, and check marketplace and supplier mapping coverage.",
             f"""
             <h2>Data release {release}</h2>
-            <p>This build contains <strong>{terms:,} part terms</strong> in
+            <p>This build contains <strong>{terms:,} part types</strong> in
             {context['categories']:,} categories and {context['subcategories']:,} subcategories,
             with {context['synonyms']:,} synonyms across the terms.</p>
             <ul>
@@ -254,9 +264,8 @@ def content_pages(context):
             <p>Save both files from release {release}. The term records hold part names,
             synonyms and channel mappings. The category tree lists each subcategory and its parent.</p>
             {release_downloads(context)}
-            <p>Keep the <a href="/data/LICENSE.txt">data license notice</a>,
-            <a href="/data/LICENSE.txt">FR SPORT MIT license</a> and
-            <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">Shopify notice</a> with your copy.
+            <p>Keep the <a href="/data/LICENSE.txt">FR SPORT MIT license</a> and the
+            <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">NOTICE file</a> with your copy.
             <a href="/license/">Get an attribution example</a>.</p>
             <h2>December 1, 2026 · First public data release</h2>
             <p>The first release published 4,025 part types with permanent term pages,
@@ -277,16 +286,19 @@ def content_pages(context):
         ),
         "suppliers": (
             "Using supplier crosswalks",
-            "How a shop can match supplier branches and product names to FR SPORT terms and review ambiguous matches.",
+            "How the Turn 14 and Motorstate crosswalks link FR SPORT terms to supplier catalog branches, and how to review the matches before an import.",
             f"""
-            <p>A supplier crosswalk suggests an FRS term from a supplier’s category
-            branch or from words in a product name. It can get a catalog import most
-            of the way there. A broad branch can still contain several different parts.</p>
+            <p>A supplier crosswalk links each FRS term to the branch of a supplier’s
+            catalog where that kind of part is sold, such as a Turn&nbsp;14 line-card
+            department or a Motorstate catalog section. It can get a catalog import most
+            of the way there. A broad branch can still hold many different parts.</p>
             <h2>Check what the supplier actually sells</h2>
-            <p>Consider a product titled “rear brake pad shims.” The words “brake pad”
-            alone could suggest Brake Pads. The item in the box is a set of shims, so
-            <a href="/t/FRS-T-1259/">Brake Pad Shims</a> is the better match. Keep
-            Rear as the position.</p>
+            <p>Turn&nbsp;14’s “Brakes, Rotors &amp; Pads” department links to dozens of
+            FRS terms, from <a href="/t/FRS-T-0116/">Brake Pads</a> to
+            <a href="/t/FRS-T-1259/">Brake Pad Shims</a>. Consider a product from that
+            department titled “rear brake pad shims.” The words “brake pad” alone could
+            suggest Brake Pads. The item in the box is a set of shims, so Brake Pad Shims
+            is the better match. Keep Rear as the position.</p>
             <h2>Review a batch before importing it</h2>
             <ol>
               <li>Keep the original supplier branch and item name next to the suggested
@@ -296,11 +308,12 @@ def content_pages(context):
               <li>Save the verified term ID with each product. Then look up the term’s
               channel mappings for the destinations you sell on.</li>
             </ol>
-            <h2>Turn 14 and Motorstate</h2>
-            <p>The first release, 2026.12.01, included channel mappings for Shopify and
-            Google. Turn 14 and Motorstate branch and product-name crosswalks were planned
-            for later releases. For more recent files, check the
-            <a href="{REPO}/tree/main/data">public data directory</a>.</p>
+            <h2>Coverage and confidence</h2>
+            <p>{supplier_coverage}Each match carries a confidence of high, medium or low.
+            Review medium and low matches before you rely on them. Term pages list their
+            matches under Supplier matches, and the files are in the
+            <a href="{REPO}/tree/main/data/crosswalks">crosswalks folder on GitHub</a>.
+            <a href="{REPO}/blob/main/docs/crosswalks.md#supplier-crosswalks">Read how the crosswalks were built</a>.</p>
             """,
         ),
     }

@@ -168,7 +168,7 @@ w('404.html', layout('Page not found | FR SPORT Parts Taxonomy', notfound_page()
 # Suggest page frame; contrib/widget/suggest.js adds the form inside #frs-suggest.
 w('suggest/index.html', layout('Suggest a change | FR SPORT Parts Taxonomy',
                                reading_page('suggest', 'Suggest a change', SUGGEST_LEAD, suggest_article()),
-                               'Suggest a change to the FR SPORT Parts Taxonomy.', version=T['version'],
+                               SUGGEST_LEAD, version=T['version'],
                                active='suggest', main_class='reading-page', browse_url='/explorer/',
                                head_extra='<meta name="robots" content="noindex">'))
 w('robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://taxonomy.frsport.com/sitemap.xml\n')

@@ -7,7 +7,7 @@ import re
 import unicodedata
 
 from explorer_mappings import public_mapping_rows
-from explorer_details import detail_html, landing_html, node_href, synonym_text
+from explorer_details import detail_html, landing_html, name_html, node_href, synonym_text
 
 
 ASSETS = Path(__file__).resolve().parent
@@ -70,8 +70,29 @@ def tree_rows(nodes, children):
         marker = (f'<button class="tree-toggle" type="button" data-toggle="{key}" aria-expanded="false" '
                   f'aria-label="Expand {name}"></button>' if children.get(node['id']) else '<span class="tree-spacer"></span>')
         rows.append(f'<li><div class="tree-row" data-kind="{kind}">{marker}'
-                    f'<a class="tree-link" href="{node_href(node)}" data-id="{key}">{name}</a></div></li>')
+                    f'<a class="tree-link" href="{node_href(node)}" data-id="{key}">{name_html(node["name"])}</a></div></li>')
     return '<ul class="tree-list">' + ''.join(rows) + '</ul>'
+
+
+def shared_name_kinds(nodes):
+    """Names used by more than one live entry, with the kinds of entry that use them."""
+    kinds = defaultdict(list)
+    for key, node in nodes.items():
+        if 'merged_into' not in node:
+            kinds[node['name'].casefold()].append('term' if key.startswith('FRS-T-') else 'category')
+    return {name: found for name, found in kinds.items() if len(found) > 1}
+
+
+def page_title(node, ancestors, shared_names):
+    """Tab titles stay unique where two entries share a name: Wheels (part type), Brakes (Bicycles & E-Bikes)."""
+    kinds = shared_names.get(node['name'].casefold())
+    if not kinds:
+        return node['name']
+    if node['id'].startswith('FRS-T-'):
+        return f'{node["name"]} (part type)'
+    if ancestors and kinds.count('category') > 1:
+        return f'{node["name"]} ({ancestors[-1]["name"]})'
+    return node['name']
 
 
 def site_frame(version, active='explorer'):
@@ -105,6 +126,7 @@ def shell(title, description, frame, detail, root_links, landing=False, status='
     page_class = 'explorer-page explorer-landing' if landing else 'explorer-page'
     early = QUERY_FLAG if landing else ''
     close = '' if landing else CLOSE_ON_PHONES
+    loading = '' if landing else '<p class="tree-loading" aria-hidden="true">Loading categories…</p>'
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | FR SPORT Parts Taxonomy</title><meta name="description" content="{escape(description)}">
@@ -117,14 +139,14 @@ def shell(title, description, frame, detail, root_links, landing=False, status='
 <link rel="stylesheet" href="/explorer/explorer.css">{frame_style}{early}<script defer src="/explorer/explorer.js"></script></head>
 <body class="{page_class}">{header}
 <div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">
-<details open id="explorer-sidebar"><summary>Browse &amp; search</summary><div class="browser-head"><h2>Taxonomy explorer</h2>
+<details open id="explorer-sidebar"><summary>Browse &amp; search</summary><div class="browser-head"><h2>Parts explorer</h2>
 <form id="explorer-search-form" role="search" action="/search/">
 <label class="sr-only" for="explorer-search">Search by part name, synonym or ID</label>
 <div class="search-box"><input id="explorer-search" name="q" type="search" placeholder="Part name, synonym or ID" autocomplete="off" spellcheck="false">
 <button id="explorer-clear" type="button" hidden>Clear</button></div></form></div>
 <h3 id="explorer-nav-label">Browse categories</h3><p id="explorer-status" role="status" aria-live="polite">{escape(status)}</p>
 <noscript><p class="detail-note">Search requires JavaScript. Browse the category links below.</p></noscript>
-<nav id="explorer-nav" aria-labelledby="explorer-nav-label">{root_links}</nav></details>{close}</aside>
+{loading}<nav id="explorer-nav" aria-labelledby="explorer-nav-label">{root_links}</nav></details>{close}</aside>
 <main id="node-detail" tabindex="-1">{detail}</main></div>{footer}</body></html>'''
 
 
@@ -192,12 +214,16 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     }
     roots = children[None]
     root_links = tree_rows(roots, children)
+    shared_names = shared_name_kinds(nodes)
     status = f'{len(roots)} top {"category" if len(roots) == 1 else "categories"}'
-    for route, title in [('explorer', 'Parts explorer'), ('search', 'Search part types')]:
+    landings = [('explorer', 'Parts explorer', 'Browse the FR SPORT parts tree by category and subcategory, '
+                 'or search by name, synonym or ID.'),
+                ('search', 'Search part types', 'Search FR SPORT part types and categories by the name you know, '
+                 'a synonym or an FRS ID.')]
+    for route, title, description in landings:
         route_frame = frame if route == 'explorer' else site_frame(terms_data['version'], active=route)
-        write(f'{route}/index.html', shell(title, 'Browse the FR SPORT parts tree or search by name, synonym or ID.',
-                                           route_frame, landing_html(roots, counts, title), root_links, landing=True,
-                                           status=status))
+        write(f'{route}/index.html', shell(title, description, route_frame, landing_html(roots, counts, title),
+                                           root_links, landing=True, status=status))
     for filename in ('explorer.js', 'explorer.css'):
         write(f'explorer/{filename}', (ASSETS / filename).read_text())
 
@@ -226,7 +252,8 @@ def build_explorer(write, terms_data, categories_data, data_dir):
             detail = detail_html(display, ancestors, children.get(key, []), counts=counts, mapping_metadata=mapping_metadata,
                                  sidecar_mappings=sidecar.get(key))
             description = node.get('definition') or node.get('description') or f'{node["name"]} in the FR SPORT Parts Taxonomy.'
-            write(path, shell(node['name'], str(description), node_frame, detail, root_links, status=status))
+            write(path, shell(page_title(node, ancestors, shared_names), str(description), node_frame, detail,
+                              root_links, status=status))
             if key.startswith('FRS-T-'):
                 legacy_index[key] = [key, node['name'], list(synonyms), ancestors[-1]['name'], ancestors[0]['name']]
         index.append(entry)

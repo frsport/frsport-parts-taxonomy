@@ -6,8 +6,8 @@ from html import escape
 
 REPO = "https://github.com/frsport/frsport-parts-taxonomy"
 GUIDES = {
-    "about": "About the project",
-    "guide": "How to use it",
+    "about": "About",
+    "guide": "How to use",
     "suppliers": "Supplier crosswalks",
     "faq": "FAQ",
     "releases": "Release notes",
@@ -129,13 +129,13 @@ def homepage(context, terms, categories):
 
     directory = category_list(families)
     stats = "".join(f'<div><dt>{label}</dt><dd>{context[key]:,}</dd></div>' for key, label in (
-        ("terms", "Part terms"), ("categories", "Top categories"),
+        ("terms", "Part types"), ("categories", "Top categories"),
         ("subcategories", "Subcategories"), ("synonyms", "Synonyms")))
     version = escape(context["release"])
     rotor = next(t for t in terms if t["id"] == "FRS-T-0118")
     if rotor.get("merged_into"):
         rotor = next(t for t in active_terms if t["id"] == rotor["merged_into"])
-    return f"""
+    return keep_brand(f"""
 <section class="hero shell" aria-labelledby="home-title">
   <div class="hero-copy">
     <a class="release-tag" href="/releases/"><span aria-hidden="true"></span>Public release <b>{version}</b></a>
@@ -156,7 +156,7 @@ def homepage(context, terms, categories):
 <section class="release-strip" aria-label="Release statistics"><dl class="shell">{stats}</dl></section>
 <section class="directory shell" id="categories" aria-labelledby="browse-title">
   <div class="section-intro"><h2 id="browse-title">Browse by category</h2>
-  <p>Choose a category, then a subcategory to see its part terms.</p></div>
+  <p>Choose a category, then a subcategory to see its part types.</p></div>
   {directory}
 </section>
 <section class="story-band"><div class="shell story-grid">
@@ -165,18 +165,23 @@ def homepage(context, terms, categories):
   <p>The data is free to use. Copy it, adapt it for your shop, and give FR SPORT credit with a link back.</p>
   <a class="text-link" href="/license/">How to credit FR SPORT <span aria-hidden="true">→</span></a></div>
   <div><h2>Where does a part belong?</h2>
-  <p>Name it the way you’d ask for it. Brake pads for the rear axle go under <a href="/t/FRS-T-0116/">Brake Pads</a>, with Rear as the position. An exhaust front pipe keeps its name because it’s a distinct component.</p>
+  <p>Name it the way you’d ask for it. Brake pads for the rear axle go under <a href="/t/FRS-T-0116/">Brake Pads</a>, with Rear as the position. A <a href="/t/FRS-T-0130/">Front Splitter</a> keeps its name because it’s a distinct component.</p>
   <p>Browse two levels above the part. For example, you might file floor mats under Interior › Accessories › Floor Mats.</p>
   <a class="text-link" href="/guide/">How to use the taxonomy <span aria-hidden="true">→</span></a></div>
 </div></section>
 <section class="channels shell"><div><h2>Take it to your storefront</h2>
 <p>Matched terms carry Shopify, Google Shopping, Meta and Microsoft categories, and eBay mappings cover a first set of terms. We plan to add Amazon as coverage grows.</p></div>
 <a class="text-link" href="/releases/">See mapping coverage <span aria-hidden="true">→</span></a></section>
-"""
+""")
 
 
 # The header section a guide sits under, as breadcrumbs show it.
 SECTION_CRUMBS = {"guide": ("/guide/", "How to use"), "about": ("/about/", "About")}
+
+
+def keep_brand(html):
+    """FR SPORT stays on one line in running text."""
+    return html.replace("FR SPORT", "FR&nbsp;SPORT")
 
 
 def reading_crumbs(slug, title):
@@ -197,8 +202,8 @@ def reading_page(slug, title, description, article):
     return f"""
 <div class="reading shell">
   <div class="reading-heading">{reading_crumbs(slug, title)}
-  <h1>{escape(title)}</h1><p>{escape(description)}</p></div>
-  <article class="prose" aria-label="{escape(title)}">{article}</article>
+  <h1>{keep_brand(escape(title))}</h1><p>{keep_brand(escape(description))}</p></div>
+  <article class="prose" aria-label="{escape(title)}">{keep_brand(article)}</article>
   <aside class="guide-rail"><nav aria-label="Project guides"><h2>Project guides</h2>{"".join(links)}</nav></aside>
 </div>"""
 
@@ -234,6 +239,18 @@ SUGGEST_LEAD = ("Spot a missing part, a wrong name, a missing synonym or a bad m
                 "Tell us. Use the words mechanics and enthusiasts use.")
 
 
+# Arriving from a part page (?term=FRS-T-…&name=…), the page names that part before first paint and
+# puts it in the title of each GitHub issue link, so the context survives when the form is unavailable.
+SUGGEST_ABOUT = ('<script>(function(){var p=new URLSearchParams(location.search),t=p.get("term")||"",'
+                 'n=(p.get("name")||"").trim();if(!/^FRS-T-\\d{4,}$/.test(t))return;'
+                 'var e=document.getElementById("suggest-about"),a=document.createElement("a");'
+                 'a.href="/t/"+t+"/";a.textContent=n?n+" ("+t+")":t;e.append("About: ",a);e.hidden=false})()</script>')
+SUGGEST_LINKS = ('<script>(function(){var p=new URLSearchParams(location.search),t=p.get("term")||"",'
+                 'n=(p.get("name")||"").trim();if(!/^FRS-T-\\d{4,}$/.test(t))return;'
+                 'document.querySelectorAll("#suggest-github a").forEach(function(a){var u=new URL(a.href);'
+                 'u.searchParams.set("title",(n?n+" ":"")+"("+t+")");a.href=u})})()</script>')
+
+
 def suggest_article():
     return f"""
 <p>If you are classifying a product and the right term is not here, open the closest term and click
@@ -241,10 +258,12 @@ def suggest_article():
 the product title or SKU, and keep going. The review panel adds the term; catalog bots later use the
 reassign list in <code>data/reassign-queue.jsonl</code> to move the product. Nothing is written to the
 store from this site.</p>
-<div id="frs-suggest" class="suggest-form"><noscript><p class="form-note">Turn on JavaScript to use this form, or use one of the GitHub links below.</p></noscript></div>
+<p class="suggest-about" id="suggest-about" hidden></p>{SUGGEST_ABOUT}
+<div id="frs-suggest" class="suggest-form" aria-busy="true"><noscript><p class="form-note">Turn on JavaScript to use this form, or use one of the GitHub links below.</p></noscript>
+<p id="frs-msg" class="frs-msg is-note" role="status">The online form is not available right now. Use one of the GitHub links below instead.</p></div>
 <h2>Prefer GitHub?</h2>
-<ul class="quick-links">
+<ul class="quick-links" id="suggest-github">
   <li><a href="{REPO}/issues/new?template=synonym-or-rename.md"><span>Suggest a synonym or rename</span> <span aria-hidden="true">↗</span></a></li>
   <li><a href="{REPO}/issues/new?template=new-term.md"><span>Propose a new term</span> <span aria-hidden="true">↗</span></a></li>
   <li><a href="{REPO}/issues/new"><span>Report a filing or mapping mistake</span> <span aria-hidden="true">↗</span></a></li>
-</ul>"""
+</ul>{SUGGEST_LINKS}"""
