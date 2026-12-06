@@ -598,6 +598,10 @@ html.list-ready .letter-groups:not(.is-open):not(.is-filtering) ~ .list-more { d
   .list-skip { display: inline-flex; align-items: center; min-height: 2.75rem; }
   .compact-children a { display: flex; flex-wrap: wrap; align-items: center; column-gap: .4rem; min-height: 2.75rem; padding-block: .4rem; }
 }
+/* Where the header scrolls away (phones, short screens), a letter or skip link lands 1rem below the window's top, as it does under the sticky header. */
+@media (max-width: 47.99em), (max-height: 34.99em) {
+  #node-detail [id] { scroll-margin-top: 1rem; }
+}
 
 /* Attributes */
 .detail-fields > div {
