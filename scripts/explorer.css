@@ -243,6 +243,11 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   font-weight: 600;
 }
 #explorer-clear:hover { background: var(--selection); }
+/* Touch sizes: Clear fills the field's height, so the whole end of the field is its target, and its ring stays inside. */
+@media (max-width: 47.99em), (pointer: coarse) {
+  #explorer-clear { align-self: stretch; min-height: 0; margin-right: 0; padding-inline: .9rem; }
+  #explorer-clear:focus-visible { outline-offset: -3px; }
+}
 #explorer-nav-label {
   margin: 1rem 1.25rem .15rem 0;
   color: var(--muted);
@@ -386,7 +391,7 @@ html.js body:not(.explorer-landing) .tree-loading:has(+ #explorer-nav:not(.is-re
 #node-detail:focus, #node-detail h1[tabindex="-1"]:focus { outline: none; }
 /* Breadcrumbs: shared with the reading pages in /assets/content.css. */
 .detail-heading {
-  padding-bottom: 1.6rem;
+  padding-bottom: var(--rule-above);
   border-bottom: 1px solid var(--line);
 }
 .detail-kind {
@@ -461,6 +466,8 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   font: var(--fs-sm)/1.5 var(--mono);
 }
 .detail-section { margin-top: 2.25rem; }
+/* The first block under the heading's rule: the same space as on the reading pages. */
+.detail-heading + .detail-section, #landing-browse > .detail-section:first-child { margin-top: var(--rule-below); }
 .detail-section h2 {
   display: flex;
   align-items: baseline;
@@ -615,9 +622,9 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
 .detail-note { max-width: 32rem; margin-block: -.2rem .9rem; }
 
 /* Search results in the main pane (explorer and search landings) */
-.search-results-main { margin-top: 1.75rem; }
+.detail-section.search-results-main { margin-top: var(--rule-below); }
 /* A search URL shows a loading line where the match count will be, until explorer.js renders the results. */
-.search-loading { display: none; margin: 1.75rem 0 .9rem; color: var(--muted); font-size: var(--fs-sm); }
+.search-loading { display: none; margin: var(--rule-below) 0 .9rem; color: var(--muted); font-size: var(--fs-sm); }
 .has-query .search-loading { display: block; }
 .search-count { margin-bottom: .9rem; color: var(--muted); font-size: var(--fs-sm); }
 .result-card .result-name { font-size: var(--fs-md); line-height: 1.3; text-wrap: balance; }
@@ -693,7 +700,7 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   .explorer-landing .browser-head { padding-top: 1rem; }
   #node-detail { padding: var(--page-top) var(--gutter, 1rem) var(--page-bottom); border-left: 0; scroll-margin-top: 0; }
   .detail-toolbar { justify-content: flex-start; }
-  .detail-section, .search-loading { margin-top: 1.9rem; }
+  .detail-section { margin-top: 1.9rem; }
   /* Lists of categories, part types and search results read as one divided list on phones. */
   .detail-children, .result-cards { grid-template-columns: minmax(0, 1fr); gap: 0; border-top: 1px solid var(--line); }
   .detail-children a, .result-card { min-height: 3.4rem; padding: .6rem 2rem .6rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }

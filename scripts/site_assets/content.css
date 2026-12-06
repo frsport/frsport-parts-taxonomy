@@ -52,6 +52,11 @@
   --page-bottom: clamp(2.5rem, 5vw, 4.5rem);
   /* Reading measure: about 75 characters of 16px body text. */
   --measure: 32rem;
+  /* Line height of running copy (guides and the home page's story); short UI text keeps the body's 1.55. */
+  --lh-copy: 1.7;
+  /* Space above and below the rule that ends a page heading, on explorer and reading pages alike. */
+  --rule-above: clamp(1.25rem, 1rem + 1vw, 2rem);
+  --rule-below: clamp(1.5rem, 1.15rem + 1.1vw, 2.1rem);
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
@@ -145,6 +150,8 @@ main[tabindex="-1"]:focus { outline: none; }
 .part-search { display: flex; align-items: center; gap: .75rem; max-width: 33rem; padding: .3rem; border: 1px solid var(--fr-control); border-radius: var(--fr-radius); background: #fff; }
 .part-search:focus-within { outline: 2px solid var(--fr-focus); outline-offset: 2px; }
 .part-search:has(button:focus-visible) { outline: none; }
+/* The button sits close to the field's border, so its ring stays tight: a blue halo and a white inner line. */
+.part-search button:focus-visible { outline: 2px solid #fff; outline-offset: -4px; box-shadow: 0 0 0 2px var(--fr-focus); }
 .glass { flex: none; width: 1rem; height: 1rem; margin: 0 .05rem 0 .6rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23525a50' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='6.6' cy='6.6' r='4.6'/%3E%3Cpath d='m10.1 10.1 3.9 3.9'/%3E%3C/svg%3E") no-repeat center / contain; }
 .part-search input { flex: 1; min-width: 0; width: 100%; min-height: var(--control-h); font: var(--fs-md)/1.5 var(--fr-sans); color: var(--fr-ink); background: transparent; border: 0; }
 .part-search input:focus { outline: 0; }
@@ -163,7 +170,7 @@ main[tabindex="-1"]:focus { outline: none; }
 .release-tag span { flex: none; height: 3px; width: 1.9rem; background: var(--fr-red); }
 .release-tag b { color: var(--fr-red); font-weight: 600; }
 .release-tag:hover b { text-decoration: underline; text-underline-offset: .2em; }
-.hero h1 { font-family: var(--fr-display-caps); font-size: min(clamp(4.2rem, 3.1rem + 4.45vw, 7.35rem), 21vw); text-transform: uppercase; line-height: .83; margin: 1.1rem 0 1.5rem; }
+.hero h1 { font-family: var(--fr-display-caps); font-size: min(clamp(4.2rem, 3.1rem + 4.45vw, 7.35rem), 18.5vw); text-transform: uppercase; line-height: .83; margin: 1.1rem 0 1.5rem; }
 .hero-copy > p { font-size: var(--fs-lg); max-width: 43ch; color: var(--fr-text); margin: 0 0 1.5rem; }
 .suggested { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: .85rem; font-size: var(--fs-sm); }
 .suggested span { margin-right: .2rem; color: var(--fr-muted); }
@@ -207,16 +214,18 @@ main[tabindex="-1"]:focus { outline: none; }
 .story-grid p { margin: 0 0 1rem; }
 .story-grid h2 + p { margin-top: 1rem; }
 .story-grid .text-link { margin-top: auto; }
-.story-grid p, .channels p { max-width: var(--measure); color: var(--fr-text); }
-.channels { display: flex; align-items: flex-end; align-items: last baseline; justify-content: space-between; gap: 2rem; }
+.story-grid p, .channels p { max-width: var(--measure); color: var(--fr-text); line-height: var(--lh-copy); }
+/* The storefront band splits like the story band above it: its link starts on column line 3. */
+.channels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; align-items: last baseline; column-gap: var(--home-gutter); }
+.channels > div { padding-inline-end: var(--home-air); }
 .channels p { margin-bottom: 0; }
-.channels .text-link { white-space: nowrap; }
+.channels .text-link { justify-self: start; }
 
 /* Reading pages: guides, suggest and 404 */
 .reading { display: grid; grid-template-columns: minmax(0, var(--measure)) minmax(11rem, 15rem) minmax(0, 1fr); column-gap: clamp(2.5rem, 7vw, 7rem); padding-block: var(--page-top) var(--page-bottom); }
 .reading.single { grid-template-columns: minmax(0, 1fr); }
 .reading.single > .reading-heading { max-width: var(--measure); }
-.reading-heading { grid-column: 1 / -1; margin-bottom: 2.1rem; padding-bottom: 2rem; border-bottom: 1px solid var(--fr-rule); }
+.reading-heading { grid-column: 1 / -1; margin-bottom: var(--rule-below); padding-bottom: var(--rule-above); border-bottom: 1px solid var(--fr-rule); }
 /* From 768px the rail sits beside the article, and the heading rule ends where they end, not over the empty third column. */
 @media (min-width: 48em) and (max-width: 60em) {
   .reading:not(.single) { grid-template-columns: minmax(0, var(--measure)) 11rem; column-gap: 2.5rem; }
@@ -235,7 +244,7 @@ main[tabindex="-1"]:focus { outline: none; }
 .reading h1 { font-size: var(--fs-h1); margin: 0 0 .75rem; }
 .reading .eyebrow { margin: 0 0 .75rem; }
 .reading-heading p:not(.eyebrow) { max-width: var(--measure); margin: 0; font-size: var(--fs-lg); color: var(--fr-text); }
-.prose { min-width: 0; max-width: var(--measure); font-size: var(--fs-md); line-height: 1.7; color: var(--fr-text); overflow-wrap: anywhere; }
+.prose { min-width: 0; max-width: var(--measure); font-size: var(--fs-md); line-height: var(--lh-copy); color: var(--fr-text); overflow-wrap: anywhere; }
 .prose > :first-child, .prose > :first-child > p:first-child { margin-top: 0; }
 .prose > :last-child { margin-bottom: 0; }
 .prose h2 { font-size: var(--fs-h2); margin: 1.35em 0 .45em; }
@@ -276,12 +285,16 @@ main[tabindex="-1"]:focus { outline: none; }
 /* Each section's guides sit under it, indented, as the breadcrumbs nest them. */
 .guide-rail ul ul { padding-left: .9rem; }
 .reading .guide-rail a { display: block; width: fit-content; padding-block: .38rem; font-size: var(--fs-sm); color: var(--fr-ink); text-decoration: none; }
+/* Like the explorer tree: sections in 600 ink, their guides in regular text color. */
+.reading .guide-rail nav > ul > li > a { font-weight: 600; }
+.reading .guide-rail ul ul a { color: var(--fr-text); }
 .reading .guide-rail a[aria-current] { color: var(--fr-red); font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .3em; }
 .reading .guide-rail a:hover { color: var(--fr-red); text-decoration: underline; text-underline-offset: .3em; }
 .notfound-tools { display: grid; gap: 1.6rem; max-width: var(--measure); }
 .notfound-tools > .part-search, .notfound-tools > .quick-links, .prose .quick-links { max-width: none; }
 .quick-links { display: grid; max-width: 33rem; padding: 0; margin: 0; list-style: none; border-top: 1px solid var(--fr-rule); }
 .prose .quick-links { padding: 0; margin-block: 1rem 1.25rem; }
+.prose > .quick-links:last-child { margin-bottom: 0; }
 .quick-links li { border-bottom: 1px solid var(--fr-rule); }
 .prose .quick-links li + li { margin-top: 0; }
 .reading-page .quick-links a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3rem; padding-block: .5rem; color: var(--fr-ink); font-weight: 600; text-decoration: none; }
@@ -350,10 +363,6 @@ html:not(.js) .suggest-form > .frs-msg { display: none; }
   .guide-rail ul ul { padding-left: 0; }
   .reading .guide-rail ul ul a { padding-left: .9rem; }
 }
-@media (max-width: 60em) {
-  .channels { flex-direction: column; align-items: flex-start; gap: 1rem; }
-  .channels .text-link { white-space: normal; }
-}
 @media (max-width: 900px) {
   :root { --gutter: 1.375rem; }
   .section-intro { grid-template-columns: minmax(0, 1fr); row-gap: .4rem; }
@@ -394,10 +403,11 @@ html:not(.js) .suggest-form > .frs-msg { display: none; }
   .home-page .category-list a { min-height: 4.25rem; }
   .story-grid { grid-template-columns: minmax(0, 1fr); }
   .story-grid > div:first-child { padding-inline-end: 0; }
+  .channels { grid-template-columns: minmax(0, 1fr); row-gap: 1rem; }
+  .channels > div { padding-inline-end: 0; }
   .text-link { min-height: 2.75rem; }
   .fr-footer nav { gap: 0 1.3rem; }
   .fr-footer nav a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0; }
-  .reading-heading { margin-bottom: 1.5rem; padding-bottom: 1.25rem; }
   .suggest-form { padding: 1.1rem 1rem 1.2rem; }
 }
 @media (max-width: 520px) {
