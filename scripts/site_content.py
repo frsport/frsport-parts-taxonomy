@@ -32,26 +32,34 @@ def site_header(active="", skip_target="main-content", browse_url="/#categories"
     return f"""<a class="skip-to-main" href="#{escape(skip_target)}">Skip to content</a>
 <header class="fr-header"><div class="shell">
 <a class="fr-brand" href="/">{wordmark()}<span class="brand-title">Parts Taxonomy</span></a>
-<nav aria-label="Main navigation">
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
+<div class="site-menu" id="site-menu"><nav aria-label="Main navigation">
 {link(browse_url, 'Browse parts', 'explorer')}{link('/search/', 'Search', 'search')}{link('/guide/', 'How to use', 'guide')}{link('/about/', 'About', 'about')}{link('/suggest/', 'Suggest a change', 'suggest')}
-</nav><a class="get-data" href="/releases/#downloads">Get the data <span aria-hidden="true">↓</span></a>
+</nav><a class="get-data" href="/releases/#downloads">Get the data <span aria-hidden="true">↓</span></a></div>
 </div></header>"""
 
 
 def site_footer(version):
     return f"""<footer class="fr-footer"><div class="shell footer-grid">
-<div><a class="fr-brand" href="/">{wordmark()}<span class="brand-title">Parts Taxonomy</span></a>
-<p>Published by <a href="https://frsport.com">FR SPORT</a> · <a href="/releases/">Release {escape(version)}</a></p></div>
+<a class="fr-brand" href="/">{wordmark()}<span class="brand-title">Parts Taxonomy</span></a>
 <nav aria-label="Footer navigation">
-<a href="/faq/">FAQ</a><a href="/contribute/">Contribute</a><a href="/license/">License &amp; attribution</a><a href="{REPO}">GitHub ↗</a>
-</nav></div></footer>"""
+<a href="/faq/">FAQ</a><a href="/contribute/">Contribute</a><a href="/license/">License &amp; attribution</a><a href="{REPO}">GitHub <span aria-hidden="true">↗</span></a>
+</nav>
+<p class="footer-meta">Published by <a href="https://frsport.com">FR SPORT</a> · <a href="/releases/">Release {escape(version)}</a></p>
+</div></footer>"""
 
 
-def layout(title, body, desc, *, version, active="", main_class="w", browse_url="/#categories"):
+# Added to every page head: marks JavaScript as available before first paint, so the
+# compact menu never flashes open on small screens. /assets/site.js runs the menu.
+HEAD_SCRIPTS = ('<script>document.documentElement.classList.add("js")</script>'
+                '<script src="/assets/site.js" defer></script>')
+
+
+def layout(title, body, desc, *, version, active="", main_class="w", browse_url="/#categories", head_extra=""):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)}</title><meta name="description" content="{escape(desc or title)}">
-<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/content.css">
+<title>{escape(title)}</title><meta name="description" content="{escape(desc or title)}">{head_extra}
+<link rel="stylesheet" href="/assets/content.css">{HEAD_SCRIPTS}
 <link rel="icon" href="/assets/thumbnailSq2.png" type="image/png" sizes="200x200">
 <link rel="apple-touch-icon" href="/assets/thumbnailSq2.png">
 <meta property="og:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
@@ -114,12 +122,7 @@ def homepage(context, terms, categories):
     <a class="release-tag" href="/releases/"><span aria-hidden="true"></span>Public release <b>{version}</b></a>
     <h1 id="home-title">Parts<br>Taxonomy</h1>
     <p>A free field guide to the names people use at the parts counter. Find a part, see what else it’s called, and use the same name in your shop.</p>
-    <form class="part-search" action="/search/" method="get" role="search">
-      <span class="glass" aria-hidden="true"></span>
-      <label class="visually-hidden" for="part-query">Search part names and synonyms</label>
-      <input id="part-query" type="search" name="q" placeholder="Search part names" required>
-      <button type="submit">Search <span aria-hidden="true">→</span></button>
-    </form>
+    {search_form()}
     <div class="suggested"><span>Try</span> <a href="/search/?q=brake+pads">brake pads</a>
     <a href="/search/?q=alternator">alternator</a> <a href="/search/?q=CAI">CAI</a></div>
   </div>
@@ -165,3 +168,50 @@ def reading_page(slug, title, description, article):
   <article class="prose" aria-label="{escape(title)}">{article}</article>
   <aside class="guide-rail"><nav aria-label="Project guides"><h2>Project guides</h2>{"".join(links)}</nav></aside>
 </div>"""
+
+
+def search_form(field_id="part-query", placeholder="Search part names"):
+    """The site search box (home page and the 404 page)."""
+    return f"""<form class="part-search" action="/search/" method="get" role="search">
+      <span class="glass" aria-hidden="true"></span>
+      <label class="visually-hidden" for="{escape(field_id)}">Search part names and synonyms</label>
+      <input id="{escape(field_id)}" type="search" name="q" placeholder="{escape(placeholder)}" required>
+      <button type="submit">Search <span aria-hidden="true">→</span></button>
+    </form>"""
+
+
+def notfound_page():
+    return f"""
+<div class="reading shell single">
+  <div class="reading-heading"><p class="eyebrow">Error 404</p>
+  <h1>Page not found</h1>
+  <p>This page doesn’t exist. If you followed a link to a part, search for it by name. Retired part IDs point to the part that replaced them.</p></div>
+  <div class="notfound-tools">
+    {search_form("notfound-query", "Search part names, synonyms or IDs")}
+    <ul class="quick-links">
+      <li><a href="/explorer/">Browse all categories <span aria-hidden="true">→</span></a></li>
+      <li><a href="/">Go to the homepage <span aria-hidden="true">→</span></a></li>
+      <li><a href="/suggest/">Report a broken link <span aria-hidden="true">→</span></a></li>
+    </ul>
+  </div>
+</div>"""
+
+
+SUGGEST_LEAD = ("Spot a missing part, a wrong name, a missing synonym or a bad mapping? "
+                "Tell us. Use the words mechanics and enthusiasts use.")
+
+
+def suggest_article():
+    return f"""
+<p>If you are classifying a product and the right term is not here, open the closest term and click
+<strong>Missing term</strong>. Tag the product with that closest term for now, send the name you need plus
+the product title or SKU, and keep going. The review panel adds the term; catalog bots later use the
+reassign list in <code>data/reassign-queue.jsonl</code> to move the product. Nothing is written to the
+store from this site.</p>
+<div id="frs-suggest" class="suggest-form"><noscript><p class="form-note">Turn on JavaScript to use this form, or use one of the GitHub links below.</p></noscript></div>
+<h2>Prefer GitHub?</h2>
+<ul>
+  <li><a href="{REPO}/issues/new?template=synonym-or-rename.md">Suggest a synonym or rename</a></li>
+  <li><a href="{REPO}/issues/new?template=new-term.md">Propose a new term</a></li>
+  <li><a href="{REPO}/issues/new">Report a filing or mapping mistake</a></li>
+</ul>"""

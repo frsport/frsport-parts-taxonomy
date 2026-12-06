@@ -17,13 +17,15 @@
   function addLinks() {
     if (location.pathname.indexOf('/suggest') === 0) return;
     var nav = document.querySelector('header nav') || document.querySelector('header .w') || document.querySelector('header');
-    if (nav && !document.getElementById('frs-suggest-nav')) {
+    // The site header already links to /suggest/; only add a link to older pages without one.
+    if (nav && !document.getElementById('frs-suggest-nav') && !nav.querySelector('a[href^="/suggest"]')) {
       var a = el('a', { id: 'frs-suggest-nav', href: suggestUrl(), text: 'Suggest a change' });
       a.style.marginLeft = '14px';
       nav.appendChild(a);
     }
     var h1 = document.querySelector('h1');
-    if (TERM && h1 && !document.getElementById('frs-suggest-btn')) {
+    // Term pages built by scripts/explorer_details.py already carry these links (.detail-feedback).
+    if (TERM && h1 && !document.getElementById('frs-suggest-btn') && !document.querySelector('.detail-feedback')) {
       var wrap = el('div', { id: 'frs-suggest-actions' });
       wrap.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px';
       var b = el('a', { id: 'frs-suggest-btn', href: suggestUrl(), text: 'Suggest a change / report an issue' });
@@ -44,13 +46,19 @@
     var root = document.getElementById('frs-suggest');
     if (!root) return;
     var params = new URLSearchParams(location.search);
-    var msg = el('p', { id: 'frs-msg', role: 'status' });
+    var msg = el('p', { id: 'frs-msg', role: 'status', 'class': 'frs-msg' });
     var step1 = el('div'), step2 = el('div');
     root.appendChild(msg); root.appendChild(step1); root.appendChild(step2);
-    function say(t, bad) { msg.textContent = t || ''; msg.style.color = bad ? '#b00020' : '#1a6b2a'; }
-    var inp = 'width:100%;max-width:560px;font-size:1rem;padding:10px;border:2px solid #e3e6ea;border-radius:8px;margin:4px 0 12px;display:block';
-    function field(label, node) { var l = el('label', { text: label }); l.style.fontWeight = '600'; var w = el('div'); w.appendChild(l); node.style.cssText = inp; w.appendChild(node); return w; }
-    function btn(text) { var b = el('button', { type: 'button', text: text }); b.style.cssText = 'padding:10px 18px;border:0;border-radius:8px;background:#d71920;color:#fff;font-weight:700;font-size:1rem;cursor:pointer'; return b; }
+    // kind: 'error', 'ok' or 'note' (styled in /assets/content.css)
+    function say(t, bad, kind) { msg.textContent = t || ''; msg.className = 'frs-msg is-' + (kind || (bad ? 'error' : 'ok')); }
+    var fieldCount = 0;
+    function field(label, node) {
+      var id = 'frs-field-' + (++fieldCount);
+      node.id = id;
+      var l = el('label', { text: label, 'for': id }); var w = el('div', { 'class': 'frs-field' });
+      w.appendChild(l); w.appendChild(node); return w;
+    }
+    function btn(text) { return el('button', { type: 'button', text: text, 'class': 'frs-btn' }); }
 
     var cfg = { turnstile_sitekey: null };
     var tsToken = '';
@@ -139,7 +147,7 @@
     fetch('/api/config').then(function (r) { return r.json(); }).then(function (c) { cfg = c; return fetch('/api/me', { credentials: 'same-origin' }); })
       .then(function (r) { return r.json(); }).then(function (m) {
         if (m.verified) { say('Signed in as ' + m.email + '.'); showProposalStep(); } else showEmailStep();
-      }).catch(function () { say('The suggestion form is not available right now. You can open an issue on GitHub instead.', true); });
+      }).catch(function () { say('The online form is not available right now. Use one of the GitHub links below instead.', false, 'note'); });
   }
   function init() { addLinks(); form(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

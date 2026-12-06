@@ -4,7 +4,8 @@ Writes only under ./site/ (build output, not committed). No network."""
 import json, html, pathlib, shutil, collections
 from build_explorer import build_explorer
 from content_pages import content_pages
-from site_content import homepage, layout, reading_page, release_context
+from site_content import (SUGGEST_LEAD, homepage, layout, notfound_page, reading_page,
+                          release_context, suggest_article)
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 OUT = ROOT / 'site'
@@ -160,8 +161,15 @@ shutil.copy(DATA / 'terms.json', OUT / 'data/terms.json')
 shutil.copy(DATA / 'categories.json', OUT / 'data/categories.json')
 shutil.copy(ROOT / 'LICENSE', OUT / 'data/LICENSE.txt')
 
-w('404.html', page('Page not found | FR SPORT Parts Taxonomy',
-                   '<h1>Page not found</h1><p><a href="/">Go to the homepage</a> or <a href="/search/">search for a part</a>.</p>', 0))
+w('404.html', layout('Page not found | FR SPORT Parts Taxonomy', notfound_page(),
+                     'This page does not exist. Search the FR SPORT Parts Taxonomy or browse its categories.',
+                     version=T['version'], main_class='reading-page', browse_url='/explorer/'))
+# Suggest page frame; contrib/widget/suggest.js adds the form inside #frs-suggest.
+w('suggest/index.html', layout('Suggest a change | FR SPORT Parts Taxonomy',
+                               reading_page('suggest', 'Suggest a change', SUGGEST_LEAD, suggest_article()),
+                               'Suggest a change to the FR SPORT Parts Taxonomy.', version=T['version'],
+                               active='suggest', main_class='reading-page', browse_url='/explorer/',
+                               head_extra='<meta name="robots" content="noindex">'))
 w('robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://taxonomy.frsport.com/sitemap.xml\n')
 urls = ['', 'explorer/', 'search/', 'suggest/']
 urls += [f'{slug}/' for slug in guides]

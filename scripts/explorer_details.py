@@ -37,8 +37,9 @@ def quantity(n, singular, plural=None):
     return f'{n:,} {noun}'
 
 
-def section(title, content):
-    return f'<section class="detail-section"><h2>{escape(title)}</h2>{content}</section>'
+def section(title, content, count=None):
+    counter = f' <span class="section-count">{count:,}</span>' if count else ''
+    return f'<section class="detail-section"><h2>{escape(title)}{counter}</h2>{content}</section>'
 
 
 def breadcrumbs(node, ancestors):
@@ -49,13 +50,23 @@ def breadcrumbs(node, ancestors):
     return '<nav aria-label="Breadcrumb" class="detail-crumbs"><ol>' + ''.join(parts) + '</ol></nav>'
 
 
-def copy_actions(node, ancestors):
+def toolbar(node, ancestors, term):
+    """Copy buttons (shown by explorer.js) and, on part types, the feedback links."""
     path = ' > '.join(item['name'] for item in [*ancestors, node])
     actions = [('id', 'Copy ID', node['id']), ('path', 'Copy path', path), ('link', 'Copy link', node_href(node))]
     buttons = ''.join(f'<button type="button" data-copy="{kind}" value="{escape(value)}">{title}</button>'
                       for kind, title, value in actions)
-    return (f'<div class="detail-actions" role="group" aria-label="Copy entry details" hidden>{buttons}'
+    copy = (f'<div class="detail-actions" role="group" aria-label="Copy entry details" hidden>{buttons}'
             '<span class="copy-status" role="status" aria-live="polite"></span></div>')
+    feedback = ''
+    if term:
+        query = f'term={quote(node["id"], safe="")}&amp;name={quote(node["name"], safe="")}'
+        feedback = ('<div class="detail-feedback" role="group" aria-label="Feedback on this part type">'
+                    f'<a class="action-link" id="frs-suggest-btn" href="/suggest/?{query}">Suggest a change</a>'
+                    f'<a class="action-link" id="frs-missing-btn" href="/suggest/?{query}&amp;kind=missing" '
+                    'title="Keep going: park this product on this closest term and tell us the name you need.">'
+                    'Missing term</a></div>')
+    return f'<div class="detail-toolbar">{copy}{feedback}</div>'
 
 
 def child_links(children, counts):
@@ -68,21 +79,25 @@ def child_links(children, counts):
     return '<ul class="detail-children">' + ''.join(items) + '</ul>'
 
 
-def landing_html(roots, counts):
+def landing_html(roots, counts, title='Parts explorer'):
     n_terms = sum(counts.get(root['id'], 0) for root in roots)
+    searching = title.startswith('Search')
+    lead = ('Type a part name, synonym or ID in the search box. Matching part types appear here.' if searching else
+            'Choose a category to browse its part types, or search for a part by name or synonym.')
     return (
-        '<div class="detail-heading"><h1>Parts explorer</h1>'
+        f'<div class="detail-heading"><p class="detail-kind">{"Search" if searching else "Explorer"}</p>'
+        f'<h1 data-title="{escape(title)}">{escape(title)}</h1>'
         f'<p class="detail-meta">{quantity(len(roots), "category", "categories")} · '
         f'{quantity(n_terms, "part type")}</p>'
-        '<p class="detail-description">Choose a category to browse its part types, '
-        'or search for a part by name or synonym.</p></div>'
-        + section('Categories', child_links(roots, counts))
+        f'<p class="detail-description">{lead}</p></div>'
+        '<section class="detail-section search-results-main" id="search-results" hidden></section>'
+        '<div id="landing-browse">' + section('Categories', child_links(roots, counts), len(roots)) + '</div>'
     )
 
 
-def fields(rows):
+def fields(rows, css='detail-fields'):
     items = ''.join(f'<div><dt>{escape(name)}</dt><dd>{value}</dd></div>' for name, value in rows)
-    return f'<dl class="detail-fields">{items}</dl>'
+    return f'<dl class="{css}">{items}</dl>'
 
 
 def present(value):
@@ -226,31 +241,82 @@ def node_mappings(node, sidecar_mappings):
     return groups
 
 
+PROVENANCE = ('source', 'source_url', 'url', 'taxonomy_version', 'version', 'source_date', 'date')
+
+
+def path_segments(path):
+    if isinstance(path, list):
+        return [str(part).strip() for part in path if present(part)]
+    return [part.strip() for part in re.split(r'\s+[>›]\s+', str(path)) if part.strip()]
+
+
+def safe_url(text):
+    try:
+        parsed = urlsplit(text)
+    except ValueError:
+        return None
+    if (parsed.scheme in ('http', 'https') and parsed.hostname and not parsed.username
+            and not parsed.password and not any(c.isspace() or c == '\\' for c in text)):
+        return parsed
+    return None
+
+
+def provenance_html(data):
+    items = []
+    source, url = data.get('source'), data.get('source_url') or data.get('url')
+    parsed = safe_url(url) if isinstance(url, str) else None
+    if present(source) and parsed:
+        items.append(f'Source: <a href="{escape(url)}">{escape(str(source))}</a>')
+    elif present(source):
+        items.append(f'Source: {escape(str(source))}')
+    elif parsed:
+        host = parsed.hostname.removeprefix('www.')
+        items.append(f'Source: <a href="{escape(url)}">{escape(host)}</a>')
+    for key in ('taxonomy_version', 'version'):
+        if present(data.get(key)):
+            items.append(f'{escape(label(key))}: {escape(str(data[key]))}')
+    for key in ('source_date', 'date'):
+        if present(data.get(key)):
+            items.append(escape(str(data[key])))
+    if not items:
+        return ''
+    return '<p class="mapping-source">' + ''.join(f'<span>{item}</span>' for item in items) + '</p>'
+
+
 def mapping_html(provider, record, metadata):
     if not isinstance(record, dict):
         record = {'value': record}
     data = {**metadata, **record}
     # The provider is the card heading, and the current FRS node is already identified.
-    omit = {'provider', 'marketplace', 'supplier', 'frs_id', 'frs_term_id'}
-    path = data.get('path')
+    omit = {'provider', 'marketplace', 'supplier', 'frs_id', 'frs_term_id', 'path', *PROVENANCE}
     parts = []
-    if present(path):
-        path_text = ' › '.join(map(str, path)) if isinstance(path, list) else str(path)
-        parts.append(f'<p class="mapping-path">{escape(path_text)}</p>')
-        omit.add('path')
+    segments = path_segments(data['path']) if present(data.get('path')) else []
+    if segments:
+        trail = ''.join(f'{escape(part)}<span class="path-sep" aria-hidden="true"> › </span>' for part in segments[:-1])
+        parts.append(f'<p class="mapping-path">{trail}<strong>{escape(segments[-1])}</strong></p>')
+    named = {part.casefold() for part in segments}
+    rows = []
+    for key, value in data.items():
+        if key in omit or not present(value):
+            continue
+        if key == 'category_id' and value == data.get('id'):
+            continue
+        if key in ('branch', 'category', 'subcategory', 'name', 'category_name') and str(value).casefold() in named:
+            continue
+        rows.append((label(key), display_value(value, key)))
+    if rows:
+        parts.append(fields(rows, 'mapping-facts'))
     if provider == 'shopify':
         short_id, release = data.get('id'), data.get('version')
         if (isinstance(short_id, str) and re.fullmatch(r'[a-z]{2}(?:-[0-9]+)*', short_id)
                 and isinstance(release, str) and re.fullmatch(r'[0-9]{4}-(?:0[1-9]|1[0-2])', release)):
             url = f'https://shopify.github.io/product-taxonomy/releases/{release}/?categoryId={short_id}'
             parts.append(f'<p class="mapping-link"><a href="{url}">View this category on Shopify</a></p>')
-    rows = [(label(k), display_value(v, k)) for k, v in data.items() if k not in omit and present(v)]
-    if rows:
-        parts.append(fields(rows))
+    parts.append(provenance_html(data))
     return ''.join(parts)
 
 
-def mappings_html(node, metadata, sidecar_mappings):
+def mappings_html(node, metadata, sidecar_mappings, term=True):
     marketplaces, suppliers = [], []
     for provider, records in node_mappings(node, sidecar_mappings).items():
         title = LABELS.get(provider, label(provider))
@@ -259,13 +325,15 @@ def mappings_html(node, metadata, sidecar_mappings):
         card = f'<article class="detail-mapping"><h3>{escape(title)}</h3>{values}</article>'
         (suppliers if provider in SUPPLIERS else marketplaces).append(card)
     cards = '<div class="detail-mappings">{}</div>'
-    marketplace_content = (cards.format(''.join(marketplaces)) if marketplaces else
-                           '<p class="detail-empty">No marketplace mappings published.</p>')
-    body = section('Marketplace mappings', marketplace_content)
+    body = ''
+    if marketplaces:
+        body += section('Marketplace mappings', cards.format(''.join(marketplaces)), len(marketplaces))
+    elif term:
+        body += section('Marketplace mappings', '<p class="detail-empty">No marketplace mappings published.</p>')
     if suppliers:
         note = ('<p class="detail-note">Supplier matches are approximate. Check the branch '
                 'and name pattern against the part you are classifying.</p>')
-        body += section('Supplier matches', note + cards.format(''.join(suppliers)))
+        body += section('Supplier matches', note + cards.format(''.join(suppliers)), len(suppliers))
     return body
 
 
@@ -273,23 +341,28 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
     counts = counts or {}
     term = node['id'].startswith('FRS-T-')
     kind = 'Part type' if term else ('Subcategory' if ancestors else 'Category')
+    meta = f'<code class="detail-id">{escape(node["id"])}</code>'
+    if not term:
+        meta += f'<span>{quantity(counts.get(node["id"], 0), "part type")}</span>'
     heading = (f'<div class="detail-heading"><p class="detail-kind">{kind}</p><h1>{escape(node["name"])}</h1>'
-               f'<p class="detail-meta"><code class="detail-id">{escape(node["id"])}</code></p>')
+               f'<p class="detail-meta">{meta}</p>')
     for key in ('definition', 'description'):
         if present(node.get(key)) and (key == 'definition' or node[key] != node.get('definition')):
             content = display_value(node[key])
             heading += f'<div class="detail-description">{content}</div>'
-    body = breadcrumbs(node, ancestors) + heading + copy_actions(node, ancestors) + '</div>'
+    body = breadcrumbs(node, ancestors) + heading + toolbar(node, ancestors, term) + '</div>'
     if not term:
         title = 'Part types' if ancestors else 'Subcategories'
         links = child_links(children, counts) if children else '<p class="detail-empty">No entries listed.</p>'
-        body += section(f'{title} ({len(children):,})', links)
+        body += section(title, links, len(children))
     entries = node.get('synonyms') or []
     general = [e for e in entries if not is_brand_synonym(e)]
     brand = [e for e in entries if is_brand_synonym(e)]
     if term or general:
-        body += section('Synonyms', synonyms_html(general))
+        body += section('Synonyms', synonyms_html(general), len(general))
     if brand:
-        body += section('Brand names', synonyms_html(brand))
-    body += section('Attributes', attributes_html(node))
-    return body + mappings_html(node, mapping_metadata or {}, sidecar_mappings or {})
+        body += section('Brand names', synonyms_html(brand), len(brand))
+    attributes = attributes_html(node)
+    if term or 'detail-empty' not in attributes:
+        body += section('Attributes', attributes)
+    return body + mappings_html(node, mapping_metadata or {}, sidecar_mappings or {}, term)

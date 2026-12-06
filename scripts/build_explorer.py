@@ -54,12 +54,12 @@ def explorer_tree(terms, categories):
     return nodes, children, parents, counts
 
 
-def site_frame(version):
+def site_frame(version, active='explorer'):
     """Use the content site's frame when the shared templates are installed."""
     if (ASSETS / 'site_content.py').is_file():
-        from site_content import site_footer, site_header
-        return (site_header(active='explorer', skip_target='node-detail', browse_url='/explorer/'),
-                site_footer(version), '<link rel="stylesheet" href="/assets/content.css">')
+        from site_content import HEAD_SCRIPTS, site_footer, site_header
+        return (site_header(active=active, skip_target='node-detail', browse_url='/explorer/'),
+                site_footer(version), '<link rel="stylesheet" href="/assets/content.css">' + HEAD_SCRIPTS)
     header = f'''<a class="skip-link" href="#node-detail">Skip to details</a>
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="/"><img class="fr-logo" src="/assets/frsport_rect_logo.svg" width="198" height="27" alt="FR SPORT"><span>Parts Taxonomy</span></a>
@@ -79,7 +79,7 @@ def shell(title, description, frame, detail, root_links):
 <meta property="og:image:width" content="200"><meta property="og:image:height" content="200">
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
 <link rel="stylesheet" href="/explorer/explorer.css">{frame_style}<script defer src="/explorer/explorer.js"></script></head>
-<body>{header}
+<body class="explorer-page">{header}
 <div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">
 <details open id="explorer-sidebar"><summary>Browse &amp; search</summary><div class="browser-head"><h2>Taxonomy explorer</h2>
 <form id="explorer-search-form" role="search" action="/search/">
@@ -156,10 +156,10 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     root_links = '<ul class="tree-list">' + ''.join(
         f'<li class="tree-row"><a class="tree-link" href="{node_href(node)}">{escape(node["name"])}</a></li>'
         for node in roots) + '</ul>'
-    landing = landing_html(roots, counts)
     for route, title in [('explorer', 'Parts explorer'), ('search', 'Search part types')]:
+        route_frame = frame if route == 'explorer' else site_frame(terms_data['version'], active=route)
         write(f'{route}/index.html', shell(title, 'Browse the FR SPORT parts tree or search by name, synonym or ID.',
-                                           frame, landing, root_links))
+                                           route_frame, landing_html(roots, counts, title), root_links))
     for filename in ('explorer.js', 'explorer.css'):
         write(f'explorer/{filename}', (ASSETS / filename).read_text())
 

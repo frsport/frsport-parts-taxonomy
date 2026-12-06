@@ -192,8 +192,67 @@
     if (!matches.length) nav.append(el('p', 'search-empty', 'Try a shorter name, another spelling, or a part ID.'));
   }
 
+  // On the explorer and search landings, results fill the main pane; on a part page they stay in the sidebar.
+  function mainResults() {
+    return activeId ? null : detail.querySelector('#search-results');
+  }
+
+  function renderMain(main, query) {
+    document.body.classList.toggle('main-search', Boolean(main && query));
+    if (!main) return;
+    const title = detail.querySelector('h1');
+    const browse = detail.querySelector('#landing-browse');
+    const pageTitle = title?.dataset.title || 'Parts explorer';
+    for (const intro of detail.querySelectorAll('.detail-heading .detail-meta, .detail-heading .detail-description')) {
+      intro.hidden = Boolean(query);
+    }
+    if (!query) {
+      main.hidden = true;
+      if (browse) browse.hidden = false;
+      if (title) title.textContent = pageTitle;
+      document.title = `${pageTitle} | FR SPORT Parts Taxonomy`;
+      return;
+    }
+    matches = findMatches(normalize(query));
+    if (title) title.textContent = `Results for “${query}”`;
+    document.title = `Results for ${query} | FR SPORT Parts Taxonomy`;
+    if (browse) browse.hidden = true;
+    main.hidden = false;
+    let count = main.querySelector('.search-count');
+    if (!count) {
+      count = el('p', 'search-count');
+      count.setAttribute('role', 'status');
+      main.append(count);
+    }
+    count.textContent = `${matches.length.toLocaleString()} ${matches.length === 1 ? 'match' : 'matches'}`;
+    const list = el('ul', 'result-cards');
+    for (const { entry, alias } of matches.slice(0, resultLimit)) {
+      const item = el('li');
+      const link = nodeLink(entry.node, 'result-card');
+      link.append(el('span', 'result-name', entry.node.name));
+      link.append(el('span', 'result-path', entry.path || 'Top category'));
+      if (alias && alias !== entry.node.id) link.append(el('span', 'result-match', `Matches “${alias}”`));
+      item.append(link);
+      list.append(item);
+    }
+    const extras = [list];
+    if (resultLimit < matches.length) {
+      const more = el('button', 'show-more', `Show ${Math.min(pageSize, matches.length - resultLimit)} more`);
+      more.type = 'button';
+      extras.push(more);
+    }
+    if (!matches.length) extras.push(el('p', 'search-empty', 'Try a shorter name, another spelling, or a part ID.'));
+    main.replaceChildren(count, ...extras);
+  }
+
+  function firstResult() {
+    return (mainResults()?.querySelector('a') || nav.querySelector('a'));
+  }
+
   function renderNav() {
-    const searching = Boolean(search.value.trim());
+    const main = mainResults();
+    const query = search.value.trim();
+    const searching = Boolean(query) && !main;
     if (clear) clear.hidden = !search.value;
     if (heading) heading.textContent = searching ? 'Search results' : 'Browse categories';
     if (searching) {
@@ -205,6 +264,7 @@
       status.textContent = `${count} top ${count === 1 ? 'category' : 'categories'}`;
       nav.replaceChildren(treeList(null));
     }
+    renderMain(main, query);
   }
 
   function writeQuery(url) {
@@ -352,7 +412,7 @@
     search.addEventListener('input', searchChanged);
     search.form?.addEventListener('submit', event => {
       event.preventDefault();
-      nav.querySelector('a')?.focus();
+      firstResult()?.focus();
     });
     clear?.addEventListener('click', () => {
       search.value = '';
@@ -362,7 +422,7 @@
     search.addEventListener('keydown', event => {
       if (event.key === 'ArrowDown') {
         event.preventDefault();
-        nav.querySelector('a')?.focus();
+        firstResult()?.focus();
       } else if (event.key === 'Escape' && search.value) {
         event.preventDefault();
         search.value = '';
@@ -378,6 +438,13 @@
         renderResults();
         nav.querySelectorAll('.search-result')[previous]?.focus();
       }
+    });
+    detail.addEventListener('click', event => {
+      if (!event.target.closest('.search-results-main .show-more')) return;
+      const previous = resultLimit;
+      resultLimit += pageSize;
+      renderMain(mainResults(), search.value.trim());
+      detail.querySelectorAll('.result-card')[previous]?.focus();
     });
     nav.addEventListener('focusin', event => showRow(event.target));
     sidebar?.addEventListener('toggle', () => { if (sidebar.open) showCurrentRow(); });
