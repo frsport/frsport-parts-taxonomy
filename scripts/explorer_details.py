@@ -298,7 +298,7 @@ def mapping_parts(provider, record, metadata):
     parts = []
     segments = path_segments(data['path']) if present(data.get('path')) else []
     if segments:
-        trail = ''.join(f'{escape(part)}<span class="path-sep" aria-hidden="true"> › </span>' for part in segments[:-1])
+        trail = ''.join(f'{escape(part)}<span class="path-sep" aria-hidden="true">&nbsp;› </span>' for part in segments[:-1])
         parts.append(f'<p class="mapping-path">{trail}<strong>{escape(segments[-1])}</strong></p>')
     named = {part.casefold() for part in segments}
     rows = []

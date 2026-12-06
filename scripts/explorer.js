@@ -81,7 +81,7 @@
       const parentId = canonical(node.parent_id)?.id || null;
       if (!children.has(parentId)) children.set(parentId, []);
       children.get(parentId).push(node);
-      const path = parents(node).map(parent => parent.name).join(' › ');
+      const path = parents(node).map(parent => parent.name).join('\u00a0› ');
       entries.set(node.id, { node, name: normalize(node.name), path, words: new Map() });
     }
     for (const list of children.values()) list.sort((a, b) => collator.compare(a.name, b.name));
@@ -320,15 +320,27 @@
     if (sidebar) sidebar.open = !smallScreen.matches || !activeId;
   }
 
+  // The part of the scrolling list a row can sit in without being covered: below the sticky head and its
+  // fade on wide screens, and above the fade at the foot of the list. The margins leave room for focus rings.
+  function visibleBand(viewport) {
+    const bounds = viewport.getBoundingClientRect();
+    const wide = !smallScreen.matches;
+    const top = wide && panelHead ? panelHead.getBoundingClientRect().bottom + 18 : bounds.top + 6;
+    return { top, bottom: bounds.bottom - (wide ? 38 : 30) };
+  }
+
+  function setScrollPadding() {
+    if (panel && panelHead) panel.style.scrollPaddingTop = `${panelHead.offsetHeight + 18}px`;
+  }
+
   function showRow(row) {
     if (!row || (sidebar && !sidebar.open)) return;
     const viewport = smallScreen.matches ? nav : panel;
     if (!viewport) return;
-    const bounds = viewport.getBoundingClientRect();
-    const top = !smallScreen.matches && panelHead ? panelHead.getBoundingClientRect().bottom : bounds.top;
+    const { top, bottom } = visibleBand(viewport);
     const item = row.getBoundingClientRect();
     if (item.top < top) viewport.scrollTop += item.top - top;
-    else if (item.bottom > bounds.bottom) viewport.scrollTop += item.bottom - bounds.bottom;
+    else if (item.bottom > bottom) viewport.scrollTop += item.bottom - bottom;
   }
 
   function showCurrentRow() {
@@ -336,9 +348,7 @@
     if (!row || (sidebar && !sidebar.open)) return;
     const viewport = smallScreen.matches ? nav : panel;
     if (!viewport) return;
-    const bounds = viewport.getBoundingClientRect();
-    const top = !smallScreen.matches && panelHead ? panelHead.getBoundingClientRect().bottom : bounds.top;
-    const bottom = bounds.bottom - 32; // clear of the fade at the foot of the list
+    const { top, bottom } = visibleBand(viewport);
     const item = row.getBoundingClientRect();
     if (item.top >= top && item.bottom <= bottom) return;
     const parentRow = row.closest('li')?.parentElement?.closest('li')?.querySelector('.tree-row');
@@ -366,17 +376,36 @@
     const feedback = actions.querySelector('.copy-status');
     const labels = { id: 'ID', path: 'Path', link: 'Link' };
     let latest = 0;
+    let copied = null;
+    function resetCopied() {
+      if (!copied) return;
+      clearTimeout(copied.timer);
+      copied.button.textContent = copied.text;
+      copied.button.style.minWidth = '';
+      copied = null;
+    }
     actions.addEventListener('click', async event => {
       const button = event.target.closest('button[data-copy]');
       if (!button) return;
       const action = ++latest;
       const label = labels[button.dataset.copy];
       const value = button.dataset.copy === 'link' ? new URL(button.value, location.href).href : button.value;
+      resetCopied();
       actions.querySelector('.copy-manual')?.remove();
+      feedback.classList.remove('is-visible');
       feedback.textContent = '';
       try {
         await navigator.clipboard.writeText(value);
-        if (latest === action) feedback.textContent = `${label} copied.`;
+        if (latest !== action) return;
+        // Keep the button's width, so nothing in the row moves.
+        copied = { button, text: button.textContent };
+        button.style.minWidth = `${button.getBoundingClientRect().width}px`;
+        button.textContent = 'Copied';
+        feedback.textContent = `${label} copied.`;
+        copied.timer = setTimeout(() => {
+          resetCopied();
+          if (latest === action) feedback.textContent = '';
+        }, 2000);
       } catch {
         if (latest !== action || !actions.isConnected) return;
         const field = el('input', 'copy-manual');
@@ -384,6 +413,8 @@
         field.value = value;
         field.setAttribute('aria-label', `${label} to copy`);
         actions.append(field);
+        actions.append(feedback);
+        feedback.classList.add('is-visible');
         feedback.textContent = 'Use your device’s Copy command on the selected text.';
         field.focus();
         field.select();
@@ -561,6 +592,7 @@
       prepare((await response.json()).nodes);
     } catch {
       document.documentElement.classList.remove('has-query');
+      nav.classList.add('is-ready');
       byId.clear();
       children.clear();
       entries.clear();
@@ -576,10 +608,13 @@
       return;
     }
     bind();
+    setScrollPadding();
+    addEventListener('resize', setScrollPadding);
     revealActive();
     renderNav();
     if (search.value !== (params.get('q') || '')) replaceQuery();
     showCurrentRow();
+    nav.classList.add('is-ready');
     const requestedId = !activeId && params.get('node');
     if (requestedId) {
       const node = canonical(requestedId.toUpperCase());

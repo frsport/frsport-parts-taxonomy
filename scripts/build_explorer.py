@@ -4,12 +4,19 @@ from collections import Counter, defaultdict
 from html import escape
 from pathlib import Path
 import re
+import unicodedata
 
 from explorer_mappings import public_mapping_rows
 from explorer_details import detail_html, landing_html, node_href, synonym_text
 
 
 ASSETS = Path(__file__).resolve().parent
+
+
+def name_key(name):
+    """Sort names the way explorer.js does (Intl.Collator, numeric, base sensitivity): 3-Way before 12V."""
+    text = ''.join(c for c in unicodedata.normalize('NFKD', name) if not unicodedata.combining(c)).casefold()
+    return [int(part) if i % 2 else part for i, part in enumerate(re.split(r'([0-9]+)', text))]
 
 
 def category_ref(term, current_key, legacy_key):
@@ -50,8 +57,21 @@ def explorer_tree(terms, categories):
         parents[key] = parent
         children[parent].append(node)
     for siblings in children.values():
-        siblings.sort(key=lambda n: (n['name'].casefold(), n['id']))
+        siblings.sort(key=lambda n: (name_key(n['name']), n['id']))
     return nodes, children, parents, counts
+
+
+def tree_rows(nodes, children):
+    """Top tree rows, written exactly as explorer.js renders them (collapsed)."""
+    rows = []
+    for node in nodes:
+        key, name = escape(node['id']), escape(node['name'])
+        kind = 'term' if node['id'].startswith('FRS-T-') else ('subcategory' if node.get('parent_id') else 'category')
+        marker = (f'<button class="tree-toggle" type="button" data-toggle="{key}" aria-expanded="false" '
+                  f'aria-label="Expand {name}"></button>' if children.get(node['id']) else '<span class="tree-spacer"></span>')
+        rows.append(f'<li><div class="tree-row" data-kind="{kind}">{marker}'
+                    f'<a class="tree-link" href="{node_href(node)}" data-id="{key}">{name}</a></div></li>')
+    return '<ul class="tree-list">' + ''.join(rows) + '</ul>'
 
 
 def site_frame(version, active='explorer'):
@@ -78,7 +98,7 @@ CLOSE_ON_PHONES = ('<script>if(matchMedia("(max-width: 767px)").matches)'
                    'document.getElementById("explorer-sidebar").open=false</script>')
 
 
-def shell(title, description, frame, detail, root_links, landing=False):
+def shell(title, description, frame, detail, root_links, landing=False, status=''):
     header, footer, frame_style = frame
     page_class = 'explorer-page explorer-landing' if landing else 'explorer-page'
     early = QUERY_FLAG if landing else ''
@@ -99,7 +119,7 @@ def shell(title, description, frame, detail, root_links, landing=False):
 <label class="sr-only" for="explorer-search">Search by part name, synonym or ID</label>
 <div class="search-box"><input id="explorer-search" name="q" type="search" placeholder="Part name, synonym or ID" autocomplete="off" spellcheck="false">
 <button id="explorer-clear" type="button" hidden>Clear</button></div></form></div>
-<h3 id="explorer-nav-label">Browse categories</h3><p id="explorer-status" role="status" aria-live="polite"></p>
+<h3 id="explorer-nav-label">Browse categories</h3><p id="explorer-status" role="status" aria-live="polite">{escape(status)}</p>
 <noscript><p class="detail-note">Search requires JavaScript. Browse the category links below.</p></noscript>
 <nav id="explorer-nav" aria-labelledby="explorer-nav-label">{root_links}</nav></details>{close}</aside>
 <main id="node-detail" tabindex="-1">{detail}</main></div>{footer}</body></html>'''
@@ -166,13 +186,13 @@ def build_explorer(write, terms_data, categories_data, data_dir):
         'google': {'version': terms_data.get('google_taxonomy_version'), 'source': terms_data.get('google_mapping_source')},
     }
     roots = children[None]
-    root_links = '<ul class="tree-list">' + ''.join(
-        f'<li class="tree-row"><a class="tree-link" href="{node_href(node)}">{escape(node["name"])}</a></li>'
-        for node in roots) + '</ul>'
+    root_links = tree_rows(roots, children)
+    status = f'{len(roots)} top {"category" if len(roots) == 1 else "categories"}'
     for route, title in [('explorer', 'Parts explorer'), ('search', 'Search part types')]:
         route_frame = frame if route == 'explorer' else site_frame(terms_data['version'], active=route)
         write(f'{route}/index.html', shell(title, 'Browse the FR SPORT parts tree or search by name, synonym or ID.',
-                                           route_frame, landing_html(roots, counts, title), root_links, landing=True))
+                                           route_frame, landing_html(roots, counts, title), root_links, landing=True,
+                                           status=status))
     for filename in ('explorer.js', 'explorer.css'):
         write(f'explorer/{filename}', (ASSETS / filename).read_text())
 
@@ -201,7 +221,7 @@ def build_explorer(write, terms_data, categories_data, data_dir):
             detail = detail_html(display, ancestors, children.get(key, []), counts=counts, mapping_metadata=mapping_metadata,
                                  sidecar_mappings=sidecar.get(key))
             description = node.get('definition') or node.get('description') or f'{node["name"]} in the FR SPORT Parts Taxonomy.'
-            write(path, shell(node['name'], str(description), frame, detail, root_links))
+            write(path, shell(node['name'], str(description), frame, detail, root_links, status=status))
             if key.startswith('FRS-T-'):
                 legacy_index[key] = [key, node['name'], list(synonyms), ancestors[-1]['name'], ancestors[0]['name']]
         index.append(entry)
