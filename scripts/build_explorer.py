@@ -90,8 +90,10 @@ def site_frame(version, active='explorer'):
 
 # Landing pages: on a search URL, mark the page before first paint so the landing content stays hidden
 # until explorer.js shows the results.
-QUERY_FLAG = ('<script>if((new URLSearchParams(location.search).get("q")||"").trim())'
-              'document.documentElement.classList.add("has-query")</script>')
+QUERY_FLAG = ('<script>if((new URLSearchParams(location.search).get("q")||"").trim()){'
+              'document.documentElement.classList.add("has-query");'
+              'var l=document.createElement("link");l.rel="preload";l.as="fetch";l.crossOrigin="anonymous";'
+              'l.href="/explorer/words.json";document.head.appendChild(l)}</script>')
 # Category and part type pages: on phones the browse panel starts closed. Closing it before first paint
 # keeps the page from jumping when explorer.js loads.
 CLOSE_ON_PHONES = ('<script>if(matchMedia("(max-width: 767px)").matches)'

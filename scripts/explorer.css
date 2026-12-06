@@ -317,10 +317,8 @@ html:not(.js) .tree-toggle { visibility: hidden; }
 }
 .tree-link:hover { color: var(--accent); }
 :where(.tree-row[data-kind="category"]) .tree-link { color: var(--ink); font-weight: 600; }
-.tree-link[aria-current="page"], .search-result[aria-current="page"] {
-  color: var(--accent);
-  font-weight: 600;
-}
+.tree-link[aria-current="page"] { color: var(--accent); font-weight: 600; }
+.search-result[aria-current="page"] { color: var(--accent); }
 .tree-row:has([aria-current="page"]), .search-result[aria-current="page"] {
   box-shadow: inset 3px 0 var(--accent);
   background: var(--selection);
@@ -334,6 +332,7 @@ html:not(.js) .tree-toggle { visibility: hidden; }
   text-decoration: none;
 }
 .search-result:hover { background: var(--surface-hover); }
+.search-result[aria-current="page"]:hover { background: var(--selection); }
 .result-name { font-size: var(--fs-sm); font-weight: 600; }
 .result-path, .result-match { color: var(--muted); font-size: var(--fs-xs); }
 .result-match { color: var(--text); }
@@ -578,6 +577,9 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
 
 /* Search results in the main pane (explorer and search landings) */
 .search-results-main { margin-top: 1.75rem; }
+/* A search URL shows a loading line where the match count will be, until explorer.js renders the results. */
+.search-loading { display: none; margin: 1.75rem 0 .9rem; color: var(--muted); font-size: var(--fs-sm); }
+.has-query .search-loading { display: block; }
 .search-count { margin-bottom: .9rem; color: var(--muted); font-size: var(--fs-sm); }
 .result-card .result-name { font-size: var(--fs-md); line-height: 1.3; text-wrap: balance; }
 .result-path { text-wrap: pretty; }
@@ -651,7 +653,7 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   .explorer-landing .browser-head { padding-top: 1rem; }
   #node-detail { padding: var(--page-top) var(--gutter, 1rem) 3rem; border-left: 0; scroll-margin-top: 0; }
   .detail-toolbar { justify-content: flex-start; }
-  .detail-section { margin-top: 1.9rem; }
+  .detail-section, .search-loading { margin-top: 1.9rem; }
   /* Lists of categories, part types and search results read as one divided list on phones. */
   .detail-children, .result-cards { grid-template-columns: minmax(0, 1fr); gap: 0; border-top: 1px solid var(--line); }
   .detail-children a, .result-card { min-height: 3.4rem; padding: .6rem 2rem .6rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }

@@ -109,6 +109,8 @@ def landing_html(roots, counts, title='Parts explorer'):
         f'<p class="detail-meta">{quantity(len(roots), "category", "categories")} · '
         f'{quantity(n_terms, "part type")}</p>'
         f'<p class="detail-description">{lead}</p></div>'
+        # On a search URL the loading line shows until explorer.js renders the count and the results.
+        '<p class="search-loading" role="status">Searching…</p>'
         '<section class="detail-section search-results-main" id="search-results" hidden></section>'
         f'<div id="landing-browse">{browse}</div>'
     )
