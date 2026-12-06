@@ -89,7 +89,8 @@ def child_links(children, counts):
 QUERY_TITLE = ('<script>(function(){var q=(new URLSearchParams(location.search).get("q")||"").trim();if(!q)return;'
                'var h=document.getElementById("landing-title");h.textContent="Results for \\u201c";'
                'q.split("/").forEach(function(p,i){if(i)h.append("/",document.createElement("wbr"));if(p)h.append(p)});'
-               'h.append("\\u201d");if(q.split(/[\\s/]+/).some(function(w){return w.length>12}))h.setAttribute("data-long","")'
+               'h.append("\\u201d");var n=Math.max.apply(null,q.split(/[\\s/]+/).map(function(w){return w.length}));'
+               'if(n>12){h.setAttribute("data-long","");h.style.setProperty("--word",n+2)}'
                '})()</script>')
 
 
@@ -104,7 +105,7 @@ def search_examples(roots):
     return section('Try a search', f'<div class="suggested">{chips}</div>{note}')
 
 
-def landing_html(roots, counts, title='Parts explorer'):
+def landing_html(roots, counts, title='Browse parts'):
     n_terms = sum(counts.get(root['id'], 0) for root in roots)
     searching = title.startswith('Search')
     lead = ('Type a part name, synonym or ID in the search box. Matching part types appear here.' if searching else

@@ -13,7 +13,7 @@
   const panelHead = panel?.querySelector('.browser-head');
   const clear = document.getElementById('explorer-clear');
   const heading = document.getElementById('explorer-nav-label');
-  const smallScreen = matchMedia('(max-width: 767px)');
+  const smallScreen = matchMedia('(max-width: 47.99em)');
   const root = location.pathname.replace(/(?:explorer|search|[ct]\/FRS-[CT]-\d+)\/?(?:index\.html)?$/, '');
   const pageSize = 40;
   const byId = new Map();
@@ -300,7 +300,8 @@
       nav.append(more);
     }
     if (!matches.length) nav.append(emptyState(search.value.trim(), true));
-    setRoving();
+    // Tab enters the results at the best match, not at the current page further down.
+    setRoving(list.querySelector('a[data-id]'));
   }
 
   // One row of the list takes Tab: the focused row, else the current page, else the first row.
@@ -322,7 +323,11 @@
     title.replaceChildren('Results for “');
     withBreaks(title, query);
     title.append('”');
-    title.toggleAttribute('data-long', query.split(/[\s/]+/).some(word => word.length > 12));
+    // A long word sizes the heading from the pane (see #node-detail h1[data-long]), so it stays on one line.
+    const longest = Math.max(...query.split(/[\s/]+/).map(word => word.length));
+    title.toggleAttribute('data-long', longest > 12);
+    if (longest > 12) title.style.setProperty('--word', longest + 2);
+    else title.style.removeProperty('--word');
   }
 
   function renderMain(main, query) {
@@ -330,7 +335,7 @@
     if (!main) return;
     const title = detail.querySelector('h1');
     const browse = detail.querySelector('#landing-browse');
-    const pageTitle = title?.dataset.title || 'Parts explorer';
+    const pageTitle = title?.dataset.title || 'Browse parts';
     for (const intro of detail.querySelectorAll('.detail-heading .detail-meta, .detail-heading .detail-description')) {
       intro.hidden = Boolean(query);
     }
@@ -340,6 +345,7 @@
       if (title) {
         title.textContent = pageTitle;
         title.removeAttribute('data-long');
+        title.style.removeProperty('--word');
       }
       document.title = `${pageTitle} | FR SPORT Parts Taxonomy`;
       return;
@@ -623,7 +629,8 @@
     clear?.addEventListener('click', () => {
       search.value = '';
       searchChanged();
-      search.focus();
+      // searchChanged() brings the current row back into view; a plain focus() would scroll it away again.
+      search.focus({ preventScroll: true });
     });
     search.addEventListener('keydown', event => {
       if (event.key === 'ArrowDown') {

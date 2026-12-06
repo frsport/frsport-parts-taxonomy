@@ -5,14 +5,15 @@ from html import escape
 
 
 REPO = "https://github.com/frsport/frsport-parts-taxonomy"
+# In header order. The guide rail lists each section's guides under it (see NAV_SECTIONS).
 GUIDES = {
-    "about": "About",
     "guide": "How to use",
     "suppliers": "Supplier crosswalks",
     "faq": "FAQ",
-    "releases": "Release notes",
+    "about": "About",
     "license": "License & attribution",
     "contribute": "Contribute",
+    "releases": "Release notes",
 }
 
 
@@ -166,7 +167,7 @@ def homepage(context, terms, categories):
   <a class="text-link" href="/license/">How to credit FR SPORT <span aria-hidden="true">→</span></a></div>
   <div><h2>Where does a part belong?</h2>
   <p>Name it the way you’d ask for it. Brake pads for the rear axle go under <a href="/t/FRS-T-0116/">Brake Pads</a>, with Rear as the position. A <a href="/t/FRS-T-0130/">Front Splitter</a> keeps its name because it’s a distinct component.</p>
-  <p>Browse two levels above the part. For example, you might file floor mats under Interior › Accessories › Floor Mats.</p>
+  <p>Browse two levels above the part. For example, you might file floor mats under Interior&nbsp;› Accessories&nbsp;› Floor Mats.</p>
   <a class="text-link" href="/guide/">How to use the taxonomy <span aria-hidden="true">→</span></a></div>
 </div></section>
 <section class="channels shell"><div><h2>Take it to your storefront</h2>
@@ -194,17 +195,28 @@ def reading_crumbs(slug, title):
             f'<li><span aria-current="page">{escape(GUIDES.get(slug, title))}</span></li></ol></nav>')
 
 
-def reading_page(slug, title, description, article):
-    links = []
-    for section, label in GUIDES.items():
+def guide_rail(slug):
+    """Project guides, each section's guides nested under it, as the breadcrumbs nest them."""
+    def link(section):
         current = ' aria-current="page"' if slug == section else ""
-        links.append(f'<a href="/{section}/"{current}>{escape(label)}</a>')
+        return f'<a href="/{section}/"{current}>{escape(GUIDES[section])}</a>'
+
+    groups = []
+    for section in GUIDES:
+        if section in NAV_SECTIONS:
+            continue
+        children = "".join(f"<li>{link(child)}</li>" for child in GUIDES if NAV_SECTIONS.get(child) == section)
+        groups.append(f"<li>{link(section)}{f'<ul>{children}</ul>' if children else ''}</li>")
+    return f'<nav aria-label="Project guides"><h2>Project guides</h2><ul>{"".join(groups)}</ul></nav>'
+
+
+def reading_page(slug, title, description, article):
     return f"""
 <div class="reading shell">
   <div class="reading-heading">{reading_crumbs(slug, title)}
   <h1>{keep_brand(escape(title))}</h1><p>{keep_brand(escape(description))}</p></div>
   <article class="prose" aria-label="{escape(title)}">{keep_brand(article)}</article>
-  <aside class="guide-rail"><nav aria-label="Project guides"><h2>Project guides</h2>{"".join(links)}</nav></aside>
+  <aside class="guide-rail">{guide_rail(slug)}</aside>
 </div>"""
 
 
@@ -239,16 +251,16 @@ SUGGEST_LEAD = ("Spot a missing part, a wrong name, a missing synonym or a bad m
                 "Tell us. Use the words mechanics and enthusiasts use.")
 
 
-# Arriving from a part page (?term=FRS-T-…&name=…), the page names that part before first paint and
-# puts it in the title of each GitHub issue link, so the context survives when the form is unavailable.
+# Arriving from a part page (?term=FRS-T-…&name=…), the page names that part before first paint and,
+# once the page is parsed, puts it in the title of each GitHub issue link, so the context survives when
+# the form is unavailable. One script near the top keeps the link list the article's last child.
 SUGGEST_ABOUT = ('<script>(function(){var p=new URLSearchParams(location.search),t=p.get("term")||"",'
                  'n=(p.get("name")||"").trim();if(!/^FRS-T-\\d{4,}$/.test(t))return;'
                  'var e=document.getElementById("suggest-about"),a=document.createElement("a");'
-                 'a.href="/t/"+t+"/";a.textContent=n?n+" ("+t+")":t;e.append("About: ",a);e.hidden=false})()</script>')
-SUGGEST_LINKS = ('<script>(function(){var p=new URLSearchParams(location.search),t=p.get("term")||"",'
-                 'n=(p.get("name")||"").trim();if(!/^FRS-T-\\d{4,}$/.test(t))return;'
-                 'document.querySelectorAll("#suggest-github a").forEach(function(a){var u=new URL(a.href);'
-                 'u.searchParams.set("title",(n?n+" ":"")+"("+t+")");a.href=u})})()</script>')
+                 'a.href="/t/"+t+"/";a.textContent=n?n+" ("+t+")":t;e.append("About: ",a);e.hidden=false;'
+                 'document.addEventListener("DOMContentLoaded",function(){'
+                 'document.querySelectorAll("#suggest-github a").forEach(function(l){var u=new URL(l.href);'
+                 'u.searchParams.set("title",(n?n+" ":"")+"("+t+")");l.href=u})})})()</script>')
 
 
 def suggest_article():
@@ -266,4 +278,4 @@ store from this site.</p>
   <li><a href="{REPO}/issues/new?template=synonym-or-rename.md"><span>Suggest a synonym or rename</span> <span aria-hidden="true">↗</span></a></li>
   <li><a href="{REPO}/issues/new?template=new-term.md"><span>Propose a new term</span> <span aria-hidden="true">↗</span></a></li>
   <li><a href="{REPO}/issues/new"><span>Report a filing or mapping mistake</span> <span aria-hidden="true">↗</span></a></li>
-</ul>{SUGGEST_LINKS}"""
+</ul>"""

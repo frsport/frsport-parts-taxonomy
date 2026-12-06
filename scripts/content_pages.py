@@ -103,7 +103,7 @@ def content_pages(context):
         parts = [("c", category), ("c", subcategory), ("t", example)]
         links = [f'<a href="/{kind}/{escape(item["id"])}/">{escape(item["name"])}</a>'
                  for kind, item in parts]
-        example_path = f'<p>Follow this path in the current release.<br>{" › ".join(links)}</p>'
+        example_path = f'<p>Follow this path in the current release.<br>{"&nbsp;› ".join(links)}</p>'
     channel_names = ["Shopify", "Google Shopping"] + [escape(name) for name, _ in context.get("channels") or []]
     suppliers = context.get("suppliers") or []
     supplier_coverage = ""
@@ -153,7 +153,7 @@ def content_pages(context):
             <a href="/t/FRS-T-0001/">Cold Air Intake</a>. CAI is a synonym, so either
             name leads to the same part type.</p>
             <p>To browse, choose a category, then a subcategory, then the part.
-            A path like <strong>Interior › Accessories › Floor Mats</strong> illustrates
+            A path like <strong>Interior&nbsp;› Accessories&nbsp;› Floor Mats</strong> illustrates
             the two navigation levels above a term. The path on a term’s page takes you
             back to its neighbors.</p>
             {example_path}
@@ -185,30 +185,30 @@ def content_pages(context):
             "Frequently asked questions",
             "Answers about fitment, synonyms, permanent IDs, channel mappings and reusing the data.",
             """
-            <details open><summary>Does a vehicle tag tell me a part fits?</summary>
+            <details open><summary><span class="faq-q">Does a vehicle tag tell me a part fits?</span></summary>
             <p>A tag such as Motorcycle tells you where a type of part is used.
             A Non-vehicle tag means the product is not a vehicle part, for example
             apparel or shop merchandise.
             To choose a particular part, check the manufacturer’s fitment details for
             the year, make, model and configuration.</p></details>
-            <details><summary>What’s the difference between a term and a synonym?</summary>
+            <details><summary><span class="faq-q">What’s the difference between a term and a synonym?</span></summary>
             <p>The term is the name you put on the shelf. A synonym is another way to
             ask for the same thing. For example, a search for CAI can lead to
             <a href="/t/FRS-T-0001/">Cold Air Intake</a>.</p></details>
-            <details><summary>Do left and right parts need separate terms?</summary>
+            <details><summary><span class="faq-q">Do left and right parts need separate terms?</span></summary>
             <p>If the only difference is the side of the vehicle, use one term and
             record Left or Right as the product’s position. Keep words such as “front”
             in a name when the whole phrase identifies a distinct component, as it does
             for a <a href="/t/FRS-T-0130/">front splitter</a>.</p></details>
-            <details><summary>What happens if a name changes?</summary>
+            <details><summary><span class="faq-q">What happens if a name changes?</span></summary>
             <p>The part keeps its permanent FRS ID through a rename. Store the ID with
             your SKU, and use the term data from your chosen release to display its
             name. A retired ID stays reserved.</p></details>
-            <details><summary>Why can two different parts have the same Google category?</summary>
+            <details><summary><span class="faq-q">Why can two different parts have the same Google category?</span></summary>
             <p>A channel may group several kinds of parts into one category. Keep your
             specific FRS term for browsing, and use its mapped category for the channel.
             Check the <a href="/releases/">release notes</a> for mapping coverage.</p></details>
-            <details><summary>Can I use the taxonomy in a commercial store?</summary>
+            <details><summary><span class="faq-q">Can I use the taxonomy in a commercial store?</span></summary>
             <p>Yes. Keep the license and notices for the release you use. Our
             <a href="/license/">attribution guide</a> has a credit you can add to a
             shop or catalog download.</p></details>

@@ -117,7 +117,7 @@ QUERY_FLAG = ('<script>if((new URLSearchParams(location.search).get("q")||"").tr
               'l.href="/explorer/words.json";document.head.appendChild(l)}</script>')
 # Category and part type pages: on phones the browse panel starts closed. Closing it before first paint
 # keeps the page from jumping when explorer.js loads.
-CLOSE_ON_PHONES = ('<script>if(matchMedia("(max-width: 767px)").matches)'
+CLOSE_ON_PHONES = ('<script>if(matchMedia("(max-width: 47.99em)").matches)'
                    'document.getElementById("explorer-sidebar").open=false</script>')
 
 
@@ -216,7 +216,7 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     root_links = tree_rows(roots, children)
     shared_names = shared_name_kinds(nodes)
     status = f'{len(roots)} top {"category" if len(roots) == 1 else "categories"}'
-    landings = [('explorer', 'Parts explorer', 'Browse the FR SPORT parts tree by category and subcategory, '
+    landings = [('explorer', 'Browse parts', 'Browse the FR SPORT parts tree by category and subcategory, '
                  'or search by name, synonym or ID.'),
                 ('search', 'Search part types', 'Search FR SPORT part types and categories by the name you know, '
                  'a synonym or an FRS ID.')]

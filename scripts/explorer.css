@@ -161,12 +161,12 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   transform: translateY(-.15rem) rotate(45deg);
 }
 #explorer-sidebar[open] > summary::after { transform: translateY(.1rem) rotate(-135deg); }
-@media (min-width: 768px) {
+@media (min-width: 48em) {
   #explorer-sidebar[open] > summary { display: none; }
 }
 .fr-header ~ .explorer-layout { --header-height: 0px; }
 /* The header stays put while the sidebar and the detail pane scroll, when the window is tall enough. */
-@media (min-width: 768px) and (min-height: 560px) {
+@media (min-width: 48em) and (min-height: 35em) {
   html:has(.fr-header) { scroll-padding-top: calc(4.8rem + 1px + 1rem); }
   .explorer-page .fr-header { position: sticky; top: 0; }
   .fr-header ~ .explorer-layout { --header-height: calc(4.8rem + 1px); }
@@ -192,8 +192,8 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
 }
 .browser-head h2 {
   margin-bottom: .85rem;
-  font: 700 var(--fs-h3)/1.05 var(--display);
-  letter-spacing: -.01em;
+  font: 700 var(--fs-h3)/1.02 var(--display);
+  letter-spacing: -.02em;
 }
 .search-box {
   position: relative;
@@ -256,18 +256,22 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   font-size: var(--fs-xs);
 }
 .browser-panel noscript p { margin-right: 1.25rem; }
-#explorer-nav { padding: .4rem 1.25rem 2.5rem 0; }
+#explorer-nav { --toggle-w: 1.75rem; padding: .4rem 1.25rem 2.5rem 0; }
 #explorer-nav ul, .detail-children, .detail-pills, .detail-synonyms, .result-cards {
   padding: 0;
   list-style: none;
 }
-/* Nested rows step in just enough to show the level, so labels keep their width in a narrow sidebar. */
+/* Nested rows step in .8rem per level, so labels keep their width in a narrow sidebar. Each level's
+   guide line drops from the center of its parent's chevron, and a nested row's box starts on that
+   line (the current row's accent covers it), so its marker is pulled back to keep the .8rem step. */
 #explorer-nav .tree-list .tree-list {
-  margin-left: .7rem;
+  margin-left: calc(.2rem + var(--toggle-w) / 2 - .5px);
   padding-left: 0;
   border-left: 1px solid var(--line);
 }
-#explorer-nav .tree-list .tree-list .tree-row { margin-left: -1px; padding-left: calc(.3rem + 1px); }
+#explorer-nav .tree-list .tree-list .tree-list { margin-left: calc(.8rem - 1px); }
+#explorer-nav .tree-list .tree-list .tree-row { margin-left: -1px; padding-left: 0; }
+#explorer-nav .tree-list .tree-list .tree-row > :first-child { margin-left: calc(.8rem - var(--toggle-w) / 2 + .5px); }
 .tree-row {
   display: flex;
   align-items: flex-start;
@@ -276,16 +280,21 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   border-radius: var(--radius);
 }
 .tree-row:hover { background: var(--surface-hover); }
+/* Toggles and leaf dots take the label's padding, size and line height, so each marker sits on the
+   label's first line, centered on its cap height whatever the system font. */
 .tree-toggle, .tree-spacer {
-  display: grid;
+  display: block;
   flex: none;
-  place-items: center;
   width: 1.75rem;
-  height: 2.08rem; /* the height of a one-line row */
+  padding: .45rem 0;
   border: 0;
   border-radius: var(--radius);
   color: var(--muted);
   background: transparent;
+  font: inherit;
+  font-size: var(--fs-sm);
+  line-height: 1.35;
+  text-align: center;
 }
 .tree-toggle:hover { background: var(--fr-hover-strong, #dcded4); }
 html:not(.js) .tree-toggle { visibility: hidden; }
@@ -297,9 +306,14 @@ html:not(.js) .tree-toggle { visibility: hidden; }
   border-width: 1.6px 1.6px 0 0;
   transform: rotate(45deg);
 }
-.tree-toggle[aria-expanded="true"]::before { transform: rotate(135deg); }
+.tree-toggle::before { display: inline-block; vertical-align: calc(.355em - .21rem); vertical-align: calc(.5cap - .21rem); }
+/* Turned down, the chevron's ink hangs below its box; lift it so both states share one center. */
+.tree-toggle[aria-expanded="true"]::before { transform: translateY(-.113rem) rotate(135deg); }
 .tree-spacer::before {
   content: "";
+  display: inline-block;
+  vertical-align: calc(.355em - .15rem);
+  vertical-align: calc(.5cap - .15rem);
   width: .3rem;
   height: .3rem;
   border-radius: 50%;
@@ -316,7 +330,12 @@ html:not(.js) .tree-toggle { visibility: hidden; }
   text-decoration: none;
 }
 .tree-link:hover { color: var(--accent); }
+/* Keyboard focus rings the whole row, chevron and label, inside the row's box. */
+.tree-row:has(.tree-link:focus-visible) { outline: 3px solid var(--focus); outline-offset: -3px; }
+.tree-row .tree-link:focus-visible { outline: 0; }
 :where(.tree-row[data-kind="category"]) .tree-link { color: var(--ink); font-weight: 600; }
+/* A marker takes its label's weight: two weights of one system font can round the baseline differently. */
+.tree-row[data-kind="category"], .tree-row:has(> .tree-link[aria-current="page"]) { font-weight: 600; }
 .tree-link[aria-current="page"] { color: var(--accent); font-weight: 600; }
 .search-result[aria-current="page"] { color: var(--accent); }
 .tree-row:has([aria-current="page"]), .search-result[aria-current="page"] {
@@ -359,7 +378,7 @@ html.js body:not(.explorer-landing) .tree-loading:has(+ #explorer-nav:not(.is-re
   container-type: inline-size;
   min-width: 0;
   width: 100%;
-  padding: var(--page-top) 0 4.5rem clamp(1.5rem, 3.5vw, 3rem);
+  padding: var(--page-top) 0 var(--page-bottom) clamp(1.5rem, 3.5vw, 3rem);
   border-left: 1px solid var(--line);
   scroll-margin-top: var(--header-height);
   overflow-wrap: anywhere;
@@ -387,7 +406,9 @@ html.js body:not(.explorer-landing) .tree-loading:has(+ #explorer-nav:not(.is-re
   letter-spacing: -.02em;
 }
 /* A search for one long word keeps the word on one line on phones. */
-#node-detail h1[data-long] { font-size: min(var(--fs-h1), 9vw); }
+/* A long word in a results heading sizes it from the pane: --word is the longest word's length, quotes
+   included, and a letter of the display face is under .5em wide, so the word stays whole. */
+#node-detail h1[data-long] { font-size: min(var(--fs-h1), 9vw); font-size: min(var(--fs-h1), calc(100cqi / (var(--word, 20) * .5))); }
 .detail-meta {
   display: flex;
   flex-wrap: wrap;
@@ -445,8 +466,8 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   align-items: baseline;
   gap: .55rem;
   margin-bottom: .9rem;
-  font: 700 var(--fs-h2)/1.1 var(--display);
-  letter-spacing: -.01em;
+  font: 700 var(--fs-h2)/1.02 var(--display);
+  letter-spacing: -.02em;
 }
 .section-count {
   color: var(--muted);
@@ -457,7 +478,7 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
 /* Category and result cards */
 .detail-children, .result-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19.5rem), 1fr));
   gap: .6rem;
 }
 .detail-children a, .result-card {
@@ -491,6 +512,8 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
 .child-name { font-size: var(--fs-md); font-weight: 600; line-height: 1.3; text-wrap: balance; }
 .child-meta { color: var(--muted); font: var(--fs-2xs)/1.4 var(--mono); }
 .child-count { font: var(--fs-xs)/1.45 var(--fr-sans, system-ui, sans-serif); }
+/* One line box for every card meta line, so one-line cards share one height. */
+.child-meta, .child-count, .result-card .result-path, .result-card .result-match { line-height: 1.2rem; }
 
 /* Attributes */
 .detail-fields > div {
@@ -618,7 +641,7 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   .detail-fields > div { grid-template-columns: minmax(0, 1fr); gap: .2rem; }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.99em) {
   .site-header { position: static; }
   .header-inner {
     display: grid;
@@ -660,14 +683,15 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
     mask-image: linear-gradient(to bottom, #000 calc(100% - 1.5rem), transparent);
   }
   .tree-link { min-height: 2.75rem; padding-block: .785rem; }
-  .tree-toggle, .tree-spacer { width: 2.3rem; height: 2.75rem; }
+  #explorer-nav { --toggle-w: 2.3rem; }
+  .tree-toggle, .tree-spacer { width: 2.3rem; padding-block: .785rem; }
   /* On the explorer and search landings the categories are in the main pane, so the panel is just the search field. */
   .explorer-landing #explorer-sidebar > summary,
   .explorer-landing #explorer-nav-label,
   .explorer-landing #explorer-status,
   .explorer-landing #explorer-nav { display: none; }
   .explorer-landing .browser-head { padding-top: 1rem; }
-  #node-detail { padding: var(--page-top) var(--gutter, 1rem) 3rem; border-left: 0; scroll-margin-top: 0; }
+  #node-detail { padding: var(--page-top) var(--gutter, 1rem) var(--page-bottom); border-left: 0; scroll-margin-top: 0; }
   .detail-toolbar { justify-content: flex-start; }
   .detail-section, .search-loading { margin-top: 1.9rem; }
   /* Lists of categories, part types and search results read as one divided list on phones. */
@@ -678,11 +702,12 @@ html:not(.js) .detail-actions, html:not(.js) .detail-toolbar:not(:has(.detail-fe
   .search-results-main .show-more { width: 100%; }
 }
 
-@media (min-width: 768px) and (pointer: coarse) {
+@media (min-width: 48em) and (pointer: coarse) {
   .tree-link { min-height: 2.75rem; padding-block: .785rem; }
   /* Only the toggles are tap targets; a leaf's bullet keeps its width. */
-  .tree-toggle { width: 2.3rem; height: 2.75rem; }
-  .tree-spacer { height: 2.75rem; }
+  #explorer-nav { --toggle-w: 2.3rem; }
+  .tree-toggle { width: 2.3rem; }
+  .tree-toggle, .tree-spacer { padding-block: .785rem; }
   /* 16px text, so iOS does not zoom the page when the field gets focus. */
   #explorer-search { font-size: var(--fs-md); }
 }
