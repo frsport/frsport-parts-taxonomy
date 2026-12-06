@@ -82,12 +82,17 @@
       if (!children.has(parentId)) children.set(parentId, []);
       children.get(parentId).push(node);
       const path = parents(node).map(parent => parent.name).join('\u00a0› ');
-      entries.set(node.id, { node, name: normalize(node.name), path, words: new Map() });
+      entries.set(node.id, { node, name: normalize(node.name), path, sources: [], words: new Map() });
     }
     for (const list of children.values()) list.sort((a, b) => collator.compare(a.name, b.name));
-    for (const node of nodes) {
-      const entry = entries.get(canonical(node.id)?.id);
-      if (!entry) continue;
+    for (const node of nodes) entries.get(canonical(node.id)?.id)?.sources.push(node);
+    for (const entry of entries.values()) indexWords(entry);
+  }
+
+  // Every name an entry answers to, in the order the index lists its nodes: IDs, synonyms, former names.
+  function indexWords(entry) {
+    entry.words.clear();
+    for (const node of entry.sources) {
       const words = [node.id, ...(node.synonyms || []), ...(node.aliases || [])];
       if (node.merged_into) words.push(node.name);
       for (const word of words) {
@@ -95,9 +100,20 @@
         if (key && key !== entry.name && !entry.words.has(key)) entry.words.set(key, word);
       }
     }
-    for (const entry of entries.values()) {
-      entry.allWords = [entry.name, ...entry.words.keys(), normalize(entry.path)].join(' | ');
+    entry.allWords = [entry.name, ...entry.words.keys(), normalize(entry.path)].join(' | ');
+  }
+
+  // Synonyms load after the tree, as { id: [synonym, ...] }.
+  function addWords(synonyms) {
+    const changed = new Set();
+    for (const [id, list] of Object.entries(synonyms || {})) {
+      const node = byId.get(id);
+      const entry = entries.get(canonical(id)?.id);
+      if (!node || !entry || !Array.isArray(list)) continue;
+      node.synonyms = list;
+      changed.add(entry);
     }
+    for (const entry of changed) indexWords(entry);
   }
 
   function revealActive() {
@@ -125,6 +141,7 @@
       if (children.has(node.id)) {
         const toggle = el('button', 'tree-toggle');
         toggle.type = 'button';
+        toggle.tabIndex = -1;
         toggle.dataset.toggle = node.id;
         toggle.setAttribute('aria-expanded', String(open));
         toggle.setAttribute('aria-label', `${open ? 'Collapse' : 'Expand'} ${node.name}`);
@@ -133,6 +150,7 @@
         row.append(el('span', 'tree-spacer'));
       }
       const link = nodeLink(node, 'tree-link');
+      link.tabIndex = -1;
       link.textContent = node.name;
       row.append(link);
       item.append(row);
@@ -199,6 +217,7 @@
       const node = entry.node;
       const item = el('li');
       const link = nodeLink(node, 'search-result');
+      link.tabIndex = -1;
       link.dataset.kind = kind(node);
       link.append(el('span', 'result-name', node.name));
       link.append(el('span', 'result-path', entry.path || 'Top category'));
@@ -213,6 +232,16 @@
       nav.append(more);
     }
     if (!matches.length) nav.append(emptyState(search.value.trim(), true));
+    setRoving();
+  }
+
+  // One row of the list takes Tab: the focused row, else the current page, else the first row.
+  function setRoving(target) {
+    const links = Array.from(nav.querySelectorAll('a[data-id]'));
+    if (!links.length) return;
+    const stop = links.includes(target) ? target
+      : links.find(link => link.tabIndex === 0) || nav.querySelector('a[data-id][aria-current="page"]') || links[0];
+    for (const link of links) link.tabIndex = link === stop ? 0 : -1;
   }
 
   // On the explorer and search landings, results fill the main pane; on a part page they stay in the sidebar.
@@ -289,6 +318,7 @@
       const count = (children.get(null) || []).length;
       status.textContent = `${count} top ${count === 1 ? 'category' : 'categories'}`;
       nav.replaceChildren(treeList(null));
+      setRoving();
     }
     renderMain(main, query);
   }
@@ -352,14 +382,21 @@
     const item = row.getBoundingClientRect();
     if (item.top >= top && item.bottom <= bottom) return;
     const parentRow = row.closest('li')?.parentElement?.closest('li')?.querySelector('.tree-row');
-    if (parentRow) {
-      const shift = parentRow.getBoundingClientRect().top - top - 4;
-      if (item.bottom - shift <= bottom) {
-        viewport.scrollTop += shift;
-        return;
-      }
+    const shift = parentRow ? parentRow.getBoundingClientRect().top - top - 4 : 0;
+    if (parentRow && item.bottom - shift <= bottom) viewport.scrollTop += shift;
+    else viewport.scrollTop += item.top - top - Math.max(0, (bottom - top - item.height) / 2);
+    if (viewport === nav) snapToRow(viewport);
+  }
+
+  // Phones: the visible list starts on a whole row, so no clipped row shows under the list's top rule.
+  function snapToRow(viewport) {
+    const edge = viewport.getBoundingClientRect().top + viewport.clientTop;
+    for (const row of nav.querySelectorAll('.tree-row')) {
+      const box = row.getBoundingClientRect();
+      if (box.bottom <= edge + 0.5) continue;
+      if (box.top < edge - 0.5) viewport.scrollTop += Math.ceil(box.bottom - edge);
+      return;
     }
-    viewport.scrollTop += item.top - top - Math.max(0, (bottom - top - item.height) / 2);
   }
 
   function focusDetail() {
@@ -423,6 +460,18 @@
     actions.hidden = false;
   }
 
+  // Take the header's current-section marks from the fetched page.
+  function syncHeader(page) {
+    const selector = '.fr-header .site-menu a[href], .site-header nav a[href]';
+    const marks = new Map(Array.from(page.querySelectorAll(selector),
+      link => [link.getAttribute('href'), link.getAttribute('aria-current')]));
+    for (const link of document.querySelectorAll(selector)) {
+      const mark = marks.get(link.getAttribute('href'));
+      if (mark) link.setAttribute('aria-current', mark);
+      else link.removeAttribute('aria-current');
+    }
+  }
+
   async function navigate(url, mode, returnId) {
     pending?.controller.abort();
     const controller = new AbortController();
@@ -446,6 +495,7 @@
       const description = page.querySelector('meta[name="description"]');
       if (description) document.querySelector('meta[name="description"]').content = description.content;
       detail.replaceChildren(...next.childNodes);
+      syncHeader(page);
       enableCopyActions();
       search.value = new URL(location.href).searchParams.get('q') || '';
       const restore = mode === 'pop' && history.state?.returnId;
@@ -481,6 +531,7 @@
     if (expanded.has(id)) expanded.delete(id);
     else expanded.add(id);
     nav.replaceChildren(treeList(null));
+    setRoving(nav.querySelector(`a[data-id="${id}"]`));
     nav.querySelector(focusSelector)?.focus({ preventScroll: true });
   }
 
@@ -522,7 +573,11 @@
       renderMain(mainResults(), search.value.trim());
       detail.querySelectorAll('.result-card')[previous]?.focus();
     });
-    nav.addEventListener('focusin', event => showRow(event.target));
+    nav.addEventListener('focusin', event => {
+      const link = event.target.closest('a[data-id]');
+      if (link) setRoving(link);
+      showRow(event.target);
+    });
     sidebar?.addEventListener('toggle', () => { if (sidebar.open) showCurrentRow(); });
     nav.addEventListener('keydown', event => {
       const link = event.target.closest('a[data-id]');
@@ -582,14 +637,41 @@
     });
   }
 
+  async function load(name, retry) {
+    const response = await fetch(`${root}explorer/${name}`, { cache: retry ? 'reload' : 'default' });
+    if (!response.ok) throw new Error(`${name} unavailable`);
+    return response.json();
+  }
+
+  // Synonyms that arrive after a search was typed update its results, unless a result has focus.
+  async function loadWords(retry) {
+    try {
+      addWords(await load('words.json', retry));
+    } catch {
+      return;
+    }
+    const focus = document.activeElement;
+    if (search.value.trim() && !nav.contains(focus) && !mainResults()?.contains(focus)) renderNav();
+  }
+
   async function start(retry = false) {
     const params = new URL(location.href).searchParams;
     if (!retry) search.value = params.get('q') || search.value;
     setSidebarForPage();
+    // The search page starts in its search box on wide screens; phones keep the keyboard closed.
+    if (!retry && !activeId && !search.value && /\/search\/(?:index\.html)?$/.test(location.pathname) && !smallScreen.matches) {
+      search.focus();
+    }
+    // The tree comes first. A search on load also needs the synonyms before it shows results.
+    let words = null;
     try {
-      const response = await fetch(`${root}explorer/index.json`, { cache: retry ? 'reload' : 'default' });
-      if (!response.ok) throw new Error('Index unavailable');
-      prepare((await response.json()).nodes);
+      const tree = load('tree.json', retry);
+      if (search.value.trim()) {
+        words = load('words.json', retry);
+        words.catch(() => {});
+      }
+      prepare((await tree).nodes);
+      if (words) addWords(await words);
     } catch {
       document.documentElement.classList.remove('has-query');
       nav.classList.add('is-ready');
@@ -615,6 +697,7 @@
     if (search.value !== (params.get('q') || '')) replaceQuery();
     showCurrentRow();
     nav.classList.add('is-ready');
+    if (!words) loadWords(retry);
     const requestedId = !activeId && params.get('node');
     if (requestedId) {
       const node = canonical(requestedId.toUpperCase());

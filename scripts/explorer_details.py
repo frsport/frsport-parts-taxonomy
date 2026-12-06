@@ -84,11 +84,24 @@ QUERY_TITLE = ('<script>(function(){var q=(new URLSearchParams(location.search).
                'if(q)document.getElementById("landing-title").textContent="Results for \\u201c"+q+"\\u201d"})()</script>')
 
 
+# Searches that show what the box understands: names, plural forms and shop shorthand.
+SEARCH_EXAMPLES = ('brake pads', 'CAI', 'oil filter', 'spark plugs', 'coilovers', 'floor mats', 'turbocharger', 'wiper blades')
+
+
+def search_examples(roots):
+    chips = ''.join(f'<a href="/search/?q={quote(q, safe="")}">{escape(q)}</a>'.replace('%20', '+') for q in SEARCH_EXAMPLES)
+    note = (f'<p class="landing-note">Not sure what it’s called? <a href="/explorer/">Browse all '
+            f'{quantity(len(roots), "category", "categories")}</a>.</p>')
+    return section('Try a search', f'<div class="suggested">{chips}</div>{note}')
+
+
 def landing_html(roots, counts, title='Parts explorer'):
     n_terms = sum(counts.get(root['id'], 0) for root in roots)
     searching = title.startswith('Search')
     lead = ('Type a part name, synonym or ID in the search box. Matching part types appear here.' if searching else
             'Choose a category to browse its part types, or search for a part by name or synonym.')
+    # The search page suggests searches; the category list is already in the sidebar there.
+    browse = search_examples(roots) if searching else section('Categories', child_links(roots, counts), len(roots))
     return (
         f'<div class="detail-heading"><p class="detail-kind">{"Search" if searching else "Explorer"}</p>'
         f'<h1 id="landing-title" data-title="{escape(title)}">{escape(title)}</h1>{QUERY_TITLE}'
@@ -96,7 +109,7 @@ def landing_html(roots, counts, title='Parts explorer'):
         f'{quantity(n_terms, "part type")}</p>'
         f'<p class="detail-description">{lead}</p></div>'
         '<section class="detail-section search-results-main" id="search-results" hidden></section>'
-        '<div id="landing-browse">' + section('Categories', child_links(roots, counts), len(roots)) + '</div>'
+        f'<div id="landing-browse">{browse}</div>'
     )
 
 
@@ -130,7 +143,7 @@ def display_value(value, key=''):
     elif key in ('position', 'positions', 'position_values') and text.islower():
         text = label(text)
     elif key == 'id' or key.endswith('_id') or key == 'gid':
-        return f'<code>{escape(text)}</code>'
+        return f'<code>{id_html(text)}</code>'
     elif key == 'url' or key.endswith('_url') or text.startswith(('https://', 'http://')):
         try:
             parsed = urlsplit(text)
@@ -140,6 +153,14 @@ def display_value(value, key=''):
         except ValueError:
             pass
     return escape(text)
+
+
+def id_html(text):
+    """A long ID wraps before its last segment, which stays whole (gid://shopify/TaxonomyCategory/ | vp-1-4-1-8)."""
+    head, slash, tail = text.rpartition('/')
+    if not slash or not tail:
+        return escape(text)
+    return f'{escape(head)}/<wbr><span class="id-tail">{escape(tail)}</span>'
 
 
 def attributes_html(node):
@@ -325,14 +346,27 @@ def mapping_html(provider, record, metadata):
     return ''.join(mapping_parts(provider, record, metadata))
 
 
+SHARED_FACTS = ('confidence',)
+
+
 def provider_row(provider, records, metadata):
-    """One row per marketplace or supplier. A source shared by every record is shown once."""
+    """One row per marketplace or supplier. A source or confidence shared by every record is shown once."""
     title = LABELS.get(provider, label(provider))
-    parts = [mapping_parts(provider, record, metadata) for record in distinct_records(records)]
+    records = distinct_records(records)
+    shared = {}
+    if len(records) > 1 and all(isinstance(r, dict) for r in records):
+        for key in SHARED_FACTS:
+            if present(records[0].get(key)) and len({repr(r.get(key)) for r in records}) == 1:
+                shared[key] = records[0][key]
+        records = [{k: v for k, v in r.items() if k not in shared} for r in records]
+    parts = [mapping_parts(provider, record, metadata) for record in records]
+    facts = ''
+    if shared:
+        facts = fields([(label(k), display_value(v, k)) for k, v in shared.items()], 'mapping-facts mapping-shared')
     if len({source for _, source in parts}) == 1:
-        body = ''.join(f'<div class="mapping-record">{main}</div>' for main, _ in parts) + parts[0][1]
+        body = ''.join(f'<div class="mapping-record">{main}</div>' for main, _ in parts) + facts + parts[0][1]
     else:
-        body = ''.join(f'<div class="mapping-record">{main}{source}</div>' for main, source in parts)
+        body = ''.join(f'<div class="mapping-record">{main}{source}</div>' for main, source in parts) + facts
     return f'<article class="mapping-row"><h3>{escape(title)}</h3><div class="mapping-main">{body}</div></article>'
 
 

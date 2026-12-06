@@ -111,6 +111,7 @@ def shell(title, description, frame, detail, root_links, landing=False, status='
 <meta property="og:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
 <meta property="og:image:width" content="200"><meta property="og:image:height" content="200">
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
+<link rel="preload" href="/explorer/tree.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="/explorer/explorer.css">{frame_style}{early}<script defer src="/explorer/explorer.js"></script></head>
 <body class="{page_class}">{header}
 <div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">
@@ -181,6 +182,8 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     synonym_sources = synonym_sidecar(data_dir)
     nodes, children, parents, counts = explorer_tree(terms, categories)
     frame = site_frame(terms_data['version'])
+    # Category and part type pages sit under Browse parts; the header marks the section, not the page.
+    node_frame = site_frame(terms_data['version'], active='node')
     mapping_metadata = {
         'shopify': {'version': terms_data.get('shopify_taxonomy_version')},
         'google': {'version': terms_data.get('google_taxonomy_version'), 'source': terms_data.get('google_mapping_source')},
@@ -221,11 +224,16 @@ def build_explorer(write, terms_data, categories_data, data_dir):
             detail = detail_html(display, ancestors, children.get(key, []), counts=counts, mapping_metadata=mapping_metadata,
                                  sidecar_mappings=sidecar.get(key))
             description = node.get('definition') or node.get('description') or f'{node["name"]} in the FR SPORT Parts Taxonomy.'
-            write(path, shell(node['name'], str(description), frame, detail, root_links, status=status))
+            write(path, shell(node['name'], str(description), node_frame, detail, root_links, status=status))
             if key.startswith('FRS-T-'):
                 legacy_index[key] = [key, node['name'], list(synonyms), ancestors[-1]['name'], ancestors[0]['name']]
         index.append(entry)
     write('explorer/index.json', json.dumps({'nodes': index}, ensure_ascii=False, separators=(',', ':')))
+    # explorer.js loads the tree first and the synonyms after it, so the tree shows sooner.
+    tree = [{k: v for k, v in entry.items() if k != 'synonyms'} for entry in index]
+    words = {entry['id']: entry['synonyms'] for entry in index if entry.get('synonyms')}
+    write('explorer/tree.json', json.dumps({'nodes': tree}, ensure_ascii=False, separators=(',', ':')))
+    write('explorer/words.json', json.dumps(words, ensure_ascii=False, separators=(',', ':')))
     # Older clients understand the five-column index but cannot resolve redirect rows.
     for key, aliases in former_names.items():
         name, synonyms = legacy_index[key][1:3]

@@ -25,7 +25,7 @@ def wordmark():
 
 
 # Guide pages without their own header link mark the closest section as current.
-NAV_SECTIONS = {"faq": "guide", "suppliers": "guide", "license": "about", "contribute": "about"}
+NAV_SECTIONS = {"faq": "guide", "suppliers": "guide", "license": "about", "contribute": "about", "node": "explorer"}
 
 
 def site_header(active="", skip_target="main-content", browse_url="/#categories"):
@@ -164,6 +164,20 @@ def homepage(context, terms, categories):
 """
 
 
+# The header section a guide sits under, as breadcrumbs show it.
+SECTION_CRUMBS = {"guide": ("/guide/", "How to use"), "about": ("/about/", "About")}
+
+
+def reading_crumbs(slug, title):
+    """Home › section › page, styled like the explorer's breadcrumbs."""
+    trail = [("/", "Home")]
+    if NAV_SECTIONS.get(slug) in SECTION_CRUMBS:
+        trail.append(SECTION_CRUMBS[NAV_SECTIONS[slug]])
+    items = "".join(f'<li><a href="{url}">{escape(label)}</a></li>' for url, label in trail)
+    return (f'<nav aria-label="Breadcrumb" class="detail-crumbs"><ol>{items}'
+            f'<li><span aria-current="page">{escape(GUIDES.get(slug, title))}</span></li></ol></nav>')
+
+
 def reading_page(slug, title, description, article):
     links = []
     for section, label in GUIDES.items():
@@ -171,7 +185,7 @@ def reading_page(slug, title, description, article):
         links.append(f'<a href="/{section}/"{current}>{escape(label)}</a>')
     return f"""
 <div class="reading shell">
-  <div class="reading-heading"><a class="back" href="/">← Taxonomy home</a>
+  <div class="reading-heading">{reading_crumbs(slug, title)}
   <h1>{escape(title)}</h1><p>{escape(description)}</p></div>
   <article class="prose" aria-label="{escape(title)}">{article}</article>
   <aside class="guide-rail"><nav aria-label="Project guides"><h2>Project guides</h2>{"".join(links)}</nav></aside>
