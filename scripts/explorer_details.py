@@ -197,10 +197,27 @@ def synonym_rank(entry):
 
 
 
+# Display names for the synonym source tags in data/synonym-sources.json.
+SOURCE_NAMES = {
+    'car-part.com': 'Car-Part.com',
+    'wikipedia': 'Wikipedia',
+    'laneautomotive.com': 'Lane Automotive',
+    'frsport-catalog': 'FR SPORT catalog',
+    'turn14-catalog': 'Turn 14 catalog',
+    'motorstate-open-wheel': 'Open Wheel catalog',
+}
+# Editorial batch tags record how a synonym was reviewed, not where people use the name.
+INTERNAL_SOURCE_PREFIXES = ('unused-terms',)
+
+
 def source_label(tag):
-    if tag.lower().startswith('brand:'):
+    """Visitor-facing name for a synonym source tag, or '' for an internal batch tag."""
+    key = tag.strip().lower()
+    if key.startswith('brand:'):
         return tag.split(':', 1)[1].strip() or tag
-    return label(tag)
+    if key.startswith(INTERNAL_SOURCE_PREFIXES):
+        return ''
+    return SOURCE_NAMES.get(key, label(tag))
 
 
 def synonym_sources(entry):
@@ -227,7 +244,8 @@ def synonyms_html(entries):
         if isinstance(entry, dict):
             tags = as_list(entry.get('tags') or entry.get('sources') or entry.get('source'))
         tags = [t for t in tags if isinstance(t, str) and t]
-        badges = ''.join(f'<span>{escape(source_label(t))}</span>' for t in tags)
+        names = list(dict.fromkeys(name for t in tags if (name := source_label(t))))
+        badges = ''.join(f'<span>{escape(name)}</span>' for name in names)
         source_list = f'<span class="synonym-tags">{badges}</span>' if badges else ''
         items.append(f'<li>{number}<span class="synonym-name">{escape(text)}</span>{source_list}</li>')
     if not items:
@@ -298,9 +316,12 @@ def provenance_html(data):
     elif parsed:
         host = parsed.hostname.removeprefix('www.')
         items.append(f'Source: <a href="{escape(url)}">{escape(host)}</a>')
+    # A lone version is the channel's taxonomy version (Shopify and Google keep it in the term file).
+    has_taxonomy_version = present(data.get('taxonomy_version'))
     for key in ('taxonomy_version', 'version'):
         if present(data.get(key)):
-            items.append(f'{escape(label(key))}: {escape(str(data[key]))}')
+            name = 'Taxonomy version' if key == 'taxonomy_version' or not has_taxonomy_version else label(key)
+            items.append(f'{escape(name)}: {escape(str(data[key]))}')
     for key, name in (('source_date', 'Source date'), ('date', 'Updated')):
         if present(data.get(key)):
             items.append(f'{name}: {escape(str(data[key]))}')

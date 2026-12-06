@@ -82,10 +82,21 @@ def layout(title, body, desc, *, version, active="", main_class="w", browse_url=
 {site_footer(version)}
 </body></html>"""
 
-def release_context(metadata, terms, categories):
+# Sidecar mapping files, in the order the release notes list them.
+CHANNELS = (("meta", "Meta"), ("microsoft", "Microsoft"), ("ebay", "eBay"), ("amazon", "Amazon"))
+SUPPLIER_CHANNELS = (("turn14", "Turn 14"), ("motorstate", "Motorstate"))
+
+
+def release_context(metadata, terms, categories, channel_rows=None):
+    """channel_rows: {node id: {provider: [rows]}} from explorer_mappings.public_mapping_rows."""
     active_terms = [term for term in terms if not term.get("merged_into")]
     levels = Counter(c["level"] for c in categories if not c.get("merged_into"))
+    active_ids = {term["id"] for term in active_terms}
+    channel_totals = Counter(provider for node_id, rows in (channel_rows or {}).items()
+                             if node_id in active_ids for provider, matches in rows.items() if matches)
     return {
+        "channels": [(name, channel_totals[key]) for key, name in CHANNELS if channel_totals[key]],
+        "suppliers": [(name, channel_totals[key]) for key, name in SUPPLIER_CHANNELS if channel_totals[key]],
         "release": metadata["version"],
         "terms": len(active_terms),
         "categories": levels[1],
@@ -159,7 +170,7 @@ def homepage(context, terms, categories):
   <a class="text-link" href="/guide/">How to use the taxonomy <span aria-hidden="true">→</span></a></div>
 </div></section>
 <section class="channels shell"><div><h2>Take it to your storefront</h2>
-<p>Shopify and Google Shopping mappings are available on matched terms. We plan to add other marketplaces, including eBay and Amazon, as coverage grows.</p></div>
+<p>Matched terms carry Shopify, Google Shopping, Meta and Microsoft categories, and eBay mappings cover a first set of terms. We plan to add Amazon as coverage grows.</p></div>
 <a class="text-link" href="/releases/">See mapping coverage <span aria-hidden="true">→</span></a></section>
 """
 

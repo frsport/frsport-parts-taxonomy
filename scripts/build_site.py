@@ -4,6 +4,7 @@ Writes only under ./site/ (build output, not committed). No network."""
 import json, html, pathlib, shutil, collections
 from build_explorer import build_explorer
 from content_pages import content_pages
+from explorer_mappings import public_mapping_rows
 from site_content import (SUGGEST_LEAD, homepage, layout, notfound_page, reading_page,
                           release_context, suggest_article)
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -142,12 +143,12 @@ w('search-index.json', json.dumps(idx, ensure_ascii=False, separators=(',', ':')
 build_explorer(w, T, C, DATA)
 
 # Homepage, guides, downloads
-context = release_context(T, T['terms'], C['categories'])
+context = release_context(T, T['terms'], C['categories'], public_mapping_rows(DATA))
 context['download_bytes'] = {name: (DATA / name).stat().st_size for name in ('terms.json', 'categories.json')}
 w('index.html', layout(
     'FR SPORT Parts Taxonomy',
     homepage(context, T['terms'], C['categories']),
-    'A free field guide to the names people use at the parts counter. Mapped to Shopify and Google; eBay and Amazon coverage is on the way.',
+    'A free field guide to the names people use at the parts counter, mapped to Shopify, Google Shopping, Meta and Microsoft categories.',
     version=T['version'], main_class='home-page', browse_url='/explorer/'))
 guides = content_pages(context)
 for slug, (title, description, article) in guides.items():

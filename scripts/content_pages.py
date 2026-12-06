@@ -46,6 +46,31 @@ def attribution(release, license_name):
         <a href="/assets/Barlow-LICENSE.txt">Read the font license</a>.</p>"""
 
 
+def and_list(items):
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def channel_items(channels, terms):
+    """List items for the marketplace mappings kept beside the term file."""
+    return "".join(f"<li><strong>{escape(name)}</strong> has a category mapping for {count:,} of {terms:,} terms.</li>"
+                   for name, count in channels or [])
+
+
+def supplier_note(channels, suppliers):
+    """Supplier crosswalk coverage, and where the files that are not in terms.json live."""
+    if not channels and not suppliers:
+        return ""
+    names = [escape(name) for name, _ in channels or []]
+    files = (["the supplier crosswalks"] if suppliers else []) + ([f"the {and_list(names)} mappings"] if names else [])
+    text = ""
+    if suppliers:
+        text = f"Supplier crosswalks match {and_list([f'{count:,} terms to {escape(name)}' for name, count in suppliers])}. "
+    files[0] = files[0][0].upper() + files[0][1:]
+    return (f"<p>{text}{and_list(files)} are separate files in the "
+            f'<a href="{REPO}/tree/main/data">data folder on GitHub</a>. '
+            '<a href="/suppliers/">How supplier matching works</a>.</p>')
+
+
 def release_downloads(context):
     """Render same-origin downloads with the release version in their suggested names."""
     links = []
@@ -210,7 +235,7 @@ def content_pages(context):
         ),
         "releases": (
             "Release notes",
-            "See what is in this build, download the release files, and check Shopify and Google mapping coverage.",
+            "See what is in this build, download the release files, and check marketplace and supplier mapping coverage.",
             f"""
             <h2>Data release {release}</h2>
             <p>This build contains <strong>{terms:,} part terms</strong> in
@@ -219,7 +244,9 @@ def content_pages(context):
             <ul>
               <li><strong>Shopify</strong> has a category mapping for {context['shopify']:,} of {terms:,} terms.</li>
               <li><strong>Google Shopping</strong> has a category mapping for {context['google']:,} of {terms:,} terms.</li>
+              {channel_items(context.get('channels'), terms)}
             </ul>
+            {supplier_note(context.get('channels'), context.get('suppliers'))}
             <p>The term file records Shopify taxonomy version {escape(context["upstream_version"])}
             and Google taxonomy version {escape(context["google_version"])}.
             <a href="https://github.com/Shopify/product-taxonomy">Browse Shopify’s taxonomy and crosswalks</a>.</p>
