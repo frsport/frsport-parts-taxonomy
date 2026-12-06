@@ -51,12 +51,12 @@ def breadcrumbs(node, ancestors):
 
 
 def toolbar(node, ancestors, term):
-    """Copy buttons (shown by explorer.js) and, on part types, the feedback links."""
+    """Copy buttons (hidden without scripts) and, on part types, the feedback links."""
     path = ' > '.join(item['name'] for item in [*ancestors, node])
     actions = [('id', 'Copy ID', node['id']), ('path', 'Copy path', path), ('link', 'Copy link', node_href(node))]
     buttons = ''.join(f'<button type="button" data-copy="{kind}" value="{escape(value)}">{title}</button>'
                       for kind, title, value in actions)
-    copy = (f'<div class="detail-actions" role="group" aria-label="Copy entry details" hidden>{buttons}'
+    copy = (f'<div class="detail-actions" role="group" aria-label="Copy entry details">{buttons}'
             '<span class="copy-status" role="status" aria-live="polite"></span></div>')
     feedback = ''
     if term:
@@ -79,6 +79,11 @@ def child_links(children, counts):
     return '<ul class="detail-children">' + ''.join(items) + '</ul>'
 
 
+# On a search URL, name the results before explorer.js loads, so the heading does not change under the reader.
+QUERY_TITLE = ('<script>(function(){var q=(new URLSearchParams(location.search).get("q")||"").trim();'
+               'if(q)document.getElementById("landing-title").textContent="Results for \\u201c"+q+"\\u201d"})()</script>')
+
+
 def landing_html(roots, counts, title='Parts explorer'):
     n_terms = sum(counts.get(root['id'], 0) for root in roots)
     searching = title.startswith('Search')
@@ -86,7 +91,7 @@ def landing_html(roots, counts, title='Parts explorer'):
             'Choose a category to browse its part types, or search for a part by name or synonym.')
     return (
         f'<div class="detail-heading"><p class="detail-kind">{"Search" if searching else "Explorer"}</p>'
-        f'<h1 data-title="{escape(title)}">{escape(title)}</h1>'
+        f'<h1 id="landing-title" data-title="{escape(title)}">{escape(title)}</h1>{QUERY_TITLE}'
         f'<p class="detail-meta">{quantity(len(roots), "category", "categories")} · '
         f'{quantity(n_terms, "part type")}</p>'
         f'<p class="detail-description">{lead}</p></div>'
@@ -283,7 +288,8 @@ def provenance_html(data):
     return '<p class="mapping-source">' + ''.join(f'<span>{item}</span>' for item in items) + '</p>'
 
 
-def mapping_html(provider, record, metadata):
+def mapping_parts(provider, record, metadata):
+    """Return the record's placement and, separately, the line that says where it came from."""
     if not isinstance(record, dict):
         record = {'value': record}
     data = {**metadata, **record}
@@ -312,8 +318,22 @@ def mapping_html(provider, record, metadata):
                 and isinstance(release, str) and re.fullmatch(r'[0-9]{4}-(?:0[1-9]|1[0-2])', release)):
             url = f'https://shopify.github.io/product-taxonomy/releases/{release}/?categoryId={short_id}'
             parts.append(f'<p class="mapping-link"><a href="{url}">View this category on Shopify</a></p>')
-    parts.append(provenance_html(data))
-    return ''.join(parts)
+    return ''.join(parts), provenance_html(data)
+
+
+def mapping_html(provider, record, metadata):
+    return ''.join(mapping_parts(provider, record, metadata))
+
+
+def provider_row(provider, records, metadata):
+    """One row per marketplace or supplier. A source shared by every record is shown once."""
+    title = LABELS.get(provider, label(provider))
+    parts = [mapping_parts(provider, record, metadata) for record in distinct_records(records)]
+    if len({source for _, source in parts}) == 1:
+        body = ''.join(f'<div class="mapping-record">{main}</div>' for main, _ in parts) + parts[0][1]
+    else:
+        body = ''.join(f'<div class="mapping-record">{main}{source}</div>' for main, source in parts)
+    return f'<article class="mapping-row"><h3>{escape(title)}</h3><div class="mapping-main">{body}</div></article>'
 
 
 def distinct_records(records):
@@ -336,12 +356,9 @@ def distinct_records(records):
 def mappings_html(node, metadata, sidecar_mappings, term=True):
     marketplaces, suppliers = [], []
     for provider, records in node_mappings(node, sidecar_mappings).items():
-        title = LABELS.get(provider, label(provider))
-        values = ''.join(f'<div class="mapping-record">{mapping_html(provider, record, metadata.get(provider, {}))}</div>'
-                         for record in distinct_records(records))
-        card = f'<article class="detail-mapping"><h3>{escape(title)}</h3>{values}</article>'
-        (suppliers if provider in SUPPLIERS else marketplaces).append(card)
-    cards = '<div class="detail-mappings">{}</div>'
+        row = provider_row(provider, records, metadata.get(provider, {}))
+        (suppliers if provider in SUPPLIERS else marketplaces).append(row)
+    cards = '<div class="mapping-list">{}</div>'
     body = ''
     if marketplaces:
         body += section('Marketplace mappings', cards.format(''.join(marketplaces)), len(marketplaces))

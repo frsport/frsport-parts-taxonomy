@@ -24,10 +24,20 @@ def wordmark():
             'alt="FR SPORT">')
 
 
+# Guide pages without their own header link mark the closest section as current.
+NAV_SECTIONS = {"faq": "guide", "suppliers": "guide", "license": "about", "contribute": "about"}
+
+
 def site_header(active="", skip_target="main-content", browse_url="/#categories"):
     def link(url, label, key):
-        current = ' aria-current="page"' if active == key else ""
+        current = ""
+        if active == key:
+            current = ' aria-current="page"'
+        elif NAV_SECTIONS.get(active) == key:
+            current = ' aria-current="true"'
         return f'<a href="{url}"{current}>{escape(label)}</a>'
+
+    data_current = ' aria-current="page"' if active == "releases" else ""
 
     return f"""<a class="skip-to-main" href="#{escape(skip_target)}">Skip to content</a>
 <header class="fr-header"><div class="shell">
@@ -35,7 +45,7 @@ def site_header(active="", skip_target="main-content", browse_url="/#categories"
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
 <div class="site-menu" id="site-menu"><nav aria-label="Main navigation">
 {link(browse_url, 'Browse parts', 'explorer')}{link('/search/', 'Search', 'search')}{link('/guide/', 'How to use', 'guide')}{link('/about/', 'About', 'about')}{link('/suggest/', 'Suggest a change', 'suggest')}
-</nav><a class="get-data" href="/releases/#downloads">Get the data <span aria-hidden="true">↓</span></a></div>
+</nav><a class="get-data" href="/releases/#downloads"{data_current}>Get the data <span aria-hidden="true">↓</span></a></div>
 </div></header>"""
 
 
@@ -51,7 +61,8 @@ def site_footer(version):
 
 # Added to every page head: marks JavaScript as available before first paint, so the
 # compact menu never flashes open on small screens. /assets/site.js runs the menu.
-HEAD_SCRIPTS = ('<script>document.documentElement.classList.add("js")</script>'
+HEAD_SCRIPTS = ('<link rel="preload" href="/assets/barlow-condensed-bold.woff2" as="font" type="font/woff2" crossorigin>'
+                '<script>document.documentElement.classList.add("js")</script>'
                 '<script src="/assets/site.js" defer></script>')
 
 
@@ -102,13 +113,10 @@ def homepage(context, terms, categories):
             count = family_totals[category["id"]]
             noun = "term" if count == 1 else "terms"
             links.append(f'<li><a href="/c/{cid}/"><strong>{escape(category["name"])}</strong>'
-                         f'<span>{count:,} {noun}</span><b aria-hidden="true">→</b></a></li>')
+                         f'<span>{count:,} {noun}</span></a></li>')
         return '<ul class="category-list">' + "".join(links) + "</ul>"
 
-    directory = category_list(families[:8])
-    if len(families) > 8:
-        directory += (f'<details class="more-categories"><summary>More categories '
-                      f'<span>({len(families) - 8})</span></summary>{category_list(families[8:])}</details>')
+    directory = category_list(families)
     stats = "".join(f'<div><dt>{label}</dt><dd>{context[key]:,}</dd></div>' for key, label in (
         ("terms", "Part terms"), ("categories", "Top categories"),
         ("subcategories", "Subcategories"), ("synonyms", "Synonyms")))
@@ -187,11 +195,11 @@ def notfound_page():
   <h1>Page not found</h1>
   <p>This page doesn’t exist. If you followed a link to a part, search for it by name. Retired part IDs point to the part that replaced them.</p></div>
   <div class="notfound-tools">
-    {search_form("notfound-query", "Search part names, synonyms or IDs")}
+    {search_form("notfound-query")}
     <ul class="quick-links">
-      <li><a href="/explorer/">Browse all categories <span aria-hidden="true">→</span></a></li>
-      <li><a href="/">Go to the homepage <span aria-hidden="true">→</span></a></li>
-      <li><a href="/suggest/">Report a broken link <span aria-hidden="true">→</span></a></li>
+      <li><a href="/explorer/"><span>Browse all categories</span> <span aria-hidden="true">→</span></a></li>
+      <li><a href="/"><span>Go to the homepage</span> <span aria-hidden="true">→</span></a></li>
+      <li><a href="/suggest/"><span>Report a broken link</span> <span aria-hidden="true">→</span></a></li>
     </ul>
   </div>
 </div>"""
@@ -210,8 +218,8 @@ reassign list in <code>data/reassign-queue.jsonl</code> to move the product. Not
 store from this site.</p>
 <div id="frs-suggest" class="suggest-form"><noscript><p class="form-note">Turn on JavaScript to use this form, or use one of the GitHub links below.</p></noscript></div>
 <h2>Prefer GitHub?</h2>
-<ul>
-  <li><a href="{REPO}/issues/new?template=synonym-or-rename.md">Suggest a synonym or rename</a></li>
-  <li><a href="{REPO}/issues/new?template=new-term.md">Propose a new term</a></li>
-  <li><a href="{REPO}/issues/new">Report a filing or mapping mistake</a></li>
+<ul class="quick-links">
+  <li><a href="{REPO}/issues/new?template=synonym-or-rename.md"><span>Suggest a synonym or rename</span> <span aria-hidden="true">↗</span></a></li>
+  <li><a href="{REPO}/issues/new?template=new-term.md"><span>Propose a new term</span> <span aria-hidden="true">↗</span></a></li>
+  <li><a href="{REPO}/issues/new"><span>Report a filing or mapping mistake</span> <span aria-hidden="true">↗</span></a></li>
 </ul>"""

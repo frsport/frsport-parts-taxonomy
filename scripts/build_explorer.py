@@ -68,8 +68,21 @@ def site_frame(version, active='explorer'):
     return header, '', ''
 
 
-def shell(title, description, frame, detail, root_links):
+# Landing pages: on a search URL, mark the page before first paint so the landing content stays hidden
+# until explorer.js shows the results.
+QUERY_FLAG = ('<script>if((new URLSearchParams(location.search).get("q")||"").trim())'
+              'document.documentElement.classList.add("has-query")</script>')
+# Category and part type pages: on phones the browse panel starts closed. Closing it before first paint
+# keeps the page from jumping when explorer.js loads.
+CLOSE_ON_PHONES = ('<script>if(matchMedia("(max-width: 767px)").matches)'
+                   'document.getElementById("explorer-sidebar").open=false</script>')
+
+
+def shell(title, description, frame, detail, root_links, landing=False):
     header, footer, frame_style = frame
+    page_class = 'explorer-page explorer-landing' if landing else 'explorer-page'
+    early = QUERY_FLAG if landing else ''
+    close = '' if landing else CLOSE_ON_PHONES
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | FR SPORT Parts Taxonomy</title><meta name="description" content="{escape(description)}">
@@ -78,8 +91,8 @@ def shell(title, description, frame, detail, root_links):
 <meta property="og:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
 <meta property="og:image:width" content="200"><meta property="og:image:height" content="200">
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
-<link rel="stylesheet" href="/explorer/explorer.css">{frame_style}<script defer src="/explorer/explorer.js"></script></head>
-<body class="explorer-page">{header}
+<link rel="stylesheet" href="/explorer/explorer.css">{frame_style}{early}<script defer src="/explorer/explorer.js"></script></head>
+<body class="{page_class}">{header}
 <div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">
 <details open id="explorer-sidebar"><summary>Browse &amp; search</summary><div class="browser-head"><h2>Taxonomy explorer</h2>
 <form id="explorer-search-form" role="search" action="/search/">
@@ -88,7 +101,7 @@ def shell(title, description, frame, detail, root_links):
 <button id="explorer-clear" type="button" hidden>Clear</button></div></form></div>
 <h3 id="explorer-nav-label">Browse categories</h3><p id="explorer-status" role="status" aria-live="polite"></p>
 <noscript><p class="detail-note">Search requires JavaScript. Browse the category links below.</p></noscript>
-<nav id="explorer-nav" aria-labelledby="explorer-nav-label">{root_links}</nav></details></aside>
+<nav id="explorer-nav" aria-labelledby="explorer-nav-label">{root_links}</nav></details>{close}</aside>
 <main id="node-detail" tabindex="-1">{detail}</main></div>{footer}</body></html>'''
 
 
@@ -159,7 +172,7 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     for route, title in [('explorer', 'Parts explorer'), ('search', 'Search part types')]:
         route_frame = frame if route == 'explorer' else site_frame(terms_data['version'], active=route)
         write(f'{route}/index.html', shell(title, 'Browse the FR SPORT parts tree or search by name, synonym or ID.',
-                                           route_frame, landing_html(roots, counts, title), root_links))
+                                           route_frame, landing_html(roots, counts, title), root_links, landing=True))
     for filename in ('explorer.js', 'explorer.css'):
         write(f'explorer/{filename}', (ASSETS / filename).read_text())
 

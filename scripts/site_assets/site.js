@@ -6,7 +6,7 @@
   const toggle = header?.querySelector('.menu-toggle');
   const menu = document.getElementById('site-menu');
   if (!toggle || !menu) return;
-  const wide = matchMedia('(min-width: 1100px)');
+  const wide = matchMedia('(min-width: 1200px)');
 
   function setOpen(open, returnFocus) {
     header.classList.toggle('menu-open', open);

@@ -1,6 +1,8 @@
 /* The static pages are the source of truth. Enhance their links with a shared tree and search. */
 (() => {
   'use strict';
+  // The shared frame sets this in the head; the fallback frame relies on this line.
+  document.documentElement.classList.add('js');
 
   const nav = document.getElementById('explorer-nav');
   const search = document.getElementById('explorer-search');
@@ -170,6 +172,27 @@
       || Number(kind(b.entry.node) === 'term') - Number(kind(a.entry.node) === 'term'));
   }
 
+  function emptyState(query, compact) {
+    const box = el('div', 'search-empty');
+    if (!compact) {
+      const title = el('p', 'search-empty-title', 'No matches');
+      title.setAttribute('role', 'status');
+      box.append(title);
+    }
+    box.append(el('p', '', 'Try a shorter name, another spelling, or a part ID.'));
+    const actions = el('p', 'search-empty-actions');
+    if (!compact) {
+      const browse = el('a', 'btn', 'Browse all categories');
+      browse.href = `${root}explorer/`;
+      actions.append(browse);
+    }
+    const missing = el('a', 'btn', 'Suggest a missing term');
+    missing.href = `${root}suggest/?kind=missing&name=${encodeURIComponent(query)}`;
+    actions.append(missing);
+    box.append(actions);
+    return box;
+  }
+
   function renderResults() {
     const list = el('ul', 'search-results');
     for (const { entry, alias } of matches.slice(0, resultLimit)) {
@@ -189,7 +212,7 @@
       more.type = 'button';
       nav.append(more);
     }
-    if (!matches.length) nav.append(el('p', 'search-empty', 'Try a shorter name, another spelling, or a part ID.'));
+    if (!matches.length) nav.append(emptyState(search.value.trim(), true));
   }
 
   // On the explorer and search landings, results fill the main pane; on a part page they stay in the sidebar.
@@ -198,7 +221,7 @@
   }
 
   function renderMain(main, query) {
-    document.body.classList.toggle('main-search', Boolean(main && query));
+    document.documentElement.classList.remove('has-query');
     if (!main) return;
     const title = detail.querySelector('h1');
     const browse = detail.querySelector('#landing-browse');
@@ -218,6 +241,10 @@
     document.title = `Results for ${query} | FR SPORT Parts Taxonomy`;
     if (browse) browse.hidden = true;
     main.hidden = false;
+    if (!matches.length) {
+      main.replaceChildren(emptyState(query, false));
+      return;
+    }
     let count = main.querySelector('.search-count');
     if (!count) {
       count = el('p', 'search-count');
@@ -241,7 +268,6 @@
       more.type = 'button';
       extras.push(more);
     }
-    if (!matches.length) extras.push(el('p', 'search-empty', 'Try a shorter name, another spelling, or a part ID.'));
     main.replaceChildren(count, ...extras);
   }
 
@@ -290,6 +316,7 @@
   }
 
   function setSidebarForPage() {
+    document.body.classList.toggle('explorer-landing', !activeId);
     if (sidebar) sidebar.open = !smallScreen.matches || !activeId;
   }
 
@@ -305,7 +332,24 @@
   }
 
   function showCurrentRow() {
-    showRow(nav.querySelector('a[aria-current="page"]'));
+    const row = nav.querySelector('a[aria-current="page"]');
+    if (!row || (sidebar && !sidebar.open)) return;
+    const viewport = smallScreen.matches ? nav : panel;
+    if (!viewport) return;
+    const bounds = viewport.getBoundingClientRect();
+    const top = !smallScreen.matches && panelHead ? panelHead.getBoundingClientRect().bottom : bounds.top;
+    const bottom = bounds.bottom - 32; // clear of the fade at the foot of the list
+    const item = row.getBoundingClientRect();
+    if (item.top >= top && item.bottom <= bottom) return;
+    const parentRow = row.closest('li')?.parentElement?.closest('li')?.querySelector('.tree-row');
+    if (parentRow) {
+      const shift = parentRow.getBoundingClientRect().top - top - 4;
+      if (item.bottom - shift <= bottom) {
+        viewport.scrollTop += shift;
+        return;
+      }
+    }
+    viewport.scrollTop += item.top - top - Math.max(0, (bottom - top - item.height) / 2);
   }
 
   function focusDetail() {
@@ -385,7 +429,8 @@
         showRow(row);
         if (smallScreen.matches) sidebar?.scrollIntoView({ block: 'start' });
       } else {
-        showCurrentRow();
+        if (returnId) showRow(nav.querySelector('a[aria-current="page"]'));
+        else showCurrentRow();
         focusDetail();
       }
     } catch (error) {
@@ -515,6 +560,7 @@
       if (!response.ok) throw new Error('Index unavailable');
       prepare((await response.json()).nodes);
     } catch {
+      document.documentElement.classList.remove('has-query');
       byId.clear();
       children.clear();
       entries.clear();

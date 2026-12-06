@@ -36,7 +36,7 @@ def attribution(release, license_name):
             {escape(license_name)}. Follow the terms shipped with your copy.</p>
             <h2>How to attribute</h2><p>Credit FR SPORT Parts Taxonomy and link to {SOURCE}.</p>"""
     return f"""{credit}
-        <p><a href="/data/LICENSE.txt">Read the MIT license</a>.</p>
+        <p><a class="text-link" href="/data/LICENSE.txt">Read the MIT license <span aria-hidden="true">→</span></a></p>
         <h2>Code and third-party material</h2>
         <p>FR SPORT’s code uses the <a href="/data/LICENSE.txt">MIT License</a>.
         Shopify’s category data and its Shopify-to-Google crosswalk carry Shopify’s
