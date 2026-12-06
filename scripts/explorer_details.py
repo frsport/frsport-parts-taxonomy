@@ -74,8 +74,9 @@ def child_links(children, counts):
     for child in children:
         term = child['id'].startswith('FRS-T-')
         meta = child['id'] if term else quantity(counts.get(child['id'], 0), 'part type')
+        meta_class = 'child-meta' if term else 'child-meta child-count'
         items.append(f'<li><a href="{node_href(child)}"><span class="child-name">{escape(child["name"])}</span>'
-                     f'<span class="child-meta">{escape(meta)}</span></a></li>')
+                     f'<span class="{meta_class}">{escape(meta)}</span></a></li>')
     return '<ul class="detail-children">' + ''.join(items) + '</ul>'
 
 
