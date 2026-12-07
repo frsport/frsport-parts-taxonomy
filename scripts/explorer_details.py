@@ -48,8 +48,12 @@ def name_html(name):
     return escape(name).replace('/', '/<wbr>')
 
 
+# Every trail starts at Home and names the explorer as the header does, as on the reading pages.
+CRUMB_ROOT = '<li><a href="/">Home</a></li>'
+
+
 def breadcrumbs(node, ancestors):
-    parts = ['<li><a href="/explorer/">Explorer</a></li>']
+    parts = [CRUMB_ROOT, '<li><a href="/explorer/">Browse parts</a></li>']
     for parent in ancestors:
         parts.append(f'<li><a href="{node_href(parent)}">{name_html(parent["name"])}</a></li>')
     parts.append(f'<li><span aria-current="page">{name_html(node["name"])}</span></li>')
@@ -146,7 +150,7 @@ def compact_links(children, counts, title, skip=None):
 QUERY_TITLE = ('<script>(function(){var q=(new URLSearchParams(location.search).get("q")||"").trim();if(!q)return;'
                'var h=document.getElementById("landing-title");h.textContent="Results for \\u201c";'
                'q.split("/").forEach(function(p,i){if(i)h.append("/",document.createElement("wbr"));if(p)h.append(p)});'
-               'h.append("\\u201d");var n=Math.max.apply(null,q.split(/[\\s/]+/).map(function(w){return w.length}));'
+               'h.append("\\u201d");var n=Math.max.apply(null,q.replace(/[-\\u2013]/g,"$& ").split(/[\\s/]+/).map(function(w){return w.length}));'
                'if(n>12){h.setAttribute("data-long","");h.style.setProperty("--word",n+2)}'
                '})()</script>')
 
@@ -170,7 +174,8 @@ def landing_html(roots, counts, title='Browse parts'):
     # The search page suggests searches; the category list is already in the sidebar there.
     browse = search_examples(roots) if searching else section('Categories', child_links(roots, counts), len(roots))
     return (
-        f'<div class="detail-heading"><p class="detail-kind">{"Search" if searching else "Explorer"}</p>'
+        f'<div class="detail-heading"><nav aria-label="Breadcrumb" class="detail-crumbs"><ol>{CRUMB_ROOT}'
+        f'<li><span aria-current="page">{"Search" if searching else "Browse parts"}</span></li></ol></nav>'
         f'<h1 id="landing-title" data-title="{escape(title)}">{escape(title)}</h1>{QUERY_TITLE}'
         f'<p class="detail-meta">{quantity(len(roots), "category", "categories")} · '
         f'{quantity(n_terms, "part type")}</p>'
@@ -504,6 +509,8 @@ def mappings_html(node, metadata, sidecar_mappings, term=True):
         note = ('<p class="detail-note">Supplier matches are approximate. Check the supplier branch against '
                 'the part you are classifying. <a href="/suppliers/">How supplier matching works</a>.</p>')
         body += section('Supplier matches', note + cards.format(''.join(suppliers)), placed['suppliers'])
+    elif term:
+        body += section('Supplier matches', '<p class="detail-empty">No supplier matches published.</p>')
     return body
 
 

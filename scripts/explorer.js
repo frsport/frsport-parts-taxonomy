@@ -295,6 +295,15 @@
     return box;
   }
 
+  // Show more, with how far through the matches the list is, as the A-Z filter's 'N of M'.
+  function moreRow() {
+    const row = el('div', 'show-more-row');
+    const more = el('button', 'show-more', `Show ${Math.min(pageSize, matches.length - resultLimit)} more`);
+    more.type = 'button';
+    row.append(more, el('p', 'search-progress', `Showing ${resultLimit.toLocaleString()} of ${matches.length.toLocaleString()}`));
+    return row;
+  }
+
   function renderResults() {
     const list = el('ul', 'search-results');
     for (const { entry, alias } of matches.slice(0, resultLimit)) {
@@ -310,11 +319,7 @@
       list.append(item);
     }
     nav.replaceChildren(list);
-    if (resultLimit < matches.length) {
-      const more = el('button', 'show-more', `Show ${Math.min(pageSize, matches.length - resultLimit)} more`);
-      more.type = 'button';
-      nav.append(more);
-    }
+    if (resultLimit < matches.length) nav.append(moreRow());
     if (!matches.length) nav.append(emptyState(search.value.trim(), true));
     // Tab enters the results at the best match, not at the current page further down.
     setRoving(list.querySelector('a[data-id]'));
@@ -340,7 +345,8 @@
     withBreaks(title, query);
     title.append('”');
     // A long word sizes the heading from the pane (see #node-detail h1[data-long]), so it stays on one line.
-    const longest = Math.max(...query.split(/[\s/]+/).map(word => word.length));
+    // The browser breaks after a hyphen, so a hyphenated name counts in parts.
+    const longest = Math.max(...query.replace(/[-\u2013]/g, '$& ').split(/[\s/]+/).map(word => word.length));
     title.toggleAttribute('data-long', longest > 12);
     if (longest > 12) title.style.setProperty('--word', longest + 2);
     else title.style.removeProperty('--word');
@@ -393,11 +399,7 @@
       list.append(item);
     }
     const extras = [list];
-    if (resultLimit < matches.length) {
-      const more = el('button', 'show-more', `Show ${Math.min(pageSize, matches.length - resultLimit)} more`);
-      more.type = 'button';
-      extras.push(more);
-    }
+    if (resultLimit < matches.length) extras.push(moreRow());
     main.replaceChildren(count, ...extras);
   }
 
@@ -534,7 +536,8 @@
       const label = labels[button.dataset.copy];
       const value = button.dataset.copy === 'link' ? new URL(button.value, location.href).href : button.value;
       resetCopied();
-      actions.querySelector('.copy-manual')?.remove();
+      detail.querySelector('.copy-fallback')?.remove();
+      if (feedback.parentElement !== actions) actions.append(feedback);
       feedback.classList.remove('is-visible');
       feedback.textContent = '';
       try {
@@ -555,8 +558,9 @@
         field.readOnly = true;
         field.value = value;
         field.setAttribute('aria-label', `${label} to copy`);
-        actions.append(field);
-        actions.append(feedback);
+        const fallback = el('div', 'copy-fallback');
+        fallback.append(field, feedback);
+        (actions.closest('.detail-toolbar') || actions).after(fallback);
         feedback.classList.add('is-visible');
         feedback.textContent = 'Use your device’s Copy command on the selected text.';
         field.focus();
