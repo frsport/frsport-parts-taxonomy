@@ -276,6 +276,77 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertIn('/data/LICENSE.txt', html)
         self.assertIn('/data/CODE-LICENSE.txt', html)
 
+    def test_graduated_graph_expansion_and_bidirectional_links(self):
+        import json
+        from pathlib import Path
+        from build_explorer import optional_graph_sidecars
+        from explorer_details import detail_html
+        from site_content import homepage, release_context
+
+        root = Path(__file__).resolve().parent.parent
+        data_dir = root / 'data'
+        for rel in (
+            'data/vehicles.json',
+            'data/brands.json',
+            'data/attributes.json',
+            'data/term-attributes.json',
+            'data/part-applicability.json',
+            'data/vehicle-part-edges.json',
+            'data/crosswalks/nhtsa-vehicles.json',
+            'data/crosswalks/mlit-vehicles.json',
+            'data/crosswalks/canada-nrcan-vehicles.json',
+            'data/crosswalks/wikipedia-vehicles.json',
+        ):
+            doc = json.loads((root / rel).read_text(encoding='utf-8'))
+            self.assertEqual(doc.get('version'), '2026.12.07', rel)
+            self.assertNotIn('proto', str(doc.get('version')), rel)
+
+        self.assertGreaterEqual(len(self.graph['attrs']), 30)
+        self.assertGreaterEqual(len(self.graph['term_attrs']), 200)
+        self.assertGreaterEqual(len(self.graph['rules']), 200)
+        self.assertGreaterEqual(len(self.graph['edges']), 30)
+
+        # Vocho (air-cooled) must not receive Radiator; Evo VIII includes Intercooler Sprayers
+        from query_graph import evaluate_parts
+        vocho_fits, vocho_exc, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id']['FRS-V-0195'], year=1998)
+        self.assertNotIn('FRS-T-0081', {p['term_id'] for p in vocho_fits})
+        self.assertIn('FRS-T-0081', {p['term_id'] for p in vocho_exc})
+        evo_fits, _, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id']['FRS-V-0075'], year=2005)
+        self.assertIn('FRS-T-2674', {p['term_id'] for p in evo_fits})
+
+        # Bidirectional rendering helpers (/t/ -> /b/ and /t/ -> /v/, plus homepage / -> /vehicles/, /brands/)
+        term_attrs, app_rules, brand_links, term_edges = optional_graph_sidecars(data_dir)
+        self.assertEqual(brand_links.get('hps'), 'FRS-B-0011')
+        self.assertIn('FRS-T-2674', term_edges)
+
+        cats_data = json.loads((data_dir / 'categories.json').read_text(encoding='utf-8'))['categories']
+        terms_meta = json.loads((data_dir / 'terms.json').read_text(encoding='utf-8'))
+        by_tid = {t['id']: t for t in terms_meta['terms']}
+        cat_anc = {'id': 'FRS-C-0001', 'name': 'Air Intake & Boost'}
+        sub_anc = {'id': 'FRS-C-0011', 'name': 'Intercoolers & Charge Pipes'}
+
+        ic_node = dict(by_tid['FRS-T-2674'])
+        ic_node['vehicle_edges'] = term_edges['FRS-T-2674']
+        ic_html = detail_html(ic_node, [cat_anc, sub_anc], [], brand_links=brand_links)
+        self.assertIn('href="/v/FRS-V-0003/"', ic_html)
+        self.assertIn('href="/v/FRS-V-0075/"', ic_html)
+        self.assertIn('Subaru STI', ic_html)
+
+        cai_node = dict(by_tid['FRS-T-0001'])
+        cai_node['synonyms'] = [{'name': 'HPS Cold Air Intake', 'tags': ['brand:HPS']}]
+        cai_node['metafields'] = term_attrs['FRS-T-0001']
+        cai_html = detail_html(cai_node, [cat_anc, {'id': 'FRS-C-0002', 'name': 'Intake Kits'}], [], brand_links=brand_links)
+        self.assertIn('href="/b/FRS-B-0011/"', cai_html)
+        self.assertIn('Product metafields', cai_html)
+
+        ctx = release_context(terms_meta, terms_meta['terms'], cats_data, data_dir=data_dir)
+        self.assertGreaterEqual(ctx['vehicles'], 350)
+        self.assertGreaterEqual(ctx['brands'], 80)
+        self.assertGreaterEqual(ctx['attributes'], 30)
+        home_html = homepage(ctx, terms_meta['terms'], cats_data)
+        self.assertIn('href="/vehicles/"', home_html)
+        self.assertIn('href="/brands/"', home_html)
+
 
 if __name__ == '__main__':
     unittest.main()

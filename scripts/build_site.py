@@ -143,7 +143,7 @@ build_explorer(w, T, C, DATA)
 vehicle_urls = build_vehicles_and_brands(w, DATA, T, VT)
 
 # Homepage, guides, downloads
-context = release_context(T, T['terms'], C['categories'])
+context = release_context(T, T['terms'], C['categories'], data_dir=DATA)
 graph_files = ('terms.json', 'categories.json', 'vehicles.json', 'brands.json', 'attributes.json',
                'term-attributes.json', 'part-applicability.json', 'vehicle-part-edges.json')
 context['download_bytes'] = {name: (DATA / name).stat().st_size for name in graph_files if (DATA / name).is_file()}

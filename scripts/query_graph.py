@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Query the prototype unified graph (YMM search, canonical brands, part attributes, applicability).
+"""Query the unified graph (YMM search, canonical brands, part attributes, applicability).
 
 Examples:
   python3 scripts/query_graph.py ymm "05 sti"

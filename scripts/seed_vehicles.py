@@ -11,7 +11,7 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 REFS = ROOT / 'references'
 DATA = ROOT / 'data'
-VERSION = '2026.12.07-proto'
+VERSION = '2026.12.07'
 META = {
     'version': VERSION,
     'license': 'CC BY 4.0',

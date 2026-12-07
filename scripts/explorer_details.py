@@ -173,7 +173,7 @@ def is_brand_synonym(entry):
     return any(t.lower().startswith('brand:') for t in synonym_sources(entry))
 
 
-def synonyms_html(entries):
+def synonyms_html(entries, *, brand_links=None):
     items = []
     # Stable sorting preserves the published order for tied and unranked entries.
     for entry in sorted(entries, key=lambda item: (synonym_rank(item) is None, synonym_rank(item))):
@@ -186,7 +186,15 @@ def synonyms_html(entries):
         if isinstance(entry, dict):
             tags = as_list(entry.get('tags') or entry.get('sources') or entry.get('source'))
         tags = [t for t in tags if isinstance(t, str) and t]
-        badges = ''.join(f'<span>{escape(source_label(t))}</span>' for t in tags)
+        tag_spans = []
+        for t in tags:
+            lbl = source_label(t)
+            bid = brand_links.get(lbl.casefold()) if (brand_links and t.lower().startswith('brand:')) else None
+            if bid:
+                tag_spans.append(f'<span><a href="/b/{escape(bid)}/">{escape(lbl)}</a></span>')
+            else:
+                tag_spans.append(f'<span>{escape(lbl)}</span>')
+        badges = ''.join(tag_spans)
         source_list = f'<span class="synonym-tags">{badges}</span>' if badges else ''
         items.append(f'<li>{number}<span class="synonym-name">{escape(text)}</span>{source_list}</li>')
     if not items:
@@ -285,7 +293,8 @@ def metafields_html(metafields):
     return fields(rows)
 
 
-def applicability_html(rule):
+def applicability_html(rule=None, *, edges=None):
+    rule = rule or {}
     rows = []
     for key, title in (('requires_all', 'Requires all'), ('requires_any', 'Requires any'), ('excludes', 'Excludes'), ('fitment_facets', 'Asks vehicle facet')):
         vals = rule.get(key)
@@ -293,10 +302,23 @@ def applicability_html(rule):
             rows.append((title, display_value(vals)))
     if rule.get('notes'):
         rows.append(('Notes', escape(rule['notes'])))
+    for rel, heading in (('include', 'Included vehicles'), ('exclude', 'Excluded vehicles')):
+        group = [e for e in (edges or []) if e.get('relation') == rel]
+        if group:
+            items = []
+            for e in group:
+                yrs = e.get('years')
+                yr_txt = f' ({yrs[0]}\u2013{yrs[1]})' if yrs and len(yrs) == 2 else ''
+                note_txt = f' \u2014 {escape(e["note"])}' if e.get('note') else ''
+                items.append(
+                    f'<li><a href="/v/{escape(e["vehicle_id"])}/">{escape(e["vehicle_label"])}</a>'
+                    f'{escape(yr_txt)}{note_txt}</li>'
+                )
+            rows.append((heading, '<ul class="detail-edges">' + ''.join(items) + '</ul>'))
     return fields(rows)
 
 
-def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None, sidecar_mappings=None):
+def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None, sidecar_mappings=None, brand_links=None):
     counts = counts or {}
     term = node['id'].startswith('FRS-T-')
     kind = 'Part type' if term else ('Subcategory' if ancestors else 'Category')
@@ -315,12 +337,12 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
     general = [e for e in entries if not is_brand_synonym(e)]
     brand = [e for e in entries if is_brand_synonym(e)]
     if term or general:
-        body += section('Synonyms', synonyms_html(general))
+        body += section('Synonyms', synonyms_html(general, brand_links=brand_links))
     if brand:
-        body += section('Brand names', synonyms_html(brand))
+        body += section('Brand names', synonyms_html(brand, brand_links=brand_links))
     body += section('Attributes', attributes_html(node))
     if term and node.get('metafields'):
         body += section('Product metafields', metafields_html(node['metafields']))
-    if term and node.get('applicability'):
-        body += section('Vehicle applicability', applicability_html(node['applicability']))
+    if term and (node.get('applicability') or node.get('vehicle_edges')):
+        body += section('Vehicle applicability', applicability_html(node.get('applicability'), edges=node.get('vehicle_edges')))
     return body + mappings_html(node, mapping_metadata or {}, sidecar_mappings or {})

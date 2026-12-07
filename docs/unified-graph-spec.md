@@ -1,6 +1,6 @@
 # Unified Commerce Graph: Vehicles, Brands, Attributes & Part Applicability
 
-This specification extends the FR SPORT Parts Taxonomy into a single open-source commerce graph linking **Parts** (`FRS-T-####`), **Canonical Brands** (`FRS-B-####`), **3-Level Vehicles** (`FRS-V-####`), and **Product Attributes / Metafields** (`FRS-A-####`) — using only plain shopper wording, public-domain government data (NHTSA vPIC), and open-licensed references (Wikipedia `CC BY-SA 4.0`).
+This specification extends the FR SPORT Parts Taxonomy into a single open catalog graph (published under **CC BY 4.0** for data/documentation in `LICENSE`, and **MIT** for code in `LICENSE-CODE`) linking **Parts** (`FRS-T-####`), **Canonical Brands** (`FRS-B-####`), **3-Level Vehicles** (`FRS-V-####`), and **Product Attributes / Metafields** (`FRS-A-####`) — using only plain shopper wording, public-domain government data (NHTSA vPIC, Japan MLIT, Canada NRCan), and open-licensed references (Wikipedia `CC BY-SA 4.0`).
 
 ---
 
@@ -16,7 +16,7 @@ Our approach reverses that:
 - **Shop-facing simplicity first:** Keep the vehicle tree strictly **3 levels** (`Year → Make → Model`), keep one **short canonical title per brand**, and use plain counter names everywhere.
 - **Promote only what matters:** Important performance or mechanically distinct trims (`WRX`, `STI`, `F-150 Raptor`, `Mazdaspeed Miata`) live directly at Level 3 (`Model`). Appearance/comfort trims (`Base`, `Touring`, `Limited`, `XL`, `XLT`) collapse into the parent model.
 - **Clarify only when a part needs it:** Truck bed length or cab style is stored as a **part-driven fitment facet** on terms that care about it (such as `Tonneau Cover`), instead of multiplying every truck into hundreds of vehicles.
-- **Keep official provenance in crosswalks:** Every vehicle and model keeps explicit references back to NHTSA vPIC (`Make_ID`, `Model_ID`, official model/trim names) and Wikipedia (`url`, `pageid`, `revid`).
+- **Keep official provenance in crosswalks:** Every vehicle and model keeps explicit references back to NHTSA vPIC (`Make_ID`, `Model_ID`, official model/trim names), MLIT Japan (`車名`, `型式`, `原動機`), NRCan Canada, and Wikipedia (`url`, `pageid`, `revid`).
 
 ---
 
@@ -28,7 +28,7 @@ A single brand registry serves **both** vehicle makes (`vehicle_make`) and after
 - **One canonical record per brand:** Sub-lines (`Dorman - HELP!`, `Dorman OE Solutions`, `Dorman - First Stop`) and long corporate forms (`Dorman Products, Inc.`, `Chevrolet`, `Volkswagen`) belong in `official_name`, `synonyms`, `sub_brands`, and `notes`.
 - **Short, recognized title:** Use the short name people type and say at the counter (`Dorman`, `Whiteline`, `HPS`, `Chevy`, `VW`, `Subaru`, `Mazda`, `Nissan`, `Ford`, `Honda`, `Tesla`).
 - **Permanent IDs:** Sequential `FRS-B-0001`, `FRS-B-0002`, ... with `merged_into` redirects if two brand records ever merge.
-- **Sync with `data/synonym-sources.json`:** Existing `brand:<name>` tags on part synonyms (`brand:HPS`) align directly with `brands[].name`.
+- **Bidirectional site links:** Existing `brand:<name>` tags on part synonyms (`brand:HPS`) link directly from `/t/<id>/` to `/b/<FRS-B>/`, and each `/b/<FRS-B>/` brand page links back to all referencing parts and vehicles.
 
 ---
 
@@ -68,8 +68,8 @@ Year (e.g. 2005)  ──▶  Make (FRS-B-####, e.g. Subaru)  ──▶  Model (F
 
 Every `FRS-T-####` part type can declare typed attributes modeled like Shopify metafields without altering `data/terms.json` compatibility:
 
-- **Definitions (`data/attributes.json`)**: Permanent `FRS-A-####` IDs with `handle`, `name`, `value_type` (`enum`, `boolean`, `number`, `text`), optional `unit`, allowed `values`, and `scope` (`product_spec` vs `fitment_facet`).
-- **Term bindings (`data/term-attributes.json`)**: Lists which `FRS-A-####` attributes apply to each `FRS-T-####` term (for example: `Brake Pads` carries `position`, `brake_pad_compound`, `wear_sensor_included`; `Wheel Stud` carries `thread_size`, `knurl_diameter_mm`, `under_head_length_mm`, `material`, `finish`; `Tonneau Cover` carries `bed_length` and `cover_style`).
+- **Definitions (`data/attributes.json`)**: Permanent `FRS-A-####` IDs with `handle`, `name`, `value_type` (`enum`, `boolean`, `number`, `text`), optional `unit`, allowed `values`, and `scope` (`product_spec` vs `fitment_facet`). Covers wheel dimensions & bolt pattern (`PCD`), rotor size & surface style, spring rate & damping adjustment, injector flow (`cc/min`), clutch disc diameter, AN line sizing, sensor pin count, bulb size & Kelvin temperature, trailer hitch class, safety homologation (`FIA`/`SFI`/`DOT`), and conditional truck bed/cab fitment facets.
+- **Term bindings (`data/term-attributes.json`)**: Lists which `FRS-A-####` attributes apply to each `FRS-T-####` term (for example: `Brake Pads` carries `position`, `brake_pad_compound`, `wear_sensor_included`; `Wheel Stud` carries `position`, `material`, `finish`, `thread_size`, `knurl_diameter_mm`, `under_head_length_mm`; `Tonneau Cover` carries `material`, `color`, and the conditional facet `bed_length`).
 
 ---
 
@@ -78,18 +78,18 @@ Every `FRS-T-####` part type can declare typed attributes modeled like Shopify m
 Instead of maintaining a sparse `12,518 × 20,000` matrix, vehicle-to-part applicability combines **trait rules** with **explicit overrides**:
 
 1. **Vehicle traits** (on `vehicles[].traits` and `generations[].traits`):
-   - Powertrain (`gasoline`, `diesel`, `hybrid`, `ev`), engine architecture (`piston`, `rotary`, `boxer`), aspiration (`naturally_aspirated`, `turbocharged`, `supercharged`), drivetrain (`fwd`, `rwd`, `awd`, `4wd`), transmission (`manual`, `automatic`, `dct`, `cvt`), and chassis/brakes (`rear_disc`, `rear_drum`, `hydraulic_ps`, `eps`, `coil_spring`, `leaf_spring`).
+   - Powertrain (`gasoline`, `diesel`, `hybrid`, `ev`), engine architecture (`piston`, `rotary`, `boxer`), aspiration (`naturally_aspirated`, `turbocharged`, `supercharged`), drivetrain (`fwd`, `rwd`, `awd`, `4wd`), transmission (`manual`, `automatic`, `dct`, `cvt`, `sequential`), steering & chassis (`rear_disc`, `rear_drum`, `hydraulic_ps`, `eps`, `coil_spring`, `leaf_spring`, `air_suspension`), and regional/track markers (`rhd`, `lhd`, `kei`, `factory_race_car`).
 2. **Part applicability rules (`data/part-applicability.json`)**:
-   - Each rule attaches `requires_all`, `requires_any`, and `excludes` trait conditions to an `FRS-T-####` term (plus optional `fitment_facets` like `bed_length`).
-   - Example: `Spark Plugs` (`FRS-T-0156`) requires `["gasoline"]` or `["hybrid"]` (excluding `ev`); `Turbocharger` (`FRS-T-0019`) requires `["turbocharged"]`; `Rotary Engine Rotor` (`FRS-T-5696`) requires `["rotary"]`; `High Voltage Battery Pack` (`FRS-T-4485`) requires `["ev"]` or `["hybrid"]`.
+   - Each rule attaches `requires_all`, `requires_any`, and `excludes` trait conditions to an `FRS-T-####` term (plus optional `fitment_facets` like `bed_length` and `cab_style`).
+   - Example: `Spark Plugs` (`FRS-T-0156`) requires `["gasoline"]` or `["hybrid"]` (excluding `diesel`, `ev`); `Turbocharger` (`FRS-T-0019`) requires `["turbocharged"]`; `Rotary Engine Rotor` (`FRS-T-5696`) requires `["rotary"]`; `Glow Plugs` (`FRS-T-0226`) requires `["diesel"]`; `High Voltage Battery Pack` (`FRS-T-4485`) requires `["ev"]` or `["hybrid"]`.
 3. **Explicit edge overrides (`data/vehicle-part-edges.json`)**:
-   - Direct `include` or `exclude` links between `(vehicle_id, year_span)` and `term_id` for exceptions that traits alone do not capture (for example, `2004–2021 Subaru STI` explicitly includes `Intercooler Sprayers` where equipped and excludes `Automatic Transmissions` / `Torque Converter` because it was manual-only).
+   - Direct `include` or `exclude` links between `(vehicle_id, year_span)` and `term_id` for exceptions that traits alone do not capture (for example, `2004–2007 Subaru STI` and `2003–2006 Mitsubishi Evo` include `Intercooler Sprayers`; `2015–2026 WRX` uses a timing chain instead of a timing belt; air-cooled `VW Vocho` excludes liquid radiators and water pumps; `Nissan GT-R` DCT transaxle excludes dry clutch/master cylinder components).
 
 ---
 
-## 6. Joint Submissions ("Either or Both")
+## 6. Joint Submissions ("Either or Both") & Verification
 
 Because parts, vehicles, brands, attributes, and graph links live in one repository:
 
 - A single proposal can submit a batch of operations (`add_term`, `add_brand`, `add_vehicle`, `set_vehicle_traits`, `attach_term_attributes`, `link_part_vehicle`, `exclude_part_vehicle`) in one review pass and one PR.
-- `python3 scripts/validate.py` validates every `FRS-*` ID, uniqueness constraint, and cross-graph link together before merge.
+- Run `python3 scripts/validate.py`, `python3 scripts/test_graph.py`, `python3 scripts/test_explorer.py`, and `python3 scripts/build_site.py` before opening a PR.

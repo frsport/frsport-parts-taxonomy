@@ -1,6 +1,6 @@
 {
   "name": "FR SPORT Vehicle-Part Graph Overrides",
-  "version": "2026.12.07-proto",
+  "version": "2026.12.07",
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
@@ -9,36 +9,351 @@
       "vehicle_id": "FRS-V-0003",
       "term_id": "FRS-T-2674",
       "relation": "include",
-      "years": [2004, 2007],
+      "years": [
+        2004,
+        2007
+      ],
       "note": "GD/GDB STI models came with a factory intercooler water spray system."
     },
     {
       "vehicle_id": "FRS-V-0002",
       "term_id": "FRS-T-2674",
       "relation": "exclude",
-      "years": [2002, 2026],
+      "years": [
+        2002,
+        2026
+      ],
       "note": "Standard WRX models did not include the factory STI intercooler sprayer tank and nozzles."
     },
     {
       "vehicle_id": "FRS-V-0003",
       "term_id": "FRS-T-1073",
       "relation": "exclude",
-      "years": [2004, 2021],
+      "years": [
+        2004,
+        2021
+      ],
       "note": "STI was manual-only in the US market."
     },
     {
       "vehicle_id": "FRS-V-0003",
       "term_id": "FRS-T-2761",
       "relation": "exclude",
-      "years": [2004, 2021],
+      "years": [
+        2004,
+        2021
+      ],
       "note": "STI was manual-only in the US market."
     },
     {
       "vehicle_id": "FRS-V-0002",
       "term_id": "FRS-T-7398",
       "relation": "exclude",
-      "years": [2015, 2026],
+      "years": [
+        2015,
+        2026
+      ],
       "note": "VA and VB WRX engines (FA20/FA24) use timing chains rather than a timing belt."
+    },
+    {
+      "vehicle_id": "FRS-V-0002",
+      "term_id": "FRS-T-0076",
+      "relation": "exclude",
+      "years": [
+        2015,
+        2026
+      ],
+      "note": "VA and VB WRX (FA20/FA24) use timing chains rather than a timing belt."
+    },
+    {
+      "vehicle_id": "FRS-V-0002",
+      "term_id": "FRS-T-0075",
+      "relation": "exclude",
+      "years": [
+        2002,
+        2014
+      ],
+      "note": "GD and GR/GV EJ-series WRX engines use a toothed timing belt instead of a chain."
+    },
+    {
+      "vehicle_id": "FRS-V-0002",
+      "term_id": "FRS-T-0075",
+      "relation": "include",
+      "years": [
+        2015,
+        2026
+      ],
+      "note": "VA and VB WRX engines drive dual overhead cams via internal timing chains."
+    },
+    {
+      "vehicle_id": "FRS-V-0003",
+      "term_id": "FRS-T-0075",
+      "relation": "exclude",
+      "years": [
+        2004,
+        2021
+      ],
+      "note": "All USDM STI EJ257 engines use a timing belt rather than a timing chain."
+    },
+    {
+      "vehicle_id": "FRS-V-0004",
+      "term_id": "FRS-T-0075",
+      "relation": "exclude",
+      "years": [
+        1990,
+        2005
+      ],
+      "note": "NA and NB Miata B6/BP engines use an external rubber timing belt."
+    },
+    {
+      "vehicle_id": "FRS-V-0004",
+      "term_id": "FRS-T-0076",
+      "relation": "exclude",
+      "years": [
+        2006,
+        2026
+      ],
+      "note": "NC and ND Miata MZR and Skyactiv-G engines use a timing chain instead of a belt."
+    },
+    {
+      "vehicle_id": "FRS-V-0014",
+      "term_id": "FRS-T-0076",
+      "relation": "exclude",
+      "years": [
+        2013,
+        2026
+      ],
+      "note": "All FA20/FA24 Subaru BRZ models use timing chains rather than a timing belt."
+    },
+    {
+      "vehicle_id": "FRS-V-0042",
+      "term_id": "FRS-T-0076",
+      "relation": "exclude",
+      "years": [
+        2017,
+        2020
+      ],
+      "note": "Toyota 86 FA20 engines use timing chains rather than a timing belt."
+    },
+    {
+      "vehicle_id": "FRS-V-0043",
+      "term_id": "FRS-T-0076",
+      "relation": "exclude",
+      "years": [
+        2022,
+        2026
+      ],
+      "note": "Toyota GR86 FA24 engines use timing chains rather than a timing belt."
+    },
+    {
+      "vehicle_id": "FRS-V-0075",
+      "term_id": "FRS-T-2674",
+      "relation": "include",
+      "years": [
+        2003,
+        2006
+      ],
+      "note": "Evo VIII and Evo IX CT9A models shipped with a factory trunk-fed intercooler water sprayer."
+    },
+    {
+      "vehicle_id": "FRS-V-0195",
+      "term_id": "FRS-T-0081",
+      "relation": "exclude",
+      "years": [
+        1965,
+        2003
+      ],
+      "note": "VW Vocho uses an air-cooled flat-four engine with no liquid radiator."
+    },
+    {
+      "vehicle_id": "FRS-V-0195",
+      "term_id": "FRS-T-0083",
+      "relation": "exclude",
+      "years": [
+        1965,
+        2003
+      ],
+      "note": "Air-cooled flat-four VW Vocho has no radiator coolant hoses."
+    },
+    {
+      "vehicle_id": "FRS-V-0195",
+      "term_id": "FRS-T-0085",
+      "relation": "exclude",
+      "years": [
+        1965,
+        2003
+      ],
+      "note": "Air-cooled VW Vocho cools via an alternator-driven fan shroud without a water pump."
+    },
+    {
+      "vehicle_id": "FRS-V-0195",
+      "term_id": "FRS-T-1979",
+      "relation": "exclude",
+      "years": [
+        1965,
+        2003
+      ],
+      "note": "VW Vocho has no liquid cooling loop thermostat; cooling flaps regulate airflow."
+    },
+    {
+      "vehicle_id": "FRS-V-0006",
+      "term_id": "FRS-T-0068",
+      "relation": "exclude",
+      "years": [
+        1979,
+        1995
+      ],
+      "note": "12A and 13B Wankel rotary engines are port-timed and have no camshafts."
+    },
+    {
+      "vehicle_id": "FRS-V-0006",
+      "term_id": "FRS-T-0066",
+      "relation": "exclude",
+      "years": [
+        1979,
+        1995
+      ],
+      "note": "RX-7 uses triangular rotors rather than reciprocating pistons."
+    },
+    {
+      "vehicle_id": "FRS-V-0021",
+      "term_id": "FRS-T-0068",
+      "relation": "exclude",
+      "years": [
+        2004,
+        2011
+      ],
+      "note": "13B-MSP Renesis rotary engine uses peripheral/side ports instead of camshafts."
+    },
+    {
+      "vehicle_id": "FRS-V-0021",
+      "term_id": "FRS-T-0066",
+      "relation": "exclude",
+      "years": [
+        2004,
+        2011
+      ],
+      "note": "RX-8 uses dual rotors rather than reciprocating pistons."
+    },
+    {
+      "vehicle_id": "FRS-V-0027",
+      "term_id": "FRS-T-0089",
+      "relation": "exclude",
+      "years": [
+        2009,
+        2024
+      ],
+      "note": "R35 GT-R uses a GR6 wet dual-clutch transaxle rather than a single dry manual clutch kit."
+    },
+    {
+      "vehicle_id": "FRS-V-0027",
+      "term_id": "FRS-T-0092",
+      "relation": "exclude",
+      "years": [
+        2009,
+        2024
+      ],
+      "note": "R35 GT-R has no clutch pedal or hydraulic clutch master cylinder."
+    },
+    {
+      "vehicle_id": "FRS-V-0027",
+      "term_id": "FRS-T-0094",
+      "relation": "exclude",
+      "years": [
+        2009,
+        2024
+      ],
+      "note": "R35 GT-R shifts electronically via paddles and console PRNDM gate without mechanical rod linkage."
+    },
+    {
+      "vehicle_id": "FRS-V-0063",
+      "term_id": "FRS-T-1073",
+      "relation": "exclude",
+      "years": [
+        2000,
+        2009
+      ],
+      "note": "Honda S2000 was produced exclusively with a 6-speed manual transmission."
+    },
+    {
+      "vehicle_id": "FRS-V-0060",
+      "term_id": "FRS-T-1073",
+      "relation": "exclude",
+      "years": [
+        1997,
+        2026
+      ],
+      "note": "Civic Type R models were built exclusively with 5-speed or 6-speed manual gearboxes."
+    },
+    {
+      "vehicle_id": "FRS-V-0070",
+      "term_id": "FRS-T-1073",
+      "relation": "exclude",
+      "years": [
+        1997,
+        2001
+      ],
+      "note": "DC2 Integra Type R shipped manual-only with helical LSD."
+    },
+    {
+      "vehicle_id": "FRS-V-0026",
+      "term_id": "FRS-T-1073",
+      "relation": "exclude",
+      "years": [
+        1989,
+        2002
+      ],
+      "note": "R32/R33/R34 Skyline GT-R shipped manual-only without automatic torque converter options."
+    },
+    {
+      "vehicle_id": "FRS-V-0216",
+      "term_id": "FRS-T-0147",
+      "relation": "include",
+      "years": [
+        1998,
+        2026
+      ],
+      "note": "Porsche 911 GT3 Cup comes welded-in with an FIA-homologated safety roll cage from Weissach."
+    },
+    {
+      "vehicle_id": "FRS-V-0216",
+      "term_id": "FRS-T-0148",
+      "relation": "include",
+      "years": [
+        1998,
+        2026
+      ],
+      "note": "GT3 Cup ships factory-equipped with FIA 6-point racing harness anchors."
+    },
+    {
+      "vehicle_id": "FRS-V-0216",
+      "term_id": "FRS-T-1073",
+      "relation": "exclude",
+      "years": [
+        1998,
+        2026
+      ],
+      "note": "911 GT3 Cup uses H-pattern manual or pneumatic paddle sequential gearboxes without a torque converter."
+    },
+    {
+      "vehicle_id": "FRS-V-0220",
+      "term_id": "FRS-T-0147",
+      "relation": "include",
+      "years": [
+        2018,
+        2026
+      ],
+      "note": "Civic Type R TCR ships as a turnkey JAS Motorsport factory race chassis with FIA roll cage."
+    },
+    {
+      "vehicle_id": "FRS-V-0220",
+      "term_id": "FRS-T-1073",
+      "relation": "exclude",
+      "years": [
+        2018,
+        2026
+      ],
+      "note": "Civic Type R TCR runs a sequential racing gearbox without a torque converter."
     }
   ]
 }

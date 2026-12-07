@@ -479,6 +479,18 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; }
   background: var(--surface);
   font-size: .8rem;
 }
+.synonym-tags > span a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .14em;
+}
+.detail-edges {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: .3rem;
+}
 .detail-synonyms > li {
   display: flex;
   flex-wrap: wrap;

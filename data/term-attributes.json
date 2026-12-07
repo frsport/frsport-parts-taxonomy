@@ -1,6 +1,6 @@
 {
   "name": "FR SPORT Term Attribute Bindings",
-  "version": "2026.12.07-proto",
+  "version": "2026.12.07",
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
@@ -8,52 +8,2384 @@
     {
       "term_id": "FRS-T-0001",
       "term_name": "Cold Air Intake",
-      "attribute_ids": ["FRS-A-0002", "FRS-A-0003", "FRS-A-0004", "FRS-A-0010", "FRS-A-0011"]
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0010",
+        "FRS-A-0011",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0002",
+      "term_name": "Short Ram Intake",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0010",
+        "FRS-A-0011",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0003",
+      "term_name": "Air Intake Hose",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0004",
+      "term_name": "Air Intake Tube",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0005",
+      "term_name": "Silicone Coupler",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0006",
+      "term_name": "Intake Manifold",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0010"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0007",
+      "term_name": "Intake Plenum",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0008",
+      "term_name": "Velocity Stack",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0010",
+      "term_name": "Throttle Body",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0011",
+      "term_name": "Throttle Body Spacer",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0013",
+      "term_name": "Air Cleaner",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0011"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0014",
+      "term_name": "Air Box",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0010"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0015",
+      "term_name": "Intake Heat Shield",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0017",
+      "term_name": "MAF Housing",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0018",
+      "term_name": "Turbo Kit",
+      "attribute_ids": [
+        "FRS-A-0010",
+        "FRS-A-0032",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0019",
+      "term_name": "Turbocharger",
+      "attribute_ids": [
+        "FRS-A-0025",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0020",
+      "term_name": "Supercharger Kit",
+      "attribute_ids": [
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0010"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0021",
+      "term_name": "Intercooler",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0022",
+      "term_name": "Intercooler Heat Exchanger",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0023",
+      "term_name": "Charge Pipe",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0024",
+      "term_name": "Intercooler Hose",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0025",
+      "term_name": "Turbo Muffler Delete",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0027",
+      "term_name": "Hose Clamps",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0028",
+      "term_name": "Blow Off Valve",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0029",
+      "term_name": "Wastegate",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0025",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0030",
+      "term_name": "Manual Boost Controller",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0031",
+      "term_name": "Turbo Manifold",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0032",
+      "term_name": "Turbo Oil Lines",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0033",
+      "term_name": "V-Band Clamp",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
     },
     {
       "term_id": "FRS-T-0034",
       "term_name": "Cat-Back Exhaust",
-      "attribute_ids": ["FRS-A-0002", "FRS-A-0003", "FRS-A-0010"]
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0035",
+      "term_name": "Axle-Back Exhaust",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0036",
+      "term_name": "Headers",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0037",
+      "term_name": "Downpipe",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0038",
+      "term_name": "Mid-Pipe",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0039",
+      "term_name": "Muffler",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0040",
+      "term_name": "Exhaust Tip",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0041",
+      "term_name": "Catalytic Converter",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0044",
+      "term_name": "Exhaust Hanger Bracket",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0045",
+      "term_name": "Exhaust Wrap",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0058",
+      "term_name": "Fuel Injectors",
+      "attribute_ids": [
+        "FRS-A-0023",
+        "FRS-A-0026",
+        "FRS-A-0010"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0061",
+      "term_name": "Fuel Surge Tank",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0062",
+      "term_name": "Fuel Pressure Regulator",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0063",
+      "term_name": "Fuel Cell",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0025",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0064",
+      "term_name": "AN Fittings",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0077",
+      "term_name": "Oil Catch Can",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0078",
+      "term_name": "Oil Pan",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0079",
+      "term_name": "Motor Mounts",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0080",
+      "term_name": "Engine Bolts",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0005",
+        "FRS-A-0007"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0081",
+      "term_name": "Radiator",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0083",
+      "term_name": "Radiator Hose",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0084",
+      "term_name": "Heater Hose",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0086",
+      "term_name": "Engine Oil Cooler",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0088",
+      "term_name": "Coolant Reservoir",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0089",
+      "term_name": "Clutch Kit",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0024"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0090",
+      "term_name": "Clutch Disc",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0024"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0091",
+      "term_name": "Flywheel",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0024"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0093",
+      "term_name": "Limited Slip Differential",
+      "attribute_ids": [
+        "FRS-A-0001"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0094",
+      "term_name": "Short Shifter",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0096",
+      "term_name": "CV Axle",
+      "attribute_ids": [
+        "FRS-A-0001"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0097",
+      "term_name": "Transmission Mount",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
     },
     {
       "term_id": "FRS-T-0099",
       "term_name": "Coilovers",
-      "attribute_ids": ["FRS-A-0001", "FRS-A-0004"]
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0021",
+        "FRS-A-0022"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0100",
+      "term_name": "Lowering Springs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0021"
+      ]
     },
     {
       "term_id": "FRS-T-0101",
       "term_name": "Sway Bar",
-      "attribute_ids": ["FRS-A-0001", "FRS-A-0002", "FRS-A-0004"]
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0102",
+      "term_name": "Strut Tower Brace",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0103",
+      "term_name": "Control Arms",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0104",
+      "term_name": "Shocks",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0022"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0105",
+      "term_name": "Struts",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0022"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0106",
+      "term_name": "Strut Mount",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0108",
+      "term_name": "Suspension Bushings",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0109",
+      "term_name": "Wheel Hub Assembly",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0014",
+        "FRS-A-0015"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0110",
+      "term_name": "Steering Knuckle",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0015"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0111",
+      "term_name": "Tie Rod Ends",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0005"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0113",
+      "term_name": "Power Steering Hoses",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0114",
+      "term_name": "Steering Shaft",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0115",
+      "term_name": "Big Brake Kit",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0008",
+        "FRS-A-0019",
+        "FRS-A-0020",
+        "FRS-A-0014"
+      ]
     },
     {
       "term_id": "FRS-T-0116",
       "term_name": "Brake Pads",
-      "attribute_ids": ["FRS-A-0001", "FRS-A-0008", "FRS-A-0009"]
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0008",
+        "FRS-A-0009"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0117",
+      "term_name": "Brake Pad Wear Sensor",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0026"
+      ]
     },
     {
       "term_id": "FRS-T-0118",
       "term_name": "Brake Rotors",
-      "attribute_ids": ["FRS-A-0001", "FRS-A-0003"]
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0014",
+        "FRS-A-0019",
+        "FRS-A-0020"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0119",
+      "term_name": "Brake Calipers",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0019"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0120",
+      "term_name": "Braided Brake Lines",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0121",
+      "term_name": "Brake Shoes",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0008"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0122",
+      "term_name": "Wheels",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0014",
+        "FRS-A-0015",
+        "FRS-A-0016",
+        "FRS-A-0017",
+        "FRS-A-0018",
+        "FRS-A-0031"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0123",
+      "term_name": "Beadlock Rings",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0016"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0125",
+      "term_name": "Wheel Spacers",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005",
+        "FRS-A-0014",
+        "FRS-A-0015"
+      ]
     },
     {
       "term_id": "FRS-T-0126",
       "term_name": "Lug Nuts",
-      "attribute_ids": ["FRS-A-0002", "FRS-A-0003", "FRS-A-0004", "FRS-A-0005"]
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005",
+        "FRS-A-0031"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0128",
+      "term_name": "TPMS Sensors",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0129",
+      "term_name": "GT Wing",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0130",
+      "term_name": "Front Splitter",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0131",
+      "term_name": "Rear Diffuser",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0132",
+      "term_name": "Fender Flares",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0133",
+      "term_name": "Hood",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0136",
+      "term_name": "Fenders",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0140",
+      "term_name": "Headlights",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0141",
+      "term_name": "Tail Lights",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0142",
+      "term_name": "Fog Lights",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0143",
+      "term_name": "Light Bulbs",
+      "attribute_ids": [
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0144",
+      "term_name": "LED Light Bar",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0145",
+      "term_name": "Racing Bucket Seat",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0146",
+      "term_name": "Seat Brackets",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0147",
+      "term_name": "Roll Cage",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0148",
+      "term_name": "Racing Harness",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0149",
+      "term_name": "Racing Helmet",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0151",
+      "term_name": "Racing Suit",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0152",
+      "term_name": "Steering Wheel",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0155",
+      "term_name": "Floor Mats",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0013"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0156",
+      "term_name": "Spark Plugs",
+      "attribute_ids": [
+        "FRS-A-0005"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0157",
+      "term_name": "Spark Plug Wires",
+      "attribute_ids": [
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0159",
+      "term_name": "Ignition Coils",
+      "attribute_ids": [
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0162",
+      "term_name": "Crankshaft Position Sensor",
+      "attribute_ids": [
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0163",
+      "term_name": "Camshaft Position Sensor",
+      "attribute_ids": [
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0164",
+      "term_name": "Oxygen Sensor",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0005",
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0165",
+      "term_name": "Fuel Pressure Sensor",
+      "attribute_ids": [
+        "FRS-A-0005",
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0166",
+      "term_name": "Sensor Pigtail",
+      "attribute_ids": [
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0170",
+      "term_name": "Engine Air Filter",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0011"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0172",
+      "term_name": "Breather Filter",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0011"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0180",
+      "term_name": "Lift Kit",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0181",
+      "term_name": "Skid Plate",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0183",
+      "term_name": "Roof Rack",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0013"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0184",
+      "term_name": "Intake Snorkel",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
     },
     {
       "term_id": "FRS-T-0185",
       "term_name": "Tonneau Cover",
-      "attribute_ids": ["FRS-A-0002", "FRS-A-0004", "FRS-A-0012"]
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0196",
+      "term_name": "Hitch Bike Rack",
+      "attribute_ids": [
+        "FRS-A-0029",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0238",
+      "term_name": "Turbo Up-Pipe",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0239",
+      "term_name": "Turbo Heat Shield",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0243",
+      "term_name": "Cowl Intake",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0011"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0250",
+      "term_name": "Turbo Compressor Outlet Pipe",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0267",
+      "term_name": "Cam Bolts",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0005",
+        "FRS-A-0007"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0299",
+      "term_name": "Eccentric Shaft Sensor",
+      "attribute_ids": [
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0314",
+      "term_name": "Turbo Inlet Pipe",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0325",
+      "term_name": "Intake Manifold Bolts",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0005",
+        "FRS-A-0007"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0327",
+      "term_name": "Transmission Cooler Lines",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0353",
+      "term_name": "Truck Bed",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0354",
+      "term_name": "Truck Bed Step",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0375",
+      "term_name": "Truck Bed Drawers",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0384",
+      "term_name": "Roll Cage Padding",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0409",
+      "term_name": "Headache Rack",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0013"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0418",
+      "term_name": "Truck Bedside Panel",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0422",
+      "term_name": "Bed Rail Caps",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0469",
+      "term_name": "Camper Shells",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0012",
+        "FRS-A-0013"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0506",
+      "term_name": "Truck Bed Liners",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
     },
     {
       "term_id": "FRS-T-0510",
       "term_name": "Running Boards",
-      "attribute_ids": ["FRS-A-0001", "FRS-A-0002", "FRS-A-0003", "FRS-A-0004", "FRS-A-0013"]
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0013"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0527",
+      "term_name": "Receiver Hitches",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0029"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0533",
+      "term_name": "Hitch Locks",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0029"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0551",
+      "term_name": "Tailgate Nets",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0627",
+      "term_name": "Coil Springs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0021"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0629",
+      "term_name": "Tension Rods",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0630",
+      "term_name": "Strut Inserts",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0022"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0633",
+      "term_name": "Sway Bar End Links",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0661",
+      "term_name": "Leaf Springs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0021"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0673",
+      "term_name": "Trailing Arms",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0691",
+      "term_name": "Air Shocks",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0022"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0731",
+      "term_name": "Coilover Rebuild Kits",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0021"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0755",
+      "term_name": "Helper Springs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0021"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0756",
+      "term_name": "Leveling Kits",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0757",
+      "term_name": "Air Struts",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0022"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0949",
+      "term_name": "EV Motor Position Sensor",
+      "attribute_ids": [
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1007",
+      "term_name": "Flywheel Bolts",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0005",
+        "FRS-A-0007"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1008",
+      "term_name": "Single-Mass Flywheel Conversion Kits",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0024"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1013",
+      "term_name": "Clutch Lines",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1202",
+      "term_name": "Transmission Temperature Sensor",
+      "attribute_ids": [
+        "FRS-A-0005",
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1224",
+      "term_name": "Hard Brake Lines",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1229",
+      "term_name": "Brake Caliper Relocation Brackets",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0019"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1235",
+      "term_name": "Brake Hoses",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1237",
+      "term_name": "Brake Rotor Bolts",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0005",
+        "FRS-A-0007"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1258",
+      "term_name": "Disc Brake Conversion Kits",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0014",
+        "FRS-A-0019",
+        "FRS-A-0020"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1276",
+      "term_name": "Parking Brake Pads",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0008"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1277",
+      "term_name": "Brake Caliper Brackets",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1278",
+      "term_name": "Brake Caliper Covers",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1314",
+      "term_name": "Fuel Lines",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1579",
+      "term_name": "Daytime Running Lights",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1607",
+      "term_name": "Headlight Bulbs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1612",
+      "term_name": "Turn Signal Bulbs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0027",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1621",
+      "term_name": "Daytime Running Light Bulbs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1623",
+      "term_name": "Tail Light Bulbs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0027",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1630",
+      "term_name": "HID Ballasts",
+      "attribute_ids": [
+        "FRS-A-0027"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1903",
+      "term_name": "TPMS Kits",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1928",
+      "term_name": "Air Suspension Pressure Sensor",
+      "attribute_ids": [
+        "FRS-A-0005",
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1960",
+      "term_name": "A/C Pressure Sensor",
+      "attribute_ids": [
+        "FRS-A-0005",
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2116",
+      "term_name": "Ram Air Intakes",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0010",
+        "FRS-A-0011"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2145",
+      "term_name": "Spoked Wheels",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0014",
+        "FRS-A-0016",
+        "FRS-A-0017",
+        "FRS-A-0018"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2150",
+      "term_name": "Wheel Trim Rings",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0016"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2154",
+      "term_name": "Wheel Stud Conversion Kits",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0005",
+        "FRS-A-0007",
+        "FRS-A-0031"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2165",
+      "term_name": "Wheel Hub Extensions",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0014",
+        "FRS-A-0015"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2166",
+      "term_name": "Wheel Center Caps",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0015"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2172",
+      "term_name": "Hubcaps",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0016"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2182",
+      "term_name": "Lug Nut Covers",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2217",
+      "term_name": "Exhaust Bends",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2219",
+      "term_name": "Exhaust Flex Pipes",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2220",
+      "term_name": "Exhaust Pipe Adapters",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2222",
+      "term_name": "Exhaust Manifolds",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2223",
+      "term_name": "Exhaust Resonators",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2224",
+      "term_name": "Exhaust Cutouts",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2225",
+      "term_name": "Tailpipes",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2307",
+      "term_name": "Shift Knob",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2406",
+      "term_name": "Tow Hooks",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2408",
+      "term_name": "Hitch Ball Mounts",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0029"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2409",
+      "term_name": "Tow Straps",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2422",
+      "term_name": "Window Nets",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2426",
+      "term_name": "Seat Belts",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2458",
+      "term_name": "Truck Bed Racks",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2466",
+      "term_name": "Tonneau Cover & Rack Kits",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2591",
+      "term_name": "Wheel & Tire Packages",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0014",
+        "FRS-A-0015",
+        "FRS-A-0016",
+        "FRS-A-0017",
+        "FRS-A-0018",
+        "FRS-A-0031"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2600",
+      "term_name": "Halogen Headlight Bulbs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2658",
+      "term_name": "Fifth-Wheel Hitch Covers",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0029"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2696",
+      "term_name": "Head and Neck Restraints",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0030"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2732",
+      "term_name": "Wheel Simulators",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0016"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2752",
+      "term_name": "Sealed Beam Headlights",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2914",
+      "term_name": "Weight Distribution Hitch Shanks",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0029"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2998",
+      "term_name": "Exhaust Stacks",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3010",
+      "term_name": "Gooseneck Hitches",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0029",
+        "FRS-A-0012"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3022",
+      "term_name": "Fog and Driving Light Bulbs",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3165",
+      "term_name": "Brake Rotor Rings",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0019",
+        "FRS-A-0020"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3280",
+      "term_name": "Lug Bolts",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005",
+        "FRS-A-0007",
+        "FRS-A-0031"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3444",
+      "term_name": "Hub Centric Rings",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004",
+        "FRS-A-0015"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3499",
+      "term_name": "Fuel Rails",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3596",
+      "term_name": "Turbo Diverter Valves",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3652",
+      "term_name": "Air Springs",
+      "attribute_ids": [
+        "FRS-A-0001"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3867",
+      "term_name": "LED Bulb Conversion Kits",
+      "attribute_ids": [
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4080",
+      "term_name": "Caliper",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4139",
+      "term_name": "Exhaust Assembly",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0010",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4140",
+      "term_name": "Exhaust Cross Pipe",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4145",
+      "term_name": "Exhaust Pipe",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4334",
+      "term_name": "Trailer Hitch",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0029"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4457",
+      "term_name": "Brake Disc",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0014",
+        "FRS-A-0019",
+        "FRS-A-0020"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4458",
+      "term_name": "Brake Drum",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0014"
+      ]
     },
     {
       "term_id": "FRS-T-4481",
       "term_name": "Wheel Stud",
-      "attribute_ids": ["FRS-A-0001", "FRS-A-0002", "FRS-A-0003", "FRS-A-0005", "FRS-A-0006", "FRS-A-0007"]
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0005",
+        "FRS-A-0006",
+        "FRS-A-0007"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4552",
+      "term_name": "Air Filter",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0011"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4556",
+      "term_name": "Fuel Injector Nozzle",
+      "attribute_ids": [
+        "FRS-A-0023"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4565",
+      "term_name": "Leaf and Parabolic Leaf Spring",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0021"
+      ]
+    },
+    {
+      "term_id": "FRS-T-5526",
+      "term_name": "License Plate Light Bulbs",
+      "attribute_ids": [
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-6854",
+      "term_name": "Caster Camber Plates",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7212",
+      "term_name": "Brake Rotor Hats",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0014",
+        "FRS-A-0015"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7385",
+      "term_name": "Wheel Adapters",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005",
+        "FRS-A-0014",
+        "FRS-A-0015"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7386",
+      "term_name": "Brake Kit",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0008",
+        "FRS-A-0014",
+        "FRS-A-0019",
+        "FRS-A-0020"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7388",
+      "term_name": "Brake Pad and Rotor Kit",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0008",
+        "FRS-A-0014",
+        "FRS-A-0019",
+        "FRS-A-0020"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7390",
+      "term_name": "Brake Pad and Rotor / Drum Brake Shoe and Drum Kit",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0008",
+        "FRS-A-0014"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7414",
+      "term_name": "Brake Rotor and Hub Assembly",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0014",
+        "FRS-A-0015",
+        "FRS-A-0019",
+        "FRS-A-0020"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7424",
+      "term_name": "Intake Kit",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0010",
+        "FRS-A-0011",
+        "FRS-A-0032"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7485",
+      "term_name": "Coilover Damper Kit",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0021",
+        "FRS-A-0022"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7524",
+      "term_name": "Brake Pad Sensor Wire",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0026"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7526",
+      "term_name": "Wheel Lug Stud",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0005",
+        "FRS-A-0006",
+        "FRS-A-0007"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7535",
+      "term_name": "Coilover Spring and Shock Assembly",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0021",
+        "FRS-A-0022"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7541",
+      "term_name": "Wheel Nut",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005",
+        "FRS-A-0031"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7627",
+      "term_name": "Rotor Rings",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0003",
+        "FRS-A-0019",
+        "FRS-A-0020"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7644",
+      "term_name": "Fog Light Bulb",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0027",
+        "FRS-A-0028"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7652",
+      "term_name": "Nerf Step Bars",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0013"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7667",
+      "term_name": "Coilover Spring",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0004",
+        "FRS-A-0021"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7756",
+      "term_name": "Wheel Spacer Kit",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005",
+        "FRS-A-0014",
+        "FRS-A-0015"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7901",
+      "term_name": "Wheel Stud and Nut Kit",
+      "attribute_ids": [
+        "FRS-A-0001",
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0005",
+        "FRS-A-0006",
+        "FRS-A-0007",
+        "FRS-A-0031"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7953",
+      "term_name": "Returnless Fuel Rail Kit",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0003",
+        "FRS-A-0004",
+        "FRS-A-0025"
+      ]
+    },
+    {
+      "term_id": "FRS-T-8020",
+      "term_name": "Recirculating Diverter Valve",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
+    },
+    {
+      "term_id": "FRS-T-8127",
+      "term_name": "Turbocharger Bypass Valve",
+      "attribute_ids": [
+        "FRS-A-0002",
+        "FRS-A-0004"
+      ]
     }
   ]
 }
