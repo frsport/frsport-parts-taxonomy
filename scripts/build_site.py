@@ -164,6 +164,8 @@ for name in graph_files:
     if (DATA / name).is_file():
         shutil.copy(DATA / name, OUT / f'data/{name}')
 shutil.copy(ROOT / 'LICENSE', OUT / 'data/LICENSE.txt')
+if (ROOT / 'LICENSE-CODE').is_file():
+    shutil.copy(ROOT / 'LICENSE-CODE', OUT / 'data/CODE-LICENSE.txt')
 
 w('404.html', page('Page not found | FR SPORT Parts Taxonomy',
                    '<h1>Page not found</h1><p><a href="/">Go to the homepage</a> or <a href="/search/">search for a part</a>.</p>', 0))

@@ -36,6 +36,8 @@ Licensed third-party catalog identifiers, official term lists, hierarchies and d
 
 ## License
 
-MIT. See `LICENSE` and `NOTICE`. Shopify's Standard Product Taxonomy is copyright Shopify and is also MIT-licensed; attribution is retained.
+- **Data and documentation (`data/`, `docs/`):** [Creative Commons Attribution 4.0 International (`CC BY 4.0`)](LICENSE). Commercial use, sharing, and adaptation are permitted — credit **FR SPORT** and link to `https://taxonomy.frsport.com` (see [CITATION.cff](CITATION.cff) and https://taxonomy.frsport.com/license/).
+- **Code and scripts (`scripts/`, `contrib/`):** [MIT License](LICENSE-CODE).
+- **Upstream notices:** Shopify's Standard Product Taxonomy (`MIT`) and open government/Wikipedia crosswalks retain their notices in [NOTICE](NOTICE).
 
 Owned by FR SPORT (frsport.com).

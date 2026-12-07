@@ -10,3 +10,7 @@ Any portions of Shopify's taxonomy data, tooling, or documentation formats later
 This repository does not include Auto Care Association PIES, PCdb, ACES, VCdb, PAdb, or Brand Table data, IDs, taxonomies, translations, or descriptions.
 
 Some part names and search synonyms were checked against Wikipedia's "List of auto parts" (https://en.wikipedia.org/wiki/List_of_auto_parts, revision 1379666330) and "List of vehicle instruments" (https://en.wikipedia.org/wiki/List_of_vehicle_instruments, revision 1355071422). Those pages are available under the Creative Commons Attribution-ShareAlike 4.0 License (https://creativecommons.org/licenses/by-sa/4.0/). This repository does not reproduce the articles; selected part names are used as term labels or synonyms, and the original wording is kept as a synonym.
+
+Original FR SPORT taxonomy data and documentation are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) — see LICENSE and CITATION.cff. Software tooling under scripts/ and contrib/ is licensed under the MIT License — see LICENSE-CODE.
+
+Vehicle crosswalks reference official open records with their upstream terms retained in data/crosswalks/: US NHTSA vPIC (Public Domain), Japan MLIT Fuel Economy / Type-Designated Vehicles (Public Data License 1.0), Natural Resources Canada Fuel Consumption Ratings (Open Government Licence - Canada), and Wikipedia vehicle article revisions (CC BY-SA 4.0).

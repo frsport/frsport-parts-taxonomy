@@ -2,7 +2,7 @@
 
 Thank you for helping improve the public parts vocabulary used at [taxonomy.frsport.com](https://taxonomy.frsport.com) and in this repository.
 
-This taxonomy is an open, shopper-first list of vehicle and performance part terms, with common names, synonyms, vehicle-type tags, and mappings to the [Shopify Standard Product Taxonomy](https://github.com/Shopify/product-taxonomy) and Google product categories. It is released under the MIT License.
+This taxonomy is an open, shopper-first list of vehicle and performance part terms, with common names, synonyms, vehicle-type tags, and mappings to the [Shopify Standard Product Taxonomy](https://github.com/Shopify/product-taxonomy) and Google product categories. Taxonomy data and docs are released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE), and build/review scripts under the [MIT License](LICENSE-CODE). By submitting a pull request or proposal, you agree your data contributions are licensed under CC BY 4.0 (and code contributions under MIT).
 
 Please read this guide and the [NOTICE](NOTICE) before you open a pull request.
 
@@ -19,7 +19,7 @@ Do not add, paste, or reconstruct any of the following in this repository, in pu
 
 - Auto Care Association **PIES**, **PCdb**, **ACES**, **VCdb**, **PAdb**, or Brand Table data, including official names, IDs, descriptions, hierarchy, translations, or aggregate extracts
 - A full republication of the **Google product taxonomy** (map only official Shopify-to-Google IDs and paths from Shopify’s MIT-licensed crosswalk)
-- Other licensed catalogs or share-alike sources that we cannot relicense under MIT (for example Bike Index ODbL data)
+- Other licensed catalogs or share-alike sources that we cannot release under CC BY 4.0 / MIT (for example Bike Index ODbL data)
 
 If a suggestion depends on licensed data, describe the shopper-facing wording only. Maintainers keep any private crosswalks in a separate, private repository.
 

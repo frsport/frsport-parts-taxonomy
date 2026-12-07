@@ -247,6 +247,35 @@ class UnifiedGraphTest(unittest.TestCase):
             ]
             self.assertEqual(unmapped, [])
 
+    def test_cc_by_4_data_licensing(self):
+        import json
+        from pathlib import Path
+        from content_pages import attribution
+
+        root = Path(__file__).resolve().parent.parent
+        for rel in (
+            'data/terms.json',
+            'data/categories.json',
+            'data/vehicles.json',
+            'data/brands.json',
+            'data/attributes.json',
+            'data/term-attributes.json',
+            'data/part-applicability.json',
+            'data/vehicle-part-edges.json',
+        ):
+            doc = json.loads((root / rel).read_text(encoding='utf-8'))
+            self.assertEqual(doc.get('license'), 'CC BY 4.0', rel)
+
+        self.assertIn('Attribution 4.0 International', (root / 'LICENSE').read_text(encoding='utf-8'))
+        self.assertIn('MIT License', (root / 'LICENSE-CODE').read_text(encoding='utf-8'))
+        self.assertIn('CC-BY-4.0', (root / 'CITATION.cff').read_text(encoding='utf-8'))
+
+        html = attribution('2026.12.07', 'CC BY 4.0')
+        self.assertIn('Creative Commons', html)
+        self.assertIn('https://taxonomy.frsport.com', html)
+        self.assertIn('/data/LICENSE.txt', html)
+        self.assertIn('/data/CODE-LICENSE.txt', html)
+
 
 if __name__ == '__main__':
     unittest.main()

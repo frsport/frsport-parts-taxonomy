@@ -14,7 +14,7 @@ DATA = ROOT / 'data'
 VERSION = '2026.12.07-proto'
 META = {
     'version': VERSION,
-    'license': 'MIT',
+    'license': 'CC BY 4.0',
     'homepage': 'https://taxonomy.frsport.com',
     'repository': 'https://github.com/frsport/frsport-parts-taxonomy',
 }

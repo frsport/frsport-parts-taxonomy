@@ -11,14 +11,16 @@ SOURCE = '<a href="https://taxonomy.frsport.com">https://taxonomy.frsport.com</a
 def attribution(release, license_name):
     cc_credit = f"""<blockquote><p>FR SPORT Parts Taxonomy, © 2026 FR SPORT.
         {SOURCE}<br>CC BY 4.0 · <a href="{CC_BY}">{CC_BY}</a></p></blockquote>
-        <p>Keep the supplied notices. If you adapt the data, add a short note to the
-        credit, such as “We translated the part names into Spanish.”</p>"""
-    if license_name.upper().replace("-", " ") == "CC BY 4.0":
+        <p>Keep the supplied notices. You can place this credit on your store footer,
+        credits/about page, or product feed documentation. If you adapt the data, add a short note
+        to the credit, such as “We translated the part names into Spanish.”</p>"""
+    is_cc = license_name.upper().replace("-", " ") == "CC BY 4.0"
+    if is_cc:
         credit = f"""<p>FR SPORT’s original data in release {release} uses Creative Commons
             Attribution 4.0 International (CC BY 4.0). You can copy, share and adapt it,
-            including for commercial use.</p>
+            including for commercial use, as long as you credit FR SPORT and link back.</p>
             <h2>How to attribute</h2>
-            <p>Include this credit on your shop’s credits page or alongside a download.</p>
+            <p>Include this credit on your storefront footer, credits page, or alongside a catalog download.</p>
             {cc_credit}"""
     elif license_name.upper() == "MIT":
         credit = f"""<p>FR SPORT’s data in release {release} carries the MIT License.
@@ -35,13 +37,17 @@ def attribution(release, license_name):
         credit = f"""<p>Release {release} identifies its data license as
             {escape(license_name)}. Follow the terms shipped with your copy.</p>
             <h2>How to attribute</h2><p>Credit FR SPORT Parts Taxonomy and link to {SOURCE}.</p>"""
+    license_link_label = "Read the CC BY 4.0 data license" if is_cc else f"Read the {escape(license_name)} license"
     return f"""{credit}
-        <p><a href="/data/LICENSE.txt">Read the MIT license</a>.</p>
+        <p><a href="/data/LICENSE.txt">{license_link_label}</a>.</p>
         <h2>Code and third-party material</h2>
-        <p>FR SPORT’s code uses the <a href="/data/LICENSE.txt">MIT License</a>.
+        <p>FR SPORT’s build, validation, and contribution scripts use the
+        <a href="/data/CODE-LICENSE.txt">MIT License</a>.
         Shopify’s category data and its Shopify-to-Google crosswalk carry Shopify’s
-        MIT terms. When redistributing that material, include the Shopify copyright and
-        permission notice. <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">Get the full upstream notice</a>.</p>
+        MIT terms. Government and encyclopedia vehicle crosswalks keep their upstream notices
+        (US NHTSA vPIC Public Domain, Japan MLIT PDL 1.0, Canada NRCan Open Government Licence,
+        and Wikipedia CC BY-SA 4.0). When redistributing that material, include the upstream copyright and
+        permission notices. <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">Get the full upstream notice</a>.</p>
         <p>The site uses Barlow Condensed for headings.
         <a href="/assets/Barlow-LICENSE.txt">Read the font license</a>.</p>"""
 
@@ -236,9 +242,9 @@ def content_pages(context):
             <p>Save both files from release {release}. The term records hold part names,
             synonyms and channel mappings. The category tree lists each subcategory and its parent.</p>
             {release_downloads(context)}
-            <p>Keep the <a href="/data/LICENSE.txt">data license notice</a>,
-            <a href="/data/LICENSE.txt">FR SPORT MIT license</a> and
-            <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">Shopify notice</a> with your copy.
+            <p>Keep the <a href="/data/LICENSE.txt">FR SPORT {escape(context["data_license"])} data license</a>,
+            <a href="/data/CODE-LICENSE.txt">MIT code license</a> and
+            <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">upstream notices</a> with your copy.
             <a href="/license/">Get an attribution example</a>.</p>
             <h2>December 1, 2026 · First public data release</h2>
             <p>The first release published 4,025 part types with permanent term pages,
