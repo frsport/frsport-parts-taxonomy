@@ -133,9 +133,19 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; text-wrap: balance; }
   /* Keyboard focus scrolls rows clear of the fade at the foot; explorer.js sets the top to the sticky head. */
   scroll-padding-bottom: 2.4rem;
   scrollbar-width: thin;
-  /* The last rows fade out, so it is clear the list scrolls. */
-  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 2rem), transparent);
-  mask-image: linear-gradient(to bottom, #000 calc(100% - 2rem), transparent);
+}
+/* The last rows fade out, so it is clear the list scrolls. The fade is an overlay pinned to the panel's foot,
+   not a mask, so the panel's scrollbar stays solid; at the end of the list it covers only the list's bottom padding. */
+.browser-panel::after {
+  content: "";
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  display: block;
+  height: 2rem;
+  margin-top: -2rem;
+  background: linear-gradient(transparent, var(--paper));
+  pointer-events: none;
 }
 #explorer-sidebar > summary {
   display: flex;
@@ -381,6 +391,10 @@ html:not(.js) .tree-toggle { visibility: hidden; }
 #explorer-nav .show-more { width: 100%; }
 #explorer-nav > .show-more { margin-top: .8rem; }
 .show-more-row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+/* A full-width button wraps its label at large text sizes instead of running off the screen. */
+.search-results-main .show-more, #explorer-nav .show-more, .show-more.list-more, .search-empty-actions .btn { white-space: normal; text-align: center; }
+/* At large text on a narrow screen a toolbar button wraps its label instead of running off the page. */
+.detail-toolbar .action-link, .detail-toolbar .detail-actions [data-copy] { flex-shrink: 1; white-space: normal; text-align: center; }
 .search-progress { margin: 0; color: var(--muted); font-size: var(--fs-sm); }
 html.js body:not(.explorer-landing) #explorer-nav:not(.is-ready) { visibility: hidden; animation: explorer-reveal 0s 4s forwards; }
 @keyframes explorer-reveal { to { visibility: visible; } }
@@ -782,9 +796,8 @@ html.list-ready .letter-groups:not(.is-open):not(.is-filtering) ~ .list-more { d
     overflow: visible;
     border-bottom: 1px solid var(--line);
     background: #fff;
-    -webkit-mask-image: none;
-    mask-image: none;
   }
+  .browser-panel::after { display: none; }
   .browser-head { position: static; padding: .25rem var(--gutter, 1rem) .9rem; border-bottom: 0; background: none; }
   .browser-head::after { display: none; }
   .browser-head h2 { display: none; }
@@ -842,6 +855,7 @@ html.list-ready .letter-groups:not(.is-open):not(.is-filtering) ~ .list-more { d
   .detail-kind::before, .tree-spacer::before { forced-color-adjust: none; background: CanvasText; }
   /* Without the accent bar, a filled row would cut the level's guide line; the underline marks it. */
   .tree-row:has([aria-current="page"]) { background: transparent; }
+  .browser-panel::after { display: none; }
 }
 
 @media print {

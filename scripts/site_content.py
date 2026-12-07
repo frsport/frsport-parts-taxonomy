@@ -1,5 +1,6 @@
 """Shared page frame, homepage, and reading layout for the static taxonomy."""
 
+import re
 from collections import Counter
 from html import escape
 
@@ -211,11 +212,16 @@ def guide_rail(slug):
     return f'<nav aria-label="Project guides"><h2>Project guides</h2><ul>{"".join(groups)}</ul></nav>'
 
 
+def longest_word(title):
+    """Letters in the title's longest unbreakable run: FR SPORT stays whole, hyphens and slashes break."""
+    return max(len(word) for word in re.split(r"[\s/\u2013-]+", title.replace("FR SPORT", "FR_SPORT")) if word)
+
+
 def reading_page(slug, title, description, article):
     return f"""
 <div class="reading shell">
   <div class="reading-heading">{reading_crumbs(slug, title)}
-  <h1>{keep_brand(escape(title))}</h1><p>{keep_brand(escape(description))}</p></div>
+  <h1 style="--word: {longest_word(title)}">{keep_brand(escape(title))}</h1><p>{keep_brand(escape(description))}</p></div>
   <article class="prose" aria-label="{escape(title)}">{keep_brand(article)}</article>
   <aside class="guide-rail">{guide_rail(slug)}</aside>
 </div>"""
@@ -235,7 +241,7 @@ def notfound_page():
     return f"""
 <div class="reading shell single">
   <div class="reading-heading"><p class="eyebrow">Error 404</p>
-  <h1>Page not found</h1>
+  <h1 style="--word: {longest_word('Page not found')}">Page not found</h1>
   <p>This page doesn’t exist. If you followed a link to a part, search for it by name. Retired part IDs point to the part that replaced them.</p></div>
   <div class="notfound-tools">
     {search_form("notfound-query")}
