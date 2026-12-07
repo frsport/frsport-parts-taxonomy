@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 81,
+  "brand_count": 316,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -291,12 +291,15 @@
       "synonyms": [
         "Mitsu",
         "Mitsubishi OEM",
-        "Ralliart"
+        "Ralliart",
+        "Mitsubishi Electric",
+        "MELCO"
       ],
       "sub_brands": [
-        "Ralliart"
+        "Ralliart",
+        "Mitsubishi Electric"
       ],
-      "notes": "Japanese automaker including Evo, Eclipse, and 3000GT platforms."
+      "notes": "Japanese automaker including Evo, Eclipse, and 3000GT platforms. Includes Mitsubishi Electric (MELCO) OE alternators, starters, ignition, and injection electronics."
     },
     {
       "id": "FRS-B-0018",
@@ -595,7 +598,8 @@
       ],
       "synonyms": [
         "Bilstein Shocks",
-        "Bilstein Suspension"
+        "Bilstein Suspension",
+        "Bilstein Europe"
       ],
       "sub_brands": [
         "B6",
@@ -726,12 +730,12 @@
         "part_brand"
       ],
       "synonyms": [
-        "Koyo",
         "Koyo Radiator",
-        "Koyo Racing"
+        "Koyo Racing",
+        "Koyorad Cooling"
       ],
       "sub_brands": [],
-      "notes": "Known as Koyorad or Koyo for aluminum performance radiators."
+      "notes": "Radiators, condensers, and cooling systems (distinct from Koyo / JTEKT bearings)."
     },
     {
       "id": "FRS-B-0045",
@@ -790,11 +794,14 @@
       "synonyms": [
         "Borg Warner",
         "EFR",
-        "AirWerks"
+        "AirWerks",
+        "BorgWarner (KKK)",
+        "KKK"
       ],
       "sub_brands": [
         "EFR",
-        "AirWerks"
+        "AirWerks",
+        "KKK"
       ],
       "notes": "OEM and performance turbochargers and drivetrain components."
     },
@@ -807,7 +814,9 @@
       ],
       "synonyms": [
         "Exedy Clutch",
-        "Daikin Clutch"
+        "Daikin Clutch",
+        "Daikin/Exedy",
+        "Exedy/Daikin"
       ],
       "sub_brands": [
         "Exedy Racing",
@@ -838,7 +847,8 @@
       ],
       "synonyms": [
         "NGK Spark Plugs",
-        "NTK"
+        "NTK",
+        "NGK NTK"
       ],
       "sub_brands": [
         "NTK",
@@ -869,7 +879,8 @@
       ],
       "synonyms": [
         "Bosch Automotive",
-        "Bosch Motorsport"
+        "Bosch Motorsport",
+        "Bosch OE"
       ],
       "sub_brands": [
         "Bosch Motorsport"
@@ -1069,10 +1080,12 @@
         "part_brand"
       ],
       "synonyms": [
-        "Magnaflow Exhaust"
+        "Magnaflow Exhaust",
+        "Car Sound",
+        "Car Sound Exhaust"
       ],
       "sub_brands": [],
-      "notes": "Exhaust systems, catalytic converters, and mufflers."
+      "notes": "Exhaust systems, catalytic converters, and mufflers. Parent and OE catalyst line is Car Sound Exhaust Systems."
     },
     {
       "id": "FRS-B-0066",
@@ -1319,6 +1332,3323 @@
       ],
       "sub_brands": [],
       "notes": "Japanese commercial truck, diesel engine, and classic 4x4/SUV manufacturer."
+    },
+    {
+      "id": "FRS-B-0082",
+      "name": "555",
+      "official_name": "Sankei Industry Co., Ltd. (555)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sankei 555",
+        "Three Five"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OE steering and suspension chassis parts including ball joints and tie rod ends."
+    },
+    {
+      "id": "FRS-B-0083",
+      "name": "AAE",
+      "official_name": "Atlantic Automotive Engineering (AAE)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Atlantic Automotive Engineering"
+      ],
+      "sub_brands": [],
+      "notes": "Remanufactured and new automotive power steering racks, pumps, and gears."
+    },
+    {
+      "id": "FRS-B-0084",
+      "name": "ABA",
+      "official_name": "ABA of America (NORMA Group)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ABA Clamps",
+        "ABA Originals"
+      ],
+      "sub_brands": [],
+      "notes": "Stainless and steel worm-drive hose clamps for intake, coolant, and boost piping."
+    },
+    {
+      "id": "FRS-B-0085",
+      "name": "ACL",
+      "official_name": "ACL Bearing Company",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ACL Race Series",
+        "ACL Bearings"
+      ],
+      "sub_brands": [
+        "Race Series"
+      ],
+      "notes": "High-performance and OE engine main, rod, and thrust bearings."
+    },
+    {
+      "id": "FRS-B-0086",
+      "name": "ACM",
+      "official_name": "ACM Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ACM Climate",
+        "ACM Cooling"
+      ],
+      "sub_brands": [],
+      "notes": "European replacement HVAC blowers, cooling components, and filters."
+    },
+    {
+      "id": "FRS-B-0087",
+      "name": "Advics",
+      "official_name": "ADVICS Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ADVICS North America",
+        "Advics Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM brake calipers, master cylinders, ABS actuators, and pads (Toyota/Aisin group)."
+    },
+    {
+      "id": "FRS-B-0088",
+      "name": "AE",
+      "official_name": "AE Engine Components (Tenneco)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "AE Valves",
+        "AE Pistons"
+      ],
+      "sub_brands": [],
+      "notes": "European OE pistons, valves, camshafts, and cylinder head components."
+    },
+    {
+      "id": "FRS-B-0089",
+      "name": "Aisan",
+      "official_name": "Aisan Industry Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Aisan Industry"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM throttle bodies, fuel pumps, and fuel management components."
+    },
+    {
+      "id": "FRS-B-0090",
+      "name": "Aisin",
+      "official_name": "AISIN Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Aisin Seiki",
+        "Aisin World Corp",
+        "Aisin/ASCO",
+        "ASCO"
+      ],
+      "sub_brands": [
+        "ASCO"
+      ],
+      "notes": "Japanese OEM water pumps, clutches, brake hydraulics, and drivetrain components."
+    },
+    {
+      "id": "FRS-B-0091",
+      "name": "Akebono",
+      "official_name": "Akebono Brake Industry Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Akebono Brakes",
+        "Akebono ProACT"
+      ],
+      "sub_brands": [
+        "ProACT",
+        "EURO Ultra-Premium"
+      ],
+      "notes": "Japanese OEM and ultra-low-dust ceramic brake pads and calipers."
+    },
+    {
+      "id": "FRS-B-0092",
+      "name": "AKG",
+      "official_name": "AKG Autokühler GmbH & Co.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "AKG Cooling",
+        "AKG Radiators"
+      ],
+      "sub_brands": [],
+      "notes": "German OE aluminum radiators, charge air coolers, and oil coolers."
+    },
+    {
+      "id": "FRS-B-0093",
+      "name": "AMC",
+      "official_name": "Amadeo Marti Carbonell S.A. (AMC)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "AMC Cylinder Heads"
+      ],
+      "sub_brands": [],
+      "notes": "Spanish OE-grade replacement cylinder heads and valvetrain assemblies."
+    },
+    {
+      "id": "FRS-B-0094",
+      "name": "Ansa",
+      "official_name": "ANSA Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ansa Exhaust",
+        "Ansa Silverline"
+      ],
+      "sub_brands": [
+        "Silverline"
+      ],
+      "notes": "European performance and OE replacement exhaust mufflers, resonators, and tips."
+    },
+    {
+      "id": "FRS-B-0095",
+      "name": "Arnott",
+      "official_name": "Arnott Air Suspension Products",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Arnott Industries",
+        "Arnott Air Suspension"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket air suspension springs, air struts, compressors, and coil conversion kits."
+    },
+    {
+      "id": "FRS-B-0096",
+      "name": "ATE",
+      "official_name": "Continental ATE (Alfred Teves)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Continental ATE",
+        "Alfred Teves"
+      ],
+      "sub_brands": [
+        "TYP 200",
+        "SL.6"
+      ],
+      "notes": "German OEM brake calipers, rotors, master cylinders, pads, and brake fluids."
+    },
+    {
+      "id": "FRS-B-0097",
+      "name": "Auto Max",
+      "official_name": "Auto Max Undercar",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "AutoMax"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket undercar and chassis service components."
+    },
+    {
+      "id": "FRS-B-0098",
+      "name": "Automotive Parts Center",
+      "official_name": "Automotive Parts Center",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "APC Engine"
+      ],
+      "sub_brands": [],
+      "notes": "Internal engine replacement parts line carried for import applications."
+    },
+    {
+      "id": "FRS-B-0099",
+      "name": "Axiom",
+      "official_name": "Axiom Automotive Filters",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Axiom Filters"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket replacement air, oil, and fuel filtration line."
+    },
+    {
+      "id": "FRS-B-0100",
+      "name": "Bando",
+      "official_name": "Bando Chemical Industries, Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Bando Belts",
+        "Bando Rib Ace"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM serpentine, timing, and V-belts."
+    },
+    {
+      "id": "FRS-B-0101",
+      "name": "Bay State",
+      "official_name": "Bay State Suspension",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Bay State Steering"
+      ],
+      "sub_brands": [],
+      "notes": "Import steering, control arm, and undercar chassis components."
+    },
+    {
+      "id": "FRS-B-0102",
+      "name": "Behr",
+      "official_name": "MAHLE Behr GmbH & Co. KG",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mahle Behr",
+        "Behr/Hella",
+        "Behr Hella Service"
+      ],
+      "sub_brands": [
+        "Behr Hella Service"
+      ],
+      "notes": "German OEM radiators, A/C condensers, thermostats, and cabin HVAC heat exchangers."
+    },
+    {
+      "id": "FRS-B-0103",
+      "name": "Bendix",
+      "official_name": "Bendix Braking Systems",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Bendix Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "OEM and aftermarket brake pads, shoes, rotors, and brake actuation hardware."
+    },
+    {
+      "id": "FRS-B-0104",
+      "name": "Beru",
+      "official_name": "BorgWarner BERU Systems",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "BorgWarner BERU",
+        "BERU Ignition"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM glow plugs, ignition coils, distributor caps, rotors, and sensors."
+    },
+    {
+      "id": "FRS-B-0105",
+      "name": "Bocar",
+      "official_name": "Grupo Bocar",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Bocar Pumps",
+        "Bocar Carburetors"
+      ],
+      "sub_brands": [],
+      "notes": "Mexican OEM supplier of fuel pumps, water pumps, oil pumps, and carburetors."
+    },
+    {
+      "id": "FRS-B-0106",
+      "name": "Borg & Beck",
+      "official_name": "Borg & Beck (First Line Ltd.)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Borg and Beck"
+      ],
+      "sub_brands": [],
+      "notes": "British heritage OEM clutch kits, release bearings, and brake hydraulics."
+    },
+    {
+      "id": "FRS-B-0107",
+      "name": "Bougicord",
+      "official_name": "Bougicord (Electricfil / EFI Automotive)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "EFI Bougicord"
+      ],
+      "sub_brands": [],
+      "notes": "French OEM silicone ignition spark plug wire sets and sensors."
+    },
+    {
+      "id": "FRS-B-0108",
+      "name": "Bowa",
+      "official_name": "Bowa Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Bowa Brake Sensors"
+      ],
+      "sub_brands": [],
+      "notes": "European brake pad wear sensors and electrical harness leads."
+    },
+    {
+      "id": "FRS-B-0109",
+      "name": "Bremi",
+      "official_name": "BREMI Fahrzeug-Elektrik",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "BREMI Ignition"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM ignition coils, distributor caps, rotors, MAF sensors, and spark wires."
+    },
+    {
+      "id": "FRS-B-0110",
+      "name": "Brosol",
+      "official_name": "Brosol Urba",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Brosol Fuel"
+      ],
+      "sub_brands": [],
+      "notes": "South American OEM mechanical fuel pumps, carburetors, and water pumps (classic VW/Porsche)."
+    },
+    {
+      "id": "FRS-B-0111",
+      "name": "C&M Hydraulic",
+      "official_name": "C&M Hydraulics",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "High-pressure hydraulic hoses and engine/power steering line assemblies."
+    },
+    {
+      "id": "FRS-B-0112",
+      "name": "Castrol",
+      "official_name": "Castrol Limited (BP)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Castrol EDGE",
+        "Castrol GTX",
+        "Castrol SRF"
+      ],
+      "sub_brands": [
+        "EDGE",
+        "GTX",
+        "SRF"
+      ],
+      "notes": "Automotive motor oils, synthetic gear oils, transmission fluids, and racing brake fluids."
+    },
+    {
+      "id": "FRS-B-0113",
+      "name": "CEF",
+      "official_name": "C.E.F. S.r.l.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "CEF Brake Hoses"
+      ],
+      "sub_brands": [],
+      "notes": "Italian OEM and aftermarket hydraulic brake hoses and clutch flex lines."
+    },
+    {
+      "id": "FRS-B-0114",
+      "name": "Chassis Tech",
+      "official_name": "Chassis Tech / CTC",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Chassis Tech/CTC",
+        "CTC"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket steering, suspension, and undercar chassis hardware."
+    },
+    {
+      "id": "FRS-B-0115",
+      "name": "Clevite",
+      "official_name": "MAHLE Clevite Engine Bearings",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Clevite 77",
+        "Mahle Clevite"
+      ],
+      "sub_brands": [
+        "P-Series",
+        "H-Series"
+      ],
+      "notes": "Heavy-duty and motorsport tri-metal engine main, rod, and cam bearings."
+    },
+    {
+      "id": "FRS-B-0116",
+      "name": "Clough & Wood",
+      "official_name": "Clough & Wood Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Clough and Wood"
+      ],
+      "sub_brands": [],
+      "notes": "British automotive engine gaskets and sealing kits (classic British & Land Rover)."
+    },
+    {
+      "id": "FRS-B-0117",
+      "name": "Cofap",
+      "official_name": "Magneti Marelli Cofap",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Marelli Cofap"
+      ],
+      "sub_brands": [],
+      "notes": "OEM piston rings, cylinder liners, shock absorbers, and suspension components."
+    },
+    {
+      "id": "FRS-B-0118",
+      "name": "Cofle",
+      "official_name": "Cofle S.p.A.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Cofle Cables"
+      ],
+      "sub_brands": [],
+      "notes": "Italian OEM parking brake, clutch, accelerator, and shifter control cables."
+    },
+    {
+      "id": "FRS-B-0119",
+      "name": "Cohline",
+      "official_name": "Cohline GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Cohnen",
+        "Cohline Cohnen"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM braided fuel lines, oil hoses, and high-pressure hydraulic couplings."
+    },
+    {
+      "id": "FRS-B-0120",
+      "name": "Continental",
+      "official_name": "Continental AG",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ContiTech",
+        "Continental Belts",
+        "Conti"
+      ],
+      "sub_brands": [
+        "ContiTech"
+      ],
+      "notes": "German OEM timing belts, serpentine belts, tensioners, hoses, and automotive electronics."
+    },
+    {
+      "id": "FRS-B-0121",
+      "name": "Corteco",
+      "official_name": "Corteco (Freudenberg Sealing Technologies)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Corteco Seals",
+        "Freudenberg Corteco"
+      ],
+      "sub_brands": [],
+      "notes": "OEM crankshaft/camshaft oil seals, gaskets, engine mounts, and cabin air filters."
+    },
+    {
+      "id": "FRS-B-0122",
+      "name": "Crane",
+      "official_name": "Crane Automotive Cooling",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Crane Cooling"
+      ],
+      "sub_brands": [],
+      "notes": "Import automotive replacement cooling system components."
+    },
+    {
+      "id": "FRS-B-0123",
+      "name": "Crosland",
+      "official_name": "Crosland Filters",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Crosland Filtration"
+      ],
+      "sub_brands": [],
+      "notes": "European aftermarket oil, air, fuel, and cabin filter line."
+    },
+    {
+      "id": "FRS-B-0124",
+      "name": "CRP",
+      "official_name": "CRP Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "CRP Industries",
+        "CRP Rein"
+      ],
+      "sub_brands": [],
+      "notes": "Importer and OE brand group supplying European cooling, steering, and belt-drive parts."
+    },
+    {
+      "id": "FRS-B-0125",
+      "name": "CSF",
+      "official_name": "CSF Inc. (CSF Radiators)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "CSF Cooling",
+        "CSF Racing"
+      ],
+      "sub_brands": [
+        "CSF Racing"
+      ],
+      "notes": "OE-replacement and high-performance all-aluminum radiators, intercoolers, and oil coolers."
+    },
+    {
+      "id": "FRS-B-0126",
+      "name": "CTR",
+      "official_name": "Central Corporation (CTR)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "CTR Suspension",
+        "Central Corporation"
+      ],
+      "sub_brands": [],
+      "notes": "Korean OEM ball joints, tie rod ends, control arms, and sway bar links."
+    },
+    {
+      "id": "FRS-B-0127",
+      "name": "D.E.C.",
+      "official_name": "Diversified Environmental Catalysts (DEC)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "DEC Converters",
+        "DEC Exhaust"
+      ],
+      "sub_brands": [],
+      "notes": "Direct-fit replacement catalytic converters and exhaust assemblies."
+    },
+    {
+      "id": "FRS-B-0128",
+      "name": "Daiichi",
+      "official_name": "Daiichi Electric",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Daiichi Ignition"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OE-style distributor caps, ignition rotors, points, and condensers."
+    },
+    {
+      "id": "FRS-B-0129",
+      "name": "Danblock",
+      "official_name": "Danblock Brakes",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "European aftermarket brake pads and friction materials."
+    },
+    {
+      "id": "FRS-B-0130",
+      "name": "Dansk",
+      "official_name": "JP Group Dansk",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "JP Dansk",
+        "Dansk Exhaust"
+      ],
+      "sub_brands": [
+        "JP Group"
+      ],
+      "notes": "Danish OE-style exhaust systems, mufflers, heat exchangers, and restoration panels (Porsche/VW)."
+    },
+    {
+      "id": "FRS-B-0131",
+      "name": "DEA",
+      "official_name": "DEA Products, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "DEA Mounts"
+      ],
+      "sub_brands": [],
+      "notes": "Replacement rubber and hydraulic engine mounts and transmission mounts."
+    },
+    {
+      "id": "FRS-B-0132",
+      "name": "Delphi",
+      "official_name": "Delphi Technologies (PHINIA)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Delphi Automotive",
+        "Delphi/Lockheed"
+      ],
+      "sub_brands": [],
+      "notes": "OEM fuel injectors, fuel pumps, ignition coils, sensors, and chassis components."
+    },
+    {
+      "id": "FRS-B-0133",
+      "name": "Deves",
+      "official_name": "Deves Piston Rings",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Deves Rings"
+      ],
+      "sub_brands": [],
+      "notes": "Classic European and import performance piston ring sets."
+    },
+    {
+      "id": "FRS-B-0134",
+      "name": "Diamond",
+      "official_name": "Diamond Electric Mfg. Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Diamond Ignition",
+        "Diamond Coils"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM distributorless ignition coils (Mazda, Subaru, Honda, Mitsubishi)."
+    },
+    {
+      "id": "FRS-B-0135",
+      "name": "Dokuro",
+      "official_name": "Dokuro Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Dokuro Valves"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OE-replacement intake and exhaust engine valves."
+    },
+    {
+      "id": "FRS-B-0136",
+      "name": "Doowon",
+      "official_name": "Doowon Climate Control Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Doowon Climate Control"
+      ],
+      "sub_brands": [],
+      "notes": "Korean OEM A/C compressors, condensers, evaporators, and HVAC assemblies."
+    },
+    {
+      "id": "FRS-B-0137",
+      "name": "Eberspacher",
+      "official_name": "Eberspächer Gruppe",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Eberspächer",
+        "Espar"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM catalytic converters, exhaust silencers, mufflers, and fuel-fired heaters."
+    },
+    {
+      "id": "FRS-B-0138",
+      "name": "EK",
+      "official_name": "Enuma Chain Mfg. Co. (EK Chain)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "EK Chain",
+        "Enuma"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese precision roller chains, timing chains, and drive chains."
+    },
+    {
+      "id": "FRS-B-0139",
+      "name": "Elring",
+      "official_name": "ElringKlinger AG",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Elring Klinger",
+        "Elring Gaskets"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM cylinder head gaskets, valve cover gaskets, oil seals, and Dirko sealants."
+    },
+    {
+      "id": "FRS-B-0140",
+      "name": "Elwis Royal",
+      "official_name": "Elwis Royal A/S",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Elwis Gaskets",
+        "Elwis Royal Gaskets"
+      ],
+      "sub_brands": [],
+      "notes": "Danish OEM-quality cylinder head gaskets and full engine seal sets."
+    },
+    {
+      "id": "FRS-B-0141",
+      "name": "Emico",
+      "official_name": "Emico Exhaust",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Emico Mufflers"
+      ],
+      "sub_brands": [],
+      "notes": "Import replacement exhaust mufflers and catalytic pipes."
+    },
+    {
+      "id": "FRS-B-0142",
+      "name": "EMPI",
+      "official_name": "EMPI Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "EMPI (Mr. Bug)",
+        "Mr. Bug"
+      ],
+      "sub_brands": [],
+      "notes": "Classic air-cooled VW/Porsche performance exhausts, carburetors, axles, and restoration hardware."
+    },
+    {
+      "id": "FRS-B-0143",
+      "name": "Enduro",
+      "official_name": "Enduro Brake Parts",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Enduro Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "Replacement brake drums, rotors, and service hardware."
+    },
+    {
+      "id": "FRS-B-0144",
+      "name": "Ernst",
+      "official_name": "ERNST-Apparatebau GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ernst Exhaust"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM-quality replacement exhaust mufflers, pipes, and mounting hardware."
+    },
+    {
+      "id": "FRS-B-0145",
+      "name": "Eurospare",
+      "official_name": "Eurospare Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Eurospare Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "European replacement brake hardware and British/German import parts."
+    },
+    {
+      "id": "FRS-B-0146",
+      "name": "Facet",
+      "official_name": "Facet S.r.l.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "EPS Facet"
+      ],
+      "sub_brands": [],
+      "notes": "Italian OEM thermostatic switches, coolant sensors, ignition contacts, and coils."
+    },
+    {
+      "id": "FRS-B-0147",
+      "name": "FAE",
+      "official_name": "FAE (Francisco Albero S.A.U.)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "FAE Sensors"
+      ],
+      "sub_brands": [],
+      "notes": "Spanish OEM oxygen sensors, ABS wheel speed sensors, oil/coolant switches, and ignition sensors."
+    },
+    {
+      "id": "FRS-B-0148",
+      "name": "FAG",
+      "official_name": "Schaeffler FAG",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "FAG Bearings",
+        "Schaeffler FAG"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM wheel bearings, hub assemblies, and suspension chassis bearings."
+    },
+    {
+      "id": "FRS-B-0149",
+      "name": "FCC",
+      "official_name": "F.C.C. Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "F.C.C.",
+        "FCC Clutch"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM automatic/CVT friction plates, motorcycle clutches, and manual clutch assemblies."
+    },
+    {
+      "id": "FRS-B-0150",
+      "name": "Febi",
+      "official_name": "Ferdinand Bilstein (febi bilstein)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "febi bilstein",
+        "Ferdinand Bilstein"
+      ],
+      "sub_brands": [],
+      "notes": "German aftermarket and OE-equivalent engine, suspension, fluid, and chassis service parts."
+    },
+    {
+      "id": "FRS-B-0151",
+      "name": "Ferodo",
+      "official_name": "Ferodo (DRiV)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ferodo Racing",
+        "Ferodo Brakes"
+      ],
+      "sub_brands": [
+        "DS2500",
+        "Premier"
+      ],
+      "notes": "British-heritage OEM and motorsport brake pads and friction linings."
+    },
+    {
+      "id": "FRS-B-0152",
+      "name": "FHE",
+      "official_name": "FHE Cooling",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Import automotive cooling system replacement parts."
+    },
+    {
+      "id": "FRS-B-0153",
+      "name": "FIC",
+      "official_name": "FIC Brakes",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "FIC Hydraulics"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM-grade brake master cylinders, wheel cylinders, and clutch hydraulics."
+    },
+    {
+      "id": "FRS-B-0154",
+      "name": "Filtertech",
+      "official_name": "Filtertech Filtration",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Filtertech Filters"
+      ],
+      "sub_brands": [],
+      "notes": "Import automotive oil, air, cabin, and fuel replacement filters."
+    },
+    {
+      "id": "FRS-B-0155",
+      "name": "Flennor",
+      "official_name": "Flennor (Walther Flender Gruppe)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Flennor Automotive"
+      ],
+      "sub_brands": [],
+      "notes": "German aftermarket timing belts, ribbed V-belts, idler pulleys, and suspension joints."
+    },
+    {
+      "id": "FRS-B-0156",
+      "name": "Flosser",
+      "official_name": "Flösser GmbH & Co. KG",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Flösser",
+        "Flosser Bulbs"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM halogen bulbs, automotive fuses, relays, and signal flashers."
+    },
+    {
+      "id": "FRS-B-0157",
+      "name": "Four Seasons",
+      "official_name": "Four Seasons (SMP Temperature Control)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Four Seasons Climate",
+        "4 Seasons"
+      ],
+      "sub_brands": [],
+      "notes": "A/C compressors, condensers, blower motors, expansion valves, and cooling fans."
+    },
+    {
+      "id": "FRS-B-0158",
+      "name": "FTE",
+      "official_name": "FTE automotive (Valeo)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "FTE Brakes",
+        "Valeo FTE"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM hydraulic clutch master/slave cylinders, brake calipers, and brake hoses."
+    },
+    {
+      "id": "FRS-B-0159",
+      "name": "Full",
+      "official_name": "Full Motor Parts (Full Gasket / Union)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Full Filters",
+        "Full Parts"
+      ],
+      "sub_brands": [],
+      "notes": "Asian import replacement oil/fuel filters and maintenance parts."
+    },
+    {
+      "id": "FRS-B-0160",
+      "name": "Gates",
+      "official_name": "Gates Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Gates Belts",
+        "Gates Racing"
+      ],
+      "sub_brands": [
+        "RPM",
+        "Micro-V"
+      ],
+      "notes": "OEM timing belts, serpentine Micro-V belts, tensioners, coolant hoses, and water pumps."
+    },
+    {
+      "id": "FRS-B-0161",
+      "name": "GB Remanufacturing",
+      "official_name": "GB Remanufacturing, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "GB Reman"
+      ],
+      "sub_brands": [],
+      "notes": "US remanufactured OEM gasoline and diesel fuel injectors and throttle body units."
+    },
+    {
+      "id": "FRS-B-0162",
+      "name": "GE",
+      "official_name": "GE Automotive Lighting (Tungsram)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "GE Lighting",
+        "General Electric Lighting"
+      ],
+      "sub_brands": [],
+      "notes": "OEM incandescent, halogen, and HID replacement automotive headlight and signal bulbs."
+    },
+    {
+      "id": "FRS-B-0163",
+      "name": "Gemo",
+      "official_name": "GEMO (G. Moritz GmbH & Co. KG)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "GEMO Cables"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM speedometer cables, clutch cables, throttle cables, and mechanical linkages."
+    },
+    {
+      "id": "FRS-B-0164",
+      "name": "GK",
+      "official_name": "GK Autoteile (Auprotec / HL Mando GK)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "GK Water Pumps"
+      ],
+      "sub_brands": [],
+      "notes": "German OE-specification replacement water pumps and timing kits."
+    },
+    {
+      "id": "FRS-B-0165",
+      "name": "Glyco",
+      "official_name": "Glyco Engine Bearings (DRiV)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Federal-Mogul Glyco"
+      ],
+      "sub_brands": [],
+      "notes": "European OEM main, connecting rod, camshaft bearings, and thrust washers."
+    },
+    {
+      "id": "FRS-B-0166",
+      "name": "GMB",
+      "official_name": "GMB Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "GMB Japan",
+        "GMB North America"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM and aftermarket water pumps, fan clutches, U-joints, tensioners, and wheel hubs."
+    },
+    {
+      "id": "FRS-B-0167",
+      "name": "Goetze",
+      "official_name": "Goetze (DRiV)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Goetze Rings",
+        "Goetze Gaskets"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM piston rings, cylinder liners, valve stem seals, and engine gaskets."
+    },
+    {
+      "id": "FRS-B-0168",
+      "name": "Goodyear",
+      "official_name": "Goodyear Engineered Products",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Goodyear Belts",
+        "Goodyear Gatorback"
+      ],
+      "sub_brands": [
+        "Gatorback"
+      ],
+      "notes": "Automotive drive belts, radiator hoses, and air springs."
+    },
+    {
+      "id": "FRS-B-0169",
+      "name": "Graf",
+      "official_name": "Metelli Graf",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Graf Water Pumps",
+        "Metelli Graf"
+      ],
+      "sub_brands": [],
+      "notes": "Italian OEM-grade cast-impeller and metal-impeller automotive water pumps."
+    },
+    {
+      "id": "FRS-B-0170",
+      "name": "Grant",
+      "official_name": "Grant Piston Rings",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Grant Rings"
+      ],
+      "sub_brands": [],
+      "notes": "US aftermarket replacement piston ring sets for import and domestic engines."
+    },
+    {
+      "id": "FRS-B-0171",
+      "name": "Halla",
+      "official_name": "Hanon Systems (formerly Halla Climate Control)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Halla Climate Control",
+        "Hanon"
+      ],
+      "sub_brands": [],
+      "notes": "Korean OEM A/C compressors, condensers, heater cores, and HVAC modules."
+    },
+    {
+      "id": "FRS-B-0172",
+      "name": "Hella",
+      "official_name": "FORVIA HELLA",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "HELLA GmbH",
+        "Behr/Hella",
+        "Behr Hella Service"
+      ],
+      "sub_brands": [
+        "Hella Pagid"
+      ],
+      "notes": "German OEM headlights, fog lights, relays, sensors, horns, and cooling electronics."
+    },
+    {
+      "id": "FRS-B-0173",
+      "name": "Hengst",
+      "official_name": "Hengst Filtration",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Hengst Filter",
+        "Hengst Energetic"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM spin-on and cartridge oil, fuel, air, and cabin filters."
+    },
+    {
+      "id": "FRS-B-0174",
+      "name": "Hepu",
+      "official_name": "HEPU Autoteile GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "HEPU Water Pumps"
+      ],
+      "sub_brands": [],
+      "notes": "German metal-impeller OEM-grade water pumps, timing kits, and coolants."
+    },
+    {
+      "id": "FRS-B-0175",
+      "name": "Hitachi",
+      "official_name": "Hitachi Astemo",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Hitachi Automotive",
+        "Hitachi Tokico"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM MAF sensors, ignition coils, high-pressure fuel pumps, alternators, and throttles."
+    },
+    {
+      "id": "FRS-B-0176",
+      "name": "HJS",
+      "official_name": "HJS Emission Technology GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "HJS Motorsport",
+        "HJS Exhaust"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM and motorsport high-flow catalytic converters, DPF filters, and exhaust clamps."
+    },
+    {
+      "id": "FRS-B-0177",
+      "name": "Huco",
+      "official_name": "Hitachi Astemo (Hüco)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Hüco",
+        "Huco Electronics"
+      ],
+      "sub_brands": [],
+      "notes": "German/Japanese OEM voltage regulators, ignition modules, fuel relays, and sensors."
+    },
+    {
+      "id": "FRS-B-0178",
+      "name": "Idemitsu",
+      "official_name": "Idemitsu Kosan Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Idemitsu Lubricants",
+        "Idemitsu ATF"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese factory-fill synthetic motor oils, CVT/ATF transmission fluids, and rotary oils."
+    },
+    {
+      "id": "FRS-B-0179",
+      "name": "Iljin",
+      "official_name": "ILJIN Global",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Iljin Bearings",
+        "Iljin Hubs"
+      ],
+      "sub_brands": [],
+      "notes": "Korean OEM wheel hub assemblies, wheel bearings, and forged suspension links."
+    },
+    {
+      "id": "FRS-B-0180",
+      "name": "INA",
+      "official_name": "Schaeffler INA",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "INA Schaeffler",
+        "INA Tensioners"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM timing belt tensioners, idler rollers, timing chains, cam phasers, and lifters."
+    },
+    {
+      "id": "FRS-B-0181",
+      "name": "Iwis",
+      "official_name": "iwis motorsysteme GmbH & Co. KG",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Iwis Timing Chains",
+        "JWIS"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM precision engine timing chains and chain drive kits."
+    },
+    {
+      "id": "FRS-B-0182",
+      "name": "Jahn",
+      "official_name": "Jahn Automotive Lighting",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Jahn Lamps"
+      ],
+      "sub_brands": [],
+      "notes": "European import automotive lighting bulbs and electrical lenses."
+    },
+    {
+      "id": "FRS-B-0183",
+      "name": "Jurid",
+      "official_name": "Jurid (DRiV)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Jurid Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM low-dust disc brake pads, shoes, and friction linings."
+    },
+    {
+      "id": "FRS-B-0184",
+      "name": "KAE",
+      "official_name": "Kaehler Automotive Equipment (K.A.E.)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "K.A.E.",
+        "K.A.E",
+        "Kaehler"
+      ],
+      "sub_brands": [],
+      "notes": "German relays, flasher units, ignition switches, and OE electrical modules."
+    },
+    {
+      "id": "FRS-B-0185",
+      "name": "Karlyn",
+      "official_name": "Karlyn Industries Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Karlyn STI",
+        "Karlyn-STI",
+        "STI Wire",
+        "Bremi Karlyn"
+      ],
+      "sub_brands": [
+        "STI"
+      ],
+      "notes": "Distributor/supplier of Karlyn-STI silicone ignition wire sets and import suspension hardware (distinct from Subaru STI)."
+    },
+    {
+      "id": "FRS-B-0186",
+      "name": "Kiriu",
+      "official_name": "Kiriu Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Kiriu Rotors",
+        "Kiriu Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM grey-iron brake rotors and brake drums (Nissan/Subaru supplier)."
+    },
+    {
+      "id": "FRS-B-0187",
+      "name": "Knecht",
+      "official_name": "MAHLE Filters (Knecht)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Knecht Filter",
+        "Mahle Knecht"
+      ],
+      "sub_brands": [],
+      "notes": "Austrian/German OEM oil, air, cabin, and fuel filter line within the MAHLE group."
+    },
+    {
+      "id": "FRS-B-0188",
+      "name": "Kolbenschmidt",
+      "official_name": "Rheinmetall Kolbenschmidt (KS)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "KS Kolbenschmidt",
+        "Kolbenschmidt Pistons"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM pistons, piston rings, cylinder liners, engine bearings, and oil pumps."
+    },
+    {
+      "id": "FRS-B-0189",
+      "name": "Koni",
+      "official_name": "KONI B.V. (ITT)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "KONI Shocks",
+        "KONI Special Active"
+      ],
+      "sub_brands": [
+        "Yellow Sport",
+        "Special Active",
+        "STR.T"
+      ],
+      "notes": "Dutch adjustable performance and OEM-replacement shock absorbers and struts."
+    },
+    {
+      "id": "FRS-B-0190",
+      "name": "Koyo",
+      "official_name": "JTEKT Corporation (Koyo Bearings)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Koyo Seiko",
+        "Koyo Bearings",
+        "JTEKT"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM wheel bearings, clutch release bearings, and pilot bearings (distinct from Koyorad radiators)."
+    },
+    {
+      "id": "FRS-B-0191",
+      "name": "KP",
+      "official_name": "KP Gasket (Japan)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "KP Gaskets",
+        "K.P. Gasket"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese aftermarket cylinder head gaskets, intake gaskets, and valve stem seals."
+    },
+    {
+      "id": "FRS-B-0192",
+      "name": "KYB",
+      "official_name": "KYB Corporation (Kayaba)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Kayaba",
+        "KYB Shocks",
+        "KYB Excel-G"
+      ],
+      "sub_brands": [
+        "Excel-G",
+        "Gas-a-Just",
+        "AGX"
+      ],
+      "notes": "Japanese OEM and aftermarket shock absorbers, struts, strut mounts, and coil springs."
+    },
+    {
+      "id": "FRS-B-0193",
+      "name": "Laso",
+      "official_name": "Laso (Karl Larcher GmbH)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Laso Water Pumps"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM replacement water pumps and oil pumps for Mercedes, BMW, and Porsche."
+    },
+    {
+      "id": "FRS-B-0194",
+      "name": "Leistritz",
+      "official_name": "Leistritz Exhaust Systems",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Leistritz Mufflers"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM-specification exhaust mufflers and pipes (Porsche, VW, Mercedes)."
+    },
+    {
+      "id": "FRS-B-0195",
+      "name": "Lemforder",
+      "official_name": "ZF Lemförder",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Lemförder",
+        "Lemfoerder"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM control arms, ball joints, tie rod ends, sway bar links, and rubber-metal mounts."
+    },
+    {
+      "id": "FRS-B-0196",
+      "name": "Lesjofors",
+      "official_name": "Lesjöfors Automotive AB",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Lesjöfors",
+        "Lesjofors Springs"
+      ],
+      "sub_brands": [],
+      "notes": "Swedish OEM-grade coil springs, leaf springs, and hatchback gas lift struts."
+    },
+    {
+      "id": "FRS-B-0197",
+      "name": "Liqui Moly",
+      "official_name": "LIQUI MOLY GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Liqui Moly Oils"
+      ],
+      "sub_brands": [
+        "Molygen",
+        "Leichtlauf"
+      ],
+      "notes": "German synthetic motor oils, gear oils, ATF, engine additives, and service chemicals."
+    },
+    {
+      "id": "FRS-B-0198",
+      "name": "LN Engineering",
+      "official_name": "LN Engineering LLC",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "LN IMS Retrofit"
+      ],
+      "sub_brands": [
+        "Nickies"
+      ],
+      "notes": "US specialist engineering Porsche IMS bearing retrofits, Nikasil cylinders, and spin-on oil adapters."
+    },
+    {
+      "id": "FRS-B-0199",
+      "name": "Loctite",
+      "official_name": "Henkel Loctite",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Henkel Loctite",
+        "Loctite Threadlocker"
+      ],
+      "sub_brands": [],
+      "notes": "Anaerobic threadlockers, flange sealants, RTV silicone gasket makers, and retaining compounds."
+    },
+    {
+      "id": "FRS-B-0200",
+      "name": "Lucas",
+      "official_name": "Lucas Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Lucas Electrical",
+        "Lucas TRW"
+      ],
+      "sub_brands": [],
+      "notes": "British heritage OEM ignition distributors, alternators, starters, switches, and brakes."
+    },
+    {
+      "id": "FRS-B-0201",
+      "name": "LuK",
+      "official_name": "Schaeffler LuK",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "LuK Clutch",
+        "LuK RepSet"
+      ],
+      "sub_brands": [
+        "RepSet"
+      ],
+      "notes": "German OEM clutch kits, dual-mass flywheels, concentric slave cylinders, and CVT components."
+    },
+    {
+      "id": "FRS-B-0202",
+      "name": "GKN",
+      "official_name": "GKN Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Löbro/GKN",
+        "Lobro/GKN",
+        "Löbro",
+        "Lobro",
+        "GKN Driveline",
+        "Spidan"
+      ],
+      "sub_brands": [
+        "Löbro",
+        "Spidan"
+      ],
+      "notes": "Global OEM CV axles, CV joint kits, boots, and driveshaft couplings."
+    },
+    {
+      "id": "FRS-B-0203",
+      "name": "Magneti Marelli",
+      "official_name": "Marelli Holdings (Magneti Marelli)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Marelli",
+        "Magneti Marelli Lighting"
+      ],
+      "sub_brands": [],
+      "notes": "Italian OEM headlights, tail lights, fuel pumps, alternators, and engine ECUs."
+    },
+    {
+      "id": "FRS-B-0204",
+      "name": "Mahle",
+      "official_name": "MAHLE Aftermarket GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mahle Original",
+        "Mahle Motorsport",
+        "Mahle Filters"
+      ],
+      "sub_brands": [
+        "Mahle Original",
+        "Mahle Motorsport"
+      ],
+      "notes": "German OEM pistons, rings, bearings, oil/air/fuel filters, thermostats, and cooling modules."
+    },
+    {
+      "id": "FRS-B-0205",
+      "name": "Mann",
+      "official_name": "MANN+HUMMEL (Mann-Filter)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mann-Filter",
+        "Mann Filter",
+        "MANN+HUMMEL"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM oil, air, cabin, transmission, and fuel filters."
+    },
+    {
+      "id": "FRS-B-0206",
+      "name": "Maval",
+      "official_name": "Maval Industries LLC",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Maval Steering"
+      ],
+      "sub_brands": [],
+      "notes": "US remanufacturer of steering racks, steering columns, and hydraulic pumps."
+    },
+    {
+      "id": "FRS-B-0207",
+      "name": "Meistersatz",
+      "official_name": "Meistersatz Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Meistersatz Parts"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket European replacement filters, control arms, and suspension hardware."
+    },
+    {
+      "id": "FRS-B-0208",
+      "name": "Meyle",
+      "official_name": "MEYLE AG",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Wulf Gaertner",
+        "Wulf Gaertner Autoparts",
+        "Meyle HD"
+      ],
+      "sub_brands": [
+        "MEYLE-HD",
+        "MEYLE-PD",
+        "MEYLE-ORIGINAL"
+      ],
+      "notes": "German aftermarket and reinforced MEYLE-HD suspension, brake, cooling, and filter parts."
+    },
+    {
+      "id": "FRS-B-0209",
+      "name": "Micro",
+      "official_name": "Nippon Micro Filter Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nippon Micro",
+        "Micro Filter"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM replacement oil, air, and fuel filters for Japanese makes."
+    },
+    {
+      "id": "FRS-B-0210",
+      "name": "Micron-Air",
+      "official_name": "Freudenberg micronAir",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "micronAir",
+        "Corteco micronAir"
+      ],
+      "sub_brands": [],
+      "notes": "OEM particulate and activated-carbon cabin air filters."
+    },
+    {
+      "id": "FRS-B-0211",
+      "name": "Miller Catalyzer",
+      "official_name": "Miller Catalyzer Corp.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Miller Cat"
+      ],
+      "sub_brands": [],
+      "notes": "Direct-fit aftermarket and CARB-compliant replacement catalytic converters."
+    },
+    {
+      "id": "FRS-B-0212",
+      "name": "Mintex",
+      "official_name": "Mintex (TMD Friction)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mintex Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "British-heritage OEM and aftermarket brake pads, rotors, and brake shoes."
+    },
+    {
+      "id": "FRS-B-0213",
+      "name": "Mitsuba",
+      "official_name": "Mitsuba Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mitsuba Japan"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM wiper motors, starter motors, fuel pumps, and relays (Honda/Nissan/Subaru)."
+    },
+    {
+      "id": "FRS-B-0214",
+      "name": "Mitsuboshi",
+      "official_name": "Mitsuboshi Belting Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mitsuboshi Belts"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM timing belts and multi-ribbed serpentine belts (do not confuse with Mitsubishi)."
+    },
+    {
+      "id": "FRS-B-0215",
+      "name": "Monark",
+      "official_name": "Monark Automotive GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Monark Diesel"
+      ],
+      "sub_brands": [],
+      "notes": "German diesel fuel injection nozzles, glow plugs, starter solenoids, and electrical parts."
+    },
+    {
+      "id": "FRS-B-0216",
+      "name": "MotoRad",
+      "official_name": "MotoRad Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "MotoRad Thermostats"
+      ],
+      "sub_brands": [],
+      "notes": "OEM-equivalent engine thermostats, thermostat housings, radiator caps, and coolant sensors."
+    },
+    {
+      "id": "FRS-B-0217",
+      "name": "Mountain",
+      "official_name": "Mountain Brake Rotors",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mountain Rotors"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OE-specification replacement disc brake rotors and drums."
+    },
+    {
+      "id": "FRS-B-0218",
+      "name": "MRK",
+      "official_name": "MRK Japan",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "MRK Bearings"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese automotive bearings and transmission service components."
+    },
+    {
+      "id": "FRS-B-0219",
+      "name": "Musashi",
+      "official_name": "Musashi Seimitsu Industry Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Musashi Oil Seals",
+        "Musashi Japan"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM oil seals, differential/transmission gears, and chassis ball joints."
+    },
+    {
+      "id": "FRS-B-0220",
+      "name": "Nabco",
+      "official_name": "NABCO / Nabtesco Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nabco Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM brake master cylinders, wheel cylinders, and clutch hydraulics (Nissan/Datsun)."
+    },
+    {
+      "id": "FRS-B-0221",
+      "name": "Nachi",
+      "official_name": "Nachi-Fujikoshi Corp.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nachi Bearings"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM ball bearings, roller bearings, A/C compressor bearings, and clutch bearings."
+    },
+    {
+      "id": "FRS-B-0222",
+      "name": "NHK",
+      "official_name": "NHK Spring Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NHK Springs"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM chassis coil springs, stabilizer bars, and precision springs."
+    },
+    {
+      "id": "FRS-B-0223",
+      "name": "Nichirin",
+      "official_name": "Nichirin Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nichirin Hoses"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM flexible hydraulic brake hoses, power steering hoses, and A/C lines."
+    },
+    {
+      "id": "FRS-B-0224",
+      "name": "Nippon Reinz",
+      "official_name": "Nippon Reinz Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nippon Reinz Gaskets"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM cylinder head gaskets, manifold gaskets, and oil seals (Dana/Victor Reinz JV)."
+    },
+    {
+      "id": "FRS-B-0225",
+      "name": "Nissens",
+      "official_name": "Nissens Automotive A/S",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nissens Cooling",
+        "Nissens Climate"
+      ],
+      "sub_brands": [],
+      "notes": "Danish OEM-grade aluminum radiators, A/C condensers, intercoolers, blowers, and turbochargers."
+    },
+    {
+      "id": "FRS-B-0226",
+      "name": "Nissin",
+      "official_name": "Nissin Kogyo (Hitachi Astemo)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nissin Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM brake calipers, master cylinders, pads, and ABS modulators (Honda OEM)."
+    },
+    {
+      "id": "FRS-B-0227",
+      "name": "NKK",
+      "official_name": "NKK (Japan Automotive Parts)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NKK Timing",
+        "NKK Parts"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese replacement timing gears, water pumps, and engine service parts."
+    },
+    {
+      "id": "FRS-B-0228",
+      "name": "NOK",
+      "official_name": "NOK Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NOK Oil Seals"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM crankshaft seals, camshaft seals, valve stem seals, and O-rings."
+    },
+    {
+      "id": "FRS-B-0229",
+      "name": "Norma",
+      "official_name": "NORMA Group",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Norma Clamps",
+        "NORMA Germany"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM T-bolt clamps, V-band clamps, worm-drive clamps, and fluid quick connectors."
+    },
+    {
+      "id": "FRS-B-0230",
+      "name": "NPR",
+      "official_name": "Nippon Piston Ring Co., Ltd. (NPR)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nippon Piston Ring",
+        "NPR Rings"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM piston rings, valve seats, and engine valve guides."
+    },
+    {
+      "id": "FRS-B-0231",
+      "name": "NPW",
+      "official_name": "Nissan Pump Mfg. Co., Ltd. (NPW)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NPW Water Pumps"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM-quality replacement automotive engine water pumps."
+    },
+    {
+      "id": "FRS-B-0232",
+      "name": "NSK",
+      "official_name": "NSK Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NSK Bearings",
+        "NSK Hubs"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM wheel bearings, hub assemblies, alternator bearings, and steering columns."
+    },
+    {
+      "id": "FRS-B-0233",
+      "name": "NT",
+      "official_name": "NT Cooling",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NT Radiators"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket replacement radiators and cooling assemblies."
+    },
+    {
+      "id": "FRS-B-0234",
+      "name": "NTN",
+      "official_name": "NTN Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NTN Bearings",
+        "NTN BCA"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM wheel hub bearings, CV joints, clutch release bearings, and timing tensioners."
+    },
+    {
+      "id": "FRS-B-0235",
+      "name": "Nu-Geon",
+      "official_name": "Nu-Geon Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NuGeon Calipers"
+      ],
+      "sub_brands": [],
+      "notes": "Remanufactured automotive brake calipers and brackets."
+    },
+    {
+      "id": "FRS-B-0236",
+      "name": "Ocap",
+      "official_name": "OCAP Group",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ocap Chassis",
+        "Ocap Suspension"
+      ],
+      "sub_brands": [],
+      "notes": "Italian OEM control arms, ball joints, tie rod ends, and steering linkages."
+    },
+    {
+      "id": "FRS-B-0237",
+      "name": "OMC",
+      "official_name": "OMC Brake Hydraulics",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "OMC Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "Replacement hydraulic brake cylinders and hoses."
+    },
+    {
+      "id": "FRS-B-0238",
+      "name": "OPparts",
+      "official_name": "OPparts",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "O.P. Parts"
+      ],
+      "sub_brands": [],
+      "notes": "OEM-sourced European and Asian replacement brake, clutch, filter, ignition, and chassis line."
+    },
+    {
+      "id": "FRS-B-0239",
+      "name": "OPT",
+      "official_name": "OPT Belt & Tensioner",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "OPT Belts"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese aftermarket automotive drive belts and timing components."
+    },
+    {
+      "id": "FRS-B-0240",
+      "name": "OSK",
+      "official_name": "OSK Timing Components",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "OSK Timing Kits"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese timing chain kits, guides, tensioners, and gears for Asian engines."
+    },
+    {
+      "id": "FRS-B-0241",
+      "name": "Osram",
+      "official_name": "ams OSRAM",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Osram/Sylvania",
+        "Sylvania",
+        "OSRAM SYLVANIA"
+      ],
+      "sub_brands": [
+        "Sylvania",
+        "Night Breaker",
+        "SilverStar"
+      ],
+      "notes": "German/US OEM halogen, HID xenon, and LED automotive headlights and miniature bulbs."
+    },
+    {
+      "id": "FRS-B-0242",
+      "name": "Osvat",
+      "official_name": "OSVAT S.r.l.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Osvat Valves"
+      ],
+      "sub_brands": [],
+      "notes": "Italian OEM and aftermarket intake/exhaust engine valves, guides, and valve seats."
+    },
+    {
+      "id": "FRS-B-0243",
+      "name": "Pagid",
+      "official_name": "Pagid (TMD Friction)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Pagid Racing",
+        "Pagid Brakes"
+      ],
+      "sub_brands": [
+        "Pagid Racing",
+        "RSL",
+        "RST"
+      ],
+      "notes": "German OEM and motorsport endurance brake pads and coated brake rotors."
+    },
+    {
+      "id": "FRS-B-0244",
+      "name": "Paraut",
+      "official_name": "Hitachi Astemo Aftermarket (Paraut)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Atsugi",
+        "Atsugi/Paraut",
+        "Hitachi Paraut"
+      ],
+      "sub_brands": [
+        "Atsugi"
+      ],
+      "notes": "Japanese OEM-grade water pumps, clutch covers, and brake rotors (formerly Atsugi Motor Parts)."
+    },
+    {
+      "id": "FRS-B-0245",
+      "name": "Parts-Mall",
+      "official_name": "Parts-Mall Corporation (PMC)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "PMC",
+        "Parts Mall"
+      ],
+      "sub_brands": [],
+      "notes": "Korean OEM and aftermarket filters, gaskets, water pumps, sensors, and chassis parts."
+    },
+    {
+      "id": "FRS-B-0246",
+      "name": "Payen",
+      "official_name": "Payen (DRiV)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Payen Gaskets",
+        "Payen Seals"
+      ],
+      "sub_brands": [],
+      "notes": "British-heritage European OEM cylinder head gaskets, head bolts, and oil seals."
+    },
+    {
+      "id": "FRS-B-0247",
+      "name": "Pentosin",
+      "official_name": "FUCHS Pentosin",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Fuchs Pentosin",
+        "Pentosin Fluids"
+      ],
+      "sub_brands": [
+        "Pentofrost",
+        "CHF"
+      ],
+      "notes": "German factory-fill Pentofrost coolants, CHF hydraulic power steering fluids, DCT/ATF, and brake fluids."
+    },
+    {
+      "id": "FRS-B-0248",
+      "name": "Performance Radiator",
+      "official_name": "Performance Radiator",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Performance Cooling"
+      ],
+      "sub_brands": [],
+      "notes": "OE-replacement aftermarket aluminum radiators, condensers, and fan assemblies."
+    },
+    {
+      "id": "FRS-B-0249",
+      "name": "Pertronix",
+      "official_name": "PerTronix Performance Brands",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ignitor"
+      ],
+      "sub_brands": [
+        "Ignitor",
+        "Flame-Thrower"
+      ],
+      "notes": "US solid-state electronic ignition conversion kits, distributors, and Flame-Thrower coils."
+    },
+    {
+      "id": "FRS-B-0250",
+      "name": "PEX",
+      "official_name": "PEX Automotive GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "PEX Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "German brake wear sensors, cables, calipers, and hardware kits."
+    },
+    {
+      "id": "FRS-B-0251",
+      "name": "Pierburg",
+      "official_name": "Rheinmetall Pierburg",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Pierburg Pumps",
+        "Pierburg Valves"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM electric fuel pumps, vacuum pumps, diverter valves, EGR valves, and throttles."
+    },
+    {
+      "id": "FRS-B-0252",
+      "name": "POS",
+      "official_name": "Pyung Hwa Oil Seal Industrial Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Pyung Hwa Oil Seal(POS)",
+        "Pyung Hwa Oil Seal",
+        "PH Oil Seal"
+      ],
+      "sub_brands": [],
+      "notes": "Korean OEM crankshaft/camshaft oil seals, O-rings, and transmission seals (NOK JV)."
+    },
+    {
+      "id": "FRS-B-0253",
+      "name": "PPR",
+      "official_name": "Precision Parts & Remfg. (PPR)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Precision Parts Remfg"
+      ],
+      "sub_brands": [],
+      "notes": "Remanufactured import alternators and starter motors."
+    },
+    {
+      "id": "FRS-B-0254",
+      "name": "Premier Products",
+      "official_name": "Premier Products Filtration",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Premier Filters"
+      ],
+      "sub_brands": [],
+      "notes": "Import automotive replacement air, cabin, and oil filters."
+    },
+    {
+      "id": "FRS-B-0255",
+      "name": "ProgRama",
+      "official_name": "ProgRama Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ProgRama Electronics"
+      ],
+      "sub_brands": [],
+      "notes": "US remanufactured OEM European ignition modules, idle control units, and climate control heads."
+    },
+    {
+      "id": "FRS-B-0256",
+      "name": "Purflux",
+      "official_name": "Purflux Group (Sogefi)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Purflux Filters"
+      ],
+      "sub_brands": [],
+      "notes": "French OEM chevron-pleat oil, fuel, air, and cabin filters."
+    },
+    {
+      "id": "FRS-B-0257",
+      "name": "PVL",
+      "official_name": "PVL Zündsysteme",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "PVL Ignition"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM ignition coils, distributor rotors, and electronic ignition components."
+    },
+    {
+      "id": "FRS-B-0258",
+      "name": "Pyoenghwa",
+      "official_name": "Pyeong Hwa Automotive (PHC Valeo)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "PH",
+        "PHC",
+        "PHC Valeo",
+        "Pyung Hwa Clutch"
+      ],
+      "sub_brands": [
+        "PHC Valeo"
+      ],
+      "notes": "Korean OEM manual clutch kits, pressure plates, discs, and release bearings."
+    },
+    {
+      "id": "FRS-B-0259",
+      "name": "Qsten",
+      "official_name": "Qsten Chassis Parts (Japan)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Qsten Suspension"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM-grade tie rod ends, ball joints, idler arms, and suspension links."
+    },
+    {
+      "id": "FRS-B-0260",
+      "name": "Radtech",
+      "official_name": "Radtech Cooling",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Radtech Radiators"
+      ],
+      "sub_brands": [],
+      "notes": "Import replacement automotive radiators and cooling cores."
+    },
+    {
+      "id": "FRS-B-0261",
+      "name": "Ready-Aire",
+      "official_name": "Ready-Aire (Visteon / Valeo Climate)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ready Aire",
+        "Ready-Aire Heater Cores"
+      ],
+      "sub_brands": [],
+      "notes": "Replacement A/C evaporators, heater cores, and climate control assemblies."
+    },
+    {
+      "id": "FRS-B-0262",
+      "name": "Rein",
+      "official_name": "Rein Automotive (CRP)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "CRP Rein",
+        "Rein Parts"
+      ],
+      "sub_brands": [],
+      "notes": "CRP German/European OE-style coolant hoses, motor mounts, chassis hardware, and axle boots."
+    },
+    {
+      "id": "FRS-B-0263",
+      "name": "Rock",
+      "official_name": "Rock Gaskets",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Rock Seals"
+      ],
+      "sub_brands": [],
+      "notes": "Import replacement cylinder head gaskets and engine seal kits."
+    },
+    {
+      "id": "FRS-B-0264",
+      "name": "Rocky",
+      "official_name": "Rocky Brakes",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Rocky Brake"
+      ],
+      "sub_brands": [],
+      "notes": "Import replacement brake pads, shoes, and hydraulics."
+    },
+    {
+      "id": "FRS-B-0265",
+      "name": "Rolero",
+      "official_name": "Rolero Omega",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Rolero Omega"
+      ],
+      "sub_brands": [],
+      "notes": "Import automotive wheel bearings, hubs, and undercar hardware."
+    },
+    {
+      "id": "FRS-B-0266",
+      "name": "S.S.I.",
+      "official_name": "Stainless Specialties Inc. (SSI)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "SSI",
+        "SSI Exhaust"
+      ],
+      "sub_brands": [],
+      "notes": "Stainless steel classic Porsche 911/914 heat exchangers and exhaust systems."
+    },
+    {
+      "id": "FRS-B-0267",
+      "name": "Sabo",
+      "official_name": "Sabo Seals (Corteco Brazil)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sabo Oil Seals"
+      ],
+      "sub_brands": [],
+      "notes": "OEM engine oil seals and valve stem seals (VW, Porsche, South American platforms)."
+    },
+    {
+      "id": "FRS-B-0268",
+      "name": "Sachs",
+      "official_name": "ZF Sachs",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sachs/Boge",
+        "Boge",
+        "Sachs Performance"
+      ],
+      "sub_brands": [
+        "Boge",
+        "Sachs Performance"
+      ],
+      "notes": "German OEM clutch kits, dual-mass flywheels, shock absorbers, struts, and race clutches."
+    },
+    {
+      "id": "FRS-B-0269",
+      "name": "Safety",
+      "official_name": "Safety Steering & Suspension",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Safety Chassis",
+        "Safety Suspension"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket tie rods, control arms, and steering/undercar parts carried on import line cards."
+    },
+    {
+      "id": "FRS-B-0270",
+      "name": "Sanden",
+      "official_name": "Sanden Holdings Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sanden A/C",
+        "Sanden Compressors"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM automotive A/C compressors, clutches, and climate components."
+    },
+    {
+      "id": "FRS-B-0271",
+      "name": "Sanyco",
+      "official_name": "Sanyco Brakes (Taiwan)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sanyco Hydraulics"
+      ],
+      "sub_brands": [],
+      "notes": "Asian/domestic replacement brake master cylinders, wheel cylinders, and clutch cylinders."
+    },
+    {
+      "id": "FRS-B-0272",
+      "name": "Scan Tech",
+      "official_name": "Scan Tech Sweden",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Scan-Tech",
+        "Scantech"
+      ],
+      "sub_brands": [],
+      "notes": "Swedish aftermarket Volvo and Saab replacement chassis, electrical, and engine parts."
+    },
+    {
+      "id": "FRS-B-0273",
+      "name": "Schadek",
+      "official_name": "Schadek Automotiva",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Schadek Pumps"
+      ],
+      "sub_brands": [],
+      "notes": "Brazilian OEM supplier of oil pumps, water pumps, and fuel pumps (classic VW air-cooled & import)."
+    },
+    {
+      "id": "FRS-B-0274",
+      "name": "Sebro",
+      "official_name": "Sebro Maschinenteile GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sebro Rotors",
+        "Sebro Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "German OE-supplier disc brake rotors and coated sport discs (Porsche/BMW/Mercedes)."
+    },
+    {
+      "id": "FRS-B-0275",
+      "name": "Seiken",
+      "official_name": "Seiken Chemical Industry Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Seiken Hydraulics",
+        "Seiken Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM brake master cylinders, caliper rebuild kits, clutch cylinders, and DOT brake fluids."
+    },
+    {
+      "id": "FRS-B-0276",
+      "name": "SKF",
+      "official_name": "SKF Group",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "SKF Bearings",
+        "SKF Seals"
+      ],
+      "sub_brands": [],
+      "notes": "Swedish OEM wheel bearings, hub units, timing kits, water pumps, and shaft seals."
+    },
+    {
+      "id": "FRS-B-0277",
+      "name": "Sonax",
+      "official_name": "SONAX GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sonax Car Care",
+        "Sonax Detail"
+      ],
+      "sub_brands": [],
+      "notes": "German wheel cleaners, polishes, ceramic coatings, and automotive detailing chemicals."
+    },
+    {
+      "id": "FRS-B-0278",
+      "name": "Starla",
+      "official_name": "Starla Exhaust (Walker Europe)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Starla Mufflers"
+      ],
+      "sub_brands": [],
+      "notes": "European OE-specification replacement exhaust mufflers, resonators, and tailpipes (Volvo/Saab/BMW)."
+    },
+    {
+      "id": "FRS-B-0279",
+      "name": "Stone",
+      "official_name": "Ishino Gasket (Stone)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ishino Stone",
+        "Stone Gaskets"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM-grade cylinder head gaskets, intake/exhaust gaskets, and full engine overhaul kits."
+    },
+    {
+      "id": "FRS-B-0280",
+      "name": "Stribel",
+      "official_name": "Stribel (Bosch / Tyco Relays)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Stribel Relays"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM automotive multi-pin relays, flashers, and control solenoids."
+    },
+    {
+      "id": "FRS-B-0281",
+      "name": "SuperPro",
+      "official_name": "SuperPro Suspension",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Super Pro",
+        "SuperPro Bushings"
+      ],
+      "sub_brands": [],
+      "notes": "Australian polyurethane suspension bushings, sway bars, and alignment control arms."
+    },
+    {
+      "id": "FRS-B-0282",
+      "name": "Swag",
+      "official_name": "SWAG Autoteile (bilstein group)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "SWAG Parts"
+      ],
+      "sub_brands": [],
+      "notes": "German aftermarket timing chains, gaskets, engine mounts, and chassis service parts."
+    },
+    {
+      "id": "FRS-B-0283",
+      "name": "SWF",
+      "official_name": "SWF (Valeo Wiper Systems)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "SWF Wipers",
+        "Valeo SWF"
+      ],
+      "sub_brands": [
+        "VisioFlex"
+      ],
+      "notes": "German OEM windshield wiper blades, wiper arms, washer pumps, and switch stalks."
+    },
+    {
+      "id": "FRS-B-0284",
+      "name": "Tama",
+      "official_name": "Tama Enterprises Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tama Thermostats"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM-grade cooling thermostats, thermo-switches, and gaskets."
+    },
+    {
+      "id": "FRS-B-0285",
+      "name": "Tec",
+      "official_name": "TEC Automotive (Japan)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tec Japan"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese replacement automotive components carried on Asian OE line cards."
+    },
+    {
+      "id": "FRS-B-0286",
+      "name": "Textar",
+      "official_name": "Textar (TMD Friction)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Textar Brakes",
+        "Textar ePad"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM disc brake pads, rotors, drums, and brake pad wear sensors."
+    },
+    {
+      "id": "FRS-B-0287",
+      "name": "THO",
+      "official_name": "Tokyo Oil Seal (THO)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "THO Oil Seals",
+        "Tokyo Oil Seal"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM crankshaft, camshaft, transmission, and wheel oil seals."
+    },
+    {
+      "id": "FRS-B-0288",
+      "name": "Tokico",
+      "official_name": "Tokico (Hitachi Astemo)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tokico Shocks",
+        "Tokico Brakes"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM gas shock absorbers, Illumina adjustable dampers, and OEM brake calipers."
+    },
+    {
+      "id": "FRS-B-0289",
+      "name": "Tomax",
+      "official_name": "Tomax Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tomax Asia"
+      ],
+      "sub_brands": [],
+      "notes": "Asian import OEM-grade replacement chassis and engine parts."
+    },
+    {
+      "id": "FRS-B-0290",
+      "name": "TPI",
+      "official_name": "TPI Trueparts",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "TPI Trueparts",
+        "Trueparts"
+      ],
+      "sub_brands": [],
+      "notes": "Import ignition coils, sensors, switches, and fuel injection replacement electronics."
+    },
+    {
+      "id": "FRS-B-0291",
+      "name": "TRW",
+      "official_name": "ZF TRW Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "TRW/Lucas/Girling",
+        "Varga/TRW",
+        "Varga",
+        "TRW Automotive"
+      ],
+      "sub_brands": [
+        "Varga",
+        "Girling"
+      ],
+      "notes": "Global OEM brake calipers, pads, rotors, steering gears, and chassis control arms."
+    },
+    {
+      "id": "FRS-B-0292",
+      "name": "TSK",
+      "official_name": "TSK Nippon Cable Systems",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "TSK Cables"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM throttle, clutch, shifter, and parking brake control cables."
+    },
+    {
+      "id": "FRS-B-0293",
+      "name": "Tsubaki",
+      "official_name": "Tsubakimoto Chain Co. (Tsubaki)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tsubaki Timing Chains"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM automotive engine timing chains, guides, and chain drive kits."
+    },
+    {
+      "id": "FRS-B-0294",
+      "name": "TYC",
+      "official_name": "TYC Brother Industrial",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "TYC Lighting",
+        "TYC Cooling"
+      ],
+      "sub_brands": [
+        "TYC Genera"
+      ],
+      "notes": "CAPA/SAE-certified aftermarket headlights, tail lights, mirrors, and radiator fan assemblies."
+    },
+    {
+      "id": "FRS-B-0295",
+      "name": "TZK",
+      "official_name": "TZK Bearings (Japan)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "TZK Clutch Bearings"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM clutch release bearings and driveline ball bearings."
+    },
+    {
+      "id": "FRS-B-0296",
+      "name": "Ulo",
+      "official_name": "ULO Fahrzeugleuchten (oDELO / ULO)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ULO Lighting"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM replacement tail lights, side mirror turn signals, and exterior lenses."
+    },
+    {
+      "id": "FRS-B-0297",
+      "name": "Union Japan",
+      "official_name": "Union Sangyo / Union Japan",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Union Sangyo",
+        "Union Filters"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM oil filters, air filters, and fuel filters for Japanese makes."
+    },
+    {
+      "id": "FRS-B-0298",
+      "name": "Unwired Tools",
+      "official_name": "Unwired Tools Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "UnwiredTools"
+      ],
+      "sub_brands": [],
+      "notes": "US remanufacturer and designer of Mercedes-Benz ACC servo amplifiers and warm-up regulators."
+    },
+    {
+      "id": "FRS-B-0299",
+      "name": "URO",
+      "official_name": "APA Industries / URO Parts",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "URO Parts",
+        "ÜRO Parts",
+        "APA Industries"
+      ],
+      "sub_brands": [],
+      "notes": "US-based supplier of European OE-style hoses, cooling flanges, trim seals, and upgraded aluminum parts."
+    },
+    {
+      "id": "FRS-B-0300",
+      "name": "Valvoline",
+      "official_name": "Valvoline Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Valvoline/Zerex",
+        "Zerex",
+        "Valvoline Oil"
+      ],
+      "sub_brands": [
+        "Zerex",
+        "VR1"
+      ],
+      "notes": "US motor oils, VR1 racing oil, Zerex OE-spec coolants, and MaxLife ATF transmission fluids."
+    },
+    {
+      "id": "FRS-B-0301",
+      "name": "VDO",
+      "official_name": "Continental VDO (formerly Siemens VDO)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Siemens/VDO",
+        "Siemens VDO",
+        "Siemens",
+        "Continental VDO"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM fuel pump modules, MAF sensors, gauges, throttle bodies, and injectors."
+    },
+    {
+      "id": "FRS-B-0302",
+      "name": "Vernet",
+      "official_name": "Calorstat by Vernet",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Calorstat Vernet",
+        "Vernet Thermostats"
+      ],
+      "sub_brands": [],
+      "notes": "French OEM cooling thermostats, thermostat housings, and radiator coolant sensors."
+    },
+    {
+      "id": "FRS-B-0303",
+      "name": "Vic",
+      "official_name": "Eiken Industries (VIC Filters)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "VIC Filters",
+        "Eiken VIC"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM-grade spin-on oil, fuel, and air filters."
+    },
+    {
+      "id": "FRS-B-0304",
+      "name": "Vict Ree Jin",
+      "official_name": "Vict Ree Jin (VRJ)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Vict Rhee Jin",
+        "VRJ"
+      ],
+      "sub_brands": [],
+      "notes": "Korean OE-quality multi-layer steel head gaskets and full engine gasket sets."
+    },
+    {
+      "id": "FRS-B-0305",
+      "name": "Victor Reinz",
+      "official_name": "Dana Victor Reinz",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Reinz",
+        "Dana Reinz"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM MLS cylinder head gaskets, intake/exhaust gaskets, valve stem seals, and Reinzosil."
+    },
+    {
+      "id": "FRS-B-0306",
+      "name": "Wagner",
+      "official_name": "Wagner Lighting / Wagner Brake (DRiV)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Wagner Sealed Beam",
+        "Wagner ThermoQuiet"
+      ],
+      "sub_brands": [
+        "ThermoQuiet",
+        "BriteLite"
+      ],
+      "notes": "US sealed-beam headlights, automotive lighting bulbs, and OEM/aftermarket brake friction."
+    },
+    {
+      "id": "FRS-B-0307",
+      "name": "Wahler",
+      "official_name": "BorgWarner Wahler",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Wahler Thermostats",
+        "BorgWarner Wahler"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM thermostats, thermostat housings, and EGR valves."
+    },
+    {
+      "id": "FRS-B-0308",
+      "name": "Walbro",
+      "official_name": "TI Fluid Systems (Walbro)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Walbro Fuel Pumps",
+        "TI Automotive"
+      ],
+      "sub_brands": [
+        "GSS342",
+        "Hellcat 525"
+      ],
+      "notes": "OEM and motorsport high-flow in-tank electric fuel pumps and fuel modules."
+    },
+    {
+      "id": "FRS-B-0309",
+      "name": "Walker",
+      "official_name": "Walker Exhaust / Walker Products",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tenneco Walker",
+        "Walker Exhaust",
+        "Walker Products"
+      ],
+      "sub_brands": [
+        "SoundFX",
+        "Quiet-Flow"
+      ],
+      "notes": "US catalytic converters, mufflers, pipes (Tenneco), and Walker Products oxygen sensors and EFI parts."
+    },
+    {
+      "id": "FRS-B-0310",
+      "name": "Westar",
+      "official_name": "Westar Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Westar Mounts"
+      ],
+      "sub_brands": [],
+      "notes": "Replacement engine mounts, transmission mounts, torque struts, and strut mounts."
+    },
+    {
+      "id": "FRS-B-0311",
+      "name": "YEC",
+      "official_name": "Yamaguchi Electric Industry Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Yamaguchi Electric",
+        "YEC Ignition"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese OEM distributor caps, rotors, ignition pickups, and coils."
+    },
+    {
+      "id": "FRS-B-0312",
+      "name": "ZF",
+      "official_name": "ZF Friedrichshafen AG",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ZF Transmissions",
+        "ZF Aftermarket"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM automatic/dual-clutch/manual transmissions, transmission fluid pans, and driveline systems."
+    },
+    {
+      "id": "FRS-B-0313",
+      "name": "Ziegler",
+      "official_name": "Ziegler Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ziegler Pistons"
+      ],
+      "sub_brands": [],
+      "notes": "European engine pistons, rings, and internal engine components."
+    },
+    {
+      "id": "FRS-B-0314",
+      "name": "Zimmermann",
+      "official_name": "Otto Zimmermann GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Zimmermann Brakes",
+        "Coat Z"
+      ],
+      "sub_brands": [
+        "Coat Z"
+      ],
+      "notes": "German OEM coated brake rotors, Formula Z two-piece discs, drums, and pads."
+    },
+    {
+      "id": "FRS-B-0315",
+      "name": "ZKW",
+      "official_name": "ZKW Group",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ZKW Lighting"
+      ],
+      "sub_brands": [],
+      "notes": "Austrian OEM HID, LED, and laser automotive headlight assemblies."
+    },
+    {
+      "id": "FRS-B-0316",
+      "name": "Zuiko",
+      "official_name": "Zuiko Oil Seals (Japan)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Zuiko Seals"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese aftermarket crankshaft, transmission, and axle oil seals."
     }
   ]
 }

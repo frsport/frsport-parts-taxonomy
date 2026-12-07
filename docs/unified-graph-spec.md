@@ -27,6 +27,7 @@ A single brand registry serves **both** vehicle makes (`vehicle_make`) and after
 ### Rules
 - **One canonical record per brand:** Sub-lines (`Dorman - HELP!`, `Dorman OE Solutions`, `Dorman - First Stop`) and long corporate forms (`Dorman Products, Inc.`, `Chevrolet`, `Volkswagen`) belong in `official_name`, `synonyms`, `sub_brands`, and `notes`.
 - **Short, recognized title:** Use the short name people type and say at the counter (`Dorman`, `Whiteline`, `HPS`, `Chevy`, `VW`, `Subaru`, `Mazda`, `Nissan`, `Ford`, `Honda`, `Tesla`).
+- **Supplier line-card normalization:** Distributor and manufacturer line-card strings — slash groupings, corporate divisions, and catalog labels — belong in `synonyms`, `sub_brands`, and `notes` under each short canonical brand (e.g., `Mann` ← `Mann-Filter`, `GKN` ← `Löbro/GKN`, `Cohline` ← `Cohnen`, `MagnaFlow` ← `Car Sound`, `Exedy` ← `Daikin/Exedy`, `VDO` ← `Siemens/VDO`, keeping `Koyo` bearings distinct from `Koyorad` radiators).
 - **Permanent IDs:** Sequential `FRS-B-0001`, `FRS-B-0002`, ... with `merged_into` redirects if two brand records ever merge.
 - **Bidirectional site links:** Existing `brand:<name>` tags on part synonyms (`brand:HPS`) link directly from `/t/<id>/` to `/b/<FRS-B>/`, and each `/b/<FRS-B>/` brand page links back to all referencing parts and vehicles.
 
