@@ -269,6 +269,33 @@ def mappings_html(node, metadata, sidecar_mappings):
     return body
 
 
+def metafields_html(metafields):
+    rows = []
+    for attr in metafields or []:
+        meta = f'<code>{escape(attr["handle"])}</code> · {escape(attr["value_type"])}'
+        if attr.get('unit'):
+            meta += f' ({escape(attr["unit"])})'
+        if attr.get('scope') == 'fitment_facet':
+            meta += ' · <strong>fitment clarifier</strong>'
+        desc = escape(attr.get('description', ''))
+        vals = ''
+        if attr.get('values'):
+            vals = '<ul class="detail-pills">' + ''.join(f'<li>{escape(v)}</li>' for v in attr['values']) + '</ul>'
+        rows.append((f'{attr["name"]} ({attr["id"]})', f'<div>{meta}</div><p class="mut">{desc}</p>{vals}'))
+    return fields(rows)
+
+
+def applicability_html(rule):
+    rows = []
+    for key, title in (('requires_all', 'Requires all'), ('requires_any', 'Requires any'), ('excludes', 'Excludes'), ('fitment_facets', 'Asks vehicle facet')):
+        vals = rule.get(key)
+        if vals:
+            rows.append((title, display_value(vals)))
+    if rule.get('notes'):
+        rows.append(('Notes', escape(rule['notes'])))
+    return fields(rows)
+
+
 def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None, sidecar_mappings=None):
     counts = counts or {}
     term = node['id'].startswith('FRS-T-')
@@ -292,4 +319,8 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
     if brand:
         body += section('Brand names', synonyms_html(brand))
     body += section('Attributes', attributes_html(node))
+    if term and node.get('metafields'):
+        body += section('Product metafields', metafields_html(node['metafields']))
+    if term and node.get('applicability'):
+        body += section('Vehicle applicability', applicability_html(node['applicability']))
     return body + mappings_html(node, mapping_metadata or {}, sidecar_mappings or {})

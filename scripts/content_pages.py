@@ -50,7 +50,16 @@ def release_downloads(context):
     """Render same-origin downloads with the release version in their suggested names."""
     links = []
     version = escape(context["release"])
-    for filename, label in (("terms.json", "Term records"), ("categories.json", "Category tree")):
+    files = (
+        ("terms.json", "Term records"),
+        ("categories.json", "Category tree"),
+        ("vehicles.json", "3-level vehicles"),
+        ("brands.json", "Canonical brands"),
+        ("attributes.json", "Product attributes"),
+    )
+    for filename, label in files:
+        if filename not in context["download_bytes"]:
+            continue
         size = context["download_bytes"][filename]
         if size >= 1_000_000:
             display_size = f"{size / 1_000_000:,.2f} MB"

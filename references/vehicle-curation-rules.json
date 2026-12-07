@@ -1,0 +1,2328 @@
+{
+  "description": "Curated canonical brands and shop-first 3-level vehicle models sourced from NHTSA vPIC and Wikipedia.",
+  "locked_brand_ids": {
+    "Subaru": "FRS-B-0001",
+    "Mazda": "FRS-B-0002",
+    "Nissan": "FRS-B-0003",
+    "Ford": "FRS-B-0004",
+    "Chevy": "FRS-B-0005",
+    "VW": "FRS-B-0006",
+    "Honda": "FRS-B-0007",
+    "Tesla": "FRS-B-0008",
+    "Dorman": "FRS-B-0009",
+    "Whiteline": "FRS-B-0010",
+    "HPS": "FRS-B-0011"
+  },
+  "locked_vehicle_ids": {
+    "Subaru|Impreza": "FRS-V-0001",
+    "Subaru|WRX": "FRS-V-0002",
+    "Subaru|STI": "FRS-V-0003",
+    "Mazda|Miata": "FRS-V-0004",
+    "Mazda|Mazdaspeed Miata": "FRS-V-0005",
+    "Mazda|RX-7": "FRS-V-0006",
+    "Nissan|240SX": "FRS-V-0007",
+    "Nissan|Silvia": "FRS-V-0008",
+    "Ford|F-150": "FRS-V-0009",
+    "Ford|F-150 Raptor": "FRS-V-0010",
+    "Chevy|Silverado": "FRS-V-0011",
+    "VW|GTI": "FRS-V-0012",
+    "Tesla|Model 3": "FRS-V-0013"
+  },
+  "brands": [
+    {
+      "name": "Subaru",
+      "official_name": "Subaru Corporation",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Subaru OEM", "Subaru Genuine"],
+      "sub_brands": ["STi", "Subaru Tecnica International"],
+      "notes": "Japanese automaker and OEM parts brand."
+    },
+    {
+      "name": "Mazda",
+      "official_name": "Mazda Motor Corporation",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Mazda OEM", "Mazda Genuine", "Eunos"],
+      "sub_brands": ["Mazdaspeed"],
+      "notes": "Japanese automaker and OEM parts brand; Eunos was used for early JDM Miata/Roadster models."
+    },
+    {
+      "name": "Nissan",
+      "official_name": "Nissan Motor Co., Ltd.",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Nissan OEM", "Nissan Genuine"],
+      "sub_brands": ["NISMO"],
+      "notes": "Japanese automaker and OEM parts brand; see Datsun for pre-1984 US heritage models."
+    },
+    {
+      "name": "Ford",
+      "official_name": "Ford Motor Company",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Ford OEM", "Ford Racing"],
+      "sub_brands": ["Ford Performance", "Motorcraft"],
+      "notes": "US automaker and OEM parts maker; Motorcraft and Ford Performance parts may appear under Ford."
+    },
+    {
+      "name": "Chevy",
+      "official_name": "Chevrolet",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Chevrolet", "GM Chevrolet", "Chevy OEM", "Chevrolet Performance"],
+      "sub_brands": ["Chevrolet Performance"],
+      "notes": "Short name people type and say at the counter; official GM division name is Chevrolet."
+    },
+    {
+      "name": "VW",
+      "official_name": "Volkswagen",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Volkswagen", "VW OEM", "Volkswagen Genuine"],
+      "sub_brands": [],
+      "notes": "Short name customers search and say; official manufacturer name is Volkswagen."
+    },
+    {
+      "name": "Honda",
+      "official_name": "Honda Motor Co., Ltd.",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Honda OEM", "Honda Genuine"],
+      "sub_brands": ["HFP", "Honda Racing"],
+      "notes": "Japanese automaker and OEM parts brand."
+    },
+    {
+      "name": "Tesla",
+      "official_name": "Tesla, Inc.",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Tesla Motors", "Tesla OEM"],
+      "sub_brands": [],
+      "notes": "Electric vehicle manufacturer and OEM parts maker."
+    },
+    {
+      "name": "Dorman",
+      "official_name": "Dorman Products, Inc.",
+      "roles": ["part_brand"],
+      "synonyms": ["Dorman Products", "Dorman - HELP!", "Dorman HELP", "Dorman OE Solutions", "Dorman - First Stop", "Dorman HD Solutions"],
+      "sub_brands": ["HELP!", "OE Solutions", "First Stop", "HD Solutions"],
+      "notes": "Shoppers and mechanics ask simply for 'Dorman' (for example, 'that Dorman wheel stud') rather than its sub-line packaging labels."
+    },
+    {
+      "name": "Whiteline",
+      "official_name": "Whiteline",
+      "roles": ["part_brand"],
+      "synonyms": ["Whiteline Performance", "Whiteline Suspension"],
+      "sub_brands": [],
+      "notes": "Aftermarket suspension bushings, sway bars, and chassis hardware; known simply as Whiteline."
+    },
+    {
+      "name": "HPS",
+      "official_name": "HPS Performance Products",
+      "roles": ["part_brand"],
+      "synonyms": ["HPS Performance", "HPS Silicone Hoses"],
+      "sub_brands": [],
+      "notes": "Aftermarket intake kits and silicone hoses; aligns with brand:HPS tags in data/synonym-sources.json."
+    },
+    {
+      "name": "Toyota",
+      "official_name": "Toyota Motor Corporation",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Toyota OEM", "Toyota Genuine", "TRD", "Gazoo Racing"],
+      "sub_brands": ["TRD", "GR"],
+      "notes": "Japanese automaker and OEM parts brand including TRD and Gazoo Racing lines."
+    },
+    {
+      "name": "Scion",
+      "official_name": "Scion (Toyota Motor Sales, U.S.A.)",
+      "roles": ["vehicle_make"],
+      "synonyms": ["Toyota Scion"],
+      "sub_brands": [],
+      "notes": "Kept as a separate shop-facing make (FR-S, tC, xB, xD) even though NHTSA lists Scion models under Toyota."
+    },
+    {
+      "name": "Acura",
+      "official_name": "Acura (Honda Motor Co.)",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Acura OEM", "Acura Genuine"],
+      "sub_brands": ["A-Spec", "Type S"],
+      "notes": "Honda's North American luxury and performance marque."
+    },
+    {
+      "name": "Lexus",
+      "official_name": "Lexus (Toyota Motor Corporation)",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Lexus OEM"],
+      "sub_brands": ["F Sport"],
+      "notes": "Toyota's luxury and performance marque."
+    },
+    {
+      "name": "Infiniti",
+      "official_name": "Infiniti (Nissan Motor Co.)",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Infiniti OEM"],
+      "sub_brands": ["IPL", "Red Sport"],
+      "notes": "Nissan's North American luxury and performance marque."
+    },
+    {
+      "name": "Mitsubishi",
+      "official_name": "Mitsubishi Motors Corporation",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Mitsu", "Mitsubishi OEM", "Ralliart"],
+      "sub_brands": ["Ralliart"],
+      "notes": "Japanese automaker including Evo, Eclipse, and 3000GT platforms."
+    },
+    {
+      "name": "Datsun",
+      "official_name": "Datsun (Nissan Motor Co.)",
+      "roles": ["vehicle_make"],
+      "synonyms": ["Nissan Datsun"],
+      "sub_brands": [],
+      "notes": "Historic US brand name used by Nissan for classic Z-cars, 510, and compact pickups through the early 1980s."
+    },
+    {
+      "name": "BMW",
+      "official_name": "Bayerische Motoren Werke AG",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["BMW OEM", "BMW Genuine", "Bimmer"],
+      "sub_brands": ["BMW M", "M Performance"],
+      "notes": "German automaker and OEM parts brand."
+    },
+    {
+      "name": "Audi",
+      "official_name": "Audi AG",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Audi OEM", "Audi Genuine"],
+      "sub_brands": ["Audi Sport", "S Line"],
+      "notes": "German automaker and OEM parts brand."
+    },
+    {
+      "name": "Porsche",
+      "official_name": "Dr. Ing. h.c. F. Porsche AG",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Porsche OEM", "Porsche Genuine"],
+      "sub_brands": ["Porsche Classic"],
+      "notes": "German sports car maker and OEM parts brand."
+    },
+    {
+      "name": "Mercedes",
+      "official_name": "Mercedes-Benz AG",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Mercedes-Benz", "MB", "Merc", "Mercedes OEM"],
+      "sub_brands": ["AMG", "Mercedes-AMG"],
+      "notes": "Short name shoppers type; official manufacturer name is Mercedes-Benz."
+    },
+    {
+      "name": "Mini",
+      "official_name": "MINI (BMW Group)",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Mini Cooper", "MINI OEM"],
+      "sub_brands": ["John Cooper Works", "JCW"],
+      "notes": "Compact performance hatch marque owned by BMW Group."
+    },
+    {
+      "name": "Dodge",
+      "official_name": "Dodge (Stellantis)",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Dodge OEM", "Mopar"],
+      "sub_brands": ["SRT", "Mopar"],
+      "notes": "US performance car and truck marque; Ram separated into its own truck make in 2011."
+    },
+    {
+      "name": "Ram",
+      "official_name": "Ram Trucks (Stellantis)",
+      "roles": ["vehicle_make"],
+      "synonyms": ["Dodge Ram", "Ram Trucks"],
+      "sub_brands": ["TRX"],
+      "notes": "Full-size pickup truck marque split from Dodge starting in model year 2011."
+    },
+    {
+      "name": "Jeep",
+      "official_name": "Jeep (Stellantis)",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Jeep OEM", "Mopar Jeep"],
+      "sub_brands": ["Rubicon"],
+      "notes": "US off-road SUV and truck marque."
+    },
+    {
+      "name": "GMC",
+      "official_name": "GMC (General Motors)",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["GM Truck", "GMC OEM"],
+      "sub_brands": ["AT4", "Denali"],
+      "notes": "General Motors truck and SUV division."
+    },
+    {
+      "name": "Pontiac",
+      "official_name": "Pontiac (General Motors)",
+      "roles": ["vehicle_make"],
+      "synonyms": ["GM Pontiac"],
+      "sub_brands": [],
+      "notes": "Historic General Motors performance division including Firebird, GTO, and G8."
+    },
+    {
+      "name": "Hyundai",
+      "official_name": "Hyundai Motor Company",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Hyundai OEM"],
+      "sub_brands": ["Hyundai N"],
+      "notes": "South Korean automaker including Veloster N, Elantra N, and Ioniq EV models."
+    },
+    {
+      "name": "Kia",
+      "official_name": "Kia Corporation",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Kia OEM"],
+      "sub_brands": [],
+      "notes": "South Korean automaker including Stinger, Forte, and EV6."
+    },
+    {
+      "name": "Genesis",
+      "official_name": "Genesis Motor (Hyundai Motor Group)",
+      "roles": ["vehicle_make"],
+      "synonyms": ["Hyundai Genesis"],
+      "sub_brands": [],
+      "notes": "Luxury and sport sedan/SUV marque spun out from Hyundai."
+    },
+    {
+      "name": "Volvo",
+      "official_name": "Volvo Car Corporation",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Volvo OEM", "Polestar Engineered"],
+      "sub_brands": [],
+      "notes": "Swedish automaker."
+    },
+    {
+      "name": "Eagle",
+      "official_name": "Eagle (Chrysler Corporation)",
+      "roles": ["vehicle_make"],
+      "synonyms": ["DSM Eagle"],
+      "sub_brands": [],
+      "notes": "Historic marque including Talon (DSM sibling to Mitsubishi Eclipse)."
+    },
+    {
+      "name": "Saab",
+      "official_name": "Saab Automobile AB",
+      "roles": ["vehicle_make"],
+      "synonyms": ["Saabaru"],
+      "sub_brands": [],
+      "notes": "Swedish marque including 9-2X (Subaru Impreza platform) and 9-3 / 9-5 turbo models."
+    },
+    {
+      "name": "Brembo",
+      "official_name": "Brembo S.p.A.",
+      "roles": ["part_brand"],
+      "synonyms": ["Brembo Brakes", "Brembo GT"],
+      "sub_brands": ["Brembo Upgrade", "Brembo Racing"],
+      "notes": "OEM and aftermarket brake calipers, rotors, and pads."
+    },
+    {
+      "name": "Bilstein",
+      "official_name": "thyssenkrupp Bilstein GmbH",
+      "roles": ["part_brand"],
+      "synonyms": ["Bilstein Shocks", "Bilstein Suspension"],
+      "sub_brands": ["B6", "B8", "B14", "B16"],
+      "notes": "Gas-pressure shocks, struts, and coilover suspension kits."
+    },
+    {
+      "name": "KW",
+      "official_name": "KW automotive GmbH",
+      "roles": ["part_brand"],
+      "synonyms": ["KW Suspensions", "KW Coilovers"],
+      "sub_brands": ["Variant 1", "Variant 3", "Clubsport"],
+      "notes": "Known simply as KW at the counter for coilovers and suspension kits."
+    },
+    {
+      "name": "Tein",
+      "official_name": "TEIN, Inc.",
+      "roles": ["part_brand"],
+      "synonyms": ["TEIN Suspension", "Tein Coilovers"],
+      "sub_brands": ["Flex Z", "Street Basis Z"],
+      "notes": "Japanese coilover, lowering spring, and shock absorber brand."
+    },
+    {
+      "name": "BC Racing",
+      "official_name": "BC Racing NA",
+      "roles": ["part_brand"],
+      "synonyms": ["BC Coilovers", "BC Racing Coilovers"],
+      "sub_brands": ["BR Series", "DS Series"],
+      "notes": "Aftermarket coilovers and camber plates."
+    },
+    {
+      "name": "Ohlins",
+      "official_name": "Öhlins Racing AB",
+      "roles": ["part_brand"],
+      "synonyms": ["Öhlins", "Ohlins Suspension"],
+      "sub_brands": ["Road & Track"],
+      "notes": "High-performance dampers and coilover systems."
+    },
+    {
+      "name": "Cusco",
+      "official_name": "Carrosser Co., Ltd. (CUSCO)",
+      "roles": ["part_brand"],
+      "synonyms": ["Cusco USA", "Carrosser"],
+      "sub_brands": [],
+      "notes": "Japanese chassis bracing, LSDs, sway bars, and coilovers."
+    },
+    {
+      "name": "K&N",
+      "official_name": "K&N Engineering, Inc.",
+      "roles": ["part_brand"],
+      "synonyms": ["K&N Filters", "KN", "K and N"],
+      "sub_brands": ["Typhoon", "57 Series FIPK"],
+      "notes": "Reusable air filters, cold air intakes, and oil filters."
+    },
+    {
+      "name": "Mishimoto",
+      "official_name": "Mishimoto Automotive",
+      "roles": ["part_brand"],
+      "synonyms": ["Mishimoto Cooling"],
+      "sub_brands": [],
+      "notes": "Aluminum radiators, intercoolers, oil coolers, and silicone hoses."
+    },
+    {
+      "name": "Koyorad",
+      "official_name": "Koyo Radiator / Koyo Cooling Systems",
+      "roles": ["part_brand"],
+      "synonyms": ["Koyo", "Koyo Radiator", "Koyo Racing"],
+      "sub_brands": [],
+      "notes": "Known as Koyorad or Koyo for aluminum performance radiators."
+    },
+    {
+      "name": "AEM",
+      "official_name": "AEM Performance Electronics",
+      "roles": ["part_brand"],
+      "synonyms": ["AEM Electronics", "AEM Induction", "AEM Intakes"],
+      "sub_brands": [],
+      "notes": "Air intakes, wideband gauges, fuel pumps, and standalone ECUs."
+    },
+    {
+      "name": "Cobb",
+      "official_name": "COBB Tuning",
+      "roles": ["part_brand"],
+      "synonyms": ["COBB Tuning", "Cobb Accessport"],
+      "sub_brands": [],
+      "notes": "ECU tuning (Accessport), intakes, and turbo bolt-ons for Subaru, Ford, Porsche, and VW."
+    },
+    {
+      "name": "Garrett",
+      "official_name": "Garrett Advancing Motion",
+      "roles": ["part_brand"],
+      "synonyms": ["Garrett Turbo", "Garrett Motion", "Honeywell Garrett"],
+      "sub_brands": ["GTX", "G-Series"],
+      "notes": "OEM and aftermarket turbochargers and intercooler cores."
+    },
+    {
+      "name": "BorgWarner",
+      "official_name": "BorgWarner Inc.",
+      "roles": ["part_brand"],
+      "synonyms": ["Borg Warner", "EFR", "AirWerks"],
+      "sub_brands": ["EFR", "AirWerks"],
+      "notes": "OEM and performance turbochargers and drivetrain components."
+    },
+    {
+      "name": "Exedy",
+      "official_name": "EXEDY Corporation",
+      "roles": ["part_brand"],
+      "synonyms": ["Exedy Clutch", "Daikin Clutch"],
+      "sub_brands": ["Exedy Racing", "Daikin"],
+      "notes": "OEM replacement and performance clutch kits and flywheels."
+    },
+    {
+      "name": "ACT",
+      "official_name": "Advanced Clutch Technology",
+      "roles": ["part_brand"],
+      "synonyms": ["Advanced Clutch Technology", "ACT Clutch"],
+      "sub_brands": [],
+      "notes": "Performance clutches and lightweight flywheels."
+    },
+    {
+      "name": "NGK",
+      "official_name": "Niterra / NGK Spark Plugs",
+      "roles": ["part_brand"],
+      "synonyms": ["NGK Spark Plugs", "NTK"],
+      "sub_brands": ["NTK", "Laser Iridium"],
+      "notes": "Spark plugs, ignition coils, and NTK oxygen sensors."
+    },
+    {
+      "name": "Denso",
+      "official_name": "DENSO Corporation",
+      "roles": ["part_brand"],
+      "synonyms": ["Nippondenso", "Denso Auto Parts"],
+      "sub_brands": [],
+      "notes": "OE ignition, fuel, cooling, and sensor components."
+    },
+    {
+      "name": "Bosch",
+      "official_name": "Robert Bosch GmbH",
+      "roles": ["part_brand"],
+      "synonyms": ["Bosch Automotive", "Bosch Motorsport"],
+      "sub_brands": ["Bosch Motorsport"],
+      "notes": "Fuel injectors, sensors, ignition, wiper blades, and braking parts."
+    },
+    {
+      "name": "Moog",
+      "official_name": "MOOG Chassis Parts (DRiV)",
+      "roles": ["part_brand"],
+      "synonyms": ["Moog Chassis", "Moog Problem Solver"],
+      "sub_brands": ["Problem Solver"],
+      "notes": "Steering and suspension ball joints, tie rods, control arms, and wheel bearings."
+    },
+    {
+      "name": "Timken",
+      "official_name": "The Timken Company",
+      "roles": ["part_brand"],
+      "synonyms": ["Timken Bearings"],
+      "sub_brands": [],
+      "notes": "Wheel bearings, hub assemblies, differential bearings, and seals."
+    },
+    {
+      "name": "StopTech",
+      "official_name": "StopTech (Centric Parts)",
+      "roles": ["part_brand"],
+      "synonyms": ["StopTech Brakes", "Centric StopTech"],
+      "sub_brands": ["Sport", "Street"],
+      "notes": "Performance brake rotors, braided lines, pads, and big brake kits."
+    },
+    {
+      "name": "Hawk",
+      "official_name": "Hawk Performance",
+      "roles": ["part_brand"],
+      "synonyms": ["Hawk Performance", "Hawk Brakes", "Hawk Brake Pads"],
+      "sub_brands": ["HPS", "HP Plus", "DTC"],
+      "notes": "Street and track brake pads and rotors."
+    },
+    {
+      "name": "EBC",
+      "official_name": "EBC Brakes",
+      "roles": ["part_brand"],
+      "synonyms": ["EBC Brakes", "EBC Redstuff", "EBC Yellowstuff"],
+      "sub_brands": ["Greenstuff", "Redstuff", "Yellowstuff"],
+      "notes": "Aftermarket street and track brake pads and rotors."
+    },
+    {
+      "name": "Enkei",
+      "official_name": "Enkei Corporation",
+      "roles": ["part_brand"],
+      "synonyms": ["Enkei Wheels", "Enkei Racing"],
+      "sub_brands": ["RPF1", "NT03"],
+      "notes": "OEM and aftermarket cast and flow-formed wheels."
+    },
+    {
+      "name": "Volk Racing",
+      "official_name": "RAYS Co., Ltd. (Volk Racing)",
+      "roles": ["part_brand"],
+      "synonyms": ["RAYS", "Rays Engineering", "Volk", "Gram Lights"],
+      "sub_brands": ["TE37", "Gram Lights"],
+      "notes": "Shoppers search 'Volk Racing' or 'RAYS' for forged Japanese wheels and lug nuts."
+    },
+    {
+      "name": "HKS",
+      "official_name": "HKS Co., Ltd.",
+      "roles": ["part_brand"],
+      "synonyms": ["HKS USA", "HKS Japan"],
+      "sub_brands": ["Hi-Power", "Super SQV"],
+      "notes": "Japanese exhausts, blow off valves, turbo kits, and coilovers."
+    },
+    {
+      "name": "GReddy",
+      "official_name": "Trust Co., Ltd. / GReddy Performance Products",
+      "roles": ["part_brand"],
+      "synonyms": ["Trust", "GReddy Performance"],
+      "sub_brands": [],
+      "notes": "Japanese exhausts, intercoolers, turbo hardware, and electronics."
+    },
+    {
+      "name": "Invidia",
+      "official_name": "Invidia Exhaust",
+      "roles": ["part_brand"],
+      "synonyms": ["Invidia Performance"],
+      "sub_brands": ["Q300", "N1", "R400"],
+      "notes": "Stainless steel cat-back exhausts, downpipes, and front pipes."
+    },
+    {
+      "name": "Borla",
+      "official_name": "Borla Performance Industries",
+      "roles": ["part_brand"],
+      "synonyms": ["Borla Exhaust"],
+      "sub_brands": ["ATAK", "S-Type", "Touring"],
+      "notes": "Stainless steel exhaust systems and mufflers."
+    },
+    {
+      "name": "MagnaFlow",
+      "official_name": "MagnaFlow",
+      "roles": ["part_brand"],
+      "synonyms": ["Magnaflow Exhaust"],
+      "sub_brands": [],
+      "notes": "Exhaust systems, catalytic converters, and mufflers."
+    }
+  ],
+  "vehicles": [
+    {
+      "make": "Subaru",
+      "name": "Impreza",
+      "synonyms": ["Subaru Impreza", "Impreza 2.5RS", "Impreza 2.5i", "Outback Sport"],
+      "vehicle_type": "car",
+      "year_ranges": [[1993, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "awd", "manual", "automatic", "cvt", "coil_spring"],
+      "generations": [
+        { "code": "GC/GF/GM", "year_ranges": [[1993, 2001]], "aliases": ["GC8", "GM6", "2.5RS"], "traits": ["hydraulic_ps"] },
+        { "code": "GD/GG", "year_ranges": [[2002, 2007]], "aliases": ["Bugeye", "Blobeye", "Hawkeye"], "traits": ["hydraulic_ps"] },
+        { "code": "GE/GH", "year_ranges": [[2008, 2011]], "aliases": [], "traits": ["hydraulic_ps", "rear_disc"] }
+      ],
+      "nhtsa": [{ "make": "Subaru", "model": "Impreza", "years": [1993, 2026], "trims": ["Base", "2.5RS", "2.5i", "Outback Sport", "Premium", "Sport", "Limited"] }],
+      "wikipedia": "Subaru Impreza",
+      "notes": "Covers naturally aspirated Impreza models (Base, 2.5RS, 2.5i, Outback Sport). Turbo WRX and STI sit at Level 3 as WRX and STI."
+    },
+    {
+      "make": "Subaru",
+      "name": "WRX",
+      "synonyms": ["Impreza WRX", "Subaru WRX", "WRX TR", "WRX Limited", "WRX Premium"],
+      "vehicle_type": "car",
+      "year_ranges": [[2002, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "turbocharged", "awd", "manual", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "GDA/GGA", "year_ranges": [[2002, 2007]], "aliases": ["GD", "GDA", "Bugeye", "Blobeye", "Hawkeye"], "traits": ["automatic", "hydraulic_ps"] },
+        { "code": "GR/GH", "year_ranges": [[2008, 2014]], "aliases": ["GR", "GV", "GH"], "traits": ["hydraulic_ps"] },
+        { "code": "VA", "year_ranges": [[2015, 2021]], "aliases": ["VAG", "FA20 WRX"], "traits": ["cvt", "eps"] },
+        { "code": "VB", "year_ranges": [[2022, 2026]], "aliases": ["VB", "FA24 WRX"], "traits": ["cvt", "eps"] }
+      ],
+      "nhtsa": [
+        { "make": "Subaru", "model": "Impreza", "years": [2002, 2014], "trims": ["WRX", "WRX TR", "WRX Premium", "WRX Limited"] },
+        { "make": "Subaru", "model": "WRX", "years": [2015, 2026], "trims": ["Base", "Premium", "Limited", "TR", "GT"] }
+      ],
+      "wikipedia": "Subaru WRX",
+      "notes": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here."
+    },
+    {
+      "make": "Subaru",
+      "name": "STI",
+      "synonyms": ["WRX STI", "Impreza WRX STI", "Subaru STI"],
+      "vehicle_type": "car",
+      "year_ranges": [[2004, 2021]],
+      "traits": ["gasoline", "piston", "boxer", "turbocharged", "awd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "GDB", "year_ranges": [[2004, 2007]], "aliases": ["GD", "GDB", "Blobeye", "Hawkeye"] },
+        { "code": "GRB/GVB", "year_ranges": [[2008, 2014]], "aliases": ["GR", "GV", "GRB", "GVB"] },
+        { "code": "VAB", "year_ranges": [[2015, 2021]], "aliases": ["VA", "VAB"] }
+      ],
+      "nhtsa": [
+        { "make": "Subaru", "model": "Impreza", "years": [2004, 2014], "trims": ["WRX STI", "WRX STI Limited"] },
+        { "make": "Subaru", "model": "WRX", "years": [2015, 2021], "trims": ["STI", "STI Limited", "Type RA", "S209"] }
+      ],
+      "wikipedia": "Subaru WRX",
+      "notes": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only."
+    },
+    {
+      "make": "Subaru",
+      "name": "BRZ",
+      "synonyms": ["Subaru BRZ", "BRZ tS"],
+      "vehicle_type": "car",
+      "year_ranges": [[2013, 2020], [2022, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "generations": [
+        { "code": "ZC6", "year_ranges": [[2013, 2020]], "aliases": ["ZC6", "Gen 1 BRZ"] },
+        { "code": "ZD8", "year_ranges": [[2022, 2026]], "aliases": ["ZD8", "Gen 2 BRZ"] }
+      ],
+      "nhtsa": [{ "make": "Subaru", "model": "BRZ", "years": [2013, 2026], "trims": ["Premium", "Limited", "tS"] }],
+      "wikipedia": "Toyota 86"
+    },
+    {
+      "make": "Subaru",
+      "name": "Crosstrek",
+      "synonyms": ["XV Crosstrek", "Subaru XV"],
+      "vehicle_type": "car",
+      "year_ranges": [[2013, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "boxer", "naturally_aspirated", "awd", "manual", "cvt", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [
+        { "make": "Subaru", "model": "XV CrossTrek", "years": [2013, 2015], "trims": ["Premium", "Limited", "Hybrid"] },
+        { "make": "Subaru", "model": "Crosstrek", "years": [2016, 2026], "trims": ["Base", "Premium", "Sport", "Limited", "Wilderness"] }
+      ],
+      "notes": "Unifies NHTSA's XV CrossTrek and Crosstrek entries into one shop model."
+    },
+    {
+      "make": "Subaru",
+      "name": "Forester",
+      "synonyms": ["Forester XT", "Subaru Forester"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1998, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "turbocharged", "awd", "manual", "automatic", "cvt", "coil_spring"],
+      "nhtsa": [{ "make": "Subaru", "model": "Forester", "years": [1998, 2026], "trims": ["Base", "2.5X", "2.5XT", "Wilderness", "Touring"] }]
+    },
+    {
+      "make": "Subaru",
+      "name": "Outback",
+      "synonyms": ["Legacy Outback", "Outback XT", "Outback Wilderness"],
+      "vehicle_type": "car",
+      "year_ranges": [[1996, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "turbocharged", "awd", "manual", "automatic", "cvt", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Subaru", "model": "Outback", "years": [2005, 2026], "trims": ["2.5i", "XT", "3.6R", "Wilderness", "Limited"] }]
+    },
+    {
+      "make": "Subaru",
+      "name": "Legacy",
+      "synonyms": ["Legacy GT", "Spec.B"],
+      "vehicle_type": "car",
+      "year_ranges": [[1990, 2025]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "turbocharged", "awd", "manual", "automatic", "cvt", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Subaru", "model": "Legacy", "years": [1990, 2025], "trims": ["Base", "2.5i", "GT", "Spec.B", "3.6R", "Touring XT"] }]
+    },
+    {
+      "make": "Subaru",
+      "name": "Baja",
+      "synonyms": ["Subaru Baja", "Baja Turbo"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2003, 2006]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "turbocharged", "awd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Subaru", "model": "Baja", "years": [2003, 2006], "trims": ["Sport", "Turbo"] }]
+    },
+    {
+      "make": "Subaru",
+      "name": "Solterra",
+      "synonyms": ["Subaru Solterra"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2023, 2026]],
+      "traits": ["ev", "awd", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Subaru", "model": "Solterra", "years": [2023, 2026], "trims": ["Premium", "Limited", "Touring"] }]
+    },
+    {
+      "make": "Mazda",
+      "name": "Miata",
+      "synonyms": ["MX-5", "MX-5 Miata", "MX5", "Roadster", "Eunos Roadster"],
+      "vehicle_type": "car",
+      "year_ranges": [[1990, 1997], [1999, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "NA", "year_ranges": [[1990, 1997]], "aliases": ["NA6", "NA8", "NA6CE", "NA8C"], "traits": ["hydraulic_ps"] },
+        { "code": "NB", "year_ranges": [[1999, 2005]], "aliases": ["NB1", "NB2", "NB8C"], "traits": ["hydraulic_ps"] },
+        { "code": "NC", "year_ranges": [[2006, 2015]], "aliases": ["NC1", "NC2", "NC3", "NCEC"], "traits": ["hydraulic_ps"] },
+        { "code": "ND", "year_ranges": [[2016, 2026]], "aliases": ["ND1", "ND2", "ND3", "ND5RC", "RF"], "traits": ["eps"] }
+      ],
+      "nhtsa": [{ "make": "Mazda", "model": "MX-5", "years": [1990, 2026], "trims": ["Base", "Sport", "Club", "Touring", "Grand Touring", "LS", "Shinsen", "RF"] }],
+      "wikipedia": "Mazda MX-5",
+      "notes": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata."
+    },
+    {
+      "make": "Mazda",
+      "name": "Mazdaspeed Miata",
+      "synonyms": ["Mazdaspeed MX-5", "MSM", "NB Mazdaspeed"],
+      "vehicle_type": "car",
+      "year_ranges": [[2004, 2005]],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [{ "code": "NB", "year_ranges": [[2004, 2005]], "aliases": ["NB2", "MSM"] }],
+      "nhtsa": [{ "make": "Mazda", "model": "MX-5", "years": [2004, 2005], "trims": ["Mazdaspeed"] }],
+      "notes": "Promoted because factory IHI turbocharger, intercooler, 6-speed, and axle/suspension parts differ from naturally aspirated Miata."
+    },
+    {
+      "make": "Mazda",
+      "name": "RX-7",
+      "synonyms": ["RX7", "Savanna RX-7"],
+      "vehicle_type": "car",
+      "year_ranges": [[1979, 1991], [1993, 1995]],
+      "traits": ["gasoline", "rotary", "rwd", "manual", "coil_spring"],
+      "generations": [
+        { "code": "FB", "year_ranges": [[1979, 1985]], "aliases": ["SA22C", "FB", "GSL-SE"], "traits": ["naturally_aspirated", "automatic"] },
+        { "code": "FC", "year_ranges": [[1986, 1991]], "aliases": ["FC3S", "FC3C", "Turbo II"], "traits": ["naturally_aspirated", "turbocharged", "automatic", "rear_disc", "hydraulic_ps"] },
+        { "code": "FD", "year_ranges": [[1993, 1995]], "aliases": ["FD3S"], "traits": ["turbocharged", "automatic", "rear_disc", "hydraulic_ps"] }
+      ],
+      "nhtsa": [{ "make": "Mazda", "model": "RX-7", "years": [1981, 1995], "trims": ["S", "GS", "GSL", "GSL-SE", "GTU", "Turbo II", "Touring", "R1", "R2"] }],
+      "wikipedia": "Mazda RX-7",
+      "notes": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not."
+    },
+    {
+      "make": "Mazda",
+      "name": "RX-8",
+      "synonyms": ["RX8"],
+      "vehicle_type": "car",
+      "year_ranges": [[2004, 2011]],
+      "traits": ["gasoline", "rotary", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "generations": [{ "code": "SE3P", "year_ranges": [[2004, 2011]], "aliases": ["SE3P", "R3", "Shinka"] }],
+      "nhtsa": [{ "make": "Mazda", "model": "RX-8", "years": [2004, 2011], "trims": ["Sport", "Touring", "Grand Touring", "R3"] }],
+      "wikipedia": "Mazda RX-8"
+    },
+    {
+      "make": "Mazda",
+      "name": "Mazda3",
+      "synonyms": ["Mazda 3", "Axela"],
+      "vehicle_type": "car",
+      "year_ranges": [[2004, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Mazda", "model": "Mazda3", "years": [2004, 2026], "trims": ["i", "s", "Select", "Preferred", "Turbo"] }]
+    },
+    {
+      "make": "Mazda",
+      "name": "Mazdaspeed3",
+      "synonyms": ["Mazdaspeed 3", "MS3", "Speed3"],
+      "vehicle_type": "car",
+      "year_ranges": [[2007, 2013]],
+      "traits": ["gasoline", "piston", "turbocharged", "fwd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "Gen 1 BK", "year_ranges": [[2007, 2009]], "aliases": ["BK", "GenJuan"] },
+        { "code": "Gen 2 BL", "year_ranges": [[2010, 2013]], "aliases": ["BL", "GenPu"] }
+      ],
+      "nhtsa": [{ "make": "Mazda", "model": "Mazda3", "years": [2007, 2013], "trims": ["Mazdaspeed"] }],
+      "wikipedia": "Mazdaspeed3",
+      "notes": "Promoted factory DISI 2.3L turbo hot hatch from Mazda3."
+    },
+    {
+      "make": "Mazda",
+      "name": "CX-5",
+      "synonyms": ["CX5", "Mazda CX-5"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2013, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Mazda", "model": "CX-5", "years": [2013, 2026], "trims": ["Sport", "Touring", "Grand Touring", "Turbo"] }]
+    },
+    {
+      "make": "Nissan",
+      "name": "240SX",
+      "synonyms": ["240 SX", "S-Chassis", "Nissan 240SX"],
+      "vehicle_type": "car",
+      "year_ranges": [[1989, 1998]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "S13", "year_ranges": [[1989, 1994]], "aliases": ["S13", "Pignose", "Chuki", "Zenki S13"] },
+        { "code": "S14", "year_ranges": [[1995, 1998]], "aliases": ["S14", "Zenki", "Kouki"] }
+      ],
+      "nhtsa": [{ "make": "Nissan", "model": "240SX", "years": [1989, 1998], "trims": ["Base", "SE", "LE"] }],
+      "wikipedia": "Nissan 240SX",
+      "notes": "USDM S-chassis sold 1989-1998; S13/S14 chassis tags stay searchable inside generations."
+    },
+    {
+      "make": "Nissan",
+      "name": "Silvia",
+      "synonyms": ["Nissan Silvia", "200SX S14", "200SX S15"],
+      "vehicle_type": "car",
+      "year_ranges": [[1989, 2002]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "S13", "year_ranges": [[1989, 1993]], "aliases": ["PS13", "K's", "Q's"] },
+        { "code": "S14", "year_ranges": [[1994, 1998]], "aliases": ["CS14", "S14", "Zenki", "Kouki"] },
+        { "code": "S15", "year_ranges": [[1999, 2002]], "aliases": ["S15", "Spec-R", "Spec-S"] }
+      ],
+      "wikipedia": "Nissan Silvia",
+      "notes": "Non-US JDM S-chassis platform documented via Wikipedia where NHTSA vPIC has no US entry."
+    },
+    {
+      "make": "Nissan",
+      "name": "180SX",
+      "synonyms": ["RPS13", "Nissan 180SX"],
+      "vehicle_type": "car",
+      "year_ranges": [[1989, 1998]],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [{ "code": "RPS13", "year_ranges": [[1989, 1998]], "aliases": ["RPS13", "Type X"] }],
+      "wikipedia": "Nissan 180SX",
+      "notes": "JDM hatchback S13 fastback sourced from Wikipedia."
+    },
+    {
+      "make": "Nissan",
+      "name": "Skyline GT-R",
+      "synonyms": ["Skyline GTR", "R32 GT-R", "R33 GT-R", "R34 GT-R", "Godzilla"],
+      "vehicle_type": "car",
+      "year_ranges": [[1989, 2002]],
+      "traits": ["gasoline", "piston", "turbocharged", "awd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "R32", "year_ranges": [[1989, 1994]], "aliases": ["BNR32", "R32"] },
+        { "code": "R33", "year_ranges": [[1995, 1998]], "aliases": ["BCNR33", "R33"] },
+        { "code": "R34", "year_ranges": [[1999, 2002]], "aliases": ["BNR34", "R34", "V-Spec"] }
+      ],
+      "wikipedia": "Nissan Skyline",
+      "notes": "JDM RB26DETT ATTESA AWD GT-R generations sourced from Wikipedia."
+    },
+    {
+      "make": "Nissan",
+      "name": "GT-R",
+      "synonyms": ["GTR", "R35 GT-R", "Nissan GTR"],
+      "vehicle_type": "car",
+      "year_ranges": [[2009, 2024]],
+      "traits": ["gasoline", "piston", "turbocharged", "awd", "dct", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [{ "code": "R35", "year_ranges": [[2009, 2024]], "aliases": ["R35", "CBA", "DBA", "Nismo GT-R"] }],
+      "nhtsa": [{ "make": "Nissan", "model": "GT-R", "years": [2009, 2024], "trims": ["Premium", "Black Edition", "Track Edition", "NISMO"] }],
+      "wikipedia": "Nissan GT-R"
+    },
+    {
+      "make": "Nissan",
+      "name": "300ZX",
+      "synonyms": ["300 ZX", "Fairlady Z Z32", "Z31", "Z32"],
+      "vehicle_type": "car",
+      "year_ranges": [[1984, 1996]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "Z31", "year_ranges": [[1984, 1989]], "aliases": ["Z31"] },
+        { "code": "Z32", "year_ranges": [[1990, 1996]], "aliases": ["Z32", "Twin Turbo"] }
+      ],
+      "nhtsa": [{ "make": "Nissan", "model": "300ZX", "years": [1984, 1996], "trims": ["Base", "2+2", "Turbo", "Twin Turbo"] }],
+      "wikipedia": "Nissan 300ZX"
+    },
+    {
+      "make": "Nissan",
+      "name": "350Z",
+      "synonyms": ["350 Z", "Z33", "Fairlady Z Z33"],
+      "vehicle_type": "car",
+      "year_ranges": [[2003, 2009]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [{ "code": "Z33", "year_ranges": [[2003, 2009]], "aliases": ["Z33", "DE", "HR", "Nismo 350Z"] }],
+      "nhtsa": [{ "make": "Nissan", "model": "350Z", "years": [2003, 2009], "trims": ["Base", "Enthusiast", "Performance", "Touring", "Track", "NISMO"] }],
+      "wikipedia": "Nissan 350Z"
+    },
+    {
+      "make": "Nissan",
+      "name": "370Z",
+      "synonyms": ["370 Z", "Z34", "Fairlady Z Z34"],
+      "vehicle_type": "car",
+      "year_ranges": [[2009, 2020]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [{ "code": "Z34", "year_ranges": [[2009, 2020]], "aliases": ["Z34", "Nismo 370Z"] }],
+      "nhtsa": [{ "make": "Nissan", "model": "370Z", "years": [2009, 2020], "trims": ["Base", "Sport", "Touring", "NISMO"] }],
+      "wikipedia": "Nissan 370Z"
+    },
+    {
+      "make": "Nissan",
+      "name": "Z",
+      "synonyms": ["Nissan Z", "400Z", "RZ34"],
+      "vehicle_type": "car",
+      "year_ranges": [[2023, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "generations": [{ "code": "RZ34", "year_ranges": [[2023, 2026]], "aliases": ["RZ34", "400Z", "Z Nismo"] }],
+      "nhtsa": [{ "make": "Nissan", "model": "Nissan Z", "years": [2023, 2026], "trims": ["Sport", "Performance", "NISMO"] }],
+      "wikipedia": "Nissan Z (RZ34)"
+    },
+    {
+      "make": "Nissan",
+      "name": "Sentra",
+      "synonyms": ["SE-R", "Spec V", "B13", "B15"],
+      "vehicle_type": "car",
+      "year_ranges": [[1982, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "cvt", "coil_spring"],
+      "nhtsa": [{ "make": "Nissan", "model": "Sentra", "years": [1982, 2026], "trims": ["S", "SV", "SR", "SE-R", "SE-R Spec V"] }]
+    },
+    {
+      "make": "Nissan",
+      "name": "Altima",
+      "synonyms": ["Nissan Altima"],
+      "vehicle_type": "car",
+      "year_ranges": [[1993, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "cvt", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Nissan", "model": "Altima", "years": [1993, 2026], "trims": ["S", "SV", "SL", "SR", "SE-R"] }]
+    },
+    {
+      "make": "Nissan",
+      "name": "Maxima",
+      "synonyms": ["Nissan Maxima"],
+      "vehicle_type": "car",
+      "year_ranges": [[1982, 2023]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "cvt", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Nissan", "model": "Maxima", "years": [1982, 2023], "trims": ["GLE", "SE", "SL", "SR", "Platinum"] }]
+    },
+    {
+      "make": "Nissan",
+      "name": "Frontier",
+      "synonyms": ["Navara", "Nissan Frontier"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1998, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "supercharged", "rwd", "4wd", "manual", "automatic", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Nissan", "model": "Frontier", "years": [1998, 2026], "trims": ["S", "SV", "PRO-4X", "SL"] }]
+    },
+    {
+      "make": "Nissan",
+      "name": "Titan",
+      "synonyms": ["Titan XD", "Nissan Titan"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2004, 2024]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "automatic", "rear_disc", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Nissan", "model": "Titan", "years": [2004, 2024], "trims": ["S", "SV", "PRO-4X", "SL", "Platinum Reserve"] }]
+    },
+    {
+      "make": "Nissan",
+      "name": "Leaf",
+      "synonyms": ["Nissan Leaf"],
+      "vehicle_type": "car",
+      "year_ranges": [[2011, 2026]],
+      "traits": ["ev", "fwd", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Nissan", "model": "Leaf", "years": [2011, 2026], "trims": ["S", "SV", "SL", "SV Plus"] }]
+    },
+    {
+      "make": "Datsun",
+      "name": "280ZX",
+      "synonyms": ["S130", "Fairlady 280Z"],
+      "vehicle_type": "car",
+      "year_ranges": [[1979, 1983]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Datsun", "model": "280ZX", "years": [1981, 1983], "trims": ["Base", "2+2", "Turbo"] }]
+    },
+    {
+      "make": "Datsun",
+      "name": "510",
+      "synonyms": ["Datsun 510", "Bluebird 510"],
+      "vehicle_type": "car",
+      "year_ranges": [[1968, 1973], [1978, 1981]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_drum", "coil_spring"],
+      "nhtsa": [{ "make": "Datsun", "model": "510", "years": [1981, 1981], "trims": ["Base"] }]
+    },
+    {
+      "make": "Toyota",
+      "name": "Corolla",
+      "synonyms": ["AE86", "Corolla GT-S", "Corolla FX16", "Corolla XRS"],
+      "vehicle_type": "car",
+      "year_ranges": [[1975, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "supercharged", "fwd", "rwd", "awd", "manual", "automatic", "cvt", "coil_spring"],
+      "generations": [
+        { "code": "AE86", "year_ranges": [[1984, 1987]], "aliases": ["AE86", "Hachi-Roku", "GTS", "SR5"], "traits": ["rwd"] },
+        { "code": "E210", "year_ranges": [[2019, 2026]], "aliases": ["E210"], "traits": ["fwd", "awd", "eps"] }
+      ],
+      "nhtsa": [{ "make": "Toyota", "model": "Corolla", "years": [1981, 2026], "trims": ["DX", "LE", "SE", "XSE", "XRS", "GT-S"] }],
+      "wikipedia": "Toyota AE86"
+    },
+    {
+      "make": "Toyota",
+      "name": "GR Corolla",
+      "synonyms": ["GZEA14", "Corolla GR"],
+      "vehicle_type": "car",
+      "year_ranges": [[2023, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "awd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "generations": [{ "code": "GZEA14", "year_ranges": [[2023, 2026]], "aliases": ["Core", "Circuit Edition", "Morizo"] }],
+      "nhtsa": [{ "make": "Toyota", "model": "GR Corolla", "years": [2023, 2026], "trims": ["Core", "Circuit Edition", "Morizo", "Premium"] }],
+      "wikipedia": "Toyota GR Corolla"
+    },
+    {
+      "make": "Toyota",
+      "name": "86",
+      "synonyms": ["Toyota 86", "GT86", "ZN6"],
+      "vehicle_type": "car",
+      "year_ranges": [[2017, 2020]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "generations": [{ "code": "ZN6", "year_ranges": [[2017, 2020]], "aliases": ["ZN6", "GT86", "Hakone"] }],
+      "nhtsa": [{ "make": "Toyota", "model": "86", "years": [2017, 2020], "trims": ["Base", "GT", "TRD Special Edition"] }],
+      "wikipedia": "Toyota 86"
+    },
+    {
+      "make": "Toyota",
+      "name": "GR86",
+      "synonyms": ["GR 86", "ZN8"],
+      "vehicle_type": "car",
+      "year_ranges": [[2022, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "generations": [{ "code": "ZN8", "year_ranges": [[2022, 2026]], "aliases": ["ZN8", "Trueno Edition"] }],
+      "nhtsa": [{ "make": "Toyota", "model": "GR86", "years": [2022, 2026], "trims": ["Base", "Premium", "TRUENO Edition"] }],
+      "wikipedia": "Toyota 86"
+    },
+    {
+      "make": "Toyota",
+      "name": "Supra",
+      "synonyms": ["GR Supra", "MK4 Supra", "MK5 Supra", "A80", "A90"],
+      "vehicle_type": "car",
+      "year_ranges": [[1979, 1998], [2020, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "A60", "year_ranges": [[1982, 1986]], "aliases": ["MK2", "MA60"], "traits": ["hydraulic_ps"] },
+        { "code": "A70", "year_ranges": [[1986, 1992]], "aliases": ["MK3", "MA70", "JZA70"], "traits": ["hydraulic_ps"] },
+        { "code": "A80", "year_ranges": [[1993, 1998]], "aliases": ["MK4", "JZA80", "2JZ"], "traits": ["hydraulic_ps"] },
+        { "code": "A90/A91", "year_ranges": [[2020, 2026]], "aliases": ["MK5", "A90", "A91", "B58"], "traits": ["eps"] }
+      ],
+      "nhtsa": [{ "make": "Toyota", "model": "Supra", "years": [1981, 2026], "trims": ["Turbo", "3.0", "2.0", "A91 Edition"] }],
+      "wikipedia": "Toyota Supra"
+    },
+    {
+      "make": "Toyota",
+      "name": "MR2",
+      "synonyms": ["MR2 Spyder", "MR2 Turbo", "SW20", "AW11"],
+      "vehicle_type": "car",
+      "year_ranges": [[1985, 1989], [1991, 1995], [2000, 2005]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "supercharged", "rwd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "AW11", "year_ranges": [[1985, 1989]], "aliases": ["AW11", "MKI"] },
+        { "code": "SW20", "year_ranges": [[1991, 1995]], "aliases": ["SW20", "MKII", "MR2 Turbo"] },
+        { "code": "ZZW30", "year_ranges": [[2000, 2005]], "aliases": ["ZZW30", "MRS", "MR2 Spyder"] }
+      ],
+      "nhtsa": [{ "make": "Toyota", "model": "MR2", "years": [1985, 2005], "trims": ["Base", "Supercharged", "Turbo", "Spyder"] }],
+      "wikipedia": "Toyota MR2"
+    },
+    {
+      "make": "Toyota",
+      "name": "Celica",
+      "synonyms": ["Celica GT-Four", "All-Trac", "ST185", "ST205", "ZZT231"],
+      "vehicle_type": "car",
+      "year_ranges": [[1976, 2005]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "rwd", "awd", "manual", "automatic", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Toyota", "model": "Celica", "years": [1981, 2005], "trims": ["ST", "GT", "GT-S", "All-Trac Turbo"] }]
+    },
+    {
+      "make": "Toyota",
+      "name": "Chaser",
+      "synonyms": ["JZX100", "JZX90", "Toyota Chaser"],
+      "vehicle_type": "car",
+      "year_ranges": [[1992, 2001]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "JZX90", "year_ranges": [[1992, 1996]], "aliases": ["JZX90", "Tourer V"] },
+        { "code": "JZX100", "year_ranges": [[1996, 2001]], "aliases": ["JZX100", "Tourer V"] }
+      ],
+      "wikipedia": "Toyota Chaser",
+      "notes": "JDM 1JZ-GTE sport sedan sourced from Wikipedia."
+    },
+    {
+      "make": "Toyota",
+      "name": "Camry",
+      "synonyms": ["Toyota Camry", "Camry TRD"],
+      "vehicle_type": "car",
+      "year_ranges": [[1983, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "fwd", "awd", "manual", "automatic", "cvt", "coil_spring"],
+      "nhtsa": [{ "make": "Toyota", "model": "Camry", "years": [1983, 2026], "trims": ["LE", "SE", "XLE", "XSE", "TRD"] }]
+    },
+    {
+      "make": "Toyota",
+      "name": "Tacoma",
+      "synonyms": ["Taco", "Tacoma TRD Pro"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1995, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "supercharged", "rwd", "4wd", "manual", "automatic", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Toyota", "model": "Tacoma", "years": [1995, 2026], "trims": ["SR", "SR5", "TRD Sport", "TRD Off-Road", "TRD Pro", "Limited"] }]
+    },
+    {
+      "make": "Toyota",
+      "name": "Tundra",
+      "synonyms": ["Tundra TRD Pro"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2000, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "automatic", "manual", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Toyota", "model": "Tundra", "years": [2000, 2026], "trims": ["SR", "SR5", "Limited", "Platinum", "1794", "TRD Pro"] }]
+    },
+    {
+      "make": "Toyota",
+      "name": "4Runner",
+      "synonyms": ["Four Runner", "4Runner TRD Pro"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1984, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "manual", "automatic", "coil_spring"],
+      "nhtsa": [{ "make": "Toyota", "model": "4Runner", "years": [1984, 2026], "trims": ["SR5", "TRD Off-Road", "TRD Pro", "Limited"] }]
+    },
+    {
+      "make": "Toyota",
+      "name": "RAV4",
+      "synonyms": ["RAV 4", "RAV4 Prime"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1996, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "fwd", "awd", "manual", "automatic", "cvt", "coil_spring"],
+      "nhtsa": [
+        { "make": "Toyota", "model": "RAV4", "years": [1996, 2026], "trims": ["LE", "XLE", "Adventure", "TRD Off-Road", "Limited"] },
+        { "make": "Toyota", "model": "RAV4 Prime (PHEV)", "years": [2021, 2025], "trims": ["SE", "XSE"] }
+      ]
+    },
+    {
+      "make": "Toyota",
+      "name": "Prius",
+      "synonyms": ["Prius Prime"],
+      "vehicle_type": "car",
+      "year_ranges": [[2001, 2026]],
+      "traits": ["hybrid", "piston", "naturally_aspirated", "fwd", "awd", "cvt", "eps", "coil_spring"],
+      "nhtsa": [
+        { "make": "Toyota", "model": "Prius", "years": [2001, 2026], "trims": ["Two", "Three", "Four", "LE", "XLE", "Limited"] },
+        { "make": "Toyota", "model": "Prius Prime (PHEV)", "years": [2017, 2026], "trims": ["SE", "XSE"] }
+      ]
+    },
+    {
+      "make": "Scion",
+      "name": "FR-S",
+      "synonyms": ["FRS", "Scion FRS", "ZN6"],
+      "vehicle_type": "car",
+      "year_ranges": [[2013, 2016]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "generations": [{ "code": "ZN6", "year_ranges": [[2013, 2016]], "aliases": ["ZN6", "Release Series"] }],
+      "nhtsa": [{ "make": "Toyota", "model": "Scion FR-S", "years": [2013, 2016], "trims": ["Base", "10 Series", "Release Series 1.0", "Release Series 2.0"] }],
+      "wikipedia": "Toyota 86",
+      "notes": "Listed under Scion in shop taxonomy even though NHTSA places it under Toyota."
+    },
+    {
+      "make": "Scion",
+      "name": "tC",
+      "synonyms": ["Scion tC"],
+      "vehicle_type": "car",
+      "year_ranges": [[2005, 2016]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Toyota", "model": "Scion tC", "years": [2005, 2016], "trims": ["Base", "Spec", "Release Series"] }]
+    },
+    {
+      "make": "Scion",
+      "name": "xB",
+      "synonyms": ["Scion xB"],
+      "vehicle_type": "car",
+      "year_ranges": [[2004, 2006], [2008, 2015]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "coil_spring"],
+      "nhtsa": [{ "make": "Toyota", "model": "Scion xB", "years": [2004, 2015], "trims": ["Base", "Release Series"] }]
+    },
+    {
+      "make": "Scion",
+      "name": "xD",
+      "synonyms": ["Scion xD"],
+      "vehicle_type": "car",
+      "year_ranges": [[2008, 2014]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "rear_drum", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Toyota", "model": "Scion xD", "years": [2008, 2014], "trims": ["Base"] }]
+    },
+    {
+      "make": "Honda",
+      "name": "Civic",
+      "synonyms": ["Civic EX", "Civic LX", "Civic DX", "Civic Sport"],
+      "vehicle_type": "car",
+      "year_ranges": [[1973, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "cvt", "coil_spring"],
+      "generations": [
+        { "code": "EF", "year_ranges": [[1988, 1991]], "aliases": ["EF", "ED"] },
+        { "code": "EG", "year_ranges": [[1992, 1995]], "aliases": ["EG", "EH", "EJ1", "EJ2"] },
+        { "code": "EK", "year_ranges": [[1996, 2000]], "aliases": ["EK", "EJ6", "EJ8", "EM1"] },
+        { "code": "EP/EM2", "year_ranges": [[2001, 2005]], "aliases": ["EM2", "ES1", "EP3"] },
+        { "code": "FG/FA", "year_ranges": [[2006, 2011]], "aliases": ["FA1", "FG1"] },
+        { "code": "FC/FK", "year_ranges": [[2016, 2021]], "aliases": ["FC1", "FC2", "FK7"] },
+        { "code": "FE/FL", "year_ranges": [[2022, 2026]], "aliases": ["FE1", "FL1", "FL2"] }
+      ],
+      "nhtsa": [{ "make": "Honda", "model": "Civic", "years": [1981, 2026], "trims": ["DX", "LX", "EX", "EX-L", "Sport", "Touring"] }]
+    },
+    {
+      "make": "Honda",
+      "name": "Civic Si",
+      "synonyms": ["Si", "EM1", "EP3", "FA5", "FG2"],
+      "vehicle_type": "car",
+      "year_ranges": [[1986, 1991], [1993, 1995], [1999, 2000], [2002, 2015], [2017, 2020], [2022, 2026]],
+      "traits": ["gasoline", "piston", "fwd", "manual", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "EM1", "year_ranges": [[1999, 2000]], "aliases": ["EM1", "B16A2"], "traits": ["naturally_aspirated", "hydraulic_ps"] },
+        { "code": "EP3", "year_ranges": [[2002, 2005]], "aliases": ["EP3", "K20A3"], "traits": ["naturally_aspirated", "eps"] },
+        { "code": "FG2/FA5", "year_ranges": [[2006, 2011]], "aliases": ["FA5", "FG2", "K20Z3"], "traits": ["naturally_aspirated", "eps"] },
+        { "code": "FB6/FG4", "year_ranges": [[2012, 2015]], "aliases": ["FB6", "FG4", "K24Z7"], "traits": ["naturally_aspirated", "eps"] },
+        { "code": "FC1/FC3", "year_ranges": [[2017, 2020]], "aliases": ["FC1", "FC3"], "traits": ["turbocharged", "eps"] },
+        { "code": "FE1", "year_ranges": [[2022, 2026]], "aliases": ["FE1"], "traits": ["turbocharged", "eps"] }
+      ],
+      "nhtsa": [
+        { "make": "Honda", "model": "Civic", "years": [1986, 2020], "trims": ["Si"] },
+        { "make": "Honda", "model": "Civic Si", "years": [2022, 2026], "trims": ["Base"] }
+      ],
+      "wikipedia": "Honda Civic",
+      "notes": "Promoted factory sport Civic; manual-only across every generation."
+    },
+    {
+      "make": "Honda",
+      "name": "Civic Type R",
+      "synonyms": ["Type R", "CTR", "FK8", "FL5", "EK9"],
+      "vehicle_type": "car",
+      "year_ranges": [[1997, 2000], [2017, 2021], [2023, 2026]],
+      "traits": ["gasoline", "piston", "fwd", "manual", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "EK9", "year_ranges": [[1997, 2000]], "aliases": ["EK9"], "traits": ["naturally_aspirated", "hydraulic_ps"] },
+        { "code": "FK8", "year_ranges": [[2017, 2021]], "aliases": ["FK8", "K20C1"], "traits": ["turbocharged", "eps"] },
+        { "code": "FL5", "year_ranges": [[2023, 2026]], "aliases": ["FL5", "K20C1"], "traits": ["turbocharged", "eps"] }
+      ],
+      "nhtsa": [
+        { "make": "Honda", "model": "Civic", "years": [2017, 2021], "trims": ["Type R", "Limited Edition"] },
+        { "make": "Honda", "model": "Civic Type R", "years": [2023, 2026], "trims": ["Base"] }
+      ],
+      "wikipedia": "Honda Civic Type R",
+      "notes": "Promoted Brembo/widebody/K20C1 track trim; includes JDM EK9 lineage via Wikipedia."
+    },
+    {
+      "make": "Honda",
+      "name": "CRX",
+      "synonyms": ["Civic CRX", "CR-X", "CRX Si"],
+      "vehicle_type": "car",
+      "year_ranges": [[1984, 1991]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "coil_spring"],
+      "generations": [
+        { "code": "Gen 1", "year_ranges": [[1984, 1987]], "aliases": ["AS53"] },
+        { "code": "EF8/ED9", "year_ranges": [[1988, 1991]], "aliases": ["ED8", "ED9", "EF8"] }
+      ],
+      "nhtsa": [{ "make": "Honda", "model": "Civic", "years": [1984, 1991], "trims": ["CRX", "CRX HF", "CRX Si"] }],
+      "wikipedia": "Honda CR-X"
+    },
+    {
+      "make": "Honda",
+      "name": "del Sol",
+      "synonyms": ["Civic del Sol", "CR-X del Sol", "EG2"],
+      "vehicle_type": "car",
+      "year_ranges": [[1993, 1997]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "coil_spring"],
+      "nhtsa": [{ "make": "Honda", "model": "del Sol", "years": [1993, 1997], "trims": ["S", "Si", "VTEC"] }]
+    },
+    {
+      "make": "Honda",
+      "name": "S2000",
+      "synonyms": ["S2K", "AP1", "AP2"],
+      "vehicle_type": "car",
+      "year_ranges": [[2000, 2009]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "rear_disc", "eps", "coil_spring"],
+      "generations": [
+        { "code": "AP1", "year_ranges": [[2000, 2003]], "aliases": ["AP1", "F20C"] },
+        { "code": "AP2", "year_ranges": [[2004, 2009]], "aliases": ["AP2", "F22C", "CR"] }
+      ],
+      "nhtsa": [{ "make": "Honda", "model": "S2000", "years": [2000, 2009], "trims": ["Base", "CR"] }],
+      "wikipedia": "Honda S2000"
+    },
+    {
+      "make": "Honda",
+      "name": "Prelude",
+      "synonyms": ["BB6", "BB4", "BA8"],
+      "vehicle_type": "car",
+      "year_ranges": [[1979, 2001]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Honda", "model": "Prelude", "years": [1981, 2001], "trims": ["S", "Si", "VTEC", "Type SH"] }]
+    },
+    {
+      "make": "Honda",
+      "name": "Accord",
+      "synonyms": ["Honda Accord", "Accord Sport", "Accord 2.0T"],
+      "vehicle_type": "car",
+      "year_ranges": [[1976, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "cvt", "coil_spring"],
+      "nhtsa": [{ "make": "Honda", "model": "Accord", "years": [1981, 2026], "trims": ["LX", "EX", "EX-L", "Sport", "Touring", "2.0T"] }]
+    },
+    {
+      "make": "Honda",
+      "name": "Fit",
+      "synonyms": ["Honda Jazz", "GD3", "GE8", "GK5"],
+      "vehicle_type": "car",
+      "year_ranges": [[2007, 2020]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "cvt", "rear_drum", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Honda", "model": "Fit", "years": [2007, 2020], "trims": ["Base", "Sport", "LX", "EX"] }]
+    },
+    {
+      "make": "Honda",
+      "name": "CR-V",
+      "synonyms": ["CRV", "Honda CR-V"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1997, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "cvt", "coil_spring"],
+      "nhtsa": [{ "make": "Honda", "model": "CR-V", "years": [1997, 2026], "trims": ["LX", "EX", "EX-L", "Sport", "Touring"] }]
+    },
+    {
+      "make": "Honda",
+      "name": "Ridgeline",
+      "synonyms": ["Honda Ridgeline"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2006, 2014], [2017, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "awd", "automatic", "rear_disc", "coil_spring"],
+      "fitment_facets": ["bed_length"],
+      "nhtsa": [{ "make": "Honda", "model": "Ridgeline", "years": [2006, 2026], "trims": ["RT", "RTS", "RTL", "Black Edition", "TrailSport"] }]
+    },
+    {
+      "make": "Acura",
+      "name": "Integra",
+      "synonyms": ["DC2", "DA9", "DE4", "Integra GS-R", "Integra Type S"],
+      "vehicle_type": "car",
+      "year_ranges": [[1986, 2001], [2023, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "cvt", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "DA/DB", "year_ranges": [[1990, 1993]], "aliases": ["DA9", "DB2"], "traits": ["hydraulic_ps"] },
+        { "code": "DC2/DB8", "year_ranges": [[1994, 2001]], "aliases": ["DC2", "DC4", "DB8", "GSR"], "traits": ["hydraulic_ps"] },
+        { "code": "DE4/DE5", "year_ranges": [[2023, 2026]], "aliases": ["DE4", "DE5", "Type S"], "traits": ["turbocharged", "eps"] }
+      ],
+      "nhtsa": [{ "make": "Acura", "model": "Integra", "years": [1986, 2026], "trims": ["RS", "LS", "GS", "GS-R", "A-Spec", "Type S"] }],
+      "wikipedia": "Honda Integra"
+    },
+    {
+      "make": "Acura",
+      "name": "Integra Type R",
+      "synonyms": ["ITR", "DC2 Type R", "DC5 Type R"],
+      "vehicle_type": "car",
+      "year_ranges": [[1997, 2001]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [{ "code": "DC2 ITR", "year_ranges": [[1997, 2001]], "aliases": ["DC2", "B18C5", "Phoenix Yellow"] }],
+      "nhtsa": [{ "make": "Acura", "model": "Integra", "years": [1997, 2001], "trims": ["Type R"] }],
+      "wikipedia": "Honda Integra",
+      "notes": "Promoted factory 5-lug B18C5 Type R model."
+    },
+    {
+      "make": "Acura",
+      "name": "RSX",
+      "synonyms": ["DC5", "RSX Type-S", "RSX Type S"],
+      "vehicle_type": "car",
+      "year_ranges": [[2002, 2006]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [{ "code": "DC5", "year_ranges": [[2002, 2006]], "aliases": ["DC5", "Type-S", "K20A2", "K20Z1"] }],
+      "nhtsa": [{ "make": "Acura", "model": "RSX", "years": [2002, 2006], "trims": ["Base", "Type-S"] }]
+    },
+    {
+      "make": "Acura",
+      "name": "TSX",
+      "synonyms": ["CL9", "CU2", "Accord Euro"],
+      "vehicle_type": "car",
+      "year_ranges": [[2004, 2014]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Acura", "model": "TSX", "years": [2004, 2014], "trims": ["Base", "Tech", "V6", "Special Edition"] }]
+    },
+    {
+      "make": "Acura",
+      "name": "TL",
+      "synonyms": ["TL Type-S", "UA6", "UA7", "UA8"],
+      "vehicle_type": "car",
+      "year_ranges": [[1996, 2014]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "awd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Acura", "model": "TL", "years": [1996, 2014], "trims": ["Base", "Type-S", "SH-AWD"] }]
+    },
+    {
+      "make": "Acura",
+      "name": "NSX",
+      "synonyms": ["NA1", "NA2", "NC1", "Honda NSX"],
+      "vehicle_type": "car",
+      "year_ranges": [[1991, 2005], [2017, 2022]],
+      "traits": ["gasoline", "piston", "rwd", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "NA1/NA2", "year_ranges": [[1991, 2005]], "aliases": ["NA1", "NA2", "Zanardi"], "traits": ["naturally_aspirated", "rwd", "manual", "automatic"] },
+        { "code": "NC1", "year_ranges": [[2017, 2022]], "aliases": ["NC1", "Type S"], "traits": ["hybrid", "turbocharged", "awd", "dct", "eps"] }
+      ],
+      "nhtsa": [{ "make": "Acura", "model": "NSX", "years": [1991, 2022], "trims": ["Base", "NSX-T", "Zanardi", "Type S"] }],
+      "wikipedia": "Honda NSX"
+    },
+    {
+      "make": "Mitsubishi",
+      "name": "Evo",
+      "synonyms": ["Lancer Evolution", "Evo VIII", "Evo IX", "Evo X", "Evolution"],
+      "vehicle_type": "car",
+      "year_ranges": [[2003, 2006], [2008, 2015]],
+      "traits": ["gasoline", "piston", "turbocharged", "awd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "CT9A (Evo VIII/IX)", "year_ranges": [[2003, 2006]], "aliases": ["CT9A", "Evo 8", "Evo VIII", "Evo 9", "Evo IX", "4G63"] },
+        { "code": "CZ4A (Evo X)", "year_ranges": [[2008, 2015]], "aliases": ["CZ4A", "Evo 10", "Evo X", "4B11T", "MR"], "traits": ["dct"] }
+      ],
+      "nhtsa": [{ "make": "Mitsubishi", "model": "Lancer Evolution", "years": [2003, 2015], "trims": ["VIII", "RS", "MR", "IX", "GSR", "Final Edition"] }],
+      "wikipedia": "Mitsubishi Lancer Evolution",
+      "notes": "Colloquial name Evo; NHTSA calls it Lancer Evolution. Evo VIII/IX/X generations stay searchable without splitting the 3-level tree."
+    },
+    {
+      "make": "Mitsubishi",
+      "name": "Lancer",
+      "synonyms": ["Lancer Ralliart", "Lancer ES", "Lancer GTS"],
+      "vehicle_type": "car",
+      "year_ranges": [[2002, 2017]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "cvt", "coil_spring"],
+      "nhtsa": [{ "make": "Mitsubishi", "model": "Lancer", "years": [2002, 2017], "trims": ["ES", "OZ Rally", "GTS", "Ralliart"] }]
+    },
+    {
+      "make": "Mitsubishi",
+      "name": "Eclipse",
+      "synonyms": ["DSM", "Eclipse GSX", "Eclipse GST"],
+      "vehicle_type": "car",
+      "year_ranges": [[1990, 2012]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "1G DSM", "year_ranges": [[1990, 1994]], "aliases": ["1G", "D22A", "D27A"] },
+        { "code": "2G DSM", "year_ranges": [[1995, 1999]], "aliases": ["2G", "GSX", "GS-T"] }
+      ],
+      "nhtsa": [{ "make": "Mitsubishi", "model": "Eclipse", "years": [1990, 2012], "trims": ["RS", "GS", "GS-T", "GSX", "GT"] }],
+      "wikipedia": "Mitsubishi Eclipse"
+    },
+    {
+      "make": "Mitsubishi",
+      "name": "3000GT",
+      "synonyms": ["3000 GT", "VR-4", "GTO", "Z16A"],
+      "vehicle_type": "car",
+      "year_ranges": [[1991, 1999]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Mitsubishi", "model": "3000GT", "years": [1991, 1999], "trims": ["Base", "SL", "VR-4"] }],
+      "wikipedia": "Mitsubishi 3000GT"
+    },
+    {
+      "make": "Eagle",
+      "name": "Talon",
+      "synonyms": ["DSM Talon", "Talon TSi"],
+      "vehicle_type": "car",
+      "year_ranges": [[1990, 1998]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Eagle", "model": "Talon", "years": [1990, 1998], "trims": ["DL", "ES", "ESi", "TSi", "TSi AWD"] }]
+    },
+    {
+      "make": "Lexus",
+      "name": "IS",
+      "synonyms": ["IS300", "IS250", "IS350", "IS F", "IS500", "Altezza"],
+      "vehicle_type": "car",
+      "year_ranges": [[2001, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "awd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "XE10", "year_ranges": [[2001, 2005]], "aliases": ["IS300", "XE10", "2JZ-GE"] },
+        { "code": "XE20", "year_ranges": [[2006, 2013]], "aliases": ["IS250", "IS350", "IS F", "XE20"] },
+        { "code": "XE30", "year_ranges": [[2014, 2026]], "aliases": ["IS300", "IS350", "IS500", "XE30"] }
+      ],
+      "nhtsa": [{ "make": "Lexus", "model": "IS", "years": [2001, 2026], "trims": ["IS 300", "IS 250", "IS 350", "IS F", "IS 500"] }]
+    },
+    {
+      "make": "Lexus",
+      "name": "GS",
+      "synonyms": ["GS300", "GS400", "GS430", "GS350", "GS F", "Aristo"],
+      "vehicle_type": "car",
+      "year_ranges": [[1993, 2020]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "rwd", "awd", "automatic", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Lexus", "model": "GS", "years": [1993, 2020], "trims": ["GS 300", "GS 400", "GS 430", "GS 350", "GS F"] }]
+    },
+    {
+      "make": "Lexus",
+      "name": "SC",
+      "synonyms": ["SC300", "SC400", "SC430", "Soarer"],
+      "vehicle_type": "car",
+      "year_ranges": [[1992, 2010]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Lexus", "model": "SC", "years": [1992, 2010], "trims": ["SC 300", "SC 400", "SC 430"] }]
+    },
+    {
+      "make": "Lexus",
+      "name": "RC",
+      "synonyms": ["RC 350", "RC F", "RC 300"],
+      "vehicle_type": "car",
+      "year_ranges": [[2015, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "awd", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Lexus", "model": "RC", "years": [2015, 2026], "trims": ["RC 300", "RC 350", "RC F"] }]
+    },
+    {
+      "make": "Infiniti",
+      "name": "G35",
+      "synonyms": ["V35", "G35 Coupe", "G35 Sedan"],
+      "vehicle_type": "car",
+      "year_ranges": [[2003, 2008]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "awd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Infiniti", "model": "G35", "years": [2003, 2008], "trims": ["Base", "Journey", "x", "Sport", "6MT"] }]
+    },
+    {
+      "make": "Infiniti",
+      "name": "G37",
+      "synonyms": ["V36", "G37S", "G37 IPL"],
+      "vehicle_type": "car",
+      "year_ranges": [[2008, 2013]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "awd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Infiniti", "model": "G37", "years": [2008, 2013], "trims": ["Base", "Journey", "x", "Sport", "IPL"] }]
+    },
+    {
+      "make": "Infiniti",
+      "name": "Q50",
+      "synonyms": ["Q50 Red Sport", "VR30"],
+      "vehicle_type": "car",
+      "year_ranges": [[2014, 2024]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "rwd", "awd", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Infiniti", "model": "Q50", "years": [2014, 2024], "trims": ["Pure", "Luxe", "Sport", "Red Sport 400"] }]
+    },
+    {
+      "make": "Infiniti",
+      "name": "Q60",
+      "synonyms": ["Q60 Red Sport", "Q60 Coupe"],
+      "vehicle_type": "car",
+      "year_ranges": [[2014, 2022]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "awd", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Infiniti", "model": "Q60", "years": [2014, 2022], "trims": ["Pure", "Luxe", "Red Sport 400"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "F-150",
+      "synonyms": ["F150", "Ford F150"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1980, 2026]],
+      "traits": ["gasoline", "diesel", "hybrid", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "automatic", "manual", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [
+        { "make": "Ford", "model": "F-150", "years": [1981, 2026], "trims": ["XL", "XLT", "Lariat", "King Ranch", "Platinum", "Limited", "Tremor"] },
+        { "make": "Ford", "model": "F-150 Heritage", "years": [2004, 2004], "trims": ["XL", "XLT"] }
+      ],
+      "wikipedia": "Ford F-Series",
+      "notes": "Anti-bloat model: XL, XLT, Lariat, King Ranch, and cab/bed combinations stay unified here; parts that depend on bed size (like Tonneau Cover) ask via fitment facets."
+    },
+    {
+      "make": "Ford",
+      "name": "F-150 Raptor",
+      "synonyms": ["Raptor", "SVT Raptor", "Ford Raptor"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2010, 2014], [2017, 2026]],
+      "traits": ["gasoline", "piston", "4wd", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "Gen 1 SVT", "year_ranges": [[2010, 2014]], "aliases": ["SVT Raptor"], "traits": ["naturally_aspirated", "hydraulic_ps", "leaf_spring"] },
+        { "code": "Gen 2", "year_ranges": [[2017, 2020]], "aliases": ["EcoBoost Raptor"], "traits": ["turbocharged", "eps", "leaf_spring"] },
+        { "code": "Gen 3", "year_ranges": [[2021, 2026]], "aliases": ["Raptor R"], "traits": ["turbocharged", "supercharged", "eps", "coil_spring"] }
+      ],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Ford", "model": "F-150", "years": [2010, 2026], "trims": ["SVT Raptor", "Raptor", "Raptor R"] }],
+      "notes": "Promoted because widebody fenders, long-travel suspension, and powertrain differ substantially from standard F-150."
+    },
+    {
+      "make": "Ford",
+      "name": "F-250",
+      "synonyms": ["F250", "Super Duty F-250"],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [[1980, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "manual", "automatic", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Ford", "model": "F-250", "years": [1981, 2026], "trims": ["XL", "XLT", "Lariat", "King Ranch", "Platinum", "Tremor"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "F-350",
+      "synonyms": ["F350", "Super Duty F-350"],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [[1980, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "manual", "automatic", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Ford", "model": "F-350", "years": [1981, 2026], "trims": ["XL", "XLT", "Lariat", "King Ranch", "Platinum"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Mustang",
+      "synonyms": ["Fox Body", "SN95", "New Edge", "S197", "S550", "S650", "Mustang GT"],
+      "vehicle_type": "car",
+      "year_ranges": [[1979, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "Fox Body", "year_ranges": [[1979, 1993]], "aliases": ["Fox", "5.0"], "traits": ["hydraulic_ps"] },
+        { "code": "SN95/New Edge", "year_ranges": [[1994, 2004]], "aliases": ["SN95", "New Edge"], "traits": ["hydraulic_ps"] },
+        { "code": "S197", "year_ranges": [[2005, 2014]], "aliases": ["S197", "Coyote"] },
+        { "code": "S550", "year_ranges": [[2015, 2023]], "aliases": ["S550", "EcoBoost Mustang"], "traits": ["eps"] },
+        { "code": "S650", "year_ranges": [[2024, 2026]], "aliases": ["S650", "Dark Horse"], "traits": ["eps"] }
+      ],
+      "nhtsa": [{ "make": "Ford", "model": "Mustang", "years": [1981, 2026], "trims": ["EcoBoost", "GT", "Bullitt", "Mach 1", "Dark Horse"] }],
+      "wikipedia": "Ford Mustang"
+    },
+    {
+      "make": "Ford",
+      "name": "Mustang Shelby GT350",
+      "synonyms": ["GT350", "Shelby GT350", "GT350R"],
+      "vehicle_type": "car",
+      "year_ranges": [[2015, 2020]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Mustang", "years": [2015, 2020], "trims": ["Shelby GT350", "Shelby GT350R"] }],
+      "notes": "Promoted Voodoo 5.2L flat-plane crank / Tremec 6-speed / MagneRide track trim."
+    },
+    {
+      "make": "Ford",
+      "name": "Mustang Shelby GT500",
+      "synonyms": ["GT500", "Shelby GT500"],
+      "vehicle_type": "car",
+      "year_ranges": [[2007, 2014], [2020, 2022]],
+      "traits": ["gasoline", "piston", "supercharged", "rwd", "manual", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Mustang", "years": [2007, 2022], "trims": ["Shelby GT500"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Mustang Mach-E",
+      "synonyms": ["Mach-E", "Mach E"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2021, 2026]],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Mustang Mach-E", "years": [2021, 2026], "trims": ["Select", "Premium", "California Route 1", "GT"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Focus",
+      "synonyms": ["Ford Focus", "Focus SVT"],
+      "vehicle_type": "car",
+      "year_ranges": [[2000, 2018]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "dct", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Focus", "years": [2000, 2018], "trims": ["S", "SE", "SEL", "Titanium", "SVT"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Focus ST",
+      "synonyms": ["FoST"],
+      "vehicle_type": "car",
+      "year_ranges": [[2013, 2018]],
+      "traits": ["gasoline", "piston", "turbocharged", "fwd", "manual", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Focus", "years": [2013, 2018], "trims": ["ST"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Focus RS",
+      "synonyms": ["FoRS"],
+      "vehicle_type": "car",
+      "year_ranges": [[2016, 2018]],
+      "traits": ["gasoline", "piston", "turbocharged", "awd", "manual", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Focus", "years": [2016, 2018], "trims": ["RS"] }],
+      "wikipedia": "Ford Focus"
+    },
+    {
+      "make": "Ford",
+      "name": "Fiesta",
+      "synonyms": ["Ford Fiesta"],
+      "vehicle_type": "car",
+      "year_ranges": [[2011, 2019]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "dct", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Fiesta", "years": [2011, 2019], "trims": ["S", "SE", "Titanium"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Fiesta ST",
+      "synonyms": ["FiST"],
+      "vehicle_type": "car",
+      "year_ranges": [[2014, 2019]],
+      "traits": ["gasoline", "piston", "turbocharged", "fwd", "manual", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Fiesta", "years": [2014, 2019], "trims": ["ST"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Bronco",
+      "synonyms": ["Ford Bronco", "Bronco Raptor"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1978, 1996], [2021, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "4wd", "manual", "automatic", "coil_spring"],
+      "nhtsa": [{ "make": "Ford", "model": "Bronco", "years": [1981, 2026], "trims": ["Base", "Big Bend", "Black Diamond", "Outer Banks", "Badlands", "Wildtrak", "Raptor"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Ranger",
+      "synonyms": ["Ford Ranger", "Ranger Raptor"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1983, 2011], [2019, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "manual", "automatic", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Ford", "model": "Ranger", "years": [1983, 2026], "trims": ["XL", "XLT", "Lariat", "Tremor", "Raptor"] }]
+    },
+    {
+      "make": "Ford",
+      "name": "Maverick",
+      "synonyms": ["Ford Maverick"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2022, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "automatic", "cvt", "rear_disc", "eps", "coil_spring"],
+      "fitment_facets": ["bed_length"],
+      "nhtsa": [{ "make": "Ford", "model": "Maverick", "years": [2022, 2026], "trims": ["XL", "XLT", "Lariat", "Tremor"] }]
+    },
+    {
+      "make": "Chevy",
+      "name": "Silverado",
+      "synonyms": ["Silverado 1500", "Chevrolet Silverado"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1999, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "automatic", "manual", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [
+        { "make": "Chevy", "model": "Silverado", "years": [1999, 2026], "trims": ["WT", "Custom", "LT", "RST", "LTZ", "Trail Boss", "ZR2", "High Country"] },
+        { "make": "Chevy", "model": "Silverado LD", "years": [2019, 2019], "trims": ["WT", "Custom", "LT"] },
+        { "make": "Chevy", "model": "Silverado LTD", "years": [2022, 2022], "trims": ["WT", "Custom", "LT", "RST", "LTZ"] }
+      ],
+      "notes": "Uses canonical short make name Chevy (official name Chevrolet in brands.json) and avoids bed/cab explosion."
+    },
+    {
+      "make": "Chevy",
+      "name": "Silverado HD",
+      "synonyms": ["Silverado 2500HD", "Silverado 3500HD", "Duramax Silverado"],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [[2001, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "automatic", "manual", "rear_disc", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Chevy", "model": "Silverado HD", "years": [2019, 2026], "trims": ["2500HD", "3500HD", "WT", "LT", "LTZ", "High Country", "ZR2"] }]
+    },
+    {
+      "make": "Chevy",
+      "name": "Camaro",
+      "synonyms": ["Chevrolet Camaro", "Camaro SS", "IROC-Z", "Z28"],
+      "vehicle_type": "car",
+      "year_ranges": [[1975, 2002], [2010, 2024]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "coil_spring"],
+      "nhtsa": [{ "make": "Chevy", "model": "Camaro", "years": [1981, 2024], "trims": ["LS", "LT", "Z28", "IROC-Z", "SS", "1LE"] }],
+      "wikipedia": "Chevrolet Camaro"
+    },
+    {
+      "make": "Chevy",
+      "name": "Camaro ZL1",
+      "synonyms": ["ZL1", "ZL1 1LE"],
+      "vehicle_type": "car",
+      "year_ranges": [[2012, 2015], [2017, 2024]],
+      "traits": ["gasoline", "piston", "supercharged", "rwd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Chevy", "model": "Camaro", "years": [2012, 2024], "trims": ["ZL1", "ZL1 1LE"] }]
+    },
+    {
+      "make": "Chevy",
+      "name": "Corvette",
+      "synonyms": ["Vette", "C4", "C5", "C6", "C7", "C8", "Stingray"],
+      "vehicle_type": "car",
+      "year_ranges": [[1975, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "C5", "year_ranges": [[1997, 2004]], "aliases": ["C5"] },
+        { "code": "C6", "year_ranges": [[2005, 2013]], "aliases": ["C6", "Grand Sport"] },
+        { "code": "C7", "year_ranges": [[2014, 2019]], "aliases": ["C7", "Stingray"], "traits": ["eps"] },
+        { "code": "C8", "year_ranges": [[2020, 2026]], "aliases": ["C8", "Stingray", "E-Ray"], "traits": ["hybrid", "awd", "dct", "eps"] }
+      ],
+      "nhtsa": [{ "make": "Chevy", "model": "Corvette", "years": [1981, 2026], "trims": ["Base", "Stingray", "Grand Sport"] }],
+      "wikipedia": "Chevrolet Corvette"
+    },
+    {
+      "make": "Chevy",
+      "name": "Corvette Z06",
+      "synonyms": ["Z06", "C5 Z06", "C6 Z06", "C7 Z06", "C8 Z06"],
+      "vehicle_type": "car",
+      "year_ranges": [[2001, 2004], [2006, 2013], [2015, 2019], [2023, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "supercharged", "rwd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Chevy", "model": "Corvette", "years": [2001, 2026], "trims": ["Z06"] }]
+    },
+    {
+      "make": "Chevy",
+      "name": "Colorado",
+      "synonyms": ["Colorado ZR2", "Chevy Colorado"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2004, 2012], [2015, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "manual", "automatic", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Chevy", "model": "Colorado", "years": [2004, 2026], "trims": ["WT", "LT", "Z71", "ZR2"] }]
+    },
+    {
+      "make": "Chevy",
+      "name": "Bolt EV",
+      "synonyms": ["Chevrolet Bolt", "Bolt EUV"],
+      "vehicle_type": "car",
+      "year_ranges": [[2017, 2023]],
+      "traits": ["ev", "fwd", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Chevy", "model": "Bolt EV", "years": [2017, 2023], "trims": ["LT", "Premier", "1LT", "2LT"] }]
+    },
+    {
+      "make": "GMC",
+      "name": "Sierra",
+      "synonyms": ["Sierra 1500", "Sierra 2500HD", "GMC Sierra"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1999, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "automatic", "manual", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "GMC", "model": "Sierra", "years": [1999, 2026], "trims": ["Pro", "SLE", "Elevation", "SLT", "AT4", "Denali"] }]
+    },
+    {
+      "make": "GMC",
+      "name": "Canyon",
+      "synonyms": ["Canyon AT4", "GMC Canyon"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2004, 2012], [2015, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "manual", "automatic", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "GMC", "model": "Canyon", "years": [2004, 2026], "trims": ["Elevation", "AT4", "AT4X", "Denali"] }]
+    },
+    {
+      "make": "Dodge",
+      "name": "Charger",
+      "synonyms": ["Charger Scat Pack", "Charger Hellcat", "Charger R/T"],
+      "vehicle_type": "car",
+      "year_ranges": [[2006, 2026]],
+      "traits": ["gasoline", "ev", "piston", "naturally_aspirated", "supercharged", "rwd", "awd", "automatic", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Dodge", "model": "Charger", "years": [2006, 2026], "trims": ["SXT", "GT", "R/T", "Scat Pack", "SRT Hellcat"] }]
+    },
+    {
+      "make": "Dodge",
+      "name": "Challenger",
+      "synonyms": ["Challenger R/T", "Challenger Scat Pack", "Challenger Hellcat"],
+      "vehicle_type": "car",
+      "year_ranges": [[2008, 2023]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "supercharged", "rwd", "awd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Dodge", "model": "Challenger", "years": [2008, 2023], "trims": ["SXT", "GT", "R/T", "Scat Pack", "SRT Hellcat", "Demon"] }]
+    },
+    {
+      "make": "Dodge",
+      "name": "Viper",
+      "synonyms": ["SRT Viper", "Viper ACR", "Viper GTS"],
+      "vehicle_type": "car",
+      "year_ranges": [[1992, 2006], [2008, 2010], [2013, 2017]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Dodge", "model": "Viper", "years": [1992, 2017], "trims": ["RT/10", "GTS", "SRT-10", "ACR"] }]
+    },
+    {
+      "make": "Dodge",
+      "name": "Neon",
+      "synonyms": ["Dodge Neon", "Neon ACR"],
+      "vehicle_type": "car",
+      "year_ranges": [[1995, 2005]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "fwd", "manual", "automatic", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Dodge", "model": "Neon", "years": [1995, 2005], "trims": ["Base", "Highline", "SXT", "ACR", "R/T"] }]
+    },
+    {
+      "make": "Dodge",
+      "name": "Neon SRT-4",
+      "synonyms": ["SRT-4", "SRT4"],
+      "vehicle_type": "car",
+      "year_ranges": [[2003, 2005]],
+      "traits": ["gasoline", "piston", "turbocharged", "fwd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Dodge", "model": "Neon", "years": [2003, 2005], "trims": ["SRT-4"] }]
+    },
+    {
+      "make": "Ram",
+      "name": "1500",
+      "synonyms": ["Ram 1500", "Dodge Ram 1500", "Ram TRX"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2011, 2026]],
+      "traits": ["gasoline", "diesel", "hybrid", "piston", "naturally_aspirated", "turbocharged", "supercharged", "rwd", "4wd", "automatic", "rear_disc", "coil_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Ram", "model": "1500", "years": [2011, 2026], "trims": ["Tradesman", "Big Horn", "Laramie", "Rebel", "Limited", "TRX"] }]
+    },
+    {
+      "make": "Ram",
+      "name": "2500",
+      "synonyms": ["Ram 2500", "Cummins 2500"],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [[2011, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "nhtsa": [{ "make": "Ram", "model": "2500", "years": [2011, 2026], "trims": ["Tradesman", "Big Horn", "Laramie", "Power Wagon", "Limited"] }]
+    },
+    {
+      "make": "Jeep",
+      "name": "Wrangler",
+      "synonyms": ["YJ", "TJ", "JK", "JL", "Wrangler Rubicon", "Wrangler Unlimited"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1987, 1995], [1997, 2026]],
+      "traits": ["gasoline", "diesel", "hybrid", "piston", "naturally_aspirated", "turbocharged", "4wd", "manual", "automatic", "coil_spring", "leaf_spring"],
+      "generations": [
+        { "code": "YJ", "year_ranges": [[1987, 1995]], "aliases": ["YJ"], "traits": ["leaf_spring"] },
+        { "code": "TJ", "year_ranges": [[1997, 2006]], "aliases": ["TJ", "LJ"], "traits": ["coil_spring"] },
+        { "code": "JK", "year_ranges": [[2007, 2018]], "aliases": ["JK", "JKU"], "traits": ["coil_spring", "rear_disc"] },
+        { "code": "JL", "year_ranges": [[2018, 2026]], "aliases": ["JL", "JLU", "392", "4xe"], "traits": ["coil_spring", "rear_disc"] }
+      ],
+      "nhtsa": [
+        { "make": "Jeep", "model": "Wrangler", "years": [1987, 2026], "trims": ["Sport", "Sahara", "Rubicon", "Willys"] },
+        { "make": "Jeep", "model": "Wrangler JK", "years": [2018, 2018], "trims": ["Sport", "Sahara", "Rubicon"] }
+      ]
+    },
+    {
+      "make": "Jeep",
+      "name": "Gladiator",
+      "synonyms": ["JT", "Jeep Gladiator"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2020, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "4wd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "fitment_facets": ["bed_length"],
+      "nhtsa": [{ "make": "Jeep", "model": "Gladiator", "years": [2020, 2026], "trims": ["Sport", "Overland", "Mojave", "Rubicon"] }]
+    },
+    {
+      "make": "Jeep",
+      "name": "Grand Cherokee",
+      "synonyms": ["ZJ", "WJ", "WK", "WK2", "WL", "Grand Cherokee SRT", "Trackhawk"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[1993, 2026]],
+      "traits": ["gasoline", "diesel", "hybrid", "piston", "naturally_aspirated", "turbocharged", "supercharged", "rwd", "4wd", "awd", "automatic", "coil_spring"],
+      "nhtsa": [{ "make": "Jeep", "model": "Grand Cherokee", "years": [1993, 2026], "trims": ["Laredo", "Limited", "Overland", "Summit", "SRT", "Trackhawk"] }]
+    },
+    {
+      "make": "VW",
+      "name": "GTI",
+      "synonyms": ["Golf GTI", "VW GTI", "Volkswagen Golf GTI", "Rabbit GTI"],
+      "vehicle_type": "car",
+      "year_ranges": [[1983, 2026]],
+      "traits": ["gasoline", "piston", "fwd", "manual", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "Mk1-Mk4", "year_ranges": [[1983, 2005]], "aliases": ["Mk1", "Mk2", "Mk3", "Mk4", "VR6", "1.8T"], "traits": ["naturally_aspirated", "turbocharged", "automatic", "hydraulic_ps"] },
+        { "code": "Mk5-Mk8", "year_ranges": [[2006, 2026]], "aliases": ["Mk5", "Mk6", "Mk7", "Mk7.5", "Mk8"], "traits": ["turbocharged", "dct", "eps"] }
+      ],
+      "nhtsa": [
+        { "make": "VW", "model": "GTI", "years": [1983, 2014], "trims": ["Base", "VR6", "1.8T", "Autobahn"] },
+        { "make": "VW", "model": "Golf GTI", "years": [2015, 2026], "trims": ["S", "SE", "Autobahn"] }
+      ],
+      "wikipedia": "Volkswagen Golf",
+      "notes": "Colloquial name GTI under canonical make VW; unifies NHTSA's GTI and Golf GTI records."
+    },
+    {
+      "make": "VW",
+      "name": "Golf R",
+      "synonyms": ["MK6 Golf R", "MK7 Golf R", "MK8 Golf R"],
+      "vehicle_type": "car",
+      "year_ranges": [[2012, 2013], [2015, 2019], [2022, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "awd", "manual", "dct", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "VW", "model": "Golf R", "years": [2012, 2026], "trims": ["Base", "DCC & Navigation"] }]
+    },
+    {
+      "make": "VW",
+      "name": "R32",
+      "synonyms": ["Golf R32", "MK4 R32", "MK5 R32"],
+      "vehicle_type": "car",
+      "year_ranges": [[2004, 2004], [2008, 2008]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "awd", "manual", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "VW", "model": "R32", "years": [2004, 2008], "trims": ["Base"] }]
+    },
+    {
+      "make": "VW",
+      "name": "Golf",
+      "synonyms": ["VW Golf", "Golf TDI", "Golf TSI"],
+      "vehicle_type": "car",
+      "year_ranges": [[1985, 2021]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "dct", "coil_spring"],
+      "nhtsa": [{ "make": "VW", "model": "Golf", "years": [1985, 2021], "trims": ["GL", "GLS", "TDI", "TSI", "S", "SE"] }],
+      "wikipedia": "Volkswagen Golf"
+    },
+    {
+      "make": "VW",
+      "name": "Jetta",
+      "synonyms": ["VW Jetta", "Jetta TDI"],
+      "vehicle_type": "car",
+      "year_ranges": [[1981, 2026]],
+      "traits": ["gasoline", "diesel", "hybrid", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "dct", "coil_spring"],
+      "nhtsa": [{ "make": "VW", "model": "Jetta", "years": [1981, 2026], "trims": ["S", "SE", "SEL", "TDI", "Wolfsburg"] }]
+    },
+    {
+      "make": "VW",
+      "name": "GLI",
+      "synonyms": ["Jetta GLI"],
+      "vehicle_type": "car",
+      "year_ranges": [[1984, 1992], [2002, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [
+        { "make": "VW", "model": "Jetta", "years": [1984, 2018], "trims": ["GLI"] },
+        { "make": "VW", "model": "GLI", "years": [2019, 2026], "trims": ["S", "Autobahn"] }
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "3 Series",
+      "synonyms": ["325i", "328i", "330i", "335i", "340i", "M340i", "E30", "E36", "E46", "E90", "F30", "G20"],
+      "vehicle_type": "car",
+      "year_ranges": [[1977, 2026]],
+      "traits": ["gasoline", "diesel", "hybrid", "piston", "naturally_aspirated", "turbocharged", "rwd", "awd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "E30", "year_ranges": [[1984, 1991]], "aliases": ["E30", "325i", "325is"], "traits": ["hydraulic_ps"] },
+        { "code": "E36", "year_ranges": [[1992, 1999]], "aliases": ["E36", "325i", "328i"], "traits": ["hydraulic_ps"] },
+        { "code": "E46", "year_ranges": [[1999, 2006]], "aliases": ["E46", "325i", "330i", "ZHP"], "traits": ["hydraulic_ps"] },
+        { "code": "E90/E92", "year_ranges": [[2006, 2013]], "aliases": ["E90", "E92", "328i", "335i", "N54", "N55"], "traits": ["hydraulic_ps"] },
+        { "code": "F30", "year_ranges": [[2012, 2018]], "aliases": ["F30", "328i", "335i", "340i"], "traits": ["eps"] },
+        { "code": "G20", "year_ranges": [[2019, 2026]], "aliases": ["G20", "330i", "M340i"], "traits": ["eps"] }
+      ],
+      "nhtsa": [
+        { "make": "BMW", "model": "325i", "years": [1987, 2006], "trims": ["Sedan", "Coupe"] },
+        { "make": "BMW", "model": "328i", "years": [1996, 2016], "trims": ["Sedan", "Coupe", "Wagon"] },
+        { "make": "BMW", "model": "335i", "years": [2007, 2015], "trims": ["Sedan", "Coupe", "xDrive"] },
+        { "make": "BMW", "model": "M340i", "years": [2020, 2026], "trims": ["Sedan", "xDrive"] }
+      ],
+      "wikipedia": "BMW 3 Series",
+      "notes": "Groups NHTSA's fragmented engine-code rows (325i, 328i, 335i, M340i) under 3 Series while keeping M3 promoted."
+    },
+    {
+      "make": "BMW",
+      "name": "M3",
+      "synonyms": ["BMW M3", "E30 M3", "E36 M3", "E46 M3", "E90 M3", "E92 M3", "F80 M3", "G80 M3"],
+      "vehicle_type": "car",
+      "year_ranges": [[1988, 1991], [1995, 1999], [2001, 2006], [2008, 2013], [2015, 2018], [2021, 2026]],
+      "traits": ["gasoline", "piston", "rwd", "manual", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "E30 M3", "year_ranges": [[1988, 1991]], "aliases": ["E30", "S14"], "traits": ["naturally_aspirated", "hydraulic_ps"] },
+        { "code": "E36 M3", "year_ranges": [[1995, 1999]], "aliases": ["E36", "S50", "S52"], "traits": ["naturally_aspirated", "automatic", "hydraulic_ps"] },
+        { "code": "E46 M3", "year_ranges": [[2001, 2006]], "aliases": ["E46", "S54"], "traits": ["naturally_aspirated", "automatic", "hydraulic_ps"] },
+        { "code": "E90/E92 M3", "year_ranges": [[2008, 2013]], "aliases": ["E90", "E92", "E93", "S65"], "traits": ["naturally_aspirated", "dct", "hydraulic_ps"] },
+        { "code": "F80 M3", "year_ranges": [[2015, 2018]], "aliases": ["F80", "S55"], "traits": ["turbocharged", "dct", "eps"] },
+        { "code": "G80 M3", "year_ranges": [[2021, 2026]], "aliases": ["G80", "S58"], "traits": ["turbocharged", "awd", "automatic", "eps"] }
+      ],
+      "nhtsa": [{ "make": "BMW", "model": "M3", "years": [1988, 2026], "trims": ["Base", "Competition", "CS"] }],
+      "wikipedia": "BMW M3"
+    },
+    {
+      "make": "BMW",
+      "name": "M2",
+      "synonyms": ["F87 M2", "G87 M2", "M2 Competition"],
+      "vehicle_type": "car",
+      "year_ranges": [[2016, 2021], [2023, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "manual", "dct", "automatic", "rear_disc", "eps", "coil_spring"],
+      "generations": [
+        { "code": "F87", "year_ranges": [[2016, 2021]], "aliases": ["F87", "M2 Comp", "M2 CS"] },
+        { "code": "G87", "year_ranges": [[2023, 2026]], "aliases": ["G87"] }
+      ],
+      "nhtsa": [{ "make": "BMW", "model": "M2", "years": [2016, 2026], "trims": ["Base", "Competition", "CS"] }]
+    },
+    {
+      "make": "BMW",
+      "name": "M4",
+      "synonyms": ["F82 M4", "G82 M4"],
+      "vehicle_type": "car",
+      "year_ranges": [[2015, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "awd", "manual", "dct", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "BMW", "model": "M4", "years": [2015, 2026], "trims": ["Base", "Competition", "GTS", "CSL"] }]
+    },
+    {
+      "make": "BMW",
+      "name": "M5",
+      "synonyms": ["E39 M5", "E60 M5", "F10 M5", "F90 M5"],
+      "vehicle_type": "car",
+      "year_ranges": [[1988, 1988], [1991, 1993], [2000, 2003], [2006, 2010], [2013, 2016], [2018, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "rwd", "awd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "BMW", "model": "M5", "years": [1988, 2026], "trims": ["Base", "Competition", "CS"] }]
+    },
+    {
+      "make": "BMW",
+      "name": "2 Series",
+      "synonyms": ["228i", "230i", "M235i", "M240i", "F22", "G42"],
+      "vehicle_type": "car",
+      "year_ranges": [[2014, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "awd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [
+        { "make": "BMW", "model": "M235i", "years": [2014, 2016], "trims": ["Coupe", "xDrive"] },
+        { "make": "BMW", "model": "M240i", "years": [2017, 2026], "trims": ["Coupe", "xDrive"] }
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "Z3",
+      "synonyms": ["BMW Z3", "Z3 M Coupe", "Z3 M Roadster"],
+      "vehicle_type": "car",
+      "year_ranges": [[1996, 2002]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "BMW", "model": "Z3", "years": [1996, 2002], "trims": ["1.9", "2.3", "2.5i", "2.8", "3.0i", "M"] }]
+    },
+    {
+      "make": "BMW",
+      "name": "Z4",
+      "synonyms": ["E85", "E89", "G29", "Z4 M"],
+      "vehicle_type": "car",
+      "year_ranges": [[2003, 2016], [2019, 2026]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "dct", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "BMW", "model": "Z4", "years": [2003, 2026], "trims": ["2.5i", "3.0i", "sDrive35i", "M40i"] }]
+    },
+    {
+      "make": "Audi",
+      "name": "A4",
+      "synonyms": ["B5 A4", "B6 A4", "B7 A4", "B8 A4", "B9 A4"],
+      "vehicle_type": "car",
+      "year_ranges": [[1996, 2025]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "automatic", "dct", "cvt", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Audi", "model": "A4", "years": [1996, 2025], "trims": ["1.8T", "2.0T", "Premium", "Prestige", "quattro"] }]
+    },
+    {
+      "make": "Audi",
+      "name": "S4",
+      "synonyms": ["B5 S4", "B8 S4", "B9 S4"],
+      "vehicle_type": "car",
+      "year_ranges": [[1992, 1994], [2000, 2002], [2004, 2025]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "supercharged", "awd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Audi", "model": "S4", "years": [1992, 2025], "trims": ["quattro", "Premium Plus", "Prestige"] }]
+    },
+    {
+      "make": "Audi",
+      "name": "A3",
+      "synonyms": ["8P A3", "8V A3", "8Y A3"],
+      "vehicle_type": "car",
+      "year_ranges": [[2006, 2026]],
+      "traits": ["gasoline", "diesel", "piston", "turbocharged", "fwd", "awd", "manual", "dct", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Audi", "model": "A3", "years": [2006, 2026], "trims": ["2.0T", "TDI", "Premium", "quattro"] }]
+    },
+    {
+      "make": "Audi",
+      "name": "S3",
+      "synonyms": ["8V S3", "8Y S3"],
+      "vehicle_type": "car",
+      "year_ranges": [[2015, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "awd", "dct", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Audi", "model": "S3", "years": [2015, 2026], "trims": ["Premium Plus", "Prestige"] }]
+    },
+    {
+      "make": "Audi",
+      "name": "TT",
+      "synonyms": ["Mk1 TT", "Mk2 TT", "Mk3 TT"],
+      "vehicle_type": "car",
+      "year_ranges": [[2000, 2023]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "fwd", "awd", "manual", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Audi", "model": "TT", "years": [2000, 2023], "trims": ["1.8T", "2.0T", "3.2", "quattro"] }]
+    },
+    {
+      "make": "Audi",
+      "name": "R8",
+      "synonyms": ["Audi R8", "R8 V10"],
+      "vehicle_type": "car",
+      "year_ranges": [[2008, 2023]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "awd", "manual", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Audi", "model": "R8", "years": [2008, 2023], "trims": ["V8", "V10", "V10 Plus", "Performance"] }]
+    },
+    {
+      "make": "Porsche",
+      "name": "911",
+      "synonyms": ["964", "993", "996", "997", "991", "992", "Carrera", "911 Turbo", "911 GT3"],
+      "vehicle_type": "car",
+      "year_ranges": [[1965, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "turbocharged", "rwd", "awd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "996", "year_ranges": [[1999, 2005]], "aliases": ["996", "GT3", "Turbo"], "traits": ["hydraulic_ps"] },
+        { "code": "997", "year_ranges": [[2005, 2013]], "aliases": ["997", "GT3", "Turbo"], "traits": ["hydraulic_ps"] },
+        { "code": "991", "year_ranges": [[2012, 2019]], "aliases": ["991", "GT3", "Turbo"], "traits": ["eps"] },
+        { "code": "992", "year_ranges": [[2020, 2026]], "aliases": ["992", "GT3", "Turbo"], "traits": ["eps"] }
+      ],
+      "nhtsa": [{ "make": "Porsche", "model": "911", "years": [1981, 2026], "trims": ["Carrera", "Carrera S", "Targa", "Turbo", "GT3", "GT3 RS", "GT2 RS"] }],
+      "wikipedia": "Porsche 911"
+    },
+    {
+      "make": "Porsche",
+      "name": "Boxster",
+      "synonyms": ["718 Boxster", "986", "987", "981", "982"],
+      "vehicle_type": "car",
+      "year_ranges": [[1997, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [
+        { "make": "Porsche", "model": "Boxster", "years": [1997, 2016], "trims": ["Base", "S", "GTS", "Spyder"] },
+        { "make": "Porsche", "model": "718 Boxster", "years": [2017, 2026], "trims": ["Base", "T", "S", "GTS", "Spyder"] }
+      ]
+    },
+    {
+      "make": "Porsche",
+      "name": "Cayman",
+      "synonyms": ["718 Cayman", "987 Cayman", "981 Cayman", "Cayman GT4"],
+      "vehicle_type": "car",
+      "year_ranges": [[2006, 2026]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "nhtsa": [
+        { "make": "Porsche", "model": "Cayman", "years": [2006, 2016], "trims": ["Base", "S", "R", "GTS", "GT4"] },
+        { "make": "Porsche", "model": "718 Cayman", "years": [2017, 2026], "trims": ["Base", "T", "S", "GTS", "GT4", "GT4 RS"] }
+      ]
+    },
+    {
+      "make": "Porsche",
+      "name": "Taycan",
+      "synonyms": ["Porsche Taycan"],
+      "vehicle_type": "car",
+      "year_ranges": [[2020, 2026]],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "air_suspension"],
+      "nhtsa": [{ "make": "Porsche", "model": "Taycan", "years": [2020, 2026], "trims": ["Base", "4S", "GTS", "Turbo", "Turbo S"] }]
+    },
+    {
+      "make": "Mercedes",
+      "name": "C-Class",
+      "synonyms": ["C230", "C300", "C43", "C63 AMG", "W202", "W203", "W204", "W205", "W206"],
+      "vehicle_type": "car",
+      "year_ranges": [[1994, 2026]],
+      "traits": ["gasoline", "hybrid", "piston", "naturally_aspirated", "turbocharged", "supercharged", "rwd", "awd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "nhtsa": [{ "make": "Mercedes", "model": "C-Class", "years": [1994, 2026], "trims": ["C230", "C300", "C350", "C43 AMG", "C63 AMG"] }]
+    },
+    {
+      "make": "Mercedes",
+      "name": "E-Class",
+      "synonyms": ["E320", "E350", "E55 AMG", "E63 AMG", "W210", "W211", "W212", "W213"],
+      "vehicle_type": "car",
+      "year_ranges": [[1994, 2026]],
+      "traits": ["gasoline", "diesel", "hybrid", "piston", "naturally_aspirated", "turbocharged", "supercharged", "rwd", "awd", "automatic", "rear_disc", "coil_spring", "air_suspension"],
+      "nhtsa": [{ "make": "Mercedes", "model": "E-Class", "years": [1994, 2026], "trims": ["E320", "E350", "E450", "E55 AMG", "E63 AMG"] }]
+    },
+    {
+      "make": "Mini",
+      "name": "Cooper",
+      "synonyms": ["Mini Cooper S", "R53", "R56", "F56", "JCW"],
+      "vehicle_type": "car",
+      "year_ranges": [[2002, 2026]],
+      "traits": ["gasoline", "ev", "piston", "naturally_aspirated", "turbocharged", "supercharged", "fwd", "manual", "automatic", "dct", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "R50/R53", "year_ranges": [[2002, 2006]], "aliases": ["R50", "R53"], "traits": ["naturally_aspirated", "supercharged"] },
+        { "code": "R56", "year_ranges": [[2007, 2013]], "aliases": ["R56"], "traits": ["naturally_aspirated", "turbocharged"] },
+        { "code": "F56", "year_ranges": [[2014, 2024]], "aliases": ["F56"], "traits": ["turbocharged", "eps"] }
+      ],
+      "nhtsa": [
+        { "make": "Mini", "model": "Cooper", "years": [2002, 2026], "trims": ["Base", "S", "John Cooper Works"] },
+        { "make": "Mini", "model": "Hardtop", "years": [2014, 2024], "trims": ["2-Door", "4-Door", "S", "JCW"] }
+      ]
+    },
+    {
+      "make": "Hyundai",
+      "name": "Genesis Coupe",
+      "synonyms": ["Gen Coupe", "BK1", "BK2"],
+      "vehicle_type": "car",
+      "year_ranges": [[2010, 2016]],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Hyundai", "model": "Genesis Coupe", "years": [2010, 2016], "trims": ["2.0T", "3.8", "R-Spec", "Track"] }]
+    },
+    {
+      "make": "Hyundai",
+      "name": "Elantra N",
+      "synonyms": ["CN7 N"],
+      "vehicle_type": "car",
+      "year_ranges": [[2022, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "fwd", "manual", "dct", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Hyundai", "model": "Elantra N", "years": [2022, 2026], "trims": ["Base"] }]
+    },
+    {
+      "make": "Hyundai",
+      "name": "Veloster N",
+      "synonyms": ["JSN"],
+      "vehicle_type": "car",
+      "year_ranges": [[2019, 2022]],
+      "traits": ["gasoline", "piston", "turbocharged", "fwd", "manual", "dct", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Hyundai", "model": "Veloster N", "years": [2019, 2022], "trims": ["Base", "Performance Package"] }]
+    },
+    {
+      "make": "Hyundai",
+      "name": "Ioniq 5",
+      "synonyms": ["Ioniq 5 N"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2022, 2026]],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Hyundai", "model": "Ioniq 5", "years": [2022, 2026], "trims": ["SE", "SEL", "Limited", "N"] }]
+    },
+    {
+      "make": "Kia",
+      "name": "Stinger",
+      "synonyms": ["Stinger GT", "CK"],
+      "vehicle_type": "car",
+      "year_ranges": [[2018, 2023]],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "awd", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Kia", "model": "Stinger", "years": [2018, 2023], "trims": ["GT-Line", "GT", "GT1", "GT2"] }]
+    },
+    {
+      "make": "Kia",
+      "name": "EV6",
+      "synonyms": ["EV6 GT"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2022, 2026]],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Kia", "model": "EV6", "years": [2022, 2026], "trims": ["Light", "Wind", "GT-Line", "GT"] }]
+    },
+    {
+      "make": "Genesis",
+      "name": "G70",
+      "synonyms": ["Genesis G70"],
+      "vehicle_type": "car",
+      "year_ranges": [[2019, 2026]],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "awd", "manual", "automatic", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Genesis", "model": "G70", "years": [2019, 2026], "trims": ["2.0T", "2.5T", "3.3T"] }]
+    },
+    {
+      "make": "Tesla",
+      "name": "Model 3",
+      "synonyms": ["Tesla Model 3", "Model 3 Performance", "Model 3 Long Range"],
+      "vehicle_type": "car",
+      "year_ranges": [[2017, 2026]],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "coil_spring"],
+      "generations": [
+        { "code": "Pre-Highland", "year_ranges": [[2017, 2023]], "aliases": [] },
+        { "code": "Highland", "year_ranges": [[2024, 2026]], "aliases": ["Highland"] }
+      ],
+      "nhtsa": [{ "make": "Tesla", "model": "Model 3", "years": [2017, 2026], "trims": ["Standard Range", "Long Range", "Performance"] }],
+      "wikipedia": "Tesla Model 3",
+      "notes": "Battery-electric vehicle; excludes combustion parts (Spark Plugs, Oil Filter, Turbocharger) and includes EV battery/cooling parts."
+    },
+    {
+      "make": "Tesla",
+      "name": "Model Y",
+      "synonyms": ["Tesla Model Y", "Model Y Performance"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2020, 2026]],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "coil_spring"],
+      "nhtsa": [{ "make": "Tesla", "model": "Model Y", "years": [2020, 2026], "trims": ["Standard Range", "Long Range", "Performance"] }]
+    },
+    {
+      "make": "Tesla",
+      "name": "Model S",
+      "synonyms": ["Tesla Model S", "Model S Plaid"],
+      "vehicle_type": "car",
+      "year_ranges": [[2012, 2026]],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "coil_spring", "air_suspension"],
+      "nhtsa": [{ "make": "Tesla", "model": "Model S", "years": [2012, 2026], "trims": ["Long Range", "Plaid"] }]
+    },
+    {
+      "make": "Tesla",
+      "name": "Model X",
+      "synonyms": ["Tesla Model X", "Model X Plaid"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2016, 2026]],
+      "traits": ["ev", "awd", "rear_disc", "eps", "air_suspension"],
+      "nhtsa": [{ "make": "Tesla", "model": "Model X", "years": [2016, 2026], "trims": ["Long Range", "Plaid"] }]
+    },
+    {
+      "make": "Tesla",
+      "name": "Cybertruck",
+      "synonyms": ["Cyberbeast"],
+      "vehicle_type": "light_truck",
+      "year_ranges": [[2024, 2026]],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "air_suspension"],
+      "fitment_facets": ["bed_length"],
+      "nhtsa": [{ "make": "Tesla", "model": "Cybertruck", "years": [2024, 2026], "trims": ["AWD", "Cyberbeast"] }]
+    },
+    {
+      "make": "Volvo",
+      "name": "240",
+      "synonyms": ["240 Series", "242", "244", "245"],
+      "vehicle_type": "car",
+      "year_ranges": [[1975, 1993]],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Volvo", "model": "240 Series", "years": [1981, 1993], "trims": ["DL", "GL", "Turbo"] }]
+    },
+    {
+      "make": "Saab",
+      "name": "9-2X",
+      "synonyms": ["Saabaru", "9-2X Aero"],
+      "vehicle_type": "car",
+      "year_ranges": [[2005, 2006]],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "turbocharged", "awd", "manual", "automatic", "hydraulic_ps", "coil_spring"],
+      "nhtsa": [{ "make": "Saab", "model": "9-2X", "years": [2005, 2006], "trims": ["Linear", "Aero"] }],
+      "notes": "Saab-badged Subaru Impreza/WRX platform."
+    }
+  ]
+}

@@ -287,18 +287,20 @@ def build_patch(item, change, repo, run_dir):
     r = subprocess.run([sys.executable, str(HERE / 'apply_change.py'), str(wd), str(cj)], capture_output=True, text=True)
     cj.unlink()
     if r.returncode: return None, r.stderr.strip()[:300]
-    if (change or {}).get('op') == 'add_term':
-        try:
-            if str(HERE) not in sys.path:
-                sys.path.insert(0, str(HERE))
-            from reassign_queue import append_ready_row
-            append_ready_row(wd, item, change)
-        except Exception:
-            pass
+    ops_list = change.get('changes', []) if (change or {}).get('op') == 'batch' else ([change] if change else [])
+    for sub_ch in ops_list:
+        if (sub_ch or {}).get('op') == 'add_term':
+            try:
+                if str(HERE) not in sys.path:
+                    sys.path.insert(0, str(HERE))
+                from reassign_queue import append_ready_row
+                append_ready_row(wd, item, sub_ch)
+            except Exception:
+                pass
     v = subprocess.run(CFG['validate_cmd'], cwd=wd, capture_output=True, text=True)
     if v.returncode: return None, 'validator failed: ' + (v.stdout + v.stderr).strip()[-300:]
     d = subprocess.run(['git', 'diff', '--', 'data'], cwd=wd, capture_output=True, text=True).stdout
-    if not d or d.count('\n') > 120: return None, 'patch empty or too large'
+    if not d or d.count('\n') > 250: return None, 'patch empty or too large'
     sha = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=wd, capture_output=True, text=True).stdout.strip()
     return {'patch': d, 'base_sha': sha}, None
 
@@ -386,13 +388,13 @@ def discover(args):
         m = re.search(r'<!-- taxonomy-proposal (\{.*?\}) -->', it.get('body') or '')
         meta = json.loads(m.group(1)) if m else {}
         ev = re.search(r'\*\*Evidence:\*\*\s*(https?://\S+)', it.get('body') or '')
-        tid = meta.get('term') or (re.search(r'FRS-T-\d{4,}', it['title'] + ' ' + (it.get('body') or '')) or [None])[0]
+        tid = meta.get('term') or (re.search(r'FRS-[TCVBA]-\d{4,}', it['title'] + ' ' + (it.get('body') or '')) or [None])[0]
         items.append({'kind': 'issue', 'number': it['number'], 'title': it['title'], 'text': f"{it['title']}\n\n{it.get('body') or ''}"[:12000], 'term_id': tid, 'evidence': ev.group(1) if ev else None, 'labels': sorted(names)})
     for pr in gh_get(f"/repos/{CFG['repo']}/pulls?state=open&per_page=50"):
         if hasp(pr['labels']) or pr['user']['login'] in CFG['maintainers'] or pr['head']['ref'].startswith('proposal/') or pr.get('draft'): continue
         try: diff = gh_get(f"/repos/{CFG['repo']}/pulls/{pr['number']}", accept='application/vnd.github.v3.diff', raw=True)[:40000]
         except Exception: diff = '[diff unavailable]'
-        tid = (re.search(r'FRS-T-\d{4,}', pr['title'] + ' ' + (pr.get('body') or '') + diff) or [None])[0]
+        tid = (re.search(r'FRS-[TCVBA]-\d{4,}', pr['title'] + ' ' + (pr.get('body') or '') + diff) or [None])[0]
         items.append({'kind': 'pr', 'number': pr['number'], 'title': pr['title'], 'text': f"{pr['title']}\n\n{pr.get('body') or ''}\n\nDIFF:\n{diff}", 'term_id': tid, 'evidence': None, 'labels': [l['name'] for l in pr['labels']]})
     if args.only: items = [i for i in items if i['number'] == args.only]
     return items

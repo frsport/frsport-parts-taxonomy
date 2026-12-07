@@ -142,10 +142,29 @@ def annotate_synonyms(node, sources):
     return out
 
 
+def optional_graph_sidecars(data_dir):
+    data_dir = Path(data_dir)
+    attrs = {}
+    if (data_dir / 'attributes.json').is_file():
+        for a in json.loads((data_dir / 'attributes.json').read_text(encoding='utf-8')).get('attributes', []):
+            if 'merged_into' not in a:
+                attrs[a['id']] = a
+    term_attrs = {}
+    if (data_dir / 'term-attributes.json').is_file():
+        for row in json.loads((data_dir / 'term-attributes.json').read_text(encoding='utf-8')).get('terms', []):
+            term_attrs[row['term_id']] = [attrs[aid] for aid in row.get('attribute_ids', []) if aid in attrs]
+    app_rules = {}
+    if (data_dir / 'part-applicability.json').is_file():
+        for rule in json.loads((data_dir / 'part-applicability.json').read_text(encoding='utf-8')).get('rules', []):
+            app_rules[rule['term_id']] = rule
+    return term_attrs, app_rules
+
+
 def build_explorer(write, terms_data, categories_data, data_dir):
     terms, categories = terms_data['terms'], categories_data['categories']
     sidecar = public_mapping_rows(data_dir)
     synonym_sources = synonym_sidecar(data_dir)
+    term_attrs, app_rules = optional_graph_sidecars(data_dir)
     nodes, children, parents, counts = explorer_tree(terms, categories)
     frame = site_frame(terms_data['version'])
     mapping_metadata = {
@@ -185,6 +204,10 @@ def build_explorer(write, terms_data, categories_data, data_dir):
             display = dict(node)
             if synonym_sources.get(key) or node.get('synonyms'):
                 display['synonyms'] = annotate_synonyms(node, synonym_sources)
+            if term_attrs.get(key):
+                display['metafields'] = term_attrs[key]
+            if app_rules.get(key):
+                display['applicability'] = app_rules[key]
             detail = detail_html(display, ancestors, children.get(key, []), counts=counts, mapping_metadata=mapping_metadata,
                                  sidecar_mappings=sidecar.get(key))
             description = node.get('definition') or node.get('description') or f'{node["name"]} in the FR SPORT Parts Taxonomy.'

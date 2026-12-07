@@ -11,13 +11,28 @@
       "requires_any": ["gasoline", "hybrid"]
     },
     {
+      "term_id": "FRS-T-0159",
+      "term_name": "Ignition Coils",
+      "requires_any": ["gasoline", "hybrid"]
+    },
+    {
       "term_id": "FRS-T-0169",
       "term_name": "Oil Filter",
       "requires_any": ["gasoline", "diesel", "hybrid"]
     },
     {
+      "term_id": "FRS-T-0078",
+      "term_name": "Oil Pan",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
       "term_id": "FRS-T-0001",
       "term_name": "Cold Air Intake",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-4552",
+      "term_name": "Air Filter",
       "requires_any": ["gasoline", "diesel", "hybrid"]
     },
     {
@@ -36,6 +51,76 @@
       "requires_all": ["turbocharged"]
     },
     {
+      "term_id": "FRS-T-0037",
+      "term_name": "Downpipe",
+      "requires_all": ["turbocharged"]
+    },
+    {
+      "term_id": "FRS-T-0036",
+      "term_name": "Headers",
+      "requires_any": ["gasoline", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0034",
+      "term_name": "Cat-Back Exhaust",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0041",
+      "term_name": "Catalytic Converter",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0039",
+      "term_name": "Muffler",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0164",
+      "term_name": "Oxygen Sensor",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0059",
+      "term_name": "Fuel Pump",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0058",
+      "term_name": "Fuel Injectors",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0081",
+      "term_name": "Radiator",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-1979",
+      "term_name": "Thermostat",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0085",
+      "term_name": "Water Pump",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0160",
+      "term_name": "Alternator",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-4320",
+      "term_name": "Starter",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0161",
+      "term_name": "Battery",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
       "term_id": "FRS-T-0089",
       "term_name": "Clutch Kit",
       "requires_all": ["manual"]
@@ -46,6 +131,16 @@
       "requires_all": ["manual"]
     },
     {
+      "term_id": "FRS-T-0094",
+      "term_name": "Short Shifter",
+      "requires_all": ["manual"]
+    },
+    {
+      "term_id": "FRS-T-2307",
+      "term_name": "Shift Knob",
+      "requires_any": ["manual", "automatic", "dct"]
+    },
+    {
       "term_id": "FRS-T-1073",
       "term_name": "Torque Converter",
       "requires_all": ["automatic"]
@@ -54,6 +149,11 @@
       "term_id": "FRS-T-2761",
       "term_name": "Automatic Transmissions",
       "requires_all": ["automatic"]
+    },
+    {
+      "term_id": "FRS-T-0093",
+      "term_name": "Limited Slip Differential",
+      "requires_any": ["car", "light_truck", "hd_truck"]
     },
     {
       "term_id": "FRS-T-3762",
@@ -89,17 +189,42 @@
     {
       "term_id": "FRS-T-0116",
       "term_name": "Brake Pads",
-      "requires_any": ["car", "light_truck"]
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0118",
+      "term_name": "Brake Rotors",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0119",
+      "term_name": "Brake Calipers",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0120",
+      "term_name": "Braided Brake Lines",
+      "requires_any": ["car", "light_truck", "hd_truck"]
     },
     {
       "term_id": "FRS-T-4481",
       "term_name": "Wheel Stud",
-      "requires_any": ["car", "light_truck"]
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0126",
+      "term_name": "Lug Nuts",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0125",
+      "term_name": "Wheel Spacers",
+      "requires_any": ["car", "light_truck", "hd_truck"]
     },
     {
       "term_id": "FRS-T-0101",
       "term_name": "Sway Bar",
-      "requires_any": ["car", "light_truck"]
+      "requires_any": ["car", "light_truck", "hd_truck"]
     },
     {
       "term_id": "FRS-T-0099",
@@ -107,15 +232,66 @@
       "requires_any": ["car", "light_truck"]
     },
     {
+      "term_id": "FRS-T-0104",
+      "term_name": "Shocks",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0105",
+      "term_name": "Struts",
+      "requires_any": ["car", "light_truck"]
+    },
+    {
+      "term_id": "FRS-T-0100",
+      "term_name": "Lowering Springs",
+      "requires_all": ["coil_spring"]
+    },
+    {
+      "term_id": "FRS-T-0103",
+      "term_name": "Control Arms",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0111",
+      "term_name": "Tie Rod Ends",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
       "term_id": "FRS-T-0155",
       "term_name": "Floor Mats",
-      "requires_any": ["car", "light_truck"]
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0139",
+      "term_name": "Wiper Blades",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0140",
+      "term_name": "Headlights",
+      "requires_any": ["car", "light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0141",
+      "term_name": "Tail Lights",
+      "requires_any": ["car", "light_truck", "hd_truck"]
     },
     {
       "term_id": "FRS-T-0185",
       "term_name": "Tonneau Cover",
-      "requires_any": ["light_truck"],
+      "requires_any": ["light_truck", "hd_truck"],
       "fitment_facets": ["bed_length"]
+    },
+    {
+      "term_id": "FRS-T-0510",
+      "term_name": "Running Boards",
+      "requires_any": ["light_truck", "hd_truck"],
+      "fitment_facets": ["cab_style"]
+    },
+    {
+      "term_id": "FRS-T-4334",
+      "term_name": "Trailer Hitch",
+      "requires_any": ["light_truck", "hd_truck"]
     }
   ]
 }

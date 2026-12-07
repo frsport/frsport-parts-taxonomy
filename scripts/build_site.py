@@ -3,6 +3,7 @@
 Writes only under ./site/ (build output, not committed). No network."""
 import json, html, pathlib, shutil, collections
 from build_explorer import build_explorer
+from build_vehicles import build_vehicles_and_brands
 from content_pages import content_pages
 from site_content import homepage, layout, reading_page, release_context
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -139,10 +140,13 @@ w('search-index.json', json.dumps(idx, ensure_ascii=False, separators=(',', ':')
 
 # Explorer (also writes /explorer/ and /search/)
 build_explorer(w, T, C, DATA)
+vehicle_urls = build_vehicles_and_brands(w, DATA, T, VT)
 
 # Homepage, guides, downloads
 context = release_context(T, T['terms'], C['categories'])
-context['download_bytes'] = {name: (DATA / name).stat().st_size for name in ('terms.json', 'categories.json')}
+graph_files = ('terms.json', 'categories.json', 'vehicles.json', 'brands.json', 'attributes.json',
+               'term-attributes.json', 'part-applicability.json', 'vehicle-part-edges.json')
+context['download_bytes'] = {name: (DATA / name).stat().st_size for name in graph_files if (DATA / name).is_file()}
 w('index.html', layout(
     'FR SPORT Parts Taxonomy',
     homepage(context, T['terms'], C['categories']),
@@ -156,8 +160,9 @@ for slug, (title, description, article) in guides.items():
                                    browse_url='/explorer/'))
 
 (OUT / 'data').mkdir()
-shutil.copy(DATA / 'terms.json', OUT / 'data/terms.json')
-shutil.copy(DATA / 'categories.json', OUT / 'data/categories.json')
+for name in graph_files:
+    if (DATA / name).is_file():
+        shutil.copy(DATA / name, OUT / f'data/{name}')
 shutil.copy(ROOT / 'LICENSE', OUT / 'data/LICENSE.txt')
 
 w('404.html', page('Page not found | FR SPORT Parts Taxonomy',
@@ -165,6 +170,7 @@ w('404.html', page('Page not found | FR SPORT Parts Taxonomy',
 w('robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://taxonomy.frsport.com/sitemap.xml\n')
 urls = ['', 'explorer/', 'search/', 'suggest/']
 urls += [f'{slug}/' for slug in guides]
+urls += vehicle_urls
 urls += [f'c/{c["id"]}/' for c in cats] + [f't/{t["id"]}/' for t in terms]
 # unique, stable order
 seen = set()

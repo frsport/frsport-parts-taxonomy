@@ -33,7 +33,7 @@ def site_header(active="", skip_target="main-content", browse_url="/#categories"
 <header class="fr-header"><div class="shell">
 <a class="fr-brand" href="/">{wordmark()}<span class="brand-title">Parts Taxonomy</span></a>
 <nav aria-label="Main navigation">
-{link(browse_url, 'Browse parts', 'explorer')}{link('/search/', 'Search', 'search')}{link('/guide/', 'How to use', 'guide')}{link('/about/', 'About', 'about')}{link('/suggest/', 'Suggest a change', 'suggest')}
+{link(browse_url, 'Browse parts', 'explorer')}{link('/vehicles/', 'Vehicles', 'vehicles')}{link('/brands/', 'Brands', 'brands')}{link('/search/', 'Search', 'search')}{link('/guide/', 'How to use', 'guide')}{link('/about/', 'About', 'about')}{link('/suggest/', 'Suggest a change', 'suggest')}
 </nav><a class="get-data" href="/releases/#downloads">Get the data <span aria-hidden="true">↓</span></a>
 </div></header>"""
 

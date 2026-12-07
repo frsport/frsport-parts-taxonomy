@@ -12,7 +12,7 @@
       "pageid": 527976,
       "revid": 1386978203,
       "revision_timestamp": "2026-11-21T20:31:58Z",
-      "note": "Generation spans and chassis codes (GC, GD, GE)."
+      "note": "Covers naturally aspirated Impreza models (Base, 2.5RS, 2.5i, Outback Sport). Turbo WRX and STI sit at Level 3 as WRX and STI."
     },
     {
       "frs_id": "FRS-V-0002",
@@ -21,7 +21,7 @@
       "pageid": 62829144,
       "revid": 1385760327,
       "revision_timestamp": "2026-11-15T02:40:30Z",
-      "note": "WRX lineage across GD, GR/GV, VA, and VB generations."
+      "note": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here."
     },
     {
       "frs_id": "FRS-V-0003",
@@ -30,7 +30,7 @@
       "pageid": 62829144,
       "revid": 1385760327,
       "revision_timestamp": "2026-11-15T02:40:30Z",
-      "note": "STI production span (2004-2021 USDM) and GDB/GRB/VAB chassis designations."
+      "note": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only."
     },
     {
       "frs_id": "FRS-V-0004",
@@ -39,7 +39,16 @@
       "pageid": 20320,
       "revid": 1386809440,
       "revision_timestamp": "2026-11-20T19:06:56Z",
-      "note": "NA/NB/NC/ND generations, Eunos Roadster synonym, and omitted 1998 US model year."
+      "note": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata."
+    },
+    {
+      "frs_id": "FRS-V-0006",
+      "title": "Mazda RX-7",
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-7",
+      "pageid": 250230,
+      "revid": 1383745995,
+      "revision_timestamp": "2026-11-04T15:58:09Z",
+      "note": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not."
     },
     {
       "frs_id": "FRS-V-0007",
@@ -48,7 +57,7 @@
       "pageid": 695762,
       "revid": 1389645035,
       "revision_timestamp": "2026-12-04T22:19:09Z",
-      "note": "S13 (1989-1994) and S14 (1995-1998) chassis year spans."
+      "note": "USDM S-chassis sold 1989-1998; S13/S14 chassis tags stay searchable inside generations."
     },
     {
       "frs_id": "FRS-V-0008",
@@ -57,7 +66,332 @@
       "pageid": 30875121,
       "revid": 1386837880,
       "revision_timestamp": "2026-11-20T22:52:11Z",
-      "note": "Non-US JDM S13/S14/S15 source where NHTSA vPIC has no US entry."
+      "note": "Non-US JDM S-chassis platform documented via Wikipedia where NHTSA vPIC has no US entry."
+    },
+    {
+      "frs_id": "FRS-V-0009",
+      "title": "Ford F-Series",
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series",
+      "pageid": 895409,
+      "revid": 1388916856,
+      "revision_timestamp": "2026-11-30T22:07:38Z",
+      "note": "Anti-bloat model: XL, XLT, Lariat, King Ranch, and cab/bed combinations stay unified here; parts that depend on bed size (like Tonneau Cover) ask via fitment facets."
+    },
+    {
+      "frs_id": "FRS-V-0012",
+      "title": "Volkswagen Golf",
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf",
+      "pageid": 182188,
+      "revid": 1386574573,
+      "revision_timestamp": "2026-11-19T05:58:23Z",
+      "note": "Colloquial name GTI under canonical make VW; unifies NHTSA's GTI and Golf GTI records."
+    },
+    {
+      "frs_id": "FRS-V-0013",
+      "title": "Tesla Model 3",
+      "url": "https://en.wikipedia.org/wiki/Tesla_Model_3",
+      "pageid": 43311976,
+      "revid": 1387120576,
+      "revision_timestamp": "2026-11-22T17:22:55Z",
+      "note": "Battery-electric vehicle; excludes combustion parts (Spark Plugs, Oil Filter, Turbocharger) and includes EV battery/cooling parts."
+    },
+    {
+      "frs_id": "FRS-V-0014",
+      "title": "Toyota 86",
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "pageid": 33924745,
+      "revid": 1386574257,
+      "revision_timestamp": "2026-11-19T05:56:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0021",
+      "title": "Mazda RX-8",
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-8",
+      "pageid": 256301,
+      "revid": 1386804514,
+      "revision_timestamp": "2026-11-20T18:29:43Z"
+    },
+    {
+      "frs_id": "FRS-V-0023",
+      "title": "Mazdaspeed3",
+      "url": "https://en.wikipedia.org/wiki/Mazdaspeed3",
+      "pageid": 4229162,
+      "revid": 1387848409,
+      "revision_timestamp": "2026-11-25T19:02:43Z",
+      "note": "Promoted factory DISI 2.3L turbo hot hatch from Mazda3."
+    },
+    {
+      "frs_id": "FRS-V-0025",
+      "title": "Nissan 180SX",
+      "url": "https://en.wikipedia.org/wiki/Nissan_180SX",
+      "pageid": 4242783,
+      "revid": 1381722865,
+      "revision_timestamp": "2026-10-24T10:32:17Z",
+      "note": "JDM hatchback S13 fastback sourced from Wikipedia."
+    },
+    {
+      "frs_id": "FRS-V-0026",
+      "title": "Nissan Skyline",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "pageid": 912205,
+      "revid": 1390077142,
+      "revision_timestamp": "2026-12-07T09:42:05Z",
+      "note": "JDM RB26DETT ATTESA AWD GT-R generations sourced from Wikipedia."
+    },
+    {
+      "frs_id": "FRS-V-0027",
+      "title": "Nissan GT-R",
+      "url": "https://en.wikipedia.org/wiki/Nissan_GT-R",
+      "pageid": 9590148,
+      "revid": 1389107025,
+      "revision_timestamp": "2026-12-01T21:30:55Z"
+    },
+    {
+      "frs_id": "FRS-V-0028",
+      "title": "Nissan 300ZX",
+      "url": "https://en.wikipedia.org/wiki/Nissan_300ZX",
+      "pageid": 893531,
+      "revid": 1386973134,
+      "revision_timestamp": "2026-11-21T20:00:45Z"
+    },
+    {
+      "frs_id": "FRS-V-0029",
+      "title": "Nissan 350Z",
+      "url": "https://en.wikipedia.org/wiki/Nissan_350Z",
+      "pageid": 892133,
+      "revid": 1388881313,
+      "revision_timestamp": "2026-11-30T17:58:55Z"
+    },
+    {
+      "frs_id": "FRS-V-0030",
+      "title": "Nissan 370Z",
+      "url": "https://en.wikipedia.org/wiki/Nissan_370Z",
+      "pageid": 11969647,
+      "revid": 1389108411,
+      "revision_timestamp": "2026-12-01T21:40:52Z"
+    },
+    {
+      "frs_id": "FRS-V-0031",
+      "title": "Nissan Z (RZ34)",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Z_%28RZ34%29",
+      "pageid": 63300401,
+      "revid": 1388881205,
+      "revision_timestamp": "2026-11-30T17:58:04Z"
+    },
+    {
+      "frs_id": "FRS-V-0040",
+      "title": "Toyota AE86",
+      "url": "https://en.wikipedia.org/wiki/Toyota_AE86",
+      "pageid": 644571,
+      "revid": 1376143573,
+      "revision_timestamp": "2026-09-22T09:09:45Z"
+    },
+    {
+      "frs_id": "FRS-V-0041",
+      "title": "Toyota GR Corolla",
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Corolla",
+      "pageid": 69639225,
+      "revid": 1389122297,
+      "revision_timestamp": "2026-12-01T22:55:15Z"
+    },
+    {
+      "frs_id": "FRS-V-0042",
+      "title": "Toyota 86",
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "pageid": 33924745,
+      "revid": 1386574257,
+      "revision_timestamp": "2026-11-19T05:56:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0043",
+      "title": "Toyota 86",
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "pageid": 33924745,
+      "revid": 1386574257,
+      "revision_timestamp": "2026-11-19T05:56:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0044",
+      "title": "Toyota Supra",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Supra",
+      "pageid": 436580,
+      "revid": 1388826298,
+      "revision_timestamp": "2026-11-30T08:24:38Z"
+    },
+    {
+      "frs_id": "FRS-V-0045",
+      "title": "Toyota MR2",
+      "url": "https://en.wikipedia.org/wiki/Toyota_MR2",
+      "pageid": 658553,
+      "revid": 1389601225,
+      "revision_timestamp": "2026-12-04T17:41:20Z"
+    },
+    {
+      "frs_id": "FRS-V-0047",
+      "title": "Toyota Chaser",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Chaser",
+      "pageid": 1324122,
+      "revid": 1386514420,
+      "revision_timestamp": "2026-11-18T23:48:43Z",
+      "note": "JDM 1JZ-GTE sport sedan sourced from Wikipedia."
+    },
+    {
+      "frs_id": "FRS-V-0054",
+      "title": "Toyota 86",
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "pageid": 33924745,
+      "revid": 1386574257,
+      "revision_timestamp": "2026-11-19T05:56:24Z",
+      "note": "Listed under Scion in shop taxonomy even though NHTSA places it under Toyota."
+    },
+    {
+      "frs_id": "FRS-V-0059",
+      "title": "Honda Civic",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic",
+      "pageid": 363413,
+      "revid": 1389078961,
+      "revision_timestamp": "2026-12-01T18:05:32Z",
+      "note": "Promoted factory sport Civic; manual-only across every generation."
+    },
+    {
+      "frs_id": "FRS-V-0060",
+      "title": "Honda Civic Type R",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "pageid": 12830227,
+      "revid": 1385997020,
+      "revision_timestamp": "2026-11-16T08:42:30Z",
+      "note": "Promoted Brembo/widebody/K20C1 track trim; includes JDM EK9 lineage via Wikipedia."
+    },
+    {
+      "frs_id": "FRS-V-0061",
+      "title": "Honda CR-X",
+      "url": "https://en.wikipedia.org/wiki/Honda_CR-X",
+      "pageid": 303478,
+      "revid": 1379360885,
+      "revision_timestamp": "2026-10-09T14:06:07Z"
+    },
+    {
+      "frs_id": "FRS-V-0063",
+      "title": "Honda S2000",
+      "url": "https://en.wikipedia.org/wiki/Honda_S2000",
+      "pageid": 667665,
+      "revid": 1389511048,
+      "revision_timestamp": "2026-12-04T03:24:39Z"
+    },
+    {
+      "frs_id": "FRS-V-0069",
+      "title": "Honda Integra",
+      "url": "https://en.wikipedia.org/wiki/Honda_Integra",
+      "pageid": 306140,
+      "revid": 1388438445,
+      "revision_timestamp": "2026-11-28T05:24:29Z"
+    },
+    {
+      "frs_id": "FRS-V-0070",
+      "title": "Honda Integra",
+      "url": "https://en.wikipedia.org/wiki/Honda_Integra",
+      "pageid": 306140,
+      "revid": 1388438445,
+      "revision_timestamp": "2026-11-28T05:24:29Z",
+      "note": "Promoted factory 5-lug B18C5 Type R model."
+    },
+    {
+      "frs_id": "FRS-V-0074",
+      "title": "Honda NSX",
+      "url": "https://en.wikipedia.org/wiki/Honda_NSX",
+      "pageid": 677927,
+      "revid": 1386722286,
+      "revision_timestamp": "2026-11-20T04:50:21Z"
+    },
+    {
+      "frs_id": "FRS-V-0075",
+      "title": "Mitsubishi Lancer Evolution",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+      "pageid": 531516,
+      "revid": 1385286006,
+      "revision_timestamp": "2026-11-12T17:04:21Z",
+      "note": "Colloquial name Evo; NHTSA calls it Lancer Evolution. Evo VIII/IX/X generations stay searchable without splitting the 3-level tree."
+    },
+    {
+      "frs_id": "FRS-V-0077",
+      "title": "Mitsubishi Eclipse",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Eclipse",
+      "pageid": 570605,
+      "revid": 1388346874,
+      "revision_timestamp": "2026-11-27T19:28:41Z"
+    },
+    {
+      "frs_id": "FRS-V-0078",
+      "title": "Mitsubishi 3000GT",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_3000GT",
+      "pageid": 570664,
+      "revid": 1381364010,
+      "revision_timestamp": "2026-10-21T22:52:26Z"
+    },
+    {
+      "frs_id": "FRS-V-0090",
+      "title": "Ford Mustang",
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang",
+      "pageid": 105908,
+      "revid": 1381959353,
+      "revision_timestamp": "2026-10-25T20:39:17Z"
+    },
+    {
+      "frs_id": "FRS-V-0096",
+      "title": "Ford Focus",
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus",
+      "pageid": 286378,
+      "revid": 1389248260,
+      "revision_timestamp": "2026-12-02T16:53:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0103",
+      "title": "Chevrolet Camaro",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro",
+      "pageid": 234492,
+      "revid": 1390025107,
+      "revision_timestamp": "2026-12-07T02:40:15Z"
+    },
+    {
+      "frs_id": "FRS-V-0105",
+      "title": "Chevrolet Corvette",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette",
+      "pageid": 221005,
+      "revid": 1389685705,
+      "revision_timestamp": "2026-12-05T02:29:45Z"
+    },
+    {
+      "frs_id": "FRS-V-0123",
+      "title": "Volkswagen Golf",
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf",
+      "pageid": 182188,
+      "revid": 1386574573,
+      "revision_timestamp": "2026-11-19T05:58:23Z"
+    },
+    {
+      "frs_id": "FRS-V-0126",
+      "title": "BMW 3 Series",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series",
+      "pageid": 537262,
+      "revid": 1385065921,
+      "revision_timestamp": "2026-11-11T18:16:15Z",
+      "note": "Groups NHTSA's fragmented engine-code rows (325i, 328i, 335i, M340i) under 3 Series while keeping M3 promoted."
+    },
+    {
+      "frs_id": "FRS-V-0127",
+      "title": "BMW M3",
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "pageid": 965751,
+      "revid": 1386574878,
+      "revision_timestamp": "2026-11-19T06:00:20Z"
+    },
+    {
+      "frs_id": "FRS-V-0140",
+      "title": "Porsche 911",
+      "url": "https://en.wikipedia.org/wiki/Porsche_911",
+      "pageid": 48345830,
+      "revid": 1384238400,
+      "revision_timestamp": "2026-11-07T07:42:24Z"
     }
   ]
 }
