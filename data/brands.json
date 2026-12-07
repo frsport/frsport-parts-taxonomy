@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 80,
+  "brand_count": 81,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -1304,6 +1304,21 @@
       ],
       "sub_brands": [],
       "notes": "Italian motorsport roll cages, seats, harnesses, and race hardware."
+    },
+    {
+      "id": "FRS-B-0081",
+      "name": "Isuzu",
+      "official_name": "Isuzu Motors Limited",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Isuzu OEM",
+        "Isuzu Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese commercial truck, diesel engine, and classic 4x4/SUV manufacturer."
     }
   ]
 }

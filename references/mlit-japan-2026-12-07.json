@@ -2763,26 +2763,16 @@
       "make_jp": "TMT",
       "model_jp": "ハイラックス",
       "kata_shiki": [
-        "3DF-GUN226"
-      ],
-      "engines": [
-        "1GD"
-      ],
-      "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/002009145.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/002009146.xlsx"
-      ]
-    },
-    {
-      "make_jp": "TMT",
-      "model_jp": "ハイラックス*",
-      "kata_shiki": [
+        "3DF-GUN226",
         "3DF-GUN125"
       ],
       "engines": [
+        "1GD",
         "2GD"
       ],
       "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/002009145.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/002009146.xlsx",
         "https://www.mlit.go.jp/jidosha/content/9.1_2023_LD_D_kamotsu_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/9.2_2023_LD_D_kamotsu_JC08.xlsx"
       ]
@@ -2805,20 +2795,38 @@
       "model_jp": "エルフミオ",
       "kata_shiki": [
         "3DF-NHR87AF",
-        "3DF-NHS87AF",
+        "3DF-NHS87AF"
+      ],
+      "engines": [
+        "RZ4E"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/001466808.xlsx",
+        "https://www.mlit.go.jp/common/000234388.xlsx"
+      ]
+    },
+    {
+      "make_jp": "いすゞ",
+      "model_jp": "コモ",
+      "kata_shiki": [
+        "3BF-JVR2E26",
+        "3BF-JCS4E26",
+        "3BF-JCS8E26",
         "3DF-JVN2E26",
         "3DF-JCN4E26",
         "3DF-JVN6E26",
         "3DF-JCN8E26"
       ],
       "engines": [
-        "RZ4E",
+        "QR20",
+        "QR25",
         "4N16"
       ],
       "source_urls": [
+        "https://www.mlit.go.jp/common/001443577.xlsx",
+        "https://www.mlit.go.jp/common/000234360.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001466808.xlsx",
-        "https://www.mlit.go.jp/common/000234388.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986990.xlsx"
+        "https://www.mlit.go.jp/common/000234388.xlsx"
       ]
     },
     {
@@ -4602,8 +4610,7 @@
       "make_jp": "アバルト",
       "model_jp": "595、595C",
       "kata_shiki": [
-        "ABA-31214T",
-        "CBA-NF2EK"
+        "ABA-31214T"
       ],
       "engines": [
         "312B3"
@@ -4621,6 +4628,17 @@
       "engines": [
         "312A3"
       ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "アバルト",
+      "model_jp": "Abarth 124 Spider",
+      "kata_shiki": [
+        "CBA-NF2EK"
+      ],
+      "engines": [],
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
@@ -5018,9 +5036,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001247665.xlsx",
-        "https://www.mlit.go.jp/common/000234311.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
       ]
     },
     {
@@ -5036,9 +5054,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001247665.xlsx",
-        "https://www.mlit.go.jp/common/000234311.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
       ]
     },
     {
@@ -5085,9 +5103,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001247665.xlsx",
-        "https://www.mlit.go.jp/common/000234311.xlsx",
         "https://www.mlit.go.jp/common/001421211.xlsx",
-        "https://www.mlit.go.jp/common/000234374.xlsx"
+        "https://www.mlit.go.jp/common/000234374.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
       ]
     },
     {
@@ -5121,7 +5139,7 @@
         "https://www.mlit.go.jp/common/001247666.xlsx",
         "https://www.mlit.go.jp/common/000234245.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5130,18 +5148,11 @@
       "kata_shiki": [
         "3BA-JB74W",
         "3BA-JC74W",
-        "6AA-ZWR90C",
-        "6AA-ZWR95C",
-        "3BA-JB64W",
-        "6BA-MZRA90C",
-        "6BA-MZRA95C"
+        "3BA-JB64W"
       ],
       "engines": [
         "K15B",
-        "2ZR -1VM",
-        "2ZR -1VM-1WM",
-        "R06A",
-        "M20A"
+        "R06A"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001247666.xlsx",
@@ -5178,7 +5189,7 @@
         "https://www.mlit.go.jp/common/001247666.xlsx",
         "https://www.mlit.go.jp/common/000234245.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5196,9 +5207,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001247665.xlsx",
-        "https://www.mlit.go.jp/common/000234311.xlsx",
         "https://www.mlit.go.jp/common/001421211.xlsx",
-        "https://www.mlit.go.jp/common/000234374.xlsx"
+        "https://www.mlit.go.jp/common/000234374.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
       ]
     },
     {
@@ -5221,7 +5232,7 @@
         "https://www.mlit.go.jp/common/001247666.xlsx",
         "https://www.mlit.go.jp/common/000234245.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5237,9 +5248,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001247665.xlsx",
-        "https://www.mlit.go.jp/common/000234311.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
       ]
     },
     {
@@ -5261,6 +5272,26 @@
     },
     {
       "make_jp": "スズキ",
+      "model_jp": "ランディ",
+      "kata_shiki": [
+        "6AA-ZWR90C",
+        "6AA-ZWR95C",
+        "6BA-MZRA90C",
+        "6BA-MZRA95C"
+      ],
+      "engines": [
+        "2ZR -1VM",
+        "2ZR -1VM-1WM",
+        "M20A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001247666.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スズキ",
       "model_jp": "ワゴンR",
       "kata_shiki": [
         "5AA-MH95S",
@@ -5274,9 +5305,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001247665.xlsx",
-        "https://www.mlit.go.jp/common/000234311.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
       ]
     },
     {
@@ -5292,9 +5323,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001247665.xlsx",
-        "https://www.mlit.go.jp/common/000234311.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
       ]
     },
     {
@@ -5329,7 +5360,7 @@
         "https://www.mlit.go.jp/common/001246557.xlsx",
         "https://www.mlit.go.jp/common/000234247.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5375,7 +5406,7 @@
         "https://www.mlit.go.jp/common/001246557.xlsx",
         "https://www.mlit.go.jp/common/000234247.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5394,7 +5425,117 @@
         "https://www.mlit.go.jp/common/001246557.xlsx",
         "https://www.mlit.go.jp/common/000234247.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スバル",
+      "model_jp": "サンバー",
+      "kata_shiki": [
+        "3BD-S700B",
+        "3BD-S710B",
+        "5BD-S700B",
+        "5BD-S710B",
+        "3BD-S321B",
+        "3BD-S331B",
+        "5BD-S321B",
+        "5BD-S331B"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365466.xlsx",
+        "https://www.mlit.go.jp/common/000234387.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スバル",
+      "model_jp": "サンバーオープンデッキ",
+      "kata_shiki": [
+        "3BD-S321Q",
+        "3BD-S331Q"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.4_2023_LD_G_kei_kamotsu_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スバル",
+      "model_jp": "サンバートラック",
+      "kata_shiki": [
+        "3BD-S500J",
+        "3BD-S510J"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365466.xlsx",
+        "https://www.mlit.go.jp/common/000234387.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スバル",
+      "model_jp": "シフォン",
+      "kata_shiki": [
+        "5BA-LA650F",
+        "5BA-LA660F",
+        "6BA-LA650F",
+        "6BA-LA660F"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/000234316.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スバル",
+      "model_jp": "ジャスティ",
+      "kata_shiki": [
+        "5BA-M900F",
+        "5BA-M910F"
+      ],
+      "engines": [
+        "1KR"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001246557.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スバル",
+      "model_jp": "ステラ",
+      "kata_shiki": [
+        "5BA-LA150F",
+        "5BA-LA160F",
+        "5BA-LA850F",
+        "5BA-LA860F"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/000234316.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
       ]
     },
     {
@@ -5417,7 +5558,24 @@
         "https://www.mlit.go.jp/common/001246557.xlsx",
         "https://www.mlit.go.jp/common/000234247.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スバル",
+      "model_jp": "プレオ プラス",
+      "kata_shiki": [
+        "5BA-LA350F",
+        "5BA-LA360F"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/000234316.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
       ]
     },
     {
@@ -5425,22 +5583,33 @@
       "model_jp": "レガシィ",
       "kata_shiki": [
         "4BA-BT5",
-        "5BA-M900F",
-        "5BA-M910F",
-        "5BA-A201F",
         "4BA-BS9"
       ],
       "engines": [
         "CB18",
-        "1KR",
-        "WA",
         "FB25"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001246557.xlsx",
         "https://www.mlit.go.jp/common/000234247.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "スバル",
+      "model_jp": "レックス",
+      "kata_shiki": [
+        "5BA-A201F"
+      ],
+      "engines": [
+        "WA"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001246557.xlsx",
+        "https://www.mlit.go.jp/common/000234247.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5450,20 +5619,18 @@
         "3BA-VN5",
         "4BA-VN5",
         "5BA-VNH",
-        "5AA-VNF",
-        "5BA-A201F"
+        "5AA-VNF"
       ],
       "engines": [
         "CB18",
         "FA24",
-        "FB25-MC2",
-        "WA"
+        "FB25-MC2"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001246557.xlsx",
         "https://www.mlit.go.jp/common/000234247.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5497,9 +5664,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001361208.xlsx",
-        "https://www.mlit.go.jp/common/000234376.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx"
       ]
     },
     {
@@ -5514,9 +5681,26 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001361208.xlsx",
-        "https://www.mlit.go.jp/common/000234376.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ダイハツ",
+      "model_jp": "アルティス",
+      "kata_shiki": [
+        "6AA-AXVH70N",
+        "6AA-AXVH75N"
+      ],
+      "engines": [
+        "A25A (内燃機関) 3NM (電動機)",
+        "A25A (内燃機関) 3NM (電動機) 1MM (電動機)",
+        "A25A(内燃機関) 3NM(電動機) 1MM(電動機)"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
       ]
     },
     {
@@ -5529,7 +5713,6 @@
         "KF"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
@@ -5546,8 +5729,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001251620.xlsx",
         "https://www.mlit.go.jp/common/000234318.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -5563,8 +5746,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001251620.xlsx",
         "https://www.mlit.go.jp/common/000234318.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -5582,7 +5765,7 @@
         "https://www.mlit.go.jp/common/001259613.xlsx",
         "https://www.mlit.go.jp/common/001130179.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5599,9 +5782,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001361208.xlsx",
-        "https://www.mlit.go.jp/common/000234376.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx"
       ]
     },
     {
@@ -5616,9 +5799,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001361208.xlsx",
-        "https://www.mlit.go.jp/common/000234376.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx"
       ]
     },
     {
@@ -5633,9 +5816,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001361208.xlsx",
-        "https://www.mlit.go.jp/common/000234376.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx"
       ]
     },
     {
@@ -5643,15 +5826,10 @@
       "model_jp": "ブーン",
       "kata_shiki": [
         "5BA-M700S",
-        "5BA-M710S",
-        "6AA-AXVH70N",
-        "6AA-AXVH75N"
+        "5BA-M710S"
       ],
       "engines": [
-        "1KR",
-        "A25A (内燃機関) 3NM (電動機)",
-        "A25A (内燃機関) 3NM (電動機) 1MM (電動機)",
-        "A25A(内燃機関) 3NM(電動機) 1MM(電動機)"
+        "1KR"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
@@ -5671,8 +5849,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001251620.xlsx",
         "https://www.mlit.go.jp/common/000234318.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -5707,8 +5885,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001251620.xlsx",
         "https://www.mlit.go.jp/common/000234318.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -5724,8 +5902,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001251620.xlsx",
         "https://www.mlit.go.jp/common/000234318.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -5745,7 +5923,22 @@
         "https://www.mlit.go.jp/common/001259613.xlsx",
         "https://www.mlit.go.jp/common/001130179.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "86",
+      "kata_shiki": [
+        "4BA-ZN6"
+      ],
+      "engines": [
+        "FA20"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001287184.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -5770,13 +5963,26 @@
       "model_jp": "GR ヤリス",
       "kata_shiki": [
         "4BA-GXPA16",
-        "5BA-MXPA12",
-        "4BA-ZN6"
+        "5BA-MXPA12"
       ],
       "engines": [
         "G16E",
-        "M15A",
-        "FA20"
+        "M15A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001287184.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "GR86",
+      "kata_shiki": [
+        "3BA-ZN8"
+      ],
+      "engines": [
+        "FA24"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001287184.xlsx",
@@ -5788,12 +5994,10 @@
       "make_jp": "トヨタ",
       "model_jp": "GRカローラ",
       "kata_shiki": [
-        "4BA-GZEA14H",
-        "3BA-ZN8"
+        "4BA-GZEA14H"
       ],
       "engines": [
-        "G16E",
-        "FA24"
+        "G16E"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001287184.xlsx",
@@ -5838,8 +6042,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001287184.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
       ]
     },
     {
@@ -5890,18 +6094,12 @@
         "6AA-AAHH40W",
         "6AA-AAHH45W",
         "3BA-AGH40W",
-        "3BA-AGH45W",
-        "5BA-M900A",
-        "4BA-M900A",
-        "5BA-M910A",
-        "4BA-ZN6"
+        "3BA-AGH45W"
       ],
       "engines": [
         "A25A (内燃機関) 5NM (電動機)",
         "A25A (内燃機関) 5NM (電動機) 4NM (電動機)",
-        "2AR",
-        "1KR",
-        "FA20"
+        "2AR"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001287184.xlsx",
@@ -5960,7 +6158,6 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
       ]
@@ -5988,17 +6185,11 @@
       "kata_shiki": [
         "6AA-ZWE219W",
         "6AA-ZWE215W",
-        "5AA-A202A",
-        "5BA-A201A",
-        "3BA-A210A",
         "5BA-MZEA17W"
       ],
       "engines": [
         "2ZR (内燃機関) 1VM (電動機)",
         "2ZR (内燃機関) 1VM (電動機) 1WM (電動機)",
-        "WA-E1A",
-        "WA",
-        "1KR",
         "M15A"
       ],
       "source_urls": [
@@ -6014,18 +6205,15 @@
         "6AA-NKE165G",
         "5BA-NRE161G",
         "3BA-NZE161G",
-        "3BA-NZE164G",
-        "5BA-M900A"
+        "3BA-NZE164G"
       ],
       "engines": [
         "1NZ (内燃機関) 1LM (電動機)",
         "2NR",
-        "1NZ",
-        "1KR"
+        "1NZ"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
       ]
@@ -6101,29 +6289,59 @@
     },
     {
       "make_jp": "トヨタ",
+      "model_jp": "コペン",
+      "kata_shiki": [
+        "3BA-LA400A"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
       "model_jp": "シエンタ",
       "kata_shiki": [
         "6AA-MXPL10G",
         "6AA-MXPL12G",
         "6AA-MXPL15G",
         "5BA-MXPC10G",
-        "5BA-MXPC12G",
-        "5AA-A202A",
-        "5BA-A201A",
-        "3BA-A210A"
+        "5BA-MXPC12G"
       ],
       "engines": [
         "M15A (内燃機関) 1NM (電動機)",
         "M15A (内燃機関) 1NM (電動機) 1MM (電動機)",
-        "M15A",
-        "WA-E1A",
-        "WA",
-        "1KR"
+        "M15A"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001287184.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "スープラ",
+      "kata_shiki": [
+        "3BA-DB86",
+        "3BA-DB26",
+        "3BA-DB82",
+        "3BA-DB22",
+        "3BA-DB42",
+        "3BA-DB06",
+        "3BA-DB02"
+      ],
+      "engines": [
+        "B48B20B",
+        "B58B30C",
+        "B58B30B"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001291710.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -6140,6 +6358,41 @@
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "タウンエース",
+      "kata_shiki": [
+        "5BF-S403M",
+        "5BF-S413M",
+        "5BF-S403U",
+        "5BF-S413U"
+      ],
+      "engines": [
+        "2NR"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001263465.xlsx",
+        "https://www.mlit.go.jp/common/000234363.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986979.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986983.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "ダイナ",
+      "kata_shiki": [
+        "3BF-TRY230"
+      ],
+      "engines": [
+        "1TR"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001263465.xlsx",
+        "https://www.mlit.go.jp/common/000234363.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986979.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986983.xlsx"
       ]
     },
     {
@@ -6181,9 +6434,9 @@
         "3BF-TRH221K",
         "3BF-TRH216K",
         "3BF-TRH226K",
-        "3BF-TRY230",
         "3DF-GDH201V",
-        "3DF-GDH201K"
+        "3DF-GDH201K",
+        "3DF-GDH211K"
       ],
       "engines": [
         "2TR",
@@ -6220,6 +6473,105 @@
     },
     {
       "make_jp": "トヨタ",
+      "model_jp": "ピクシス エポック",
+      "kata_shiki": [
+        "5BA-LA350A",
+        "5BA-LA360A"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001251616.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "ピクシス バン",
+      "kata_shiki": [
+        "3BD-S700M",
+        "3BD-S710M",
+        "5BD-S700M",
+        "5BD-S710M"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365467.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "ピクシスエポック",
+      "kata_shiki": [
+        "5BA-LA350A",
+        "5BA-LA360A"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/000234321.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "ピクシスト トラック",
+      "kata_shiki": [
+        "3BD-S500U",
+        "3BD-S510U"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365467.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "ピクシストラック",
+      "kata_shiki": [
+        "3BD-S500U",
+        "3BD-S510U"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/001342879.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.4_2023_LD_G_kei_kamotsu_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
+      "model_jp": "ピクシスバン",
+      "kata_shiki": [
+        "3BD-S700M",
+        "5BD-S700M",
+        "3BD-S710M",
+        "5BD-S710M"
+      ],
+      "engines": [
+        "KF"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/001342879.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.4_2023_LD_G_kei_kamotsu_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
       "model_jp": "プリウス",
       "kata_shiki": [
         "6AA-ZVW60",
@@ -6246,16 +6598,11 @@
         "6AE-NHP160V",
         "5BE-NCP160V",
         "3BE-NCP165V",
-        "5BF-S403M",
-        "5BF-S413M",
-        "5BE-NSP160V",
-        "5BF-S403U",
-        "5BF-S413U"
+        "5BE-NSP160V"
       ],
       "engines": [
         "1NZ (内燃機関) 1LM (電動機)",
         "1NZ",
-        "2NR",
         "1NR"
       ],
       "source_urls": [
@@ -6312,6 +6659,26 @@
     },
     {
       "make_jp": "トヨタ",
+      "model_jp": "ライズ",
+      "kata_shiki": [
+        "5AA-A202A",
+        "5BA-A201A",
+        "3BA-A210A"
+      ],
+      "engines": [
+        "WA-E1A",
+        "WA",
+        "1KR"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001287184.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
       "model_jp": "ランドクルーザー",
       "kata_shiki": [
         "5AA-VJH300W",
@@ -6354,21 +6721,37 @@
     },
     {
       "make_jp": "トヨタ",
+      "model_jp": "ルーミー",
+      "kata_shiki": [
+        "5BA-M900A",
+        "4BA-M900A",
+        "5BA-M910A"
+      ],
+      "engines": [
+        "1KR"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001287184.xlsx",
+        "https://www.mlit.go.jp/common/001130189.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "トヨタ",
       "model_jp": "ヴェルファイア",
       "kata_shiki": [
         "6AA-AAHH40W",
         "6AA-AAHH45W",
         "5BA-TAHA40W",
         "5BA-TAHA45W",
-        "3BA-AGH45W",
-        "4BA-ZN6"
+        "3BA-AGH45W"
       ],
       "engines": [
         "A25A (内燃機関) 5NM (電動機)",
         "A25A (内燃機関) 5NM (電動機) 4NM (電動機)",
         "T24A",
-        "2AR",
-        "FA20"
+        "2AR"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001287184.xlsx",
@@ -6418,6 +6801,28 @@
     },
     {
       "make_jp": "ニッサン",
+      "model_jp": "DAYZ",
+      "kata_shiki": [
+        "5AA-B44W",
+        "5BA-B43W",
+        "4AA-B45W",
+        "5BA-B46W",
+        "5AA-B47W",
+        "4AA-B48W"
+      ],
+      "engines": [
+        "BR06-SM21",
+        "BR06"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001282540.xlsx",
+        "https://www.mlit.go.jp/common/000234323.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ニッサン",
       "model_jp": "GT-R",
       "kata_shiki": [
         "4BA-R35"
@@ -6427,6 +6832,49 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ニッサン",
+      "model_jp": "NT100 クリッパー",
+      "kata_shiki": [
+        "3BD-DR16T"
+      ],
+      "engines": [
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.4_2023_LD_G_kei_kamotsu_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ニッサン",
+      "model_jp": "NV100 クリッパー",
+      "kata_shiki": [
+        "5BD-DR17V",
+        "3BD-DR17V"
+      ],
+      "engines": [
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.4_2023_LD_G_kei_kamotsu_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ニッサン",
+      "model_jp": "NV100 クリッパーリオ",
+      "kata_shiki": [
+        "3BA-DR17W"
+      ],
+      "engines": [
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
       ]
     },
     {
@@ -6474,6 +6922,46 @@
         "https://www.mlit.go.jp/jidosha/content/Gcommercial_normal_nissan_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986979.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986983.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ニッサン",
+      "model_jp": "ROOX",
+      "kata_shiki": [
+        "5AA-B44A",
+        "4AA-B45A",
+        "5AA-B47A",
+        "4AA-B48A",
+        "5BA-BB1A",
+        "4BA-BB2A",
+        "3BA-BB2A",
+        "5BA-BB5A",
+        "4BA-BB6A",
+        "3BA-BB6A"
+      ],
+      "engines": [
+        "BR06-SM21",
+        "BR06"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001282540.xlsx",
+        "https://www.mlit.go.jp/common/000234323.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ニッサン",
+      "model_jp": "アトラス",
+      "kata_shiki": [
+        "3DF-AHR87AF",
+        "3DF-AHS87AF"
+      ],
+      "engines": [
+        "RZ4E"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/000234391.xlsx"
       ]
     },
     {
@@ -6541,26 +7029,60 @@
         "3BF-VR2E26",
         "3BF-CS4E26",
         "3BF-CS8E26",
-        "3DF-CN4E26",
         "3DF-VN2E26",
+        "3DF-CN4E26",
         "3DF-VN6E26",
         "3DF-CN8E26",
-        "3DF-AHR87AF",
-        "3DF-AHS87AF",
         "3BF-DS4E26",
         "3BF-DS8E26"
       ],
       "engines": [
         "QR25",
         "QR20",
-        "4N16",
-        "RZ4E"
+        "4N16"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/GLDnormal_nissan_WLTC.xlsx",
         "https://www.mlit.go.jp/common/001417585.xlsx",
         "https://www.mlit.go.jp/jidosha/content/Gcommercial_normal_nissan_jc08.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001462532.xlsx"
+        "https://www.mlit.go.jp/common/000234391.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ニッサン",
+      "model_jp": "クリッパー",
+      "kata_shiki": [
+        "3BD-DR16T",
+        "5BD-DR18V",
+        "3BD-DR18V",
+        "3BD-DR17V",
+        "5BD-DR17V",
+        "3BD-DA16T"
+      ],
+      "engines": [
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001425660.xlsx",
+        "https://www.mlit.go.jp/common/000234378.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+      ]
+    },
+    {
+      "make_jp": "ニッサン",
+      "model_jp": "クリッパーリオ",
+      "kata_shiki": [
+        "3BA-DR18W",
+        "3BA-DR17W"
+      ],
+      "engines": [
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001282540.xlsx",
+        "https://www.mlit.go.jp/common/000234323.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
       ]
     },
     {
@@ -6634,7 +7156,7 @@
         "https://www.mlit.go.jp/jidosha/content/GLDnormal_nissan_WLTC.xlsx",
         "https://www.mlit.go.jp/common/000234253.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -6652,7 +7174,7 @@
         "https://www.mlit.go.jp/jidosha/content/GLDnormal_nissan_WLTC.xlsx",
         "https://www.mlit.go.jp/common/000234253.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -6845,9 +7367,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -6906,9 +7428,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -6922,7 +7444,6 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
@@ -6954,9 +7475,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -6970,7 +7491,6 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
@@ -6999,7 +7519,6 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
@@ -7073,9 +7592,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -7117,9 +7636,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -7160,9 +7679,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -7177,9 +7696,9 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -7224,7 +7743,6 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001315171.xlsx",
-        "https://www.mlit.go.jp/common/000234288.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
@@ -7276,20 +7794,20 @@
       "make_jp": "プジョー",
       "model_jp": "2008",
       "kata_shiki": [
+        "3DA-P24YH01",
         "5BA-P24HN05",
-        "5AA-P24HN09",
-        "3DA-P24YH01"
+        "5AA-P24HN09"
       ],
       "engines": [
+        "YH01",
         "HN05",
-        "HN09 - ZA03",
-        "YH01"
+        "HN09 - ZA03"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001282543.xlsx",
-        "https://www.mlit.go.jp/common/000234291.xlsx",
         "https://www.mlit.go.jp/common/001282542.xlsx",
-        "https://www.mlit.go.jp/common/001136820.xlsx"
+        "https://www.mlit.go.jp/common/001136820.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
     },
     {
@@ -7304,10 +7822,10 @@
         "HN09 - ZA03"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001282543.xlsx",
-        "https://www.mlit.go.jp/common/000234291.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
@@ -7324,33 +7842,32 @@
         "AH01"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001282543.xlsx",
-        "https://www.mlit.go.jp/common/000234291.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
       "make_jp": "プジョー",
       "model_jp": "308",
       "kata_shiki": [
-        "5AA-P51HN09",
-        "5AA-P5HN09",
         "3DA-P51YH01",
         "3DA-P52YH01",
+        "5AA-P51HN09",
         "5BA-P51HN05",
         "5BA-P52HN05"
       ],
       "engines": [
-        "HN09 - ZA03",
         "YH01",
+        "HN09 - ZA03",
         "HN05"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001282543.xlsx",
-        "https://www.mlit.go.jp/common/000234291.xlsx",
         "https://www.mlit.go.jp/common/001282542.xlsx",
-        "https://www.mlit.go.jp/common/001136820.xlsx"
+        "https://www.mlit.go.jp/common/001136820.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
     },
     {
@@ -7358,38 +7875,35 @@
       "model_jp": "408",
       "kata_shiki": [
         "3BA-P54HN05",
-        "5AA-P54HN09",
-        "5AA-P5HN09"
+        "5AA-P54HN09"
       ],
       "engines": [
         "HN05",
         "HN09 - ZA03"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001282543.xlsx",
-        "https://www.mlit.go.jp/common/000234291.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
       "make_jp": "プジョー",
       "model_jp": "5008",
       "kata_shiki": [
-        "5AA-P74HN09",
         "5BA-P875G06",
         "3DA-P87AH01"
       ],
       "engines": [
-        "HN09 - ZA03",
         "5G06",
         "AH01"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001282543.xlsx",
-        "https://www.mlit.go.jp/common/000234291.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/4.3_2023_LD_D_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/4.4_2023_LD_D_import_JC08.xlsx"
       ]
     },
     {
@@ -7455,10 +7969,10 @@
         "282-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
@@ -7509,7 +8023,6 @@
         "282-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
@@ -7581,7 +8094,6 @@
         "254-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
@@ -7596,7 +8108,6 @@
         "254-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
@@ -7611,7 +8122,6 @@
         "254-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -7626,7 +8136,6 @@
         "254-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
@@ -7663,32 +8172,16 @@
       "make_jp": "ベンツ",
       "model_jp": "CLA180",
       "kata_shiki": [
-        "5AA-178342",
         "5AA-118384M",
         "5BA-118384M"
       ],
       "engines": [
-        "252-EM0046",
         "282-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
-      ]
-    },
-    {
-      "make_jp": "ベンツ",
-      "model_jp": "CLA180 SB",
-      "kata_shiki": [
-        "5AA-178642"
-      ],
-      "engines": [
-        "252-EM0046"
-      ],
-      "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
@@ -7719,32 +8212,6 @@
     },
     {
       "make_jp": "ベンツ",
-      "model_jp": "CLA220",
-      "kata_shiki": [
-        "5AA-178346"
-      ],
-      "engines": [
-        "252-EM0046"
-      ],
-      "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx"
-      ]
-    },
-    {
-      "make_jp": "ベンツ",
-      "model_jp": "CLA220 SB",
-      "kata_shiki": [
-        "5AA-178646"
-      ],
-      "engines": [
-        "252-EM0046"
-      ],
-      "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx"
-      ]
-    },
-    {
-      "make_jp": "ベンツ",
       "model_jp": "CLA250 4M SB",
       "kata_shiki": [
         "5BA-118647M"
@@ -7764,7 +8231,6 @@
         "254M20-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
     },
@@ -7778,8 +8244,6 @@
         "254M20-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
@@ -7800,8 +8264,8 @@
       "make_jp": "ベンツ",
       "model_jp": "E200",
       "kata_shiki": [
-        "4AA-214050C",
         "4AA-214050",
+        "4AA-214050C",
         "4AA-213077C"
       ],
       "engines": [
@@ -7809,7 +8273,6 @@
         "264-EM0018"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -7853,10 +8316,9 @@
         "264-EM0018"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -7971,7 +8433,6 @@
         "264M20"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -7988,10 +8449,9 @@
         "264M20"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -8067,7 +8527,6 @@
         "282-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8096,10 +8555,9 @@
         "282-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -8303,7 +8761,6 @@
         "176-EM0014"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8319,7 +8776,6 @@
         "260-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8356,22 +8812,20 @@
       "make_jp": "ベンツ",
       "model_jp": "S500 4MATIC",
       "kata_shiki": [
-        "5AA-223164",
-        "5AA-223064",
+        "5AA-223063",
         "5AA-223063N",
         "5AA-223163N",
-        "5AA-223063",
         "5AA-223163"
       ],
       "engines": [
-        "256-EM0024",
-        "256-EM0014"
+        "256-EM0014",
+        "256-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
@@ -8379,15 +8833,12 @@
       "model_jp": "S580 4MATIC",
       "kata_shiki": [
         "4AA-223076",
-        "4AA-223176",
-        "5AA-223177"
+        "4AA-223176"
       ],
       "engines": [
-        "176-EM0024",
-        "177-EM0024"
+        "176-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8434,7 +8885,6 @@
         "260-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8447,7 +8897,6 @@
       ],
       "engines": [],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8456,14 +8905,13 @@
       "make_jp": "ベンツ",
       "model_jp": "メルセデスAMG C43 4M SW",
       "kata_shiki": [
-        "4AA-206287CN",
-        "4AA-206287C"
+        "4AA-206287C",
+        "4AA-206287CN"
       ],
       "engines": [
         "139-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8472,14 +8920,13 @@
       "make_jp": "ベンツ",
       "model_jp": "メルセデスAMG C43 4MATIC",
       "kata_shiki": [
-        "4AA-206087CN",
-        "4AA-206087C"
+        "4AA-206087C",
+        "4AA-206087CN"
       ],
       "engines": [
         "139-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8517,7 +8964,6 @@
         "260-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8533,7 +8979,6 @@
         "260-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8546,7 +8991,6 @@
       ],
       "engines": [],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8559,7 +9003,6 @@
       ],
       "engines": [],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8574,7 +9017,6 @@
         "256-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
       ]
     },
@@ -8588,7 +9030,6 @@
         "256-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
       ]
     },
@@ -8668,7 +9109,6 @@
         "177-EM0024"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8684,7 +9124,6 @@
         "260-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8697,7 +9136,6 @@
       ],
       "engines": [],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8713,7 +9151,6 @@
         "260-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8730,7 +9167,6 @@
         "276M30"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8747,35 +9183,8 @@
         "276M30"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
-      ]
-    },
-    {
-      "make_jp": "ベンツ",
-      "model_jp": "メルセデスAMG GLC53 4M+",
-      "kata_shiki": [
-        "4AA-254674"
-      ],
-      "engines": [
-        "256-EM0024"
-      ],
-      "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx"
-      ]
-    },
-    {
-      "make_jp": "ベンツ",
-      "model_jp": "メルセデスAMG GLC53 4M+ C",
-      "kata_shiki": [
-        "4AA-254374"
-      ],
-      "engines": [
-        "256-EM0024"
-      ],
-      "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx"
       ]
     },
     {
@@ -8790,7 +9199,6 @@
         "256-EM0014"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8807,7 +9215,6 @@
         "256-EM0014"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8823,7 +9230,6 @@
         "256-EM0014"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8838,7 +9244,6 @@
         "139-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
       ]
     },
@@ -8852,7 +9257,6 @@
         "256-EM0014"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8865,7 +9269,6 @@
       ],
       "engines": [],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
       ]
     },
@@ -8877,7 +9280,6 @@
       ],
       "engines": [],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
       ]
     },
@@ -8890,7 +9292,6 @@
       ],
       "engines": [],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -8906,33 +9307,8 @@
         "139-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
-      ]
-    },
-    {
-      "make_jp": "ベンツ",
-      "model_jp": "メルセデス・マイバッハ S580 4M",
-      "kata_shiki": [
-        "5AA-223977"
-      ],
-      "engines": [
-        "177-EM0024"
-      ],
-      "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx"
-      ]
-    },
-    {
-      "make_jp": "ベンツ",
-      "model_jp": "メルセデス・マイバッハ S680 4M",
-      "kata_shiki": [
-        "3BA-223979"
-      ],
-      "engines": [],
-      "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx"
       ]
     },
     {
@@ -8943,7 +9319,6 @@
       ],
       "engines": [],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
       ]
     },
@@ -9011,8 +9386,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001296400.xlsx",
         "https://www.mlit.go.jp/common/000234326.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -9030,8 +9405,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001296400.xlsx",
         "https://www.mlit.go.jp/common/000234326.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -9049,7 +9424,6 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001296400.xlsx",
         "https://www.mlit.go.jp/common/000234326.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
       ]
     },
@@ -9068,8 +9442,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001296400.xlsx",
         "https://www.mlit.go.jp/common/000234326.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -9083,10 +9457,10 @@
         "S07B"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001384289.xlsx",
         "https://www.mlit.go.jp/common/000234380.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.3_2023_LD_G_kei_kamotsu_WLTC.xlsx"
       ]
     },
     {
@@ -9104,8 +9478,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001296400.xlsx",
         "https://www.mlit.go.jp/common/000234326.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -9121,7 +9495,6 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001296400.xlsx",
         "https://www.mlit.go.jp/common/000234326.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
       ]
     },
@@ -9186,7 +9559,7 @@
         "https://www.mlit.go.jp/common/001203735.xlsx",
         "https://www.mlit.go.jp/common/001130182.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -9257,7 +9630,7 @@
         "https://www.mlit.go.jp/common/001203735.xlsx",
         "https://www.mlit.go.jp/common/001130182.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
       ]
     },
     {
@@ -9319,7 +9692,6 @@
         "B420T5-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9335,7 +9707,6 @@
         "B420T-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9354,7 +9725,6 @@
         "B420T5-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9371,7 +9741,6 @@
         "B420T2-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9391,7 +9760,6 @@
         "B420T-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9408,7 +9776,6 @@
         "B420T-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9429,7 +9796,6 @@
         "B420T5-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9450,7 +9816,6 @@
         "B420T-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9471,7 +9836,6 @@
         "B420T-3330"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_volvo_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
@@ -9647,8 +10011,7 @@
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/4.1_2023_LD_D_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/4.2_2023_LD_D_JC08.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/4.1_2023_LD_D_WLTC.xlsx"
       ]
     },
     {
@@ -9666,8 +10029,7 @@
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/4.1_2023_LD_D_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/4.2_2023_LD_D_JC08.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/4.1_2023_LD_D_WLTC.xlsx"
       ]
     },
     {
@@ -9687,8 +10049,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001421212.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
       ]
     },
     {
@@ -9798,7 +10160,7 @@
         "https://www.mlit.go.jp/common/001191059.xlsx",
         "https://www.mlit.go.jp/common/001421212.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986958.xlsx"
       ]
     },
     {
@@ -9849,8 +10211,7 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001421212.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx"
       ]
     },
     {
@@ -9883,6 +10244,193 @@
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "キャロル",
+      "kata_shiki": [
+        "5AA-HB97S",
+        "3BA-HB37S"
+      ],
+      "engines": [
+        "R06D -WA04C",
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365468.xlsx",
+        "https://www.mlit.go.jp/common/000234330.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "スクラム",
+      "kata_shiki": [
+        "3BA-DG18W",
+        "3BD-DG16T",
+        "5BD-DG18V",
+        "3BD-DG18V",
+        "3BA-DG17W",
+        "5BD-DG17V",
+        "3BD-DG17V"
+      ],
+      "engines": [
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365468.xlsx",
+        "https://www.mlit.go.jp/common/000234330.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/common/000234382.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "タイタン",
+      "kata_shiki": [
+        "3DF-LHR87AF",
+        "3DF-LHS87AF"
+      ],
+      "engines": [
+        "RZ4E"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/common/001429625.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "ファミリア バン",
+      "kata_shiki": [
+        "6AE-NHP160M",
+        "5BE-NCP160M",
+        "3BE-NCP165M"
+      ],
+      "engines": [
+        "1NZ (内燃機関) 1LM (電動機)",
+        "1NZ"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001370583.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986979.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.1_2023_LD_G_kamotsu_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "ファミリアバン",
+      "kata_shiki": [
+        "6AE-NHP160M",
+        "5BE-NCP160M",
+        "3BE-NCP165M"
+      ],
+      "engines": [
+        "1NZ (内燃機関) 1LM (電動機)",
+        "1NZ"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001130186.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986983.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/8.2_2023_LD_G_kamotsu_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "フレア",
+      "kata_shiki": [
+        "5AA-MJ95S",
+        "5BA-MJ85S",
+        "4AA-MJ55S"
+      ],
+      "engines": [
+        "R06D -WA04C",
+        "R06D",
+        "R06A -WA05A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365468.xlsx",
+        "https://www.mlit.go.jp/common/000234330.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "フレア  クロスオーバー",
+      "kata_shiki": [
+        "5AA-MS92S",
+        "4AA-MS52S"
+      ],
+      "engines": [
+        "R06D -WA04C",
+        "R06A -WA05A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/000234330.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.4_2023_LD_G_kei_JC08.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "フレア クロスオーバー",
+      "kata_shiki": [
+        "5AA-MS92S",
+        "4AA-MS52S"
+      ],
+      "engines": [
+        "R06D -WA04C",
+        "R06A -WA05A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365468.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "フレア ワゴン",
+      "kata_shiki": [
+        "5AA-MM94S",
+        "4AA-MM54S",
+        "5AA-MM53S",
+        "4AA-MM53S"
+      ],
+      "engines": [
+        "R06D -WA04C",
+        "R06A -WA05A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001365468.xlsx",
+        "https://www.mlit.go.jp/common/000234330.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+      ]
+    },
+    {
+      "make_jp": "マツダ",
+      "model_jp": "ボンゴブローニイバン",
+      "kata_shiki": [
+        "3BF-TRH200M",
+        "3DF-GDH201M",
+        "3DF-GDH206M"
+      ],
+      "engines": [
+        "1TR",
+        "1GD"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001370583.xlsx",
+        "https://www.mlit.go.jp/common/001130186.xlsx",
+        "https://www.mlit.go.jp/common/001421212.xlsx",
+        "https://www.mlit.go.jp/common/001429625.xlsx"
       ]
     },
     {
@@ -9926,10 +10474,10 @@
         "282-EM0025"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/GLDnormal_benz_jc08.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
@@ -9994,18 +10542,18 @@
       "make_jp": "ランドローバー",
       "model_jp": "ディスカバリースポーツ",
       "kata_shiki": [
-        "5BA-LC2XC",
-        "3CA-LC2ND"
+        "3CA-LC2ND",
+        "5BA-LC2XC"
       ],
       "engines": [
-        "PT204",
-        "204DTY (内燃機関) 54737 (電動機)"
+        "204DTY (内燃機関) 54737 (電動機)",
+        "PT204"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001296401.xlsx",
         "https://www.mlit.go.jp/common/001301769.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986962.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986962.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx"
       ]
     },
     {
@@ -10028,36 +10576,36 @@
       "make_jp": "ランドローバー",
       "model_jp": "ディフェンダー110 (エアサスペンション)",
       "kata_shiki": [
-        "3BA-LE72XAA",
-        "3CA-LE72WAB"
+        "3CA-LE72WAB",
+        "3BA-LE72XAA"
       ],
       "engines": [
-        "PT204",
-        "DT306 (内燃機関) 29684 (電動機)"
+        "DT306 (内燃機関) 29684 (電動機)",
+        "PT204"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001296401.xlsx",
         "https://www.mlit.go.jp/common/001301769.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001967142.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986962.xlsx"
       ]
     },
     {
       "make_jp": "ランドローバー",
       "model_jp": "ディフェンダー110 (コイルサスペンション)",
       "kata_shiki": [
-        "3BA-LE72XCA",
-        "3CA-LE72WCB"
+        "3CA-LE72WCB",
+        "3BA-LE72XCA"
       ],
       "engines": [
-        "PT204",
-        "DT306 (内燃機関) 29684 (電動機)"
+        "DT306 (内燃機関) 29684 (電動機)",
+        "PT204"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001296401.xlsx",
         "https://www.mlit.go.jp/common/001301769.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001967142.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986962.xlsx"
       ]
     },
     {
@@ -10093,37 +10641,37 @@
       "make_jp": "ランドローバー",
       "model_jp": "ディフェンダー90 (エアサスペンション)",
       "kata_shiki": [
-        "3BA-LE62XAA",
-        "3CA-LE62WAB"
+        "3CA-LE62WAB",
+        "3BA-LE62XAA"
       ],
       "engines": [
-        "PT204",
-        "DT306 (内燃機関) 29684 (電動機)"
+        "DT306 (内燃機関) 29684 (電動機)",
+        "PT204"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001296401.xlsx",
         "https://www.mlit.go.jp/common/001301769.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001967142.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986962.xlsx"
       ]
     },
     {
       "make_jp": "ランドローバー",
       "model_jp": "ディフェンダー90 (コイルサスペンション)",
       "kata_shiki": [
-        "3BA-LE62XCA",
         "3CA-LE62WCB",
+        "3BA-LE62XCA",
         "3CA-LE62WAB"
       ],
       "engines": [
-        "PT204",
-        "DT306 (内燃機関) 29684 (電動機)"
+        "DT306 (内燃機関) 29684 (電動機)",
+        "PT204"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001296401.xlsx",
         "https://www.mlit.go.jp/common/001301769.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001967142.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986962.xlsx"
       ]
     },
     {
@@ -10164,18 +10712,18 @@
       "make_jp": "ランドローバー",
       "model_jp": "レンジローバーイヴォーク",
       "kata_shiki": [
-        "5BA-LZ2XA",
-        "3CA-LZ2NB"
+        "3CA-LZ2NB",
+        "5BA-LZ2XA"
       ],
       "engines": [
-        "PT204",
-        "204DTY (内燃機関) 54737 (電動機)"
+        "204DTY (内燃機関) 54737 (電動機)",
+        "PT204"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001296401.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001765742.xlsx",
         "https://www.mlit.go.jp/common/001301769.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986962.xlsx"
       ]
     },
     {
@@ -10242,18 +10790,18 @@
       "make_jp": "ルノー",
       "model_jp": "カングー",
       "kata_shiki": [
-        "3BA-KFKH5H",
-        "3DA-KFKK9K"
+        "3DA-KFKK9K",
+        "3BA-KFKH5H"
       ],
       "engines": [
-        "H5H",
-        "K9K"
+        "K9K",
+        "H5H"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/001305120.xlsx",
-        "https://www.mlit.go.jp/common/001121243.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001845850.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001845851.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001845851.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
       ]
     },
     {
@@ -10270,10 +10818,10 @@
         "H5H"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/001305120.xlsx",
-        "https://www.mlit.go.jp/common/001121243.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
@@ -10301,10 +10849,10 @@
         "H5H"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/001305120.xlsx",
-        "https://www.mlit.go.jp/common/001121243.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
@@ -10318,7 +10866,6 @@
       ],
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx",
         "https://www.mlit.go.jp/jidosha/content/3.2_2023_LD_G_JC08.xlsx"
       ]
@@ -10756,20 +11303,17 @@
         "5BA-BA1A",
         "4BA-BA2A",
         "5BA-BA5A",
-        "4BA-BA6A",
-        "3BA-DS18W",
-        "3BA-DS17W"
+        "4BA-BA6A"
       ],
       "engines": [
         "BR06-SM21",
-        "BR06",
-        "R06A"
+        "BR06"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/common/001296398.xlsx",
         "https://www.mlit.go.jp/common/000234333.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -10804,8 +11348,8 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001296398.xlsx",
         "https://www.mlit.go.jp/common/000234333.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -10824,30 +11368,41 @@
       "source_urls": [
         "https://www.mlit.go.jp/common/001296398.xlsx",
         "https://www.mlit.go.jp/common/000234333.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986940.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
       "make_jp": "三菱",
       "model_jp": "エクリプス クロス",
       "kata_shiki": [
-        "5BA-GK1W",
-        "5AA-MBD7S",
-        "5AA-MB37S",
-        "5BA-MB27S"
+        "5BA-GK1W"
       ],
       "engines": [
-        "4B40",
-        "Z12E -WA06D",
-        "K12C -WA05A",
-        "K12C"
+        "4B40"
       ],
       "source_urls": [
         "https://www.mlit.go.jp/jidosha/content/001305123.xlsx",
         "https://www.mlit.go.jp/common/000234259.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986937.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "三菱",
+      "model_jp": "タウンボックス",
+      "kata_shiki": [
+        "3BA-DS18W",
+        "3BA-DS17W"
+      ],
+      "engines": [
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001296398.xlsx",
+        "https://www.mlit.go.jp/common/000234333.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986947.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.3_2023_LD_G_kei_WLTC.xlsx"
       ]
     },
     {
@@ -10868,6 +11423,26 @@
     },
     {
       "make_jp": "三菱",
+      "model_jp": "デリカD:2",
+      "kata_shiki": [
+        "5AA-MBD7S",
+        "5AA-MB37S",
+        "5BA-MB27S"
+      ],
+      "engines": [
+        "Z12E -WA06D",
+        "K12C -WA05A",
+        "K12C"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/jidosha/content/001305123.xlsx",
+        "https://www.mlit.go.jp/common/000234259.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986923.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.1_2023_LD_G_WLTC.xlsx"
+      ]
+    },
+    {
+      "make_jp": "三菱",
       "model_jp": "トライトン",
       "kata_shiki": [
         "3DF-LC2T"
@@ -10876,8 +11451,7 @@
         "4N16"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/jidosha/content/DLD_commercial_mitsubishi_WLTC.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986990.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/DLD_commercial_mitsubishi_WLTC.xlsx"
       ]
     },
     {
@@ -10895,6 +11469,26 @@
     },
     {
       "make_jp": "三菱",
+      "model_jp": "ミニキャブ",
+      "kata_shiki": [
+        "3BD-DS16T",
+        "5BD-DS18V",
+        "3BD-DS18V",
+        "5BD-DS17V",
+        "3BD-DS17V"
+      ],
+      "engines": [
+        "R06A"
+      ],
+      "source_urls": [
+        "https://www.mlit.go.jp/common/001421213.xlsx",
+        "https://www.mlit.go.jp/common/000234384.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986986.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/001986989.xlsx"
+      ]
+    },
+    {
+      "make_jp": "三菱",
       "model_jp": "ミラージュ",
       "kata_shiki": [
         "5BA-A03A"
@@ -10903,15 +11497,15 @@
         "3A92"
       ],
       "source_urls": [
-        "https://www.mlit.go.jp/common/001345886.xlsx",
-        "https://www.mlit.go.jp/common/000234300.xlsx",
         "https://www.mlit.go.jp/jidosha/content/001986950.xlsx",
-        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx"
+        "https://www.mlit.go.jp/jidosha/content/001986954.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.5_2023_LD_G_import_WLTC.xlsx",
+        "https://www.mlit.go.jp/jidosha/content/3.6_2023_LD_G_import_JC08.xlsx"
       ]
     },
     {
       "make_jp": "国瑞",
-      "model_jp": "ヴォクシー ノア*",
+      "model_jp": "ヴォクシー ノア",
       "kata_shiki": [
         "6AA-ZWR91W",
         "6AA-ZWR96W"

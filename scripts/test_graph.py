@@ -207,6 +207,46 @@ class UnifiedGraphTest(unittest.TestCase):
         sti_inc, _, _, _ = evaluate_parts(self.graph, sti, 2005)
         self.assertIn('FRS-T-10998', {x['term_id'] for x in sti_inc})  # Street car keeps Passenger Dash Airbags
 
+    def test_full_japan_mlit_catalog_coverage(self):
+        import json
+        from pathlib import Path
+
+        self.assertGreaterEqual(len(self.graph['vehicles']), 340)
+
+        for query, expected in [
+            ('2024 n-box', ('Honda', 'N-BOX')),
+            ('2022 crown', ('Toyota', 'Crown')),
+            ('2023 hustler', ('Suzuki', 'Hustler')),
+            ('2022 note aura', ('Nissan', 'Note')),
+            ('2021 levorg', ('Subaru', 'Levorg')),
+            ('2024 rx500h', ('Lexus', 'RX')),
+            ('2024 delica mini', ('Mitsubishi', 'Delica Mini')),
+            ('2024 elf mio', ('Isuzu', 'Elf')),
+        ]:
+            _, hits = resolve_ymm(self.graph, query, market='JP')
+            self.assertTrue(hits, f'Missing JP match for {query!r}')
+            self.assertEqual((hits[0]['make']['name'], hits[0]['name']), expected)
+            self.assertIn(hits[0]['id'], self.graph['mlit'])
+
+        mlit_snap_path = Path(__file__).resolve().parent.parent / 'references/mlit-japan-2026-12-07.json'
+        if mlit_snap_path.is_file():
+            mlit_recs = json.loads(mlit_snap_path.read_text(encoding='utf-8'))['records']
+            mapped_pairs = {
+                (sp['mlit_make_name'], sp['mlit_model_name'])
+                for spans in self.graph['mlit'].values()
+                for sp in spans
+            }
+            jp_makes = {
+                'トヨタ', 'レクサス', 'ニッサン', 'ニッサンMT', 'ホンダ', 'マツダ',
+                'スバル', 'スズキ', 'ダイハツ', '三菱', 'いすゞ', 'TMT', '国瑞',
+            }
+            unmapped = [
+                (r['make_jp'], r['model_jp'])
+                for r in mlit_recs
+                if r['make_jp'] in jp_makes and (r['make_jp'], r['model_jp']) not in mapped_pairs
+            ]
+            self.assertEqual(unmapped, [])
+
 
 if __name__ == '__main__':
     unittest.main()

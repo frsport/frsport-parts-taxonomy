@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 224,
+  "vehicle_count": 352,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -389,7 +389,8 @@
         "MX-5 Miata",
         "MX5",
         "Roadster",
-        "Eunos Roadster"
+        "Eunos Roadster",
+        "Mazda Roadster"
       ],
       "vehicle_type": "car",
       "years": [
@@ -1433,7 +1434,8 @@
       "name": "Crosstrek",
       "synonyms": [
         "XV Crosstrek",
-        "Subaru XV"
+        "Subaru XV",
+        "XV"
       ],
       "vehicle_type": "car",
       "years": [
@@ -1467,7 +1469,10 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ],
       "notes": "Unifies NHTSA's XV CrossTrek and Crosstrek entries into one shop model."
     },
@@ -2904,7 +2909,14 @@
         "AE86",
         "Corolla GT-S",
         "Corolla FX16",
-        "Corolla XRS"
+        "Corolla XRS",
+        "Corolla Axio",
+        "Axio",
+        "Corolla Fielder",
+        "Fielder",
+        "Corolla Sport",
+        "Corolla Touring",
+        "Sprinter"
       ],
       "vehicle_type": "car",
       "years": [
@@ -3125,7 +3137,10 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -3177,7 +3192,10 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -4795,7 +4813,9 @@
         1998,
         1999,
         2000,
-        2001
+        2001,
+        2025,
+        2026
       ],
       "traits": [
         "gasoline",
@@ -4805,11 +4825,16 @@
         "manual",
         "automatic",
         "hydraulic_ps",
-        "coil_spring"
+        "coil_spring",
+        "hybrid",
+        "eps",
+        "cvt"
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU"
       ]
     },
     {
@@ -4906,7 +4931,9 @@
         "Honda Jazz",
         "GD3",
         "GE8",
-        "GK5"
+        "GK5",
+        "Jazz",
+        "GR3"
       ],
       "vehicle_type": "car",
       "years": [
@@ -4939,7 +4966,11 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU",
+        "UK",
+        "MX"
       ]
     },
     {
@@ -5790,7 +5821,11 @@
         "IS350",
         "IS F",
         "IS500",
-        "Altezza"
+        "Altezza",
+        "Toyota Altezza",
+        "SXE10",
+        "GXE10",
+        "IS300h"
       ],
       "vehicle_type": "car",
       "years": [
@@ -5894,7 +5929,10 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -5910,7 +5948,10 @@
         "GS430",
         "GS350",
         "GS F",
-        "Aristo"
+        "Aristo",
+        "Toyota Aristo",
+        "JZS147",
+        "JZS161"
       ],
       "vehicle_type": "car",
       "years": [
@@ -5956,7 +5997,10 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -5970,7 +6014,10 @@
         "SC300",
         "SC400",
         "SC430",
-        "Soarer"
+        "Soarer",
+        "Toyota Soarer",
+        "JZZ30",
+        "UZZ30"
       ],
       "vehicle_type": "car",
       "years": [
@@ -6007,7 +6054,10 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -6020,7 +6070,11 @@
       "synonyms": [
         "RC 350",
         "RC F",
-        "RC 300"
+        "RC 300",
+        "RC300",
+        "RC300h",
+        "RC350",
+        "USC10"
       ],
       "vehicle_type": "car",
       "years": [
@@ -6051,7 +6105,10 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -11939,7 +11996,8 @@
         "DA63T",
         "DA16T",
         "Suzuki Every",
-        "Kei Truck"
+        "Kei Truck",
+        "Carry Truck"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -12160,7 +12218,21 @@
         2009,
         2010,
         2011,
-        2012
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
       ],
       "traits": [
         "gasoline",
@@ -12441,7 +12513,9 @@
         "L880K",
         "LA400K",
         "Copen GR Sport",
-        "Robe"
+        "Robe",
+        "Toyota Copen GR Sport",
+        "LA400A"
       ],
       "vehicle_type": "car",
       "years": [
@@ -14768,6 +14842,7406 @@
         "TRACK"
       ],
       "notes": "Hyundai Motorsport factory TCR touring car competing globally and in IMSA Michelin Pilot Challenge."
+    },
+    {
+      "id": "FRS-V-0225",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Crown",
+      "synonyms": [
+        "Crown Athlete",
+        "Crown Majesta",
+        "Crown RS",
+        "Crown Crossover",
+        "Crown Sport",
+        "GRS184",
+        "GRS204",
+        "AZSH35"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA"
+      ],
+      "notes": "Long-running JDM executive sedan/estate (JZS155/JZS171/GRS184/AZSH20) and 2023+ US Crown Crossover."
+    },
+    {
+      "id": "FRS-V-0226",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Yaris",
+      "synonyms": [
+        "Vitz",
+        "SCP10",
+        "NCP13",
+        "NCP91",
+        "NCP131",
+        "MXPH14",
+        "Yaris RS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Global subcompact known as Vitz in Japan (XP10/XP90/XP130) and Yaris worldwide."
+    },
+    {
+      "id": "FRS-V-0227",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Yaris Cross",
+      "synonyms": [
+        "MXPJ10",
+        "MXPB10"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact crossover built in Japan and Europe on GA-B architecture."
+    },
+    {
+      "id": "FRS-V-0228",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Corolla Cross",
+      "synonyms": [
+        "ZVG11",
+        "ZVG13",
+        "MXGA10"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU"
+      ],
+      "notes": "Global compact crossover on TNGA-C platform."
+    },
+    {
+      "id": "FRS-V-0229",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "C-HR",
+      "synonyms": [
+        "ZYX10",
+        "ZYX11",
+        "NGX10",
+        "NGX50"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact crossover; Japan & EU offer 1.2T 8NR-FTS AWD and hybrid trims."
+    },
+    {
+      "id": "FRS-V-0230",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Aqua",
+      "synonyms": [
+        "Prius c",
+        "NHP10",
+        "MXPK11",
+        "Aqua GR Sport"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Top-selling Japanese compact hybrid hatchback (sold in North America 2012-2019 as Prius c)."
+    },
+    {
+      "id": "FRS-V-0231",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Sienta",
+      "synonyms": [
+        "NCP81",
+        "NSP170",
+        "NHP170",
+        "MXPL10G"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Compact 3-row sliding-door MPV for the Japanese market."
+    },
+    {
+      "id": "FRS-V-0232",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Alphard",
+      "synonyms": [
+        "ANH10",
+        "ANH20",
+        "GGH20",
+        "AGH30",
+        "AYH30",
+        "AAHH40W"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japan flagship luxury MPV; early ANH10/MNH10 generation entering US 25-year import window."
+    },
+    {
+      "id": "FRS-V-0233",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Vellfire",
+      "synonyms": [
+        "ANH20W",
+        "GGH20W",
+        "AGH30W",
+        "AAHH40W"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Sporty styling twin to the Toyota Alphard sharing chassis and powertrains."
+    },
+    {
+      "id": "FRS-V-0234",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Noah",
+      "synonyms": [
+        "AZR60",
+        "ZRR70",
+        "ZRR80",
+        "ZWR90W",
+        "MZRA90W"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM family MPV sold alongside Voxy and Esquire twins."
+    },
+    {
+      "id": "FRS-V-0235",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Voxy",
+      "synonyms": [
+        "AZR60G",
+        "ZRR70G",
+        "ZRR80W",
+        "ZWR90W",
+        "ZWR91W"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Sporty twin to the Toyota Noah in the Japanese domestic market."
+    },
+    {
+      "id": "FRS-V-0236",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Harrier",
+      "synonyms": [
+        "SXU10",
+        "MCU10",
+        "ACU30",
+        "ZSU60W",
+        "AXUH80",
+        "Venza (US 2G)"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM crossover initially twin to Lexus RX (XU10/XU30) and later basis for 2021+ US Toyota Venza."
+    },
+    {
+      "id": "FRS-V-0237",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Probox",
+      "synonyms": [
+        "Succeed",
+        "NCP51V",
+        "NCP55V",
+        "NCP160V",
+        "NHP160V"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Ubiquitous JDM commercial station wagon also raced in Probox cup circuits."
+    },
+    {
+      "id": "FRS-V-0238",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Raize",
+      "synonyms": [
+        "A200A",
+        "A210A",
+        "A202A"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Toyota-badged subcompact crossover built on DNGA platform with Daihatsu Rocky."
+    },
+    {
+      "id": "FRS-V-0239",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Roomy",
+      "synonyms": [
+        "Tank",
+        "M900A",
+        "M910A"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Tall compact sliding-door hatchback paired with Daihatsu Thor."
+    },
+    {
+      "id": "FRS-V-0240",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "GranAce",
+      "synonyms": [
+        "GDH303W",
+        "H300 HiAce Luxury"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Full-size luxury shuttle van based on the H300 Toyota HiAce."
+    },
+    {
+      "id": "FRS-V-0241",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "JPN Taxi",
+      "synonyms": [
+        "NTP10",
+        "Japan Taxi"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "LPG-hybrid tall Tokyo taxi succeeding the Crown Comfort."
+    },
+    {
+      "id": "FRS-V-0242",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "TownAce",
+      "synonyms": [
+        "LiteAce",
+        "S402M",
+        "S403M",
+        "S413M",
+        "CR27",
+        "KR42"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Compact commercial cab-over van and truck sold across Japan."
+    },
+    {
+      "id": "FRS-V-0243",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Dyna",
+      "synonyms": [
+        "ToyoAce",
+        "KDY230",
+        "TRY230",
+        "GDY231"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "turbocharged",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU"
+      ],
+      "notes": "Light/medium cab-over commercial truck in the Japanese domestic catalog."
+    },
+    {
+      "id": "FRS-V-0244",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Pixis Epoch",
+      "synonyms": [
+        "LA300A",
+        "LA350A",
+        "LA360A"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Toyota OEM kei commuter hatchback derived from Daihatsu Mira e:S."
+    },
+    {
+      "id": "FRS-V-0245",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Pixis Truck",
+      "synonyms": [
+        "S201U",
+        "S500U",
+        "S510U"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "leaf_spring",
+        "kei",
+        "rhd"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Toyota OEM kei pickup truck based on Daihatsu Hijet Truck."
+    },
+    {
+      "id": "FRS-V-0246",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Pixis Van",
+      "synonyms": [
+        "S321M",
+        "S700M",
+        "S710M"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Toyota OEM kei cargo microvan based on Daihatsu Hijet Cargo."
+    },
+    {
+      "id": "FRS-V-0247",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Mark II",
+      "synonyms": [
+        "Cresta",
+        "GX81",
+        "JZX81",
+        "JZX90",
+        "JZX100",
+        "JZX110",
+        "Tourer V",
+        "iR-V"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Iconic JDM 1JZ-GTE RWD sports sedan sibling to Chaser and Cresta."
+    },
+    {
+      "id": "FRS-V-0248",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Mark X",
+      "synonyms": [
+        "GRX120",
+        "GRX130",
+        "GRX133",
+        "Mark X GRMN"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "V6 RWD sports sedan succeeding the JZX110 Mark II."
+    },
+    {
+      "id": "FRS-V-0249",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Estima",
+      "synonyms": [
+        "Previa",
+        "TCR10",
+        "ACR30",
+        "ACR50",
+        "AHR20"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "rwd",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA"
+      ],
+      "notes": "Toyota Previa / JDM Estima MPV including mid-engine supercharged TCR10 and hybrid ACR/AHR generations."
+    },
+    {
+      "id": "FRS-V-0250",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "bZ4X",
+      "synonyms": [
+        "EA10",
+        "XEAM10",
+        "YEAM15"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev",
+        "fwd",
+        "awd",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "Battery electric SUV twin to Subaru Solterra."
+    },
+    {
+      "id": "FRS-V-0251",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "ES",
+      "synonyms": [
+        "ES300",
+        "ES330",
+        "ES350",
+        "ES300h",
+        "ES350h",
+        "Windom"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU"
+      ],
+      "notes": "Mid-size FWD/AWD luxury sedan (badged Toyota Windom in early JDM generations)."
+    },
+    {
+      "id": "FRS-V-0252",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "LS",
+      "synonyms": [
+        "LS400",
+        "LS430",
+        "LS460",
+        "LS500",
+        "LS500h",
+        "LS600h",
+        "Toyota Celsior",
+        "UCF10",
+        "UCF20",
+        "UCF30",
+        "VXFA50"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "air_suspension",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Flagship Lexus sedan; JDM 1989-2006 generations sold as Toyota Celsior."
+    },
+    {
+      "id": "FRS-V-0253",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "LX",
+      "synonyms": [
+        "LX450",
+        "LX470",
+        "LX570",
+        "LX600",
+        "LX700h",
+        "VJA310W"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "4wd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU"
+      ],
+      "notes": "Full-size body-on-frame flagship SUV sharing Land Cruiser heritage."
+    },
+    {
+      "id": "FRS-V-0254",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "GX",
+      "synonyms": [
+        "GX470",
+        "GX460",
+        "GX550",
+        "J120",
+        "J150",
+        "VJA252W"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Mid-size Land Cruiser Prado-based 4x4 luxury SUV."
+    },
+    {
+      "id": "FRS-V-0255",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "RX",
+      "synonyms": [
+        "RX300",
+        "RX330",
+        "RX350",
+        "RX450h",
+        "RX350h",
+        "RX500h",
+        "TALH17"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Best-selling mid-size luxury crossover (badged Toyota Harrier in JP 1997-2013)."
+    },
+    {
+      "id": "FRS-V-0256",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "NX",
+      "synonyms": [
+        "NX200t",
+        "NX300",
+        "NX250",
+        "NX350",
+        "NX350h",
+        "NX450h+"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Compact luxury crossover built on RAV4/TNGA-K architecture."
+    },
+    {
+      "id": "FRS-V-0257",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "UX",
+      "synonyms": [
+        "UX200",
+        "UX250h",
+        "UX300h",
+        "MZAA10",
+        "MZAH10"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact luxury crossover in US, Japan, and Europe."
+    },
+    {
+      "id": "FRS-V-0258",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "LC",
+      "synonyms": [
+        "LC500",
+        "LC500h",
+        "URZ100",
+        "GWZ100"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Flagship V8 and multi-stage hybrid grand touring coupe and convertible."
+    },
+    {
+      "id": "FRS-V-0259",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "LM",
+      "synonyms": [
+        "LM300h",
+        "LM350h",
+        "LM500h",
+        "AAWH15W",
+        "TAWH15W"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Ultra-luxury chauffeur MPV built alongside Alphard/Vellfire for Japan and Europe."
+    },
+    {
+      "id": "FRS-V-0260",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "LBX",
+      "synonyms": [
+        "MAYH10",
+        "MAYH15",
+        "LBX Morizo RR",
+        "GAYA16"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "hybrid",
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact crossover built on GA-B platform; Morizo RR shares G16E-GTS turbo powertrain with GR Yaris."
+    },
+    {
+      "id": "FRS-V-0261",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "CT",
+      "synonyms": [
+        "CT200h",
+        "ZWA10"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Hybrid hatchback sold until 2017 in US and through 2022 in Japan/Europe."
+    },
+    {
+      "id": "FRS-V-0262",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "LFA",
+      "synonyms": [
+        "LFA10",
+        "LFA Nurburgring"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "sequential",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Carbon-fiber 1LR-GUE V10 exotic coupe."
+    },
+    {
+      "id": "FRS-V-0263",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Skyline",
+      "synonyms": [
+        "R32 Skyline",
+        "R33 Skyline",
+        "R34 Skyline",
+        "GTS-t",
+        "25GT",
+        "V35",
+        "V36",
+        "V37",
+        "RV37",
+        "400R",
+        "HV37"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM Skyline sedans and coupes (R32/R33/R34 GTS-t/GTT plus V35/V36/V37 400R, distinct from GT-R)."
+    },
+    {
+      "id": "FRS-V-0264",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Note",
+      "synonyms": [
+        "E11",
+        "E12",
+        "E13",
+        "FE13",
+        "Note Aura",
+        "Note e-POWER",
+        "Aura NISMO"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Core Japanese e-POWER compact hatchback line including Note Aura and Aura NISMO."
+    },
+    {
+      "id": "FRS-V-0265",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Serena",
+      "synonyms": [
+        "C25",
+        "C26",
+        "C27",
+        "C28",
+        "GC28",
+        "HC28"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Popular JDM family MPV available in ICE and e-POWER hybrid trims."
+    },
+    {
+      "id": "FRS-V-0266",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Elgrand",
+      "synonyms": [
+        "E50",
+        "E51",
+        "E52",
+        "NE53",
+        "TE52",
+        "Rider"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Full-size JDM luxury MPV; E50 models eligible under US 25-year import law."
+    },
+    {
+      "id": "FRS-V-0267",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "X-Trail",
+      "synonyms": [
+        "T30",
+        "T31",
+        "T32",
+        "T33",
+        "NT30",
+        "X-Trail GT",
+        "Rogue (US)"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "CA",
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Global compact crossover including JDM T30 GT (SR20VET turbo) and T33 e-POWER e-4ORCE."
+    },
+    {
+      "id": "FRS-V-0268",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Kicks",
+      "synonyms": [
+        "P15",
+        "P16",
+        "RP15",
+        "SNP15",
+        "SNP16"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Subcompact crossover sold in North America (gas) and Japan (e-POWER AWD)."
+    },
+    {
+      "id": "FRS-V-0269",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Dayz",
+      "synonyms": [
+        "B21W",
+        "B43W",
+        "B44W",
+        "B48W",
+        "Dayz Highway Star"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Nissan kei hatchback built through NMKV joint venture with Mitsubishi eK."
+    },
+    {
+      "id": "FRS-V-0270",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Roox",
+      "synonyms": [
+        "Dayz Roox",
+        "ML21S",
+        "B21A",
+        "B44A",
+        "B48A"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Nissan super-height sliding-door kei wagon."
+    },
+    {
+      "id": "FRS-V-0271",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "NV200",
+      "synonyms": [
+        "Vanette",
+        "M20",
+        "VM20",
+        "VNM20"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "ev",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "leaf_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU"
+      ],
+      "notes": "Compact cargo van and passenger wagon in Japan and North America."
+    },
+    {
+      "id": "FRS-V-0272",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Caravan",
+      "synonyms": [
+        "NV350",
+        "Urvan",
+        "E24",
+        "E25",
+        "E26",
+        "KS2E26",
+        "VR2E26"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Direct competitor to Toyota HiAce in Japan."
+    },
+    {
+      "id": "FRS-V-0273",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "AD",
+      "synonyms": [
+        "AD Van",
+        "Wingroad",
+        "Y11",
+        "VY12",
+        "VZNY12"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Commercial compact station wagon in the Japanese catalog."
+    },
+    {
+      "id": "FRS-V-0274",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Atlas",
+      "synonyms": [
+        "Cabstar",
+        "F24",
+        "F25",
+        "F26"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Light cab-over truck line (modern F26 derived from Isuzu Elf)."
+    },
+    {
+      "id": "FRS-V-0275",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Clipper",
+      "synonyms": [
+        "NV100 Clipper",
+        "NT100 Clipper",
+        "NV100 Clipper Rio",
+        "DR16T",
+        "DR17V",
+        "DR17W",
+        "U71T"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Nissan kei truck and microvan line."
+    },
+    {
+      "id": "FRS-V-0276",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Cube",
+      "synonyms": [
+        "Z10",
+        "Z11",
+        "Z12"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "automatic",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU"
+      ],
+      "notes": "Asymmetrical compact wagon; Z10 (1998-2001) and Z11 entering 25-year US import eligibility."
+    },
+    {
+      "id": "FRS-V-0277",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Cefiro",
+      "synonyms": [
+        "A31",
+        "A32",
+        "A33"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM RWD A31 drift chassis (RB20DET/RB25DET) and A32/A33 Maxima twin."
+    },
+    {
+      "id": "FRS-V-0278",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Laurel",
+      "synonyms": [
+        "C33",
+        "C34",
+        "C35",
+        "Medalist",
+        "Club S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Classic RB-powered JDM 4-door hardtop sedan popular in drift and VIP builds."
+    },
+    {
+      "id": "FRS-V-0279",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Cedric",
+      "synonyms": [
+        "Gloria",
+        "Y32",
+        "Y33",
+        "Y34",
+        "Brougham",
+        "Gran Turismo"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM VIP executive sedans powered by VG30DET/VQ30DET/RB25DET."
+    },
+    {
+      "id": "FRS-V-0280",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Sakura",
+      "synonyms": [
+        "KE0",
+        "B6AW"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev",
+        "fwd",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japan-market battery-electric kei car sharing platform with Mitsubishi eK X EV."
+    },
+    {
+      "id": "FRS-V-0281",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Ariya",
+      "synonyms": [
+        "FE0"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev",
+        "fwd",
+        "awd",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "All-electric compact crossover."
+    },
+    {
+      "id": "FRS-V-0282",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "N-BOX",
+      "synonyms": [
+        "N-BOX Custom",
+        "N-BOX Joy",
+        "JF1",
+        "JF2",
+        "JF3",
+        "JF4",
+        "JF5",
+        "JF6"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Best-selling kei super-height wagon in Japan."
+    },
+    {
+      "id": "FRS-V-0283",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "N-ONE",
+      "synonyms": [
+        "JG1",
+        "JG2",
+        "JG3",
+        "JG4",
+        "N-ONE RS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Retro N360-inspired kei hatch; RS trim offers 6-speed manual with S07B turbo."
+    },
+    {
+      "id": "FRS-V-0284",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "N-WGN",
+      "synonyms": [
+        "N-WGN Custom",
+        "JH1",
+        "JH2",
+        "JH3",
+        "JH4"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Tall kei wagon in the Honda N-series."
+    },
+    {
+      "id": "FRS-V-0285",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "N-VAN",
+      "synonyms": [
+        "JJ1",
+        "JJ2",
+        "N-VAN e:"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "ev",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Commercial pillarless kei microvan succeeding the Acty Van; includes 6MT trim."
+    },
+    {
+      "id": "FRS-V-0286",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Freed",
+      "synonyms": [
+        "Freed+",
+        "Freed Crosstar",
+        "GB3",
+        "GB5",
+        "GB7",
+        "GT1",
+        "GT5"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "dct",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Compact 3-row sliding-door MPV built on the Fit/Jazz platform."
+    },
+    {
+      "id": "FRS-V-0287",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Stepwgn",
+      "synonyms": [
+        "Step Wagon",
+        "Stepwgn Spada",
+        "RF1",
+        "RF3",
+        "RG1",
+        "RK5",
+        "RP3",
+        "RP8"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM mid-size MPV; RF1/RF2 first generation is 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0288",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Odyssey",
+      "synonyms": [
+        "RB1",
+        "RB3",
+        "RC1",
+        "RC5",
+        "RL1",
+        "RL5",
+        "RL6",
+        "Odyssey Absolute"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA"
+      ],
+      "notes": "Includes North American Odyssey and sleeker JDM RB/RC Odyssey e:HEV."
+    },
+    {
+      "id": "FRS-V-0289",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "HR-V",
+      "synonyms": [
+        "Vezel",
+        "RU1",
+        "RU3",
+        "RV3",
+        "RV5",
+        "GH1",
+        "GH4"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact crossover badged Vezel in Japan; includes early 1999+ GH-series JDM HR-V."
+    },
+    {
+      "id": "FRS-V-0290",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "ZR-V",
+      "synonyms": [
+        "RZ3",
+        "RZ4",
+        "RZ5",
+        "RZ6",
+        "HR-V (US RZ)"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Civic-based global compact crossover sold as ZR-V in Japan and Europe."
+    },
+    {
+      "id": "FRS-V-0291",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "WR-V",
+      "synonyms": [
+        "Elevate",
+        "DG5"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Compact SUV built in India and imported into the Japanese market as WR-V."
+    },
+    {
+      "id": "FRS-V-0292",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "CR-Z",
+      "synonyms": [
+        "ZF1",
+        "ZF2"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "traits": [
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "Rare 6-speed manual sport hybrid hatchback."
+    },
+    {
+      "id": "FRS-V-0293",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Element",
+      "synonyms": [
+        "YH1",
+        "YH2"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Utility CR-V sibling sold in US, Canada, and Japan."
+    },
+    {
+      "id": "FRS-V-0294",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Mazda2",
+      "synonyms": [
+        "Demio",
+        "DY3W",
+        "DE5FS",
+        "DJ5FS",
+        "DJLFS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact Mazda known in Japan as Demio (1996-2019) and Mazda2 (2019+)."
+    },
+    {
+      "id": "FRS-V-0295",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Mazda6",
+      "synonyms": [
+        "Atenza",
+        "GG3S",
+        "GH5FS",
+        "GJ2FP",
+        "GJEFP",
+        "Mazdaspeed6",
+        "MPS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Mid-size sedan/wagon sold in Japan as Atenza (2002-2019) and MAZDA 6 (2019-2024)."
+    },
+    {
+      "id": "FRS-V-0296",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "CX-3",
+      "synonyms": [
+        "DK5FW",
+        "DKLFY",
+        "DK8FW"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact Mazda2-based crossover."
+    },
+    {
+      "id": "FRS-V-0297",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "CX-30",
+      "synonyms": [
+        "DMEP",
+        "DMFP",
+        "DMEJ3R"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Compact Mazda3-based crossover sold globally."
+    },
+    {
+      "id": "FRS-V-0298",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "CX-60",
+      "synonyms": [
+        "KH3P",
+        "KH5P",
+        "KH3R3P"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Longitudinal inline-6 / PHEV SUV for Japan and Europe."
+    },
+    {
+      "id": "FRS-V-0299",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "CX-8",
+      "synonyms": [
+        "KG2P",
+        "KG5P"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Three-row JDM Skyactiv SUV narrower than North American CX-9."
+    },
+    {
+      "id": "FRS-V-0300",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "CX-80",
+      "synonyms": [
+        "KL3P",
+        "KL3R3P"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "hybrid",
+        "piston",
+        "turbocharged",
+        "naturally_aspirated",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Three-row longitudinal inline-6 / PHEV SUV succeeding CX-8."
+    },
+    {
+      "id": "FRS-V-0301",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "MX-30",
+      "synonyms": [
+        "DREJ3P",
+        "DREJ3R",
+        "e-Skyactiv R-EV"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev",
+        "hybrid",
+        "rotary",
+        "gasoline",
+        "fwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "EU",
+        "UK"
+      ],
+      "notes": "EV and rotary range-extender (8C rotor) crossover."
+    },
+    {
+      "id": "FRS-V-0302",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Familia",
+      "synonyms": [
+        "323",
+        "Protege",
+        "BFMR",
+        "BG8Z",
+        "GT-R",
+        "GTX",
+        "Familia Van",
+        "NCP160M"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU"
+      ],
+      "notes": "Covers JDM BFMR/BG8Z GT-R AWD rally compacts and modern Toyota Probox-based Familia Van."
+    },
+    {
+      "id": "FRS-V-0303",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Carol",
+      "synonyms": [
+        "AA6PA",
+        "HB25S",
+        "HB36S",
+        "HB37S",
+        "HB97S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Mazda Autozam/kei hatchback (Suzuki Alto sibling)."
+    },
+    {
+      "id": "FRS-V-0304",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Flair",
+      "synonyms": [
+        "MJ34S",
+        "MJ55S",
+        "MJ95S",
+        "Flair Crossover",
+        "Flair Wagon",
+        "MM53S",
+        "MS92S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Mazda kei wagon lineup (Wagon R, Hustler Crossover, Spacia Wagon OEM siblings)."
+    },
+    {
+      "id": "FRS-V-0305",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Scrum",
+      "synonyms": [
+        "DG52T",
+        "DG63T",
+        "DG16T",
+        "DG17V",
+        "DG17W"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Mazda / Autozam OEM version of the Suzuki Carry truck and Every van."
+    },
+    {
+      "id": "FRS-V-0306",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Bongo",
+      "synonyms": [
+        "Bongo Friendee",
+        "Bongo Brawny",
+        "GDH206M",
+        "TRH200M",
+        "SG3L"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Mazda commercial van and Friendee camper; current Brawny shares HiAce H200 body."
+    },
+    {
+      "id": "FRS-V-0307",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Titan",
+      "synonyms": [
+        "LJR85",
+        "LKR85",
+        "TRR85"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Mazda light/medium commercial truck (modern generations OEM by Isuzu Elf)."
+    },
+    {
+      "id": "FRS-V-0308",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Levorg",
+      "synonyms": [
+        "VM4",
+        "VMG",
+        "VN5",
+        "VNH",
+        "Levorg STI Sport",
+        "Layback"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "boxer",
+        "turbocharged",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Turbo AWD boxer sports wagon succeeding the Legacy GT Touring Wagon in Japan & Europe."
+    },
+    {
+      "id": "FRS-V-0309",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Justy",
+      "synonyms": [
+        "M900F",
+        "M910F",
+        "KAD"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "4wd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "EU"
+      ],
+      "notes": "Compact hatch in US/EU and Daihatsu Thor-based M900F tall wagon in Japan."
+    },
+    {
+      "id": "FRS-V-0310",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Stella",
+      "synonyms": [
+        "RN1",
+        "RN2",
+        "LA100F",
+        "LA150F",
+        "LA850F"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Subaru kei tall hatch (4-cylinder EN07 early, Daihatsu Move OEM modern)."
+    },
+    {
+      "id": "FRS-V-0311",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Pleo",
+      "synonyms": [
+        "RA1",
+        "RA2",
+        "RV1",
+        "Pleo Plus",
+        "LA350F",
+        "Pleo RS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Supercharged 4-cylinder RA1/RA2 Pleo RS (25-year import eligible) and Pleo Plus."
+    },
+    {
+      "id": "FRS-V-0312",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Chiffon",
+      "synonyms": [
+        "LA600F",
+        "LA650F",
+        "LA660F"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Subaru OEM kei super-height wagon derived from Daihatsu Tanto."
+    },
+    {
+      "id": "FRS-V-0313",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Rex",
+      "synonyms": [
+        "A201F",
+        "A202F",
+        "KH3",
+        "Supercharger Rex"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "supercharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Classic kei hatchback/sedan and modern Daihatsu Rocky-based compact SUV."
+    },
+    {
+      "id": "FRS-V-0314",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Alto",
+      "synonyms": [
+        "HA12S",
+        "HA24S",
+        "HA25S",
+        "HA36S",
+        "HA37S",
+        "HA97S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Core Japanese kei hatchback (see Alto Works FRS-V-0177 for factory turbo sport trims)."
+    },
+    {
+      "id": "FRS-V-0315",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Lapin",
+      "synonyms": [
+        "Alto Lapin",
+        "HE21S",
+        "HE22S",
+        "HE33S",
+        "HE93S",
+        "Lapin SS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Retro boxy kei hatch; HE21S Turbo SS offered 5MT and F6A/K6A turbo power."
+    },
+    {
+      "id": "FRS-V-0316",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Wagon R",
+      "synonyms": [
+        "CT21S",
+        "MC21S",
+        "MH23S",
+        "MH55S",
+        "MH85S",
+        "MH95S",
+        "Wagon R Smile",
+        "MX91S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Benchmark tall kei wagon including CT/MC turbo models and sliding-door Smile."
+    },
+    {
+      "id": "FRS-V-0317",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Spacia",
+      "synonyms": [
+        "Spacia Custom",
+        "Spacia Gear",
+        "MK32S",
+        "MK53S",
+        "MK54S",
+        "MK94S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Best-selling Suzuki sliding-door super-height kei wagon."
+    },
+    {
+      "id": "FRS-V-0318",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Hustler",
+      "synonyms": [
+        "MR31S",
+        "MR41S",
+        "MR52S",
+        "MR92S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Rugged crossover-styled kei wagon wildly popular in Japan."
+    },
+    {
+      "id": "FRS-V-0319",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Every",
+      "synonyms": [
+        "Every Wagon",
+        "DA52V",
+        "DA62W",
+        "DA64W",
+        "DA17W",
+        "DA18W",
+        "DA18V"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Kei microvan and turbo 4WD camper platform sibling to Suzuki Carry."
+    },
+    {
+      "id": "FRS-V-0320",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Solio",
+      "synonyms": [
+        "Solio Bandit",
+        "MA15S",
+        "MA26S",
+        "MA36S",
+        "MA47S",
+        "MAD7S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "automatic",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Wide-body compact tall wagon (1.2L K12C/Z12E) above kei class."
+    },
+    {
+      "id": "FRS-V-0321",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Ignis",
+      "synonyms": [
+        "FF21S",
+        "HT51S",
+        "HT81S"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Compact hatch / micro-SUV in Japan and Europe."
+    },
+    {
+      "id": "FRS-V-0322",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Xbee",
+      "synonyms": [
+        "Crossbee",
+        "MN71S",
+        "MND1S"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "turbocharged",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "1.0L K10C boosterjet / 1.2L mild-hybrid wide crossover companion to Hustler."
+    },
+    {
+      "id": "FRS-V-0323",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Fronx",
+      "synonyms": [
+        "WDB3S",
+        "WEB3S"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Coupe-SUV compact crossover sold in Japan with 1.5L K15C mild hybrid."
+    },
+    {
+      "id": "FRS-V-0324",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Vitara",
+      "synonyms": [
+        "Escudo",
+        "Sidekick",
+        "Grand Vitara",
+        "TD54W",
+        "YE21S",
+        "YEH1S"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "4wd",
+        "awd",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "Badged Escudo in Japan and Sidekick/Vitara/Grand Vitara in North America."
+    },
+    {
+      "id": "FRS-V-0325",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Landy",
+      "synonyms": [
+        "SC26",
+        "SC27",
+        "ZWR90C",
+        "MZRA90C"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Suzuki-badged JDM minivan (Serena OEM early, Toyota Noah OEM 2022+)."
+    },
+    {
+      "id": "FRS-V-0326",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Tanto",
+      "synonyms": [
+        "Tanto Custom",
+        "Tanto FunCross",
+        "L350S",
+        "L375S",
+        "LA600S",
+        "LA650S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Pillarless sliding-door kei super-height wagon."
+    },
+    {
+      "id": "FRS-V-0327",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Move",
+      "synonyms": [
+        "Move Custom",
+        "Move Canbus",
+        "L600S",
+        "L900S",
+        "L150S",
+        "LA150S",
+        "LA850S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Core Daihatsu kei tall hatch and two-tone Move Canbus sliding-door variant."
+    },
+    {
+      "id": "FRS-V-0328",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Taft",
+      "synonyms": [
+        "LA900S",
+        "LA910S",
+        "F50",
+        "Rocky F300"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Square crossover-styled kei wagon with glass Skyfeel Top roof."
+    },
+    {
+      "id": "FRS-V-0329",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Mira",
+      "synonyms": [
+        "Mira e:S",
+        "Mira Tocot",
+        "Mira TR-XX",
+        "Mira Avanzato",
+        "L200S",
+        "L502S",
+        "LA350S",
+        "LA550S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP",
+        "EU"
+      ],
+      "notes": "Covers classic 4-cylinder JB-JL L502S TR-XX Avanzato R (25-year import eligible) through modern Mira e:S & Tocot."
+    },
+    {
+      "id": "FRS-V-0330",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Rocky",
+      "synonyms": [
+        "A200S",
+        "A201S",
+        "A202S",
+        "A210S"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "DNGA subcompact crossover built alongside Toyota Raize."
+    },
+    {
+      "id": "FRS-V-0331",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Thor",
+      "synonyms": [
+        "M900S",
+        "M910S",
+        "Thor Custom"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Tall compact sliding-door hatch built for Daihatsu, Toyota (Roomy), and Subaru (Justy)."
+    },
+    {
+      "id": "FRS-V-0332",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Boon",
+      "synonyms": [
+        "M300S",
+        "M600S",
+        "M700S",
+        "M710S",
+        "Boon X4"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Compact hatchback sold alongside Toyota Passo (including rally-homologation M312S Boon X4)."
+    },
+    {
+      "id": "FRS-V-0333",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Atrai",
+      "synonyms": [
+        "Atrai Wagon",
+        "Atrai Deck Van",
+        "S220G",
+        "S321G",
+        "S700V",
+        "S710V",
+        "S700W"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "KF-turbo passenger/commercial kei microvan and Deck Van variant of Hijet."
+    },
+    {
+      "id": "FRS-V-0334",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Gran Max",
+      "synonyms": [
+        "S403V",
+        "S413V",
+        "Gran Max Cargo"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Compact commercial cab-over van/truck shared with Toyota TownAce."
+    },
+    {
+      "id": "FRS-V-0335",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Altis",
+      "synonyms": [
+        "AXVH70N",
+        "AVV50N"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Daihatsu-badged Toyota Camry for Japanese domestic corporate fleets."
+    },
+    {
+      "id": "FRS-V-0336",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "eK",
+      "synonyms": [
+        "eK Wagon",
+        "eK Custom",
+        "eK X",
+        "eK Space",
+        "B11W",
+        "B33W",
+        "B34A",
+        "B37A",
+        "H81W"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Mitsubishi kei hatch and eK Space tall wagon line."
+    },
+    {
+      "id": "FRS-V-0337",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Delica Mini",
+      "synonyms": [
+        "B34A",
+        "B35A",
+        "B37A",
+        "B38A"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Rugged Delica-styled kei super-height 4WD wagon."
+    },
+    {
+      "id": "FRS-V-0338",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Delica D:2",
+      "synonyms": [
+        "MB15S",
+        "MB36S",
+        "MBD7S"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Compact 1.2L sliding-door tall wagon OEM-supplied by Suzuki Solio."
+    },
+    {
+      "id": "FRS-V-0339",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "RVR",
+      "synonyms": [
+        "Outlander Sport",
+        "ASX",
+        "GA3W",
+        "GA4W",
+        "N23W",
+        "RVR Hyper Sports Gear"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU"
+      ],
+      "notes": "Badged RVR in Japan/Canada and Outlander Sport in the US; early N23W Hyper Sports Gear carried 4G63T."
+    },
+    {
+      "id": "FRS-V-0340",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Eclipse Cross",
+      "synonyms": [
+        "GK1W",
+        "GL3W"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "turbocharged",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "1.5T and PHEV compact crossover."
+    },
+    {
+      "id": "FRS-V-0341",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Outlander",
+      "synonyms": [
+        "Airtrek",
+        "CU2W",
+        "CW5W",
+        "GF7W",
+        "GN0W"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Originally launched in Japan as Airtrek (including 4G63T Airtrek Turbo-R)."
+    },
+    {
+      "id": "FRS-V-0342",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Pajero",
+      "synonyms": [
+        "Montero",
+        "V20",
+        "V45",
+        "V73",
+        "V98W",
+        "LH3W"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Flagship 4x4 SUV badged Montero in North America/Latin America and Pajero globally."
+    },
+    {
+      "id": "FRS-V-0343",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Triton",
+      "synonyms": [
+        "L200",
+        "Strada",
+        "LC2T",
+        "KK1T"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "leaf_spring"
+      ],
+      "fitment_facets": [
+        "bed_length",
+        "cab_style"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Global 4D56/4N16 turbodiesel midsize pickup returned to Japan in 2024."
+    },
+    {
+      "id": "FRS-V-0344",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Mirage",
+      "synonyms": [
+        "Colt",
+        "Mirage Cyborg",
+        "CJ4A",
+        "A03A",
+        "A05A"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Covers 4G92 MIVEC CJ4A Cyborg RS (25-year US import) through modern A03A."
+    },
+    {
+      "id": "FRS-V-0345",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Minicab",
+      "synonyms": [
+        "Minicab Truck",
+        "Minicab MiEV",
+        "U41T",
+        "U61T",
+        "DS16T",
+        "DS17V"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "ev",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Mitsubishi kei cab-over truck/van (early 3G83 U42T/U62T popular 25-yr US imports)."
+    },
+    {
+      "id": "FRS-V-0346",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Town Box",
+      "synonyms": [
+        "DS17W",
+        "U61W",
+        "U62W"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Passenger kei microvan (classic U61W/U62W turbo plus Suzuki Every Wagon OEM)."
+    },
+    {
+      "id": "FRS-V-0347",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "FTO",
+      "synonyms": [
+        "DE3A",
+        "DE2A",
+        "GPX",
+        "GP Version R"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "6A12 MIVEC V6 FWD coupe; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0348",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Galant VR-4",
+      "synonyms": [
+        "E39A",
+        "EC5A",
+        "EC5W",
+        "Legnum VR-4"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "EU"
+      ],
+      "notes": "4G63T E39A WRC pioneer and 6A13TT twin-turbo V6 EC5A/EC5W JDM VR-4."
+    },
+    {
+      "id": "FRS-V-0349",
+      "make": {
+        "id": "FRS-B-0081",
+        "name": "Isuzu"
+      },
+      "name": "Elf",
+      "synonyms": [
+        "N-Series",
+        "NPR",
+        "NQR",
+        "Elf Mio",
+        "NHR87",
+        "NKR85"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU"
+      ],
+      "notes": "Global light/medium cab-over commercial truck (sold as N-Series in US and Elf/Elf Mio in Japan)."
+    },
+    {
+      "id": "FRS-V-0350",
+      "make": {
+        "id": "FRS-B-0081",
+        "name": "Isuzu"
+      },
+      "name": "Como",
+      "synonyms": [
+        "E25",
+        "E26",
+        "KS2E26"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Isuzu-badged Nissan Caravan / NV350 commercial van in Japan."
+    },
+    {
+      "id": "FRS-V-0351",
+      "make": {
+        "id": "FRS-B-0081",
+        "name": "Isuzu"
+      },
+      "name": "VehiCROSS",
+      "synonyms": [
+        "UGS25DW"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1997,
+        1998,
+        1999,
+        2000,
+        2001
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA"
+      ],
+      "notes": "Short-wheelbase 3.2L/3.5L V6 Torque-on-Demand 4x4; JDM models eligible under 25-yr import rule."
+    },
+    {
+      "id": "FRS-V-0352",
+      "make": {
+        "id": "FRS-B-0081",
+        "name": "Isuzu"
+      },
+      "name": "Trooper",
+      "synonyms": [
+        "Bighorn",
+        "UBS25",
+        "UBS26",
+        "UBS69",
+        "UBS73"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "JP",
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
     }
   ]
 }
