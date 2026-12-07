@@ -142,10 +142,55 @@ def annotate_synonyms(node, sources):
     return out
 
 
+def optional_graph_sidecars(data_dir):
+    data_dir = Path(data_dir)
+    attrs = {}
+    if (data_dir / 'attributes.json').is_file():
+        for a in json.loads((data_dir / 'attributes.json').read_text(encoding='utf-8')).get('attributes', []):
+            if 'merged_into' not in a:
+                attrs[a['id']] = a
+    term_attrs = {}
+    if (data_dir / 'term-attributes.json').is_file():
+        for row in json.loads((data_dir / 'term-attributes.json').read_text(encoding='utf-8')).get('terms', []):
+            term_attrs[row['term_id']] = [attrs[aid] for aid in row.get('attribute_ids', []) if aid in attrs]
+    app_rules = {}
+    if (data_dir / 'part-applicability.json').is_file():
+        for rule in json.loads((data_dir / 'part-applicability.json').read_text(encoding='utf-8')).get('rules', []):
+            app_rules[rule['term_id']] = rule
+    brand_links = {}
+    if (data_dir / 'brands.json').is_file():
+        for b in json.loads((data_dir / 'brands.json').read_text(encoding='utf-8')).get('brands', []):
+            if 'merged_into' in b:
+                continue
+            names = [b.get('name', ''), b.get('official_name', '')] + list(b.get('synonyms', [])) + list(b.get('sub_brands', []))
+            for name in names:
+                if name and name.casefold() not in brand_links:
+                    brand_links[name.casefold()] = b['id']
+    vehicles_by_id = {}
+    if (data_dir / 'vehicles.json').is_file():
+        for v in json.loads((data_dir / 'vehicles.json').read_text(encoding='utf-8')).get('vehicles', []):
+            if 'merged_into' not in v:
+                make_name = v['make']['name'] if isinstance(v.get('make'), dict) else v.get('make', '')
+                vehicles_by_id[v['id']] = f"{make_name} {v['name']}".strip()
+    term_edges = defaultdict(list)
+    if (data_dir / 'vehicle-part-edges.json').is_file():
+        for edge in json.loads((data_dir / 'vehicle-part-edges.json').read_text(encoding='utf-8')).get('edges', []):
+            vid = edge['vehicle_id']
+            term_edges[edge['term_id']].append({
+                'vehicle_id': vid,
+                'vehicle_label': vehicles_by_id.get(vid, vid),
+                'relation': edge['relation'],
+                'years': edge.get('years'),
+                'note': edge.get('note', ''),
+            })
+    return term_attrs, app_rules, brand_links, term_edges
+
+
 def build_explorer(write, terms_data, categories_data, data_dir):
     terms, categories = terms_data['terms'], categories_data['categories']
     sidecar = public_mapping_rows(data_dir)
     synonym_sources = synonym_sidecar(data_dir)
+    term_attrs, app_rules, brand_links, term_edges = optional_graph_sidecars(data_dir)
     nodes, children, parents, counts = explorer_tree(terms, categories)
     frame = site_frame(terms_data['version'])
     mapping_metadata = {
@@ -185,8 +230,14 @@ def build_explorer(write, terms_data, categories_data, data_dir):
             display = dict(node)
             if synonym_sources.get(key) or node.get('synonyms'):
                 display['synonyms'] = annotate_synonyms(node, synonym_sources)
+            if term_attrs.get(key):
+                display['metafields'] = term_attrs[key]
+            if app_rules.get(key):
+                display['applicability'] = app_rules[key]
+            if term_edges.get(key):
+                display['vehicle_edges'] = term_edges[key]
             detail = detail_html(display, ancestors, children.get(key, []), counts=counts, mapping_metadata=mapping_metadata,
-                                 sidecar_mappings=sidecar.get(key))
+                                 sidecar_mappings=sidecar.get(key), brand_links=brand_links)
             description = node.get('definition') or node.get('description') or f'{node["name"]} in the FR SPORT Parts Taxonomy.'
             write(path, shell(node['name'], str(description), frame, detail, root_links))
             if key.startswith('FRS-T-'):

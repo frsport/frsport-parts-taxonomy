@@ -97,7 +97,15 @@ def norm(s): return re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()
 def neighbors(repo, text, term_id):
     T = json.load(open(repo / CFG['data_files']['terms'])); C = json.load(open(repo / CFG['data_files']['categories']))
     terms = T['terms']; byid = {t['id']: t for t in terms}
-    out = {'target': byid.get(term_id)}
+    target = byid.get(term_id)
+    if not target and isinstance(term_id, str):
+        for cfg_key, arr_key in (('vehicles', 'vehicles'), ('brands', 'brands'), ('attributes', 'attributes')):
+            p = repo / CFG['data_files'].get(cfg_key, '')
+            if p.is_file():
+                target = next((r for r in json.load(open(p)).get(arr_key, []) if r['id'] == term_id), None)
+                if target:
+                    break
+    out = {'target': target}
     words = set(norm(text).split()) - {'a', 'the', 'for', 'and', 'of', 'to', 'in', 'add', 'new', 'term', 'synonym', 'rename', 'as', 'is', 'it', 'should', 'be', 'this'}
     scored = []
     for t in terms:
@@ -107,7 +115,7 @@ def neighbors(repo, text, term_id):
         scored.append((max(best, overlap), t['id']))
     scored.sort(reverse=True)
     out['similar'] = [byid[i] for s, i in scored[:12] if s > 0.5]
-    if out['target']:
+    if out['target'] and out['target'].get('id', '').startswith('FRS-T-'):
         tid = (out['target'].get('subcategory') or out['target'].get('group') or {}).get('id')
         out['same_group'] = [t['name'] for t in terms if (t.get('subcategory') or t.get('group') or {}).get('id') == tid and 'merged_into' not in t][:60]
     out['groups'] = [{'id': c['id'], 'name': c['name'], 'family': next((f['name'] for f in C['categories'] if f['id'] == c['parent_id']), None)} for c in C['categories'] if c['level'] == 2]
@@ -201,13 +209,13 @@ Existing terms most similar to the proposal: {json.dumps(ctx['similar'], ensure_
 All groups (id, name, family): {json.dumps(ctx['groups'], ensure_ascii=False)}
 Term count: {ctx['term_count']}
 
-You may search the public web to check how mechanics and shoppers name the part (for example car-part.com's part list). Be brief.
+You may search the public web to check how mechanics and shoppers name the item or confirm model/brand details. Be brief.
 Reply with ONE JSON object:
 {{"summary": "<=60 words",
- "checks": {{"plain_name": "pass|fail|na", "car_part_basis": "...", "position_attribute": "...", "similar_items": "...", "two_level_nav": "...", "mappings": "...", "no_licensed_data": "...", "safe": "..."}},
+ "checks": {{"plain_name": "pass|fail|na", "car_part_basis": "...", "position_attribute": "...", "similar_items": "...", "two_level_nav": "...", "mappings": "...", "no_licensed_data": "...", "safe": "...", "shop_first_vehicle": "...", "canonical_brand": "...", "attributes_and_graph": "..."}},
  "findings": ["short evidence-based bullets"],
  "recommendation": "approve|reject|needs_info",
- "change": null or {{"op": "add_synonym|rename|add_term|move|mapping_fix", ...fields from contrib/review/apply_change.py...}}}}"""
+ "change": null or {{"op": "add_synonym|rename|add_term|move|mapping_fix|add_brand|add_brand_synonym|add_vehicle|add_vehicle_synonym|set_vehicle_traits|add_attribute|attach_term_attributes|link_part_vehicle|batch", ...fields from contrib/review/apply_change.py...}}}}"""
 
 def panel_prompt(item, ctx, rules, dossier):
     return f"""You are one of three independent reviewers on the {CFG['project']} contribution panel. Vote on the item. Do your own check; the research notes may be wrong.
@@ -287,18 +295,20 @@ def build_patch(item, change, repo, run_dir):
     r = subprocess.run([sys.executable, str(HERE / 'apply_change.py'), str(wd), str(cj)], capture_output=True, text=True)
     cj.unlink()
     if r.returncode: return None, r.stderr.strip()[:300]
-    if (change or {}).get('op') == 'add_term':
-        try:
-            if str(HERE) not in sys.path:
-                sys.path.insert(0, str(HERE))
-            from reassign_queue import append_ready_row
-            append_ready_row(wd, item, change)
-        except Exception:
-            pass
+    ops_list = change.get('changes', []) if (change or {}).get('op') == 'batch' else ([change] if change else [])
+    for sub_ch in ops_list:
+        if (sub_ch or {}).get('op') == 'add_term':
+            try:
+                if str(HERE) not in sys.path:
+                    sys.path.insert(0, str(HERE))
+                from reassign_queue import append_ready_row
+                append_ready_row(wd, item, sub_ch)
+            except Exception:
+                pass
     v = subprocess.run(CFG['validate_cmd'], cwd=wd, capture_output=True, text=True)
     if v.returncode: return None, 'validator failed: ' + (v.stdout + v.stderr).strip()[-300:]
     d = subprocess.run(['git', 'diff', '--', 'data'], cwd=wd, capture_output=True, text=True).stdout
-    if not d or d.count('\n') > 120: return None, 'patch empty or too large'
+    if not d or d.count('\n') > 250: return None, 'patch empty or too large'
     sha = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=wd, capture_output=True, text=True).stdout.strip()
     return {'patch': d, 'base_sha': sha}, None
 
@@ -386,13 +396,13 @@ def discover(args):
         m = re.search(r'<!-- taxonomy-proposal (\{.*?\}) -->', it.get('body') or '')
         meta = json.loads(m.group(1)) if m else {}
         ev = re.search(r'\*\*Evidence:\*\*\s*(https?://\S+)', it.get('body') or '')
-        tid = meta.get('term') or (re.search(r'FRS-T-\d{4,}', it['title'] + ' ' + (it.get('body') or '')) or [None])[0]
+        tid = meta.get('term') or (re.search(r'FRS-[TCVBA]-\d{4,}', it['title'] + ' ' + (it.get('body') or '')) or [None])[0]
         items.append({'kind': 'issue', 'number': it['number'], 'title': it['title'], 'text': f"{it['title']}\n\n{it.get('body') or ''}"[:12000], 'term_id': tid, 'evidence': ev.group(1) if ev else None, 'labels': sorted(names)})
     for pr in gh_get(f"/repos/{CFG['repo']}/pulls?state=open&per_page=50"):
         if hasp(pr['labels']) or pr['user']['login'] in CFG['maintainers'] or pr['head']['ref'].startswith('proposal/') or pr.get('draft'): continue
         try: diff = gh_get(f"/repos/{CFG['repo']}/pulls/{pr['number']}", accept='application/vnd.github.v3.diff', raw=True)[:40000]
         except Exception: diff = '[diff unavailable]'
-        tid = (re.search(r'FRS-T-\d{4,}', pr['title'] + ' ' + (pr.get('body') or '') + diff) or [None])[0]
+        tid = (re.search(r'FRS-[TCVBA]-\d{4,}', pr['title'] + ' ' + (pr.get('body') or '') + diff) or [None])[0]
         items.append({'kind': 'pr', 'number': pr['number'], 'title': pr['title'], 'text': f"{pr['title']}\n\n{pr.get('body') or ''}\n\nDIFF:\n{diff}", 'term_id': tid, 'evidence': None, 'labels': [l['name'] for l in pr['labels']]})
     if args.only: items = [i for i in items if i['number'] == args.only]
     return items

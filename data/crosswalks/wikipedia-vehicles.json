@@ -1,0 +1,2125 @@
+{
+  "name": "Wikipedia Vehicle Crosswalk",
+  "version": "2026.12.07",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Model lineages, chassis codes, and non-US vehicle records were checked against the Wikipedia articles listed below under CC BY-SA 4.0.",
+  "mappings": [
+    {
+      "frs_id": "FRS-V-0001",
+      "title": "Subaru Impreza",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza",
+      "pageid": 527976,
+      "revid": 1386978203,
+      "revision_timestamp": "2026-11-21T20:31:58Z",
+      "note": "Covers naturally aspirated Impreza models (Base, 2.5RS, 2.5i, Outback Sport). Turbo WRX and STI sit at Level 3 as WRX and STI."
+    },
+    {
+      "frs_id": "FRS-V-0002",
+      "title": "Subaru WRX",
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+      "pageid": 62829144,
+      "revid": 1385760327,
+      "revision_timestamp": "2026-11-15T02:40:30Z",
+      "note": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here."
+    },
+    {
+      "frs_id": "FRS-V-0003",
+      "title": "Subaru WRX",
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+      "pageid": 62829144,
+      "revid": 1385760327,
+      "revision_timestamp": "2026-11-15T02:40:30Z",
+      "note": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only."
+    },
+    {
+      "frs_id": "FRS-V-0004",
+      "title": "Mazda MX-5",
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5",
+      "pageid": 20320,
+      "revid": 1386809440,
+      "revision_timestamp": "2026-11-20T19:06:56Z",
+      "note": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata."
+    },
+    {
+      "frs_id": "FRS-V-0006",
+      "title": "Mazda RX-7",
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-7",
+      "pageid": 250230,
+      "revid": 1383745995,
+      "revision_timestamp": "2026-11-04T15:58:09Z",
+      "note": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not."
+    },
+    {
+      "frs_id": "FRS-V-0007",
+      "title": "Nissan 240SX",
+      "url": "https://en.wikipedia.org/wiki/Nissan_240SX",
+      "pageid": 695762,
+      "revid": 1389645035,
+      "revision_timestamp": "2026-12-04T22:19:09Z",
+      "note": "USDM S-chassis sold 1989-1998; S13/S14 chassis tags stay searchable inside generations."
+    },
+    {
+      "frs_id": "FRS-V-0008",
+      "title": "Nissan Silvia",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "pageid": 30875121,
+      "revid": 1386837880,
+      "revision_timestamp": "2026-11-20T22:52:11Z",
+      "note": "Non-US JDM S-chassis platform documented via Wikipedia where NHTSA vPIC has no US entry. 25-year US import eligible (S13 1989–1993, S14 1994–1998, S15 1999–2001)."
+    },
+    {
+      "frs_id": "FRS-V-0009",
+      "title": "Ford F-Series",
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series",
+      "pageid": 895409,
+      "revid": 1388916856,
+      "revision_timestamp": "2026-11-30T22:07:38Z",
+      "note": "Anti-bloat model: XL, XLT, Lariat, King Ranch, and cab/bed combinations stay unified here; parts that depend on bed size (like Tonneau Cover) ask via fitment facets."
+    },
+    {
+      "frs_id": "FRS-V-0012",
+      "title": "Volkswagen Golf",
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf",
+      "pageid": 182188,
+      "revid": 1386574573,
+      "revision_timestamp": "2026-11-19T05:58:23Z",
+      "note": "Colloquial name GTI under canonical make VW; unifies NHTSA's GTI and Golf GTI records."
+    },
+    {
+      "frs_id": "FRS-V-0013",
+      "title": "Tesla Model 3",
+      "url": "https://en.wikipedia.org/wiki/Tesla_Model_3",
+      "pageid": 43311976,
+      "revid": 1387120576,
+      "revision_timestamp": "2026-11-22T17:22:55Z",
+      "note": "Battery-electric vehicle; excludes combustion parts (Spark Plugs, Oil Filter, Turbocharger) and includes EV battery/cooling parts."
+    },
+    {
+      "frs_id": "FRS-V-0014",
+      "title": "Toyota 86",
+      "pageid": 33924745,
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "revid": 1386574257,
+      "revision_timestamp": "2026-11-19T05:56:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0021",
+      "title": "Mazda RX-8",
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-8",
+      "pageid": 256301,
+      "revid": 1386804514,
+      "revision_timestamp": "2026-11-20T18:29:43Z"
+    },
+    {
+      "frs_id": "FRS-V-0023",
+      "title": "Mazdaspeed3",
+      "url": "https://en.wikipedia.org/wiki/Mazdaspeed3",
+      "pageid": 4229162,
+      "revid": 1387848409,
+      "revision_timestamp": "2026-11-25T19:02:43Z",
+      "note": "Promoted factory DISI 2.3L turbo hot hatch from Mazda3."
+    },
+    {
+      "frs_id": "FRS-V-0025",
+      "title": "Nissan 180SX",
+      "url": "https://en.wikipedia.org/wiki/Nissan_180SX",
+      "pageid": 4242783,
+      "revid": 1381722865,
+      "revision_timestamp": "2026-10-24T10:32:17Z",
+      "note": "JDM hatchback S13 fastback sourced from Wikipedia. 25-year US import eligible through 1998."
+    },
+    {
+      "frs_id": "FRS-V-0026",
+      "title": "Nissan Skyline",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "pageid": 912205,
+      "revid": 1390077142,
+      "revision_timestamp": "2026-12-07T09:42:05Z",
+      "note": "JDM RB26DETT ATTESA AWD GT-R generations sourced from Wikipedia. 25-year US import eligible (R32/R33/R34)."
+    },
+    {
+      "frs_id": "FRS-V-0027",
+      "title": "Nissan GT-R",
+      "url": "https://en.wikipedia.org/wiki/Nissan_GT-R",
+      "pageid": 9590148,
+      "revid": 1389107025,
+      "revision_timestamp": "2026-12-01T21:30:55Z"
+    },
+    {
+      "frs_id": "FRS-V-0028",
+      "title": "Nissan 300ZX",
+      "url": "https://en.wikipedia.org/wiki/Nissan_300ZX",
+      "pageid": 893531,
+      "revid": 1386973134,
+      "revision_timestamp": "2026-11-21T20:00:45Z"
+    },
+    {
+      "frs_id": "FRS-V-0029",
+      "title": "Nissan 350Z",
+      "url": "https://en.wikipedia.org/wiki/Nissan_350Z",
+      "pageid": 892133,
+      "revid": 1388881313,
+      "revision_timestamp": "2026-11-30T17:58:55Z"
+    },
+    {
+      "frs_id": "FRS-V-0030",
+      "title": "Nissan 370Z",
+      "url": "https://en.wikipedia.org/wiki/Nissan_370Z",
+      "pageid": 11969647,
+      "revid": 1389108411,
+      "revision_timestamp": "2026-12-01T21:40:52Z"
+    },
+    {
+      "frs_id": "FRS-V-0031",
+      "title": "Nissan Z (RZ34)",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Z_%28RZ34%29",
+      "pageid": 63300401,
+      "revid": 1388881205,
+      "revision_timestamp": "2026-11-30T17:58:04Z"
+    },
+    {
+      "frs_id": "FRS-V-0040",
+      "title": "Toyota AE86",
+      "url": "https://en.wikipedia.org/wiki/Toyota_AE86",
+      "pageid": 644571,
+      "revid": 1376143573,
+      "revision_timestamp": "2026-09-22T09:09:45Z"
+    },
+    {
+      "frs_id": "FRS-V-0041",
+      "title": "Toyota GR Corolla",
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Corolla",
+      "pageid": 69639225,
+      "revid": 1389122297,
+      "revision_timestamp": "2026-12-01T22:55:15Z"
+    },
+    {
+      "frs_id": "FRS-V-0042",
+      "title": "Toyota 86",
+      "pageid": 33924745,
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "revid": 1386574257,
+      "revision_timestamp": "2026-11-19T05:56:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0043",
+      "title": "Toyota 86",
+      "pageid": 33924745,
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "revid": 1386574257,
+      "revision_timestamp": "2026-11-19T05:56:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0044",
+      "title": "Toyota Supra",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Supra",
+      "pageid": 436580,
+      "revid": 1388826298,
+      "revision_timestamp": "2026-11-30T08:24:38Z"
+    },
+    {
+      "frs_id": "FRS-V-0045",
+      "title": "Toyota MR2",
+      "pageid": 658553,
+      "url": "https://en.wikipedia.org/wiki/Toyota_MR2",
+      "revid": 1389601225,
+      "revision_timestamp": "2026-12-04T17:41:20Z"
+    },
+    {
+      "frs_id": "FRS-V-0047",
+      "title": "Toyota Chaser",
+      "pageid": 1324122,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Chaser",
+      "revid": 1386514420,
+      "revision_timestamp": "2026-11-18T23:48:43Z",
+      "note": "JDM 1JZ-GTE sport sedan sourced from Wikipedia. 25-year US import eligible (JZX90/JZX100)."
+    },
+    {
+      "frs_id": "FRS-V-0054",
+      "title": "Toyota 86",
+      "pageid": 33924745,
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "revid": 1386574257,
+      "revision_timestamp": "2026-11-19T05:56:24Z",
+      "note": "Listed under Scion in shop taxonomy even though NHTSA places it under Toyota."
+    },
+    {
+      "frs_id": "FRS-V-0059",
+      "title": "Honda Civic",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic",
+      "pageid": 363413,
+      "revid": 1389078961,
+      "revision_timestamp": "2026-12-01T18:05:32Z",
+      "note": "Promoted factory sport Civic; manual-only across every generation."
+    },
+    {
+      "frs_id": "FRS-V-0060",
+      "title": "Honda Civic Type R",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "pageid": 12830227,
+      "revid": 1385997020,
+      "revision_timestamp": "2026-11-16T08:42:30Z",
+      "note": "Promoted Brembo/widebody/K20C1 track trim; includes JDM EK9 lineage via Wikipedia."
+    },
+    {
+      "frs_id": "FRS-V-0061",
+      "title": "Honda CR-X",
+      "url": "https://en.wikipedia.org/wiki/Honda_CR-X",
+      "pageid": 303478,
+      "revid": 1379360885,
+      "revision_timestamp": "2026-10-09T14:06:07Z"
+    },
+    {
+      "frs_id": "FRS-V-0063",
+      "title": "Honda S2000",
+      "url": "https://en.wikipedia.org/wiki/Honda_S2000",
+      "pageid": 667665,
+      "revid": 1389511048,
+      "revision_timestamp": "2026-12-04T03:24:39Z"
+    },
+    {
+      "frs_id": "FRS-V-0069",
+      "title": "Honda Integra",
+      "url": "https://en.wikipedia.org/wiki/Honda_Integra",
+      "pageid": 306140,
+      "revid": 1388438445,
+      "revision_timestamp": "2026-11-28T05:24:29Z"
+    },
+    {
+      "frs_id": "FRS-V-0070",
+      "title": "Honda Integra",
+      "url": "https://en.wikipedia.org/wiki/Honda_Integra",
+      "pageid": 306140,
+      "revid": 1388438445,
+      "revision_timestamp": "2026-11-28T05:24:29Z",
+      "note": "Promoted factory 5-lug B18C5 Type R model."
+    },
+    {
+      "frs_id": "FRS-V-0074",
+      "title": "Honda NSX",
+      "url": "https://en.wikipedia.org/wiki/Honda_NSX",
+      "pageid": 677927,
+      "revid": 1386722286,
+      "revision_timestamp": "2026-11-20T04:50:21Z"
+    },
+    {
+      "frs_id": "FRS-V-0075",
+      "title": "Mitsubishi Lancer Evolution",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+      "pageid": 531516,
+      "revid": 1385286006,
+      "revision_timestamp": "2026-11-12T17:04:21Z",
+      "note": "Colloquial name Evo; NHTSA calls it Lancer Evolution. Evo VIII/IX/X generations stay searchable without splitting the 3-level tree."
+    },
+    {
+      "frs_id": "FRS-V-0077",
+      "title": "Mitsubishi Eclipse",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Eclipse",
+      "pageid": 570605,
+      "revid": 1388346874,
+      "revision_timestamp": "2026-11-27T19:28:41Z"
+    },
+    {
+      "frs_id": "FRS-V-0078",
+      "title": "Mitsubishi 3000GT",
+      "pageid": 570664,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_3000GT",
+      "revid": 1381364010,
+      "revision_timestamp": "2026-10-21T22:52:26Z"
+    },
+    {
+      "frs_id": "FRS-V-0090",
+      "title": "Ford Mustang",
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang",
+      "pageid": 105908,
+      "revid": 1381959353,
+      "revision_timestamp": "2026-10-25T20:39:17Z"
+    },
+    {
+      "frs_id": "FRS-V-0096",
+      "title": "Ford Focus",
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus",
+      "pageid": 286378,
+      "revid": 1389248260,
+      "revision_timestamp": "2026-12-02T16:53:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0103",
+      "title": "Chevrolet Camaro",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro",
+      "pageid": 234492,
+      "revid": 1390025107,
+      "revision_timestamp": "2026-12-07T02:40:15Z"
+    },
+    {
+      "frs_id": "FRS-V-0105",
+      "title": "Chevrolet Corvette",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette",
+      "pageid": 221005,
+      "revid": 1389685705,
+      "revision_timestamp": "2026-12-05T02:29:45Z"
+    },
+    {
+      "frs_id": "FRS-V-0123",
+      "title": "Volkswagen Golf",
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf",
+      "pageid": 182188,
+      "revid": 1386574573,
+      "revision_timestamp": "2026-11-19T05:58:23Z"
+    },
+    {
+      "frs_id": "FRS-V-0126",
+      "title": "BMW 3 Series",
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series",
+      "pageid": 537262,
+      "revid": 1385065921,
+      "revision_timestamp": "2026-11-11T18:16:15Z",
+      "note": "Groups NHTSA's fragmented engine-code rows (325i, 328i, 335i, M340i) under 3 Series while keeping M3 promoted."
+    },
+    {
+      "frs_id": "FRS-V-0127",
+      "title": "BMW M3",
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "pageid": 965751,
+      "revid": 1386574878,
+      "revision_timestamp": "2026-11-19T06:00:20Z"
+    },
+    {
+      "frs_id": "FRS-V-0140",
+      "title": "Porsche 911",
+      "url": "https://en.wikipedia.org/wiki/Porsche_911",
+      "pageid": 48345830,
+      "revid": 1384238400,
+      "revision_timestamp": "2026-11-07T07:42:24Z"
+    },
+    {
+      "frs_id": "FRS-V-0160",
+      "title": "Toyota GR Yaris",
+      "pageid": 63090999,
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Yaris",
+      "revid": 1389723180,
+      "revision_timestamp": "2026-12-05T07:44:12Z",
+      "note": "Homologation AWD 3-cylinder turbo hot hatch built in Japan (not sold in US/Canada)."
+    },
+    {
+      "frs_id": "FRS-V-0161",
+      "title": "Toyota Starlet",
+      "pageid": 770609,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Starlet",
+      "revid": 1385777291,
+      "revision_timestamp": "2026-11-15T04:26:16Z",
+      "note": "Covers US KP61 and popular 25-year JDM turbo imports EP82 GT Turbo and EP91 Glanza V."
+    },
+    {
+      "frs_id": "FRS-V-0162",
+      "title": "Toyota Caldina",
+      "pageid": 2191318,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Caldina",
+      "revid": 1389524051,
+      "revision_timestamp": "2026-12-04T05:31:53Z",
+      "note": "JDM wagon sharing 3S-GTE AWD mechanicals with Celica GT-Four; ST215W is 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0163",
+      "title": "Toyota Sera",
+      "pageid": 1415316,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Sera",
+      "revid": 1362889176,
+      "revision_timestamp": "2026-07-06T21:07:22Z",
+      "note": "JDM butterfly-door coupe sharing EP82/EL44 chassis and 5E-FHE powertrain; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0164",
+      "title": "Toyota HiAce",
+      "pageid": 2785853,
+      "url": "https://en.wikipedia.org/wiki/Toyota_HiAce",
+      "revid": 1390096321,
+      "revision_timestamp": "2026-12-07T13:14:05Z",
+      "note": "Popular JDM 25-year import camper/utility van (H100 diesel 4WD) and H200/H300 series."
+    },
+    {
+      "frs_id": "FRS-V-0165",
+      "title": "Toyota Hilux",
+      "pageid": 1365574,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Hilux",
+      "revid": 1388085661,
+      "revision_timestamp": "2026-11-26T14:42:07Z",
+      "note": "Non-US global pickup and JDM Hilux Surf (25-year US import eligible for LN106/LN130/KZN130)."
+    },
+    {
+      "frs_id": "FRS-V-0166",
+      "title": "Toyota Land Cruiser",
+      "pageid": 290181,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser",
+      "revid": 1387557630,
+      "revision_timestamp": "2026-11-24T14:38:42Z",
+      "note": "Includes US models plus RHD 25-year JDM imports (HDJ81, HZJ77, KZJ78 Prado)."
+    },
+    {
+      "frs_id": "FRS-V-0167",
+      "title": "Toyota Century",
+      "pageid": 1237541,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Century",
+      "revid": 1389575506,
+      "revision_timestamp": "2026-12-04T14:37:00Z",
+      "note": "Japanese flagship limousine; 1GZ-FE V12 GZG50 (1997+) is a popular 25-year US import."
+    },
+    {
+      "frs_id": "FRS-V-0168",
+      "title": "Nissan Stagea",
+      "pageid": 1462685,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stagea",
+      "revid": 1388185973,
+      "revision_timestamp": "2026-11-26T23:41:17Z",
+      "note": "JDM wagon sharing Skyline R33/R34/V35 chassis and RB25DET/RB26DETT powertrains; WC34 is 25-year import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0169",
+      "title": "Nissan Pulsar",
+      "pageid": 1168102,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Pulsar",
+      "revid": 1390042371,
+      "revision_timestamp": "2026-12-07T05:07:23Z",
+      "note": "SR20DET ATTESA AWD WRC homologation hatchback; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0170",
+      "title": "Nissan Figaro",
+      "pageid": 1418036,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Figaro",
+      "revid": 1385937730,
+      "revision_timestamp": "2026-11-16T01:16:09Z",
+      "note": "Limited-edition 1991 Nissan retro convertible (MA10ET 1.0L turbo); 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0171",
+      "title": "Honda Beat",
+      "pageid": 1494624,
+      "url": "https://en.wikipedia.org/wiki/Honda_Beat",
+      "revid": 1370737471,
+      "revision_timestamp": "2026-08-22T20:56:30Z",
+      "note": "Mid-engine E07A ITBs kei roadster; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0172",
+      "title": "Honda S660",
+      "pageid": 41155405,
+      "url": "https://en.wikipedia.org/wiki/Honda_S660",
+      "revid": 1383635013,
+      "revision_timestamp": "2026-11-03T21:06:47Z",
+      "note": "Modern mid-engine S07A turbo kei sports roadster sold in Japan."
+    },
+    {
+      "frs_id": "FRS-V-0173",
+      "title": "Honda Acty",
+      "pageid": 3921236,
+      "url": "https://en.wikipedia.org/wiki/Honda_Acty",
+      "revid": 1388863897,
+      "revision_timestamp": "2026-11-30T15:32:03Z",
+      "note": "Popular mid-engine JDM kei mini truck and van imported into the US under the 25-year rule."
+    },
+    {
+      "frs_id": "FRS-V-0174",
+      "title": "Suzuki Cappuccino",
+      "pageid": 1167779,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Cappuccino",
+      "revid": 1371017752,
+      "revision_timestamp": "2026-08-24T04:00:44Z",
+      "note": "Front-mid engine RWD turbo kei sports car; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0175",
+      "title": "Suzuki Jimny",
+      "pageid": 2232427,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Jimny",
+      "revid": 1389724897,
+      "revision_timestamp": "2026-12-05T07:59:36Z",
+      "note": "Compact body-on-frame 4x4 known as Samurai in North America and Jimny worldwide (JA11/JA22/JB23 popular 25-year imports)."
+    },
+    {
+      "frs_id": "FRS-V-0176",
+      "title": "Suzuki Carry",
+      "pageid": 8267850,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Carry",
+      "revid": 1389836897,
+      "revision_timestamp": "2026-12-06T00:24:48Z",
+      "note": "Iconic JDM kei truck (and Every microvan sibling) widely imported into the US after 25 years."
+    },
+    {
+      "frs_id": "FRS-V-0177",
+      "title": "Suzuki Alto",
+      "pageid": 1075978,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Alto",
+      "revid": 1389338996,
+      "revision_timestamp": "2026-12-03T03:59:24Z",
+      "note": "High-output turbocharged FWD/AWD kei hot hatch; pre-2001 generations are 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0178",
+      "title": "Autozam AZ-1",
+      "pageid": 1050391,
+      "url": "https://en.wikipedia.org/wiki/Autozam_AZ-1",
+      "revid": 1379405534,
+      "revision_timestamp": "2026-10-09T20:31:30Z",
+      "note": "Gullwing mid-engine F6A turbo kei sports car built by Suzuki for Mazda Autozam; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0179",
+      "title": "Subaru Sambar",
+      "pageid": 5395427,
+      "url": "https://en.wikipedia.org/wiki/Subaru_Sambar",
+      "revid": 1382069572,
+      "revision_timestamp": "2026-10-26T11:41:46Z",
+      "note": "Rear-engine EN07 4-cylinder Subaru kei truck/van (including Clover4 supercharged AWD); top US 25-year import."
+    },
+    {
+      "frs_id": "FRS-V-0180",
+      "title": "Subaru Vivio",
+      "pageid": 457013,
+      "url": "https://en.wikipedia.org/wiki/Subaru_Vivio",
+      "revid": 1388230676,
+      "revision_timestamp": "2026-11-27T04:42:03Z",
+      "note": "Supercharged 4-cylinder EN07X RX-R kei rally homologation hatchback; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0181",
+      "title": "Mitsubishi Pajero Evolution",
+      "pageid": 17195616,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Evolution",
+      "revid": 1383060169,
+      "revision_timestamp": "2026-10-31T19:46:36Z",
+      "note": "Dakar Rally 6G74 MIVEC widebody homologation special; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0182",
+      "title": "Mitsubishi Delica",
+      "pageid": 5490240,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Delica",
+      "revid": 1388643730,
+      "revision_timestamp": "2026-11-29T04:36:12Z",
+      "note": "Turbo-diesel 4x4 cab-over van hugely popular in North America via 25-year US & 15-year Canada import rules."
+    },
+    {
+      "frs_id": "FRS-V-0183",
+      "title": "Daihatsu Copen",
+      "pageid": 1167786,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Copen",
+      "revid": 1384163356,
+      "revision_timestamp": "2026-11-06T22:41:09Z",
+      "note": "Retractable-hardtop turbo kei roadster; early L880K models entering 25-year US import window."
+    },
+    {
+      "frs_id": "FRS-V-0185",
+      "title": "Acura EL",
+      "pageid": 598171,
+      "url": "https://en.wikipedia.org/wiki/Acura_EL",
+      "revid": 1375297129,
+      "revision_timestamp": "2026-09-17T00:11:14Z",
+      "note": "Canada-exclusive compact luxury sedan based on EK/ES Honda Civic platforms."
+    },
+    {
+      "frs_id": "FRS-V-0186",
+      "title": "Acura CSX",
+      "pageid": 3161370,
+      "url": "https://en.wikipedia.org/wiki/Acura_CSX",
+      "revid": 1386567192,
+      "revision_timestamp": "2026-11-19T05:12:41Z",
+      "note": "Canada-only FD Civic sibling (shared exterior body with JDM Civic FD1/FD2); K20Z3 Type-S shared Civic Si powertrain."
+    },
+    {
+      "frs_id": "FRS-V-0187",
+      "title": "Nissan Micra",
+      "pageid": 750514,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Micra",
+      "revid": 1377539326,
+      "revision_timestamp": "2026-09-29T22:55:56Z",
+      "note": "Subcompact hatchback sold in Canada (home of Nissan Micra Cup spec racing), Mexico, and Europe, skipped in the US."
+    },
+    {
+      "frs_id": "FRS-V-0188",
+      "title": "Nissan Qashqai",
+      "pageid": 4594396,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Qashqai",
+      "revid": 1389201636,
+      "revision_timestamp": "2026-12-02T08:52:47Z",
+      "note": "Sold in Canada, Europe, and UK as Qashqai (US equivalent was badged Rogue Sport)."
+    },
+    {
+      "frs_id": "FRS-V-0189",
+      "title": "Chevrolet Orlando",
+      "pageid": 19271750,
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Orlando",
+      "revid": 1384414292,
+      "revision_timestamp": "2026-11-08T03:19:34Z",
+      "note": "3-row compact MPV sold by GM Canada and Europe on the Delta II Cruze platform."
+    },
+    {
+      "frs_id": "FRS-V-0190",
+      "title": "Buick LaCrosse",
+      "pageid": 855453,
+      "url": "https://en.wikipedia.org/wiki/Buick_LaCrosse",
+      "revid": 1388673318,
+      "revision_timestamp": "2026-11-29T10:06:00Z",
+      "note": "Canadian-market name for the first-generation Buick LaCrosse."
+    },
+    {
+      "frs_id": "FRS-V-0191",
+      "title": "Geo Metro",
+      "pageid": 1055279,
+      "url": "https://en.wikipedia.org/wiki/Geo_Metro",
+      "revid": 1385584762,
+      "revision_timestamp": "2026-11-14T01:50:38Z",
+      "note": "Canadian GM-Suzuki M-body compact hatchback/convertible twin to Geo Metro and Suzuki Swift."
+    },
+    {
+      "frs_id": "FRS-V-0192",
+      "title": "Suzuki Swift",
+      "pageid": 1055016,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+      "revid": 1383407791,
+      "revision_timestamp": "2026-11-02T14:54:27Z",
+      "note": "Covers US GTi/GT, Canadian Swift/Swift+, and global/JDM Swift Sport hot hatches."
+    },
+    {
+      "frs_id": "FRS-V-0193",
+      "title": "Volkswagen Golf Mk4",
+      "pageid": 8348989,
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk4",
+      "revid": 1374791877,
+      "revision_timestamp": "2026-09-14T03:06:10Z",
+      "note": "Canadian-market Mk4 Golf extended entry model sold alongside the Mk5 Rabbit."
+    },
+    {
+      "frs_id": "FRS-V-0194",
+      "title": "Volkswagen Jetta",
+      "pageid": 291790,
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Jetta",
+      "revid": 1386574587,
+      "revision_timestamp": "2026-11-19T05:58:28Z",
+      "note": "Canadian-market Mk4 Jetta extended entry sedan sold alongside the Mk5 Jetta."
+    },
+    {
+      "frs_id": "FRS-V-0195",
+      "title": "Volkswagen Beetle",
+      "pageid": 65685,
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+      "revid": 1388039786,
+      "revision_timestamp": "2026-11-26T11:32:13Z",
+      "note": "Air-cooled classic VW Type 1 Sedan produced in Puebla, Mexico through 2003 (Ultima Edicion); searched as Vocho or Classic Beetle."
+    },
+    {
+      "frs_id": "FRS-V-0196",
+      "title": "Nissan Sunny",
+      "pageid": 1008081,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Sunny",
+      "revid": 1389656418,
+      "revision_timestamp": "2026-12-04T23:33:44Z",
+      "note": "Mexico-market B13 Nissan Sentra/Sunny platform built through 2017 (GA16DE/SR20DE family)."
+    },
+    {
+      "frs_id": "FRS-V-0197",
+      "title": "Ford F-Series",
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series",
+      "pageid": 895409,
+      "revid": 1388916856,
+      "revision_timestamp": "2026-11-30T22:07:38Z",
+      "note": "Mexico-market badging for the Ford F-150 pickup series (F-150 shares US parts)."
+    },
+    {
+      "frs_id": "FRS-V-0198",
+      "title": "Volkswagen Gol",
+      "pageid": 589065,
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Gol",
+      "revid": 1388252861,
+      "revision_timestamp": "2026-11-27T07:58:37Z",
+      "note": "Mexican-market name for the VW Gol compact hatchback and pickup."
+    },
+    {
+      "frs_id": "FRS-V-0199",
+      "title": "SEAT León",
+      "pageid": 499074,
+      "url": "https://en.wikipedia.org/wiki/SEAT_Le%C3%B3n",
+      "revid": 1386781655,
+      "revision_timestamp": "2026-11-20T15:20:41Z",
+      "note": "VW MQB/PQ35 hot hatch sibling to the GTI and Golf R sold in Mexico and Europe."
+    },
+    {
+      "frs_id": "FRS-V-0200",
+      "title": "SEAT Ibiza",
+      "pageid": 476450,
+      "url": "https://en.wikipedia.org/wiki/SEAT_Ibiza",
+      "revid": 1389767666,
+      "revision_timestamp": "2026-12-05T15:17:36Z",
+      "note": "Subcompact Polo sibling sold widely in Mexico, Europe, and the UK."
+    },
+    {
+      "frs_id": "FRS-V-0201",
+      "title": "Ford Escort RS Cosworth",
+      "pageid": 14089630,
+      "url": "https://en.wikipedia.org/wiki/Ford_Escort_RS_Cosworth",
+      "revid": 1345889301,
+      "revision_timestamp": "2026-03-28T20:12:21Z",
+      "note": "WRC Group A homologation Cosworth YBT AWD hatchback; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0202",
+      "title": "Ford Sierra RS Cosworth",
+      "pageid": 18651119,
+      "url": "https://en.wikipedia.org/wiki/Ford_Sierra_RS_Cosworth",
+      "revid": 1380512507,
+      "revision_timestamp": "2026-10-16T04:57:24Z",
+      "note": "Group A YB turbo RWD/AWD touring car legend; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0203",
+      "title": "Land Rover Defender",
+      "pageid": 884080,
+      "url": "https://en.wikipedia.org/wiki/Land_Rover_Defender",
+      "revid": 1389612581,
+      "revision_timestamp": "2026-12-04T18:52:50Z",
+      "note": "Covers classic 25-year UK/EU Defender 90/110 Tdi/V8 imports, NAS 90/110, and modern L663."
+    },
+    {
+      "frs_id": "FRS-V-0204",
+      "title": "Volkswagen Scirocco",
+      "pageid": 189825,
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Scirocco",
+      "revid": 1387702288,
+      "revision_timestamp": "2026-11-25T04:27:07Z",
+      "note": "Includes Mk1/Mk2 US & European Sciroccos plus the 2008–2017 European Mk3 Scirocco R."
+    },
+    {
+      "frs_id": "FRS-V-0205",
+      "title": "Volkswagen Corrado",
+      "pageid": 551475,
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Corrado",
+      "revid": 1389836704,
+      "revision_timestamp": "2026-12-06T00:23:18Z",
+      "note": "Includes US G60/VR6 plus European 16V and Storm editions."
+    },
+    {
+      "frs_id": "FRS-V-0206",
+      "title": "Audi RS 2 Avant",
+      "pageid": 30862384,
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_2_Avant",
+      "revid": 1383201219,
+      "revision_timestamp": "2026-11-01T14:07:37Z",
+      "note": "First Audi RS model co-developed with Porsche (ADU 2.2L I5 turbo); 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0207",
+      "title": "Audi RS 4",
+      "pageid": 1969172,
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_4",
+      "revid": 1386998748,
+      "revision_timestamp": "2026-11-21T22:45:46Z",
+      "note": "Includes B5/B8/B9 European Avants alongside US 2007–2008 B7 V8 sedans."
+    },
+    {
+      "frs_id": "FRS-V-0208",
+      "title": "Mercedes-Benz W201",
+      "pageid": 624260,
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W201",
+      "revid": 1389963423,
+      "revision_timestamp": "2026-12-06T19:34:00Z",
+      "note": "W201 compact executive sedan; European 2.5-16 Evo I/II homologation cars are 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0209",
+      "title": "Peugeot 205",
+      "pageid": 377634,
+      "url": "https://en.wikipedia.org/wiki/Peugeot_205",
+      "revid": 1387392613,
+      "revision_timestamp": "2026-11-23T19:31:51Z",
+      "note": "Classic European/UK 1.6 & 1.9 GTI hot hatch and T16 Group B homologation icon; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0210",
+      "title": "Renault Clio",
+      "pageid": 543410,
+      "url": "https://en.wikipedia.org/wiki/Renault_Clio",
+      "revid": 1388898824,
+      "revision_timestamp": "2026-11-30T19:55:00Z",
+      "note": "Renault Sport Clio hot hatches (Clio II RS 172/182 & V6 entering 25-year US import window)."
+    },
+    {
+      "frs_id": "FRS-V-0211",
+      "title": "Renault Mégane",
+      "pageid": 576403,
+      "url": "https://en.wikipedia.org/wiki/Renault_M%C3%A9gane",
+      "revid": 1385060563,
+      "revision_timestamp": "2026-11-11T17:44:39Z",
+      "note": "Nurburgring-record Renault Sport FWD turbo track hatch sold across Europe, UK, and Japan."
+    },
+    {
+      "frs_id": "FRS-V-0212",
+      "title": "Volvo 850",
+      "pageid": 11167610,
+      "url": "https://en.wikipedia.org/wiki/Volvo_850",
+      "revid": 1381387198,
+      "revision_timestamp": "2026-10-22T03:09:20Z",
+      "note": "5-cylinder BTCC touring car platform (T-5R and 850 R)."
+    },
+    {
+      "frs_id": "FRS-V-0213",
+      "title": "Lotus Elise",
+      "pageid": 188002,
+      "url": "https://en.wikipedia.org/wiki/Lotus_Elise",
+      "revid": 1389844145,
+      "revision_timestamp": "2026-12-06T01:18:00Z",
+      "note": "Mid-engine bonded aluminum track roadster; S1 Rover-powered models are 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0214",
+      "title": "Fiat 500",
+      "pageid": 484016,
+      "url": "https://en.wikipedia.org/wiki/Fiat_500",
+      "revid": 1382481204,
+      "revision_timestamp": "2026-10-28T22:39:32Z",
+      "note": "Compact European city car and Abarth 1.4T hot hatch sold globally."
+    },
+    {
+      "frs_id": "FRS-V-0215",
+      "title": "Alfa Romeo Giulia (2015)",
+      "pageid": 27912435,
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)",
+      "revid": 1388005522,
+      "revision_timestamp": "2026-11-26T08:22:18Z",
+      "note": "Giorgio-platform RWD/AWD sports sedan including twin-turbo V6 Quadrifoglio."
+    },
+    {
+      "frs_id": "FRS-V-0216",
+      "title": "Porsche 911 GT3",
+      "pageid": 3344895,
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "revid": 1389267508,
+      "revision_timestamp": "2026-12-02T19:23:34Z",
+      "note": "Factory Porsche Motorsport non-VIN customer GT3 Cup race car built in Weissach for Carrera Cup & IMSA."
+    },
+    {
+      "frs_id": "FRS-V-0217",
+      "title": "Porsche 718 Boxster and Cayman (982)",
+      "pageid": 57804620,
+      "url": "https://en.wikipedia.org/wiki/Porsche_718_Boxster_and_Cayman_(982)",
+      "revid": 1386174006,
+      "revision_timestamp": "2026-11-17T02:58:01Z",
+      "note": "Factory turnkey SRO GT4 / IMSA GS customer race car with FIA cage and air jacks."
+    },
+    {
+      "frs_id": "FRS-V-0218",
+      "title": "BMW M4",
+      "pageid": 3433113,
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "revid": 1386567916,
+      "revision_timestamp": "2026-11-19T05:16:48Z",
+      "note": "Factory BMW M Motorsport GT4 customer race car."
+    },
+    {
+      "frs_id": "FRS-V-0219",
+      "title": "Mazda MX-5",
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5",
+      "pageid": 20320,
+      "revid": 1386809440,
+      "revision_timestamp": "2026-11-20T19:06:56Z",
+      "note": "Factory turnkey ND Miata spec race car prepared for Mazda Motorsports IMSA MX-5 Cup."
+    },
+    {
+      "frs_id": "FRS-V-0220",
+      "title": "Honda Civic Type R",
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "pageid": 12830227,
+      "revid": 1385997020,
+      "revision_timestamp": "2026-11-16T08:42:30Z",
+      "note": "Factory-supported JAS Motorsport / HPD Civic Type R TCR touring race car."
+    },
+    {
+      "frs_id": "FRS-V-0221",
+      "title": "Toyota Supra",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Supra",
+      "pageid": 436580,
+      "revid": 1388826298,
+      "revision_timestamp": "2026-11-30T08:24:38Z",
+      "note": "Toyota Gazoo Racing factory-built GT4 homologated customer race car."
+    },
+    {
+      "frs_id": "FRS-V-0222",
+      "title": "Ford Mustang",
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang",
+      "pageid": 105908,
+      "revid": 1381959353,
+      "revision_timestamp": "2026-10-25T20:39:17Z",
+      "note": "Ford Performance / Multimatic factory turnkey Coyote-powered GT4 customer race car."
+    },
+    {
+      "frs_id": "FRS-V-0223",
+      "title": "Chevrolet Camaro",
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro",
+      "pageid": 234492,
+      "revid": 1390025107,
+      "revision_timestamp": "2026-12-07T02:40:15Z",
+      "note": "Factory non-VIN Chevrolet Performance NHRA Stock/Super Stock turnkey drag race car."
+    },
+    {
+      "frs_id": "FRS-V-0224",
+      "title": "Hyundai Elantra",
+      "pageid": 1175361,
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+      "revid": 1389575251,
+      "revision_timestamp": "2026-12-04T14:34:53Z",
+      "note": "Hyundai Motorsport factory TCR touring car competing globally and in IMSA Michelin Pilot Challenge."
+    },
+    {
+      "frs_id": "FRS-V-0225",
+      "title": "Toyota Crown",
+      "pageid": 2477930,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Crown",
+      "revid": 1389344200,
+      "revision_timestamp": "2026-12-03T04:47:11Z",
+      "note": "Long-running JDM executive sedan/estate (JZS155/JZS171/GRS184/AZSH20) and 2023+ US Crown Crossover."
+    },
+    {
+      "frs_id": "FRS-V-0226",
+      "title": "Toyota Yaris",
+      "pageid": 1117292,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Yaris",
+      "revid": 1386391492,
+      "revision_timestamp": "2026-11-18T07:09:16Z",
+      "note": "Global subcompact known as Vitz in Japan (XP10/XP90/XP130) and Yaris worldwide."
+    },
+    {
+      "frs_id": "FRS-V-0227",
+      "title": "Toyota Yaris Cross",
+      "pageid": 63744464,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Yaris_Cross",
+      "revid": 1389643321,
+      "revision_timestamp": "2026-12-04T22:07:13Z",
+      "note": "Subcompact crossover built in Japan and Europe on GA-B architecture."
+    },
+    {
+      "frs_id": "FRS-V-0228",
+      "title": "Toyota Corolla Cross",
+      "pageid": 64499958,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Corolla_Cross",
+      "revid": 1390080595,
+      "revision_timestamp": "2026-12-07T10:27:14Z",
+      "note": "Global compact crossover on TNGA-C platform."
+    },
+    {
+      "frs_id": "FRS-V-0229",
+      "title": "Toyota C-HR",
+      "pageid": 48128026,
+      "url": "https://en.wikipedia.org/wiki/Toyota_C-HR",
+      "revid": 1389575268,
+      "revision_timestamp": "2026-12-04T14:35:01Z",
+      "note": "Subcompact crossover; Japan & EU offer 1.2T 8NR-FTS AWD and hybrid trims."
+    },
+    {
+      "frs_id": "FRS-V-0230",
+      "title": "Toyota Aqua",
+      "pageid": 33920999,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Aqua",
+      "revid": 1388101989,
+      "revision_timestamp": "2026-11-26T16:24:23Z",
+      "note": "Top-selling Japanese compact hybrid hatchback (sold in North America 2012-2019 as Prius c)."
+    },
+    {
+      "frs_id": "FRS-V-0231",
+      "title": "Toyota Sienta",
+      "pageid": 6302739,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Sienta",
+      "revid": 1388369915,
+      "revision_timestamp": "2026-11-27T22:06:10Z",
+      "note": "Compact 3-row sliding-door MPV for the Japanese market."
+    },
+    {
+      "frs_id": "FRS-V-0232",
+      "title": "Toyota Alphard",
+      "pageid": 2656621,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Alphard",
+      "revid": 1388179923,
+      "revision_timestamp": "2026-11-26T22:57:49Z",
+      "note": "Japan flagship luxury MPV; early ANH10/MNH10 generation entering US 25-year import window."
+    },
+    {
+      "frs_id": "FRS-V-0233",
+      "title": "Toyota Alphard",
+      "pageid": 2656621,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Alphard",
+      "revid": 1388179923,
+      "revision_timestamp": "2026-11-26T22:57:49Z",
+      "note": "Sporty styling twin to the Toyota Alphard sharing chassis and powertrains."
+    },
+    {
+      "frs_id": "FRS-V-0234",
+      "title": "Toyota Noah",
+      "pageid": 2689279,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Noah",
+      "revid": 1377389774,
+      "revision_timestamp": "2026-09-29T04:33:10Z",
+      "note": "JDM family MPV sold alongside Voxy and Esquire twins."
+    },
+    {
+      "frs_id": "FRS-V-0235",
+      "title": "Toyota Noah",
+      "pageid": 2689279,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Noah",
+      "revid": 1377389774,
+      "revision_timestamp": "2026-09-29T04:33:10Z",
+      "note": "Sporty twin to the Toyota Noah in the Japanese domestic market."
+    },
+    {
+      "frs_id": "FRS-V-0236",
+      "title": "Toyota Harrier",
+      "pageid": 30864568,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Harrier",
+      "revid": 1389575208,
+      "revision_timestamp": "2026-12-04T14:34:29Z",
+      "note": "JDM crossover initially twin to Lexus RX (XU10/XU30) and later basis for 2021+ US Toyota Venza."
+    },
+    {
+      "frs_id": "FRS-V-0237",
+      "title": "Toyota Probox",
+      "pageid": 6302716,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Probox",
+      "revid": 1380585621,
+      "revision_timestamp": "2026-10-16T17:23:52Z",
+      "note": "Ubiquitous JDM commercial station wagon also raced in Probox cup circuits."
+    },
+    {
+      "frs_id": "FRS-V-0238",
+      "title": "Daihatsu Rocky (A200)",
+      "pageid": 66820300,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Rocky_(A200)",
+      "revid": 1389575198,
+      "revision_timestamp": "2026-12-04T14:34:22Z",
+      "note": "Toyota-badged subcompact crossover built on DNGA platform with Daihatsu Rocky."
+    },
+    {
+      "frs_id": "FRS-V-0239",
+      "title": "Daihatsu Thor",
+      "pageid": 52284237,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Thor",
+      "revid": 1386418666,
+      "revision_timestamp": "2026-11-18T12:14:25Z",
+      "note": "Tall compact sliding-door hatchback paired with Daihatsu Thor."
+    },
+    {
+      "frs_id": "FRS-V-0240",
+      "title": "Toyota HiAce",
+      "pageid": 2785853,
+      "url": "https://en.wikipedia.org/wiki/Toyota_HiAce",
+      "revid": 1390096321,
+      "revision_timestamp": "2026-12-07T13:14:05Z",
+      "note": "Full-size luxury shuttle van based on the H300 Toyota HiAce."
+    },
+    {
+      "frs_id": "FRS-V-0241",
+      "title": "Toyota Comfort",
+      "pageid": 2986746,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Comfort",
+      "revid": 1388649883,
+      "revision_timestamp": "2026-11-29T05:36:46Z",
+      "note": "LPG-hybrid tall Tokyo taxi succeeding the Crown Comfort."
+    },
+    {
+      "frs_id": "FRS-V-0242",
+      "title": "Toyota LiteAce",
+      "pageid": 10789854,
+      "url": "https://en.wikipedia.org/wiki/Toyota_LiteAce",
+      "revid": 1384671253,
+      "revision_timestamp": "2026-11-09T13:39:35Z",
+      "note": "Compact commercial cab-over van and truck sold across Japan."
+    },
+    {
+      "frs_id": "FRS-V-0243",
+      "title": "Toyota Dyna",
+      "pageid": 5475393,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Dyna",
+      "revid": 1379557681,
+      "revision_timestamp": "2026-10-10T18:21:39Z",
+      "note": "Light/medium cab-over commercial truck in the Japanese domestic catalog."
+    },
+    {
+      "frs_id": "FRS-V-0244",
+      "title": "Daihatsu Mira e:S",
+      "pageid": 57752892,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Mira_e:S",
+      "revid": 1388240016,
+      "revision_timestamp": "2026-11-27T06:04:07Z",
+      "note": "Toyota OEM kei commuter hatchback derived from Daihatsu Mira e:S."
+    },
+    {
+      "frs_id": "FRS-V-0245",
+      "title": "Toyota Pixis",
+      "pageid": 51492629,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Pixis",
+      "revid": 1386984342,
+      "revision_timestamp": "2026-11-21T21:15:15Z",
+      "note": "Toyota OEM kei pickup truck based on Daihatsu Hijet Truck."
+    },
+    {
+      "frs_id": "FRS-V-0246",
+      "title": "Toyota Pixis",
+      "pageid": 51492629,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Pixis",
+      "revid": 1386984342,
+      "revision_timestamp": "2026-11-21T21:15:15Z",
+      "note": "Toyota OEM kei cargo microvan based on Daihatsu Hijet Cargo."
+    },
+    {
+      "frs_id": "FRS-V-0247",
+      "title": "Toyota Mark II",
+      "pageid": 1523903,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Mark_II",
+      "revid": 1389829312,
+      "revision_timestamp": "2026-12-05T23:22:28Z",
+      "note": "Iconic JDM 1JZ-GTE RWD sports sedan sibling to Chaser and Cresta."
+    },
+    {
+      "frs_id": "FRS-V-0248",
+      "title": "Toyota Mark X",
+      "pageid": 3428224,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Mark_X",
+      "revid": 1377132259,
+      "revision_timestamp": "2026-09-28T01:14:44Z",
+      "note": "V6 RWD sports sedan succeeding the JZX110 Mark II."
+    },
+    {
+      "frs_id": "FRS-V-0249",
+      "title": "Toyota Previa",
+      "pageid": 1240528,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Previa",
+      "revid": 1390011771,
+      "revision_timestamp": "2026-12-07T01:17:02Z",
+      "note": "Toyota Previa / JDM Estima MPV including mid-engine supercharged TCR10 and hybrid ACR/AHR generations."
+    },
+    {
+      "frs_id": "FRS-V-0250",
+      "title": "Toyota bZ4X",
+      "pageid": 67383198,
+      "url": "https://en.wikipedia.org/wiki/Toyota_bZ4X",
+      "revid": 1389575320,
+      "revision_timestamp": "2026-12-04T14:35:32Z",
+      "note": "Battery electric SUV twin to Subaru Solterra."
+    },
+    {
+      "frs_id": "FRS-V-0251",
+      "title": "Lexus ES",
+      "pageid": 1310341,
+      "url": "https://en.wikipedia.org/wiki/Lexus_ES",
+      "revid": 1389669070,
+      "revision_timestamp": "2026-12-05T00:51:11Z",
+      "note": "Mid-size FWD/AWD luxury sedan (badged Toyota Windom in early JDM generations)."
+    },
+    {
+      "frs_id": "FRS-V-0252",
+      "title": "Lexus LS",
+      "pageid": 968414,
+      "url": "https://en.wikipedia.org/wiki/Lexus_LS",
+      "revid": 1389213802,
+      "revision_timestamp": "2026-12-02T11:28:51Z",
+      "note": "Flagship Lexus sedan; JDM 1989-2006 generations sold as Toyota Celsior."
+    },
+    {
+      "frs_id": "FRS-V-0253",
+      "title": "Lexus LX",
+      "pageid": 1945286,
+      "url": "https://en.wikipedia.org/wiki/Lexus_LX",
+      "revid": 1383661367,
+      "revision_timestamp": "2026-11-04T00:55:24Z",
+      "note": "Full-size body-on-frame flagship SUV sharing Land Cruiser heritage."
+    },
+    {
+      "frs_id": "FRS-V-0254",
+      "title": "Lexus GX",
+      "pageid": 1945240,
+      "url": "https://en.wikipedia.org/wiki/Lexus_GX",
+      "revid": 1384965914,
+      "revision_timestamp": "2026-11-11T02:26:01Z",
+      "note": "Mid-size Land Cruiser Prado-based 4x4 luxury SUV."
+    },
+    {
+      "frs_id": "FRS-V-0255",
+      "title": "Lexus RX",
+      "pageid": 30864558,
+      "url": "https://en.wikipedia.org/wiki/Lexus_RX",
+      "revid": 1389575645,
+      "revision_timestamp": "2026-12-04T14:38:21Z",
+      "note": "Best-selling mid-size luxury crossover (badged Toyota Harrier in JP 1997-2013)."
+    },
+    {
+      "frs_id": "FRS-V-0256",
+      "title": "Lexus NX",
+      "pageid": 42467695,
+      "url": "https://en.wikipedia.org/wiki/Lexus_NX",
+      "revid": 1389575627,
+      "revision_timestamp": "2026-12-04T14:38:13Z",
+      "note": "Compact luxury crossover built on RAV4/TNGA-K architecture."
+    },
+    {
+      "frs_id": "FRS-V-0257",
+      "title": "Lexus UX",
+      "pageid": 56701917,
+      "url": "https://en.wikipedia.org/wiki/Lexus_UX",
+      "revid": 1389575593,
+      "revision_timestamp": "2026-12-04T14:37:53Z",
+      "note": "Subcompact luxury crossover in US, Japan, and Europe."
+    },
+    {
+      "frs_id": "FRS-V-0258",
+      "title": "Lexus LC",
+      "pageid": 49085620,
+      "url": "https://en.wikipedia.org/wiki/Lexus_LC",
+      "revid": 1387251832,
+      "revision_timestamp": "2026-11-23T04:30:49Z",
+      "note": "Flagship V8 and multi-stage hybrid grand touring coupe and convertible."
+    },
+    {
+      "frs_id": "FRS-V-0259",
+      "title": "Lexus LM",
+      "pageid": 60479074,
+      "url": "https://en.wikipedia.org/wiki/Lexus_LM",
+      "revid": 1383192780,
+      "revision_timestamp": "2026-11-01T13:05:45Z",
+      "note": "Ultra-luxury chauffeur MPV built alongside Alphard/Vellfire for Japan and Europe."
+    },
+    {
+      "frs_id": "FRS-V-0260",
+      "title": "Lexus LBX",
+      "pageid": 73861360,
+      "url": "https://en.wikipedia.org/wiki/Lexus_LBX",
+      "revid": 1389766897,
+      "revision_timestamp": "2026-12-05T15:11:04Z",
+      "note": "Subcompact crossover built on GA-B platform; Morizo RR shares G16E-GTS turbo powertrain with GR Yaris."
+    },
+    {
+      "frs_id": "FRS-V-0261",
+      "title": "Lexus CT",
+      "pageid": 26181716,
+      "url": "https://en.wikipedia.org/wiki/Lexus_CT",
+      "revid": 1388928815,
+      "revision_timestamp": "2026-11-30T23:33:28Z",
+      "note": "Hybrid hatchback sold until 2017 in US and through 2022 in Japan/Europe."
+    },
+    {
+      "frs_id": "FRS-V-0262",
+      "title": "Lexus LFA",
+      "pageid": 1380216,
+      "url": "https://en.wikipedia.org/wiki/Lexus_LFA",
+      "revid": 1386571558,
+      "revision_timestamp": "2026-11-19T05:38:51Z",
+      "note": "Carbon-fiber 1LR-GUE V10 exotic coupe."
+    },
+    {
+      "frs_id": "FRS-V-0263",
+      "title": "Nissan Skyline",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "pageid": 912205,
+      "revid": 1390077142,
+      "revision_timestamp": "2026-12-07T09:42:05Z",
+      "note": "JDM Skyline sedans and coupes (R32/R33/R34 GTS-t/GTT plus V35/V36/V37 400R, distinct from GT-R)."
+    },
+    {
+      "frs_id": "FRS-V-0264",
+      "title": "Nissan Note",
+      "pageid": 4148881,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Note",
+      "revid": 1384905091,
+      "revision_timestamp": "2026-11-10T18:58:53Z",
+      "note": "Core Japanese e-POWER compact hatchback line including Note Aura and Aura NISMO."
+    },
+    {
+      "frs_id": "FRS-V-0265",
+      "title": "Nissan Serena",
+      "pageid": 6715099,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Serena",
+      "revid": 1388826011,
+      "revision_timestamp": "2026-11-30T08:20:40Z",
+      "note": "Popular JDM family MPV available in ICE and e-POWER hybrid trims."
+    },
+    {
+      "frs_id": "FRS-V-0266",
+      "title": "Nissan Elgrand",
+      "pageid": 1015255,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Elgrand",
+      "revid": 1388500439,
+      "revision_timestamp": "2026-11-28T12:55:09Z",
+      "note": "Full-size JDM luxury MPV; E50 models eligible under US 25-year import law."
+    },
+    {
+      "frs_id": "FRS-V-0267",
+      "title": "Nissan X-Trail",
+      "pageid": 1849060,
+      "url": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+      "revid": 1389995606,
+      "revision_timestamp": "2026-12-06T23:04:03Z",
+      "note": "Global compact crossover including JDM T30 GT (SR20VET turbo) and T33 e-POWER e-4ORCE."
+    },
+    {
+      "frs_id": "FRS-V-0268",
+      "title": "Nissan Kicks",
+      "pageid": 51191168,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Kicks",
+      "revid": 1389953990,
+      "revision_timestamp": "2026-12-06T18:20:29Z",
+      "note": "Subcompact crossover sold in North America (gas) and Japan (e-POWER AWD)."
+    },
+    {
+      "frs_id": "FRS-V-0269",
+      "title": "Mitsubishi eK",
+      "pageid": 6163444,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_eK",
+      "revid": 1389213096,
+      "revision_timestamp": "2026-12-02T11:18:03Z",
+      "note": "Nissan kei hatchback built through NMKV joint venture with Mitsubishi eK."
+    },
+    {
+      "frs_id": "FRS-V-0270",
+      "title": "Nissan Roox",
+      "pageid": 25753523,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Roox",
+      "revid": 1327016559,
+      "revision_timestamp": "2025-12-12T03:57:12Z",
+      "note": "Nissan super-height sliding-door kei wagon."
+    },
+    {
+      "frs_id": "FRS-V-0271",
+      "title": "Nissan NV200",
+      "pageid": 22989647,
+      "url": "https://en.wikipedia.org/wiki/Nissan_NV200",
+      "revid": 1387277653,
+      "revision_timestamp": "2026-11-23T07:18:26Z",
+      "note": "Compact cargo van and passenger wagon in Japan and North America."
+    },
+    {
+      "frs_id": "FRS-V-0272",
+      "title": "Nissan Caravan",
+      "pageid": 3674271,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Caravan",
+      "revid": 1390097120,
+      "revision_timestamp": "2026-12-07T13:21:28Z",
+      "note": "Direct competitor to Toyota HiAce in Japan."
+    },
+    {
+      "frs_id": "FRS-V-0273",
+      "title": "Nissan AD",
+      "pageid": 1347555,
+      "url": "https://en.wikipedia.org/wiki/Nissan_AD",
+      "revid": 1385717646,
+      "revision_timestamp": "2026-11-14T22:29:01Z",
+      "note": "Commercial compact station wagon in the Japanese catalog."
+    },
+    {
+      "frs_id": "FRS-V-0274",
+      "title": "Isuzu Elf",
+      "pageid": 6272089,
+      "url": "https://en.wikipedia.org/wiki/Isuzu_Elf",
+      "revid": 1389577558,
+      "revision_timestamp": "2026-12-04T14:55:38Z",
+      "note": "Light cab-over truck line (modern F26 derived from Isuzu Elf)."
+    },
+    {
+      "frs_id": "FRS-V-0275",
+      "title": "Nissan Clipper",
+      "pageid": 13742623,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Clipper",
+      "revid": 1385730384,
+      "revision_timestamp": "2026-11-14T23:53:06Z",
+      "note": "Nissan kei truck and microvan line."
+    },
+    {
+      "frs_id": "FRS-V-0276",
+      "title": "Nissan Cube",
+      "pageid": 1819517,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Cube",
+      "revid": 1386909901,
+      "revision_timestamp": "2026-11-21T10:16:45Z",
+      "note": "Asymmetrical compact wagon; Z10 (1998-2001) and Z11 entering 25-year US import eligibility."
+    },
+    {
+      "frs_id": "FRS-V-0277",
+      "title": "Nissan Cefiro",
+      "pageid": 975942,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Cefiro",
+      "revid": 1389263311,
+      "revision_timestamp": "2026-12-02T18:50:25Z",
+      "note": "JDM RWD A31 drift chassis (RB20DET/RB25DET) and A32/A33 Maxima twin."
+    },
+    {
+      "frs_id": "FRS-V-0278",
+      "title": "Nissan Laurel",
+      "pageid": 1168066,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Laurel",
+      "revid": 1386673675,
+      "revision_timestamp": "2026-11-19T22:04:29Z",
+      "note": "Classic RB-powered JDM 4-door hardtop sedan popular in drift and VIP builds."
+    },
+    {
+      "frs_id": "FRS-V-0279",
+      "title": "Nissan Cedric",
+      "pageid": 1661070,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Cedric",
+      "revid": 1390103798,
+      "revision_timestamp": "2026-12-07T14:32:09Z",
+      "note": "JDM VIP executive sedans powered by VG30DET/VQ30DET/RB25DET."
+    },
+    {
+      "frs_id": "FRS-V-0280",
+      "title": "Nissan Sakura",
+      "pageid": 22847697,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Sakura",
+      "revid": 1388597103,
+      "revision_timestamp": "2026-11-28T23:51:12Z",
+      "note": "Japan-market battery-electric kei car sharing platform with Mitsubishi eK X EV."
+    },
+    {
+      "frs_id": "FRS-V-0281",
+      "title": "Nissan Ariya",
+      "pageid": 63823379,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Ariya",
+      "revid": 1389541314,
+      "revision_timestamp": "2026-12-04T08:14:47Z",
+      "note": "All-electric compact crossover."
+    },
+    {
+      "frs_id": "FRS-V-0282",
+      "title": "Honda N-Box",
+      "pageid": 45522891,
+      "url": "https://en.wikipedia.org/wiki/Honda_N-Box",
+      "revid": 1387431736,
+      "revision_timestamp": "2026-11-23T22:39:08Z",
+      "note": "Best-selling kei super-height wagon in Japan."
+    },
+    {
+      "frs_id": "FRS-V-0283",
+      "title": "Honda N-One",
+      "pageid": 36883660,
+      "url": "https://en.wikipedia.org/wiki/Honda_N-One",
+      "revid": 1389839212,
+      "revision_timestamp": "2026-12-06T00:41:30Z",
+      "note": "Retro N360-inspired kei hatch; RS trim offers 6-speed manual with S07B turbo."
+    },
+    {
+      "frs_id": "FRS-V-0284",
+      "title": "Honda N-WGN",
+      "pageid": 57230942,
+      "url": "https://en.wikipedia.org/wiki/Honda_N-WGN",
+      "revid": 1362291035,
+      "revision_timestamp": "2026-07-03T00:29:51Z",
+      "note": "Tall kei wagon in the Honda N-series."
+    },
+    {
+      "frs_id": "FRS-V-0285",
+      "title": "Honda N-Van",
+      "pageid": 59217791,
+      "url": "https://en.wikipedia.org/wiki/Honda_N-Van",
+      "revid": 1379912937,
+      "revision_timestamp": "2026-10-12T16:56:41Z",
+      "note": "Commercial pillarless kei microvan succeeding the Acty Van; includes 6MT trim."
+    },
+    {
+      "frs_id": "FRS-V-0286",
+      "title": "Honda Freed",
+      "pageid": 17966565,
+      "url": "https://en.wikipedia.org/wiki/Honda_Freed",
+      "revid": 1389892249,
+      "revision_timestamp": "2026-12-06T08:21:58Z",
+      "note": "Compact 3-row sliding-door MPV built on the Fit/Jazz platform."
+    },
+    {
+      "frs_id": "FRS-V-0287",
+      "title": "Honda Stepwgn",
+      "pageid": 15428716,
+      "url": "https://en.wikipedia.org/wiki/Honda_Stepwgn",
+      "revid": 1380948055,
+      "revision_timestamp": "2026-10-19T00:17:24Z",
+      "note": "JDM mid-size MPV; RF1/RF2 first generation is 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0288",
+      "title": "Honda Odyssey",
+      "pageid": 1009817,
+      "url": "https://en.wikipedia.org/wiki/Honda_Odyssey",
+      "revid": 1273984756,
+      "revision_timestamp": "2025-02-04T22:40:05Z",
+      "note": "Includes North American Odyssey and sleeker JDM RB/RC Odyssey e:HEV."
+    },
+    {
+      "frs_id": "FRS-V-0289",
+      "title": "Honda HR-V",
+      "pageid": 2498915,
+      "url": "https://en.wikipedia.org/wiki/Honda_HR-V",
+      "revid": 1389574396,
+      "revision_timestamp": "2026-12-04T14:26:44Z",
+      "note": "Subcompact crossover badged Vezel in Japan; includes early 1999+ GH-series JDM HR-V."
+    },
+    {
+      "frs_id": "FRS-V-0290",
+      "title": "Honda ZR-V",
+      "pageid": 69250201,
+      "url": "https://en.wikipedia.org/wiki/Honda_ZR-V",
+      "revid": 1386757507,
+      "revision_timestamp": "2026-11-20T10:43:54Z",
+      "note": "Civic-based global compact crossover sold as ZR-V in Japan and Europe."
+    },
+    {
+      "frs_id": "FRS-V-0291",
+      "title": "Honda Elevate",
+      "pageid": 73722087,
+      "url": "https://en.wikipedia.org/wiki/Honda_Elevate",
+      "revid": 1389954099,
+      "revision_timestamp": "2026-12-06T18:21:39Z",
+      "note": "Compact SUV built in India and imported into the Japanese market as WR-V."
+    },
+    {
+      "frs_id": "FRS-V-0292",
+      "title": "Honda CR-Z",
+      "pageid": 13703295,
+      "url": "https://en.wikipedia.org/wiki/Honda_CR-Z",
+      "revid": 1388719952,
+      "revision_timestamp": "2026-11-29T18:47:36Z",
+      "note": "Rare 6-speed manual sport hybrid hatchback."
+    },
+    {
+      "frs_id": "FRS-V-0293",
+      "title": "Honda Element",
+      "pageid": 591056,
+      "url": "https://en.wikipedia.org/wiki/Honda_Element",
+      "revid": 1376207890,
+      "revision_timestamp": "2026-09-22T19:22:39Z",
+      "note": "Utility CR-V sibling sold in US, Canada, and Japan."
+    },
+    {
+      "frs_id": "FRS-V-0294",
+      "title": "Mazda Demio",
+      "pageid": 834865,
+      "url": "https://en.wikipedia.org/wiki/Mazda_Demio",
+      "revid": 1362298783,
+      "revision_timestamp": "2026-07-03T01:24:58Z",
+      "note": "Subcompact Mazda known in Japan as Demio (1996-2019) and Mazda2 (2019+)."
+    },
+    {
+      "frs_id": "FRS-V-0295",
+      "title": "Mazda6",
+      "pageid": 1052359,
+      "url": "https://en.wikipedia.org/wiki/Mazda6",
+      "revid": 1382823180,
+      "revision_timestamp": "2026-10-30T14:03:04Z",
+      "note": "Mid-size sedan/wagon sold in Japan as Atenza (2002-2019) and MAZDA 6 (2019-2024)."
+    },
+    {
+      "frs_id": "FRS-V-0296",
+      "title": "Mazda CX-3",
+      "pageid": 44468830,
+      "url": "https://en.wikipedia.org/wiki/Mazda_CX-3",
+      "revid": 1389201145,
+      "revision_timestamp": "2026-12-02T08:47:15Z",
+      "note": "Subcompact Mazda2-based crossover."
+    },
+    {
+      "frs_id": "FRS-V-0297",
+      "title": "Mazda CX-30",
+      "pageid": 60145777,
+      "url": "https://en.wikipedia.org/wiki/Mazda_CX-30",
+      "revid": 1378562643,
+      "revision_timestamp": "2026-10-05T01:00:50Z",
+      "note": "Compact Mazda3-based crossover sold globally."
+    },
+    {
+      "frs_id": "FRS-V-0298",
+      "title": "Mazda CX-60",
+      "pageid": 68914255,
+      "url": "https://en.wikipedia.org/wiki/Mazda_CX-60",
+      "revid": 1378993028,
+      "revision_timestamp": "2026-10-07T07:12:40Z",
+      "note": "Longitudinal inline-6 / PHEV SUV for Japan and Europe."
+    },
+    {
+      "frs_id": "FRS-V-0299",
+      "title": "Mazda CX-8",
+      "pageid": 55263755,
+      "url": "https://en.wikipedia.org/wiki/Mazda_CX-8",
+      "revid": 1381710169,
+      "revision_timestamp": "2026-10-24T08:06:07Z",
+      "note": "Three-row JDM Skyactiv SUV narrower than North American CX-9."
+    },
+    {
+      "frs_id": "FRS-V-0300",
+      "title": "Mazda CX-80",
+      "pageid": 68914258,
+      "url": "https://en.wikipedia.org/wiki/Mazda_CX-80",
+      "revid": 1382792209,
+      "revision_timestamp": "2026-10-30T09:18:25Z",
+      "note": "Three-row longitudinal inline-6 / PHEV SUV succeeding CX-8."
+    },
+    {
+      "frs_id": "FRS-V-0301",
+      "title": "Mazda MX-30",
+      "pageid": 62139090,
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-30",
+      "revid": 1389935173,
+      "revision_timestamp": "2026-12-06T16:17:34Z",
+      "note": "EV and rotary range-extender (8C rotor) crossover."
+    },
+    {
+      "frs_id": "FRS-V-0302",
+      "title": "Mazda Familia",
+      "pageid": 735076,
+      "url": "https://en.wikipedia.org/wiki/Mazda_Familia",
+      "revid": 1388636143,
+      "revision_timestamp": "2026-11-29T03:49:41Z",
+      "note": "Covers JDM BFMR/BG8Z GT-R AWD rally compacts and modern Toyota Probox-based Familia Van."
+    },
+    {
+      "frs_id": "FRS-V-0303",
+      "title": "Mazda Carol",
+      "pageid": 731161,
+      "url": "https://en.wikipedia.org/wiki/Mazda_Carol",
+      "revid": 1387596285,
+      "revision_timestamp": "2026-11-24T19:04:00Z",
+      "note": "Mazda Autozam/kei hatchback (Suzuki Alto sibling)."
+    },
+    {
+      "frs_id": "FRS-V-0304",
+      "title": "Suzuki Wagon R",
+      "pageid": 2107339,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Wagon_R",
+      "revid": 1389553975,
+      "revision_timestamp": "2026-12-04T11:07:58Z",
+      "note": "Mazda kei wagon lineup (Wagon R, Hustler Crossover, Spacia Wagon OEM siblings)."
+    },
+    {
+      "frs_id": "FRS-V-0305",
+      "title": "Autozam Scrum",
+      "pageid": 1050375,
+      "url": "https://en.wikipedia.org/wiki/Autozam_Scrum",
+      "revid": 1371918199,
+      "revision_timestamp": "2026-08-29T09:27:50Z",
+      "note": "Mazda / Autozam OEM version of the Suzuki Carry truck and Every van."
+    },
+    {
+      "frs_id": "FRS-V-0306",
+      "title": "Mazda Bongo",
+      "pageid": 795070,
+      "url": "https://en.wikipedia.org/wiki/Mazda_Bongo",
+      "revid": 1382875253,
+      "revision_timestamp": "2026-10-30T19:44:45Z",
+      "note": "Mazda commercial van and Friendee camper; current Brawny shares HiAce H200 body."
+    },
+    {
+      "frs_id": "FRS-V-0307",
+      "title": "Mazda Titan",
+      "pageid": 1056378,
+      "url": "https://en.wikipedia.org/wiki/Mazda_Titan",
+      "revid": 1389577808,
+      "revision_timestamp": "2026-12-04T14:57:36Z",
+      "note": "Mazda light/medium commercial truck (modern generations OEM by Isuzu Elf)."
+    },
+    {
+      "frs_id": "FRS-V-0308",
+      "title": "Subaru Levorg",
+      "pageid": 41569854,
+      "url": "https://en.wikipedia.org/wiki/Subaru_Levorg",
+      "revid": 1386656530,
+      "revision_timestamp": "2026-11-19T19:43:19Z",
+      "note": "Turbo AWD boxer sports wagon succeeding the Legacy GT Touring Wagon in Japan & Europe."
+    },
+    {
+      "frs_id": "FRS-V-0309",
+      "title": "Subaru Justy",
+      "pageid": 1201619,
+      "url": "https://en.wikipedia.org/wiki/Subaru_Justy",
+      "revid": 1389881993,
+      "revision_timestamp": "2026-12-06T06:55:31Z",
+      "note": "Compact hatch in US/EU and Daihatsu Thor-based M900F tall wagon in Japan."
+    },
+    {
+      "frs_id": "FRS-V-0310",
+      "title": "Subaru Stella",
+      "pageid": 7683704,
+      "url": "https://en.wikipedia.org/wiki/Subaru_Stella",
+      "revid": 1379867683,
+      "revision_timestamp": "2026-10-12T09:54:40Z",
+      "note": "Subaru kei tall hatch (4-cylinder EN07 early, Daihatsu Move OEM modern)."
+    },
+    {
+      "frs_id": "FRS-V-0311",
+      "title": "Subaru Pleo",
+      "pageid": 646244,
+      "url": "https://en.wikipedia.org/wiki/Subaru_Pleo",
+      "revid": 1388402104,
+      "revision_timestamp": "2026-11-28T01:29:01Z",
+      "note": "Supercharged 4-cylinder RA1/RA2 Pleo RS (25-year import eligible) and Pleo Plus."
+    },
+    {
+      "frs_id": "FRS-V-0312",
+      "title": "Daihatsu Tanto",
+      "pageid": 11290467,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Tanto",
+      "revid": 1364363315,
+      "revision_timestamp": "2026-07-16T02:57:04Z",
+      "note": "Subaru OEM kei super-height wagon derived from Daihatsu Tanto."
+    },
+    {
+      "frs_id": "FRS-V-0313",
+      "title": "Subaru Rex",
+      "pageid": 848717,
+      "url": "https://en.wikipedia.org/wiki/Subaru_Rex",
+      "revid": 1380957109,
+      "revision_timestamp": "2026-10-19T01:40:45Z",
+      "note": "Classic kei hatchback/sedan and modern Daihatsu Rocky-based compact SUV."
+    },
+    {
+      "frs_id": "FRS-V-0314",
+      "title": "Suzuki Alto",
+      "pageid": 1075978,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Alto",
+      "revid": 1389338996,
+      "revision_timestamp": "2026-12-03T03:59:24Z",
+      "note": "Core Japanese kei hatchback (see Alto Works FRS-V-0177 for factory turbo sport trims)."
+    },
+    {
+      "frs_id": "FRS-V-0315",
+      "title": "Suzuki Alto Lapin",
+      "pageid": 9557050,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Alto_Lapin",
+      "revid": 1386454205,
+      "revision_timestamp": "2026-11-18T17:11:49Z",
+      "note": "Retro boxy kei hatch; HE21S Turbo SS offered 5MT and F6A/K6A turbo power."
+    },
+    {
+      "frs_id": "FRS-V-0316",
+      "title": "Suzuki Wagon R",
+      "pageid": 2107339,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Wagon_R",
+      "revid": 1389553975,
+      "revision_timestamp": "2026-12-04T11:07:58Z",
+      "note": "Benchmark tall kei wagon including CT/MC turbo models and sliding-door Smile."
+    },
+    {
+      "frs_id": "FRS-V-0317",
+      "title": "Suzuki Spacia",
+      "pageid": 45532231,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Spacia",
+      "revid": 1386419680,
+      "revision_timestamp": "2026-11-18T12:24:41Z",
+      "note": "Best-selling Suzuki sliding-door super-height kei wagon."
+    },
+    {
+      "frs_id": "FRS-V-0318",
+      "title": "Suzuki Hustler",
+      "pageid": 57231391,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Hustler",
+      "revid": 1388847822,
+      "revision_timestamp": "2026-11-30T12:47:25Z",
+      "note": "Rugged crossover-styled kei wagon wildly popular in Japan."
+    },
+    {
+      "frs_id": "FRS-V-0319",
+      "title": "Suzuki Every",
+      "pageid": 21280689,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Every",
+      "revid": 1389576625,
+      "revision_timestamp": "2026-12-04T14:46:17Z",
+      "note": "Kei microvan and turbo 4WD camper platform sibling to Suzuki Carry."
+    },
+    {
+      "frs_id": "FRS-V-0320",
+      "title": "Suzuki Solio",
+      "pageid": 31597586,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Solio",
+      "revid": 1382875002,
+      "revision_timestamp": "2026-10-30T19:43:08Z",
+      "note": "Wide-body compact tall wagon (1.2L K12C/Z12E) above kei class."
+    },
+    {
+      "frs_id": "FRS-V-0321",
+      "title": "Suzuki Ignis",
+      "pageid": 1524832,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Ignis",
+      "revid": 1388347086,
+      "revision_timestamp": "2026-11-27T19:30:07Z",
+      "note": "Compact hatch / micro-SUV in Japan and Europe."
+    },
+    {
+      "frs_id": "FRS-V-0322",
+      "title": "Suzuki Xbee",
+      "pageid": 61923269,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Xbee",
+      "revid": 1387792689,
+      "revision_timestamp": "2026-11-25T13:34:23Z",
+      "note": "1.0L K10C boosterjet / 1.2L mild-hybrid wide crossover companion to Hustler."
+    },
+    {
+      "frs_id": "FRS-V-0323",
+      "title": "Suzuki Fronx",
+      "pageid": 72729853,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Fronx",
+      "revid": 1389432724,
+      "revision_timestamp": "2026-12-03T18:00:28Z",
+      "note": "Coupe-SUV compact crossover sold in Japan with 1.5L K15C mild hybrid."
+    },
+    {
+      "frs_id": "FRS-V-0324",
+      "title": "Suzuki Vitara",
+      "pageid": 1598326,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Vitara",
+      "revid": 1372074304,
+      "revision_timestamp": "2026-08-30T04:31:00Z",
+      "note": "Badged Escudo in Japan and Sidekick/Vitara/Grand Vitara in North America."
+    },
+    {
+      "frs_id": "FRS-V-0325",
+      "title": "Suzuki Landy",
+      "pageid": 18973062,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Landy",
+      "revid": 1389125671,
+      "revision_timestamp": "2026-12-01T23:15:15Z",
+      "note": "Suzuki-badged JDM minivan (Serena OEM early, Toyota Noah OEM 2022+)."
+    },
+    {
+      "frs_id": "FRS-V-0326",
+      "title": "Daihatsu Tanto",
+      "pageid": 11290467,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Tanto",
+      "revid": 1364363315,
+      "revision_timestamp": "2026-07-16T02:57:04Z",
+      "note": "Pillarless sliding-door kei super-height wagon."
+    },
+    {
+      "frs_id": "FRS-V-0327",
+      "title": "Daihatsu Move",
+      "pageid": 1167803,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Move",
+      "revid": 1390041838,
+      "revision_timestamp": "2026-12-07T05:04:16Z",
+      "note": "Core Daihatsu kei tall hatch and two-tone Move Canbus sliding-door variant."
+    },
+    {
+      "frs_id": "FRS-V-0328",
+      "title": "Daihatsu Taft",
+      "pageid": 62909928,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Taft",
+      "revid": 1249621368,
+      "revision_timestamp": "2024-10-05T22:33:43Z",
+      "note": "Square crossover-styled kei wagon with glass Skyfeel Top roof."
+    },
+    {
+      "frs_id": "FRS-V-0329",
+      "title": "Daihatsu Mira",
+      "pageid": 1167768,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Mira",
+      "revid": 1380562078,
+      "revision_timestamp": "2026-10-16T14:19:22Z",
+      "note": "Covers classic 4-cylinder JB-JL L502S TR-XX Avanzato R (25-year import eligible) through modern Mira e:S & Tocot."
+    },
+    {
+      "frs_id": "FRS-V-0330",
+      "title": "Daihatsu Rocky (A200)",
+      "pageid": 66820300,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Rocky_(A200)",
+      "revid": 1389575198,
+      "revision_timestamp": "2026-12-04T14:34:22Z",
+      "note": "DNGA subcompact crossover built alongside Toyota Raize."
+    },
+    {
+      "frs_id": "FRS-V-0331",
+      "title": "Daihatsu Thor",
+      "pageid": 52284237,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Thor",
+      "revid": 1386418666,
+      "revision_timestamp": "2026-11-18T12:14:25Z",
+      "note": "Tall compact sliding-door hatch built for Daihatsu, Toyota (Roomy), and Subaru (Justy)."
+    },
+    {
+      "frs_id": "FRS-V-0332",
+      "title": "Daihatsu Boon",
+      "pageid": 1167757,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Boon",
+      "revid": 1388239675,
+      "revision_timestamp": "2026-11-27T06:01:09Z",
+      "note": "Compact hatchback sold alongside Toyota Passo (including rally-homologation M312S Boon X4)."
+    },
+    {
+      "frs_id": "FRS-V-0333",
+      "title": "Daihatsu Hijet",
+      "pageid": 3479664,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Hijet",
+      "revid": 1389855719,
+      "revision_timestamp": "2026-12-06T02:40:32Z",
+      "note": "KF-turbo passenger/commercial kei microvan and Deck Van variant of Hijet."
+    },
+    {
+      "frs_id": "FRS-V-0334",
+      "title": "Daihatsu Gran Max",
+      "pageid": 24684288,
+      "url": "https://en.wikipedia.org/wiki/Daihatsu_Gran_Max",
+      "revid": 1362227764,
+      "revision_timestamp": "2026-07-02T17:03:45Z",
+      "note": "Compact commercial cab-over van/truck shared with Toyota TownAce."
+    },
+    {
+      "frs_id": "FRS-V-0335",
+      "title": "Toyota Camry",
+      "pageid": 737603,
+      "url": "https://en.wikipedia.org/wiki/Toyota_Camry",
+      "revid": 1389730140,
+      "revision_timestamp": "2026-12-05T08:35:32Z",
+      "note": "Daihatsu-badged Toyota Camry for Japanese domestic corporate fleets."
+    },
+    {
+      "frs_id": "FRS-V-0336",
+      "title": "Mitsubishi eK",
+      "pageid": 6163444,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_eK",
+      "revid": 1389213096,
+      "revision_timestamp": "2026-12-02T11:18:03Z",
+      "note": "Mitsubishi kei hatch and eK Space tall wagon line."
+    },
+    {
+      "frs_id": "FRS-V-0337",
+      "title": "Mitsubishi Delica Mini",
+      "pageid": 72816220,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Delica_Mini",
+      "revid": 1386236287,
+      "revision_timestamp": "2026-11-17T11:46:37Z",
+      "note": "Rugged Delica-styled kei super-height 4WD wagon."
+    },
+    {
+      "frs_id": "FRS-V-0338",
+      "title": "Suzuki Solio",
+      "pageid": 31597586,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_Solio",
+      "revid": 1382875002,
+      "revision_timestamp": "2026-10-30T19:43:08Z",
+      "note": "Compact 1.2L sliding-door tall wagon OEM-supplied by Suzuki Solio."
+    },
+    {
+      "frs_id": "FRS-V-0339",
+      "title": "Mitsubishi RVR",
+      "pageid": 7090758,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_RVR",
+      "revid": 1373290445,
+      "revision_timestamp": "2026-09-05T02:57:25Z",
+      "note": "Badged RVR in Japan/Canada and Outlander Sport in the US; early N23W Hyper Sports Gear carried 4G63T."
+    },
+    {
+      "frs_id": "FRS-V-0340",
+      "title": "Mitsubishi Eclipse Cross",
+      "pageid": 53458521,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Eclipse_Cross",
+      "revid": 1378440940,
+      "revision_timestamp": "2026-10-04T14:10:54Z",
+      "note": "1.5T and PHEV compact crossover."
+    },
+    {
+      "frs_id": "FRS-V-0341",
+      "title": "Mitsubishi Outlander",
+      "pageid": 1277603,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Outlander",
+      "revid": 1386757037,
+      "revision_timestamp": "2026-11-20T10:36:18Z",
+      "note": "Originally launched in Japan as Airtrek (including 4G63T Airtrek Turbo-R)."
+    },
+    {
+      "frs_id": "FRS-V-0342",
+      "title": "Mitsubishi Pajero",
+      "pageid": 1983488,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Pajero",
+      "revid": 1389455915,
+      "revision_timestamp": "2026-12-03T20:50:27Z",
+      "note": "Flagship 4x4 SUV badged Montero in North America/Latin America and Pajero globally."
+    },
+    {
+      "frs_id": "FRS-V-0343",
+      "title": "Mitsubishi Triton",
+      "pageid": 4069705,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Triton",
+      "revid": 1389612843,
+      "revision_timestamp": "2026-12-04T18:54:54Z",
+      "note": "Global 4D56/4N16 turbodiesel midsize pickup returned to Japan in 2024."
+    },
+    {
+      "frs_id": "FRS-V-0344",
+      "title": "Mitsubishi Mirage",
+      "pageid": 1240530,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Mirage",
+      "revid": 1388337580,
+      "revision_timestamp": "2026-11-27T18:17:43Z",
+      "note": "Covers 4G92 MIVEC CJ4A Cyborg RS (25-year US import) through modern A03A."
+    },
+    {
+      "frs_id": "FRS-V-0345",
+      "title": "Mitsubishi Minicab",
+      "pageid": 6797388,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Minicab",
+      "revid": 1385033321,
+      "revision_timestamp": "2026-11-11T14:35:13Z",
+      "note": "Mitsubishi kei cab-over truck/van (early 3G83 U42T/U62T popular 25-yr US imports)."
+    },
+    {
+      "frs_id": "FRS-V-0346",
+      "title": "Mitsubishi Town Box",
+      "pageid": 6635929,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Town_Box",
+      "revid": 1371921994,
+      "revision_timestamp": "2026-08-29T10:10:28Z",
+      "note": "Passenger kei microvan (classic U61W/U62W turbo plus Suzuki Every Wagon OEM)."
+    },
+    {
+      "frs_id": "FRS-V-0347",
+      "title": "Mitsubishi FTO",
+      "pageid": 1724250,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_FTO",
+      "revid": 1369794308,
+      "revision_timestamp": "2026-08-17T05:35:51Z",
+      "note": "6A12 MIVEC V6 FWD coupe; 25-year US import eligible."
+    },
+    {
+      "frs_id": "FRS-V-0348",
+      "title": "Mitsubishi Galant VR-4",
+      "pageid": 4476108,
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Galant_VR-4",
+      "revid": 1384284225,
+      "revision_timestamp": "2026-11-07T14:23:55Z",
+      "note": "4G63T E39A WRC pioneer and 6A13TT twin-turbo V6 EC5A/EC5W JDM VR-4."
+    },
+    {
+      "frs_id": "FRS-V-0349",
+      "title": "Isuzu Elf",
+      "pageid": 6272089,
+      "url": "https://en.wikipedia.org/wiki/Isuzu_Elf",
+      "revid": 1389577558,
+      "revision_timestamp": "2026-12-04T14:55:38Z",
+      "note": "Global light/medium cab-over commercial truck (sold as N-Series in US and Elf/Elf Mio in Japan)."
+    },
+    {
+      "frs_id": "FRS-V-0350",
+      "title": "Nissan Caravan",
+      "pageid": 3674271,
+      "url": "https://en.wikipedia.org/wiki/Nissan_Caravan",
+      "revid": 1390097120,
+      "revision_timestamp": "2026-12-07T13:21:28Z",
+      "note": "Isuzu-badged Nissan Caravan / NV350 commercial van in Japan."
+    },
+    {
+      "frs_id": "FRS-V-0351",
+      "title": "Isuzu VehiCROSS",
+      "pageid": 1353172,
+      "url": "https://en.wikipedia.org/wiki/Isuzu_VehiCROSS",
+      "revid": 1379313910,
+      "revision_timestamp": "2026-10-09T04:51:31Z",
+      "note": "Short-wheelbase 3.2L/3.5L V6 Torque-on-Demand 4x4; JDM models eligible under 25-yr import rule."
+    },
+    {
+      "frs_id": "FRS-V-0352",
+      "title": "Isuzu Trooper",
+      "pageid": 1739088,
+      "url": "https://en.wikipedia.org/wiki/Isuzu_Trooper",
+      "revid": 1387670466,
+      "revision_timestamp": "2026-11-25T01:43:05Z",
+      "note": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
+    }
+  ]
+}

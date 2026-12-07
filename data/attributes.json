@@ -1,0 +1,326 @@
+{
+  "name": "FR SPORT Product Attributes",
+  "version": "2026.12.07",
+  "license": "CC BY 4.0",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "attribute_count": 32,
+  "attributes": [
+    {
+      "id": "FRS-A-0001",
+      "handle": "position",
+      "name": "Position",
+      "value_type": "enum",
+      "multi": true,
+      "scope": "product_spec",
+      "values": ["Front", "Rear", "Left", "Right", "Upper", "Lower", "Inner", "Outer"],
+      "description": "Where the part mounts on the vehicle."
+    },
+    {
+      "id": "FRS-A-0002",
+      "handle": "material",
+      "name": "Material",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Aluminum", "Carbon Fiber", "Chromoly Steel", "Stainless Steel", "Steel", "Polyurethane", "Rubber", "Silicone", "ABS Plastic", "Vinyl"],
+      "description": "Primary construction material of the part."
+    },
+    {
+      "id": "FRS-A-0003",
+      "handle": "finish",
+      "name": "Finish",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Anodized", "Powder Coated", "Polished", "Zinc Plated", "Black Oxide", "Raw", "Matte", "Gloss"],
+      "description": "Surface coating or finish."
+    },
+    {
+      "id": "FRS-A-0004",
+      "handle": "color",
+      "name": "Color",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Black", "Red", "Blue", "Silver", "Gold", "Gray", "White", "Wrinkle Red", "Wrinkle Black"],
+      "description": "Primary visible color."
+    },
+    {
+      "id": "FRS-A-0005",
+      "handle": "thread_size",
+      "name": "Thread Size",
+      "value_type": "text",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Fastener or fitting thread pitch specification (for example M12x1.25 or M12x1.5)."
+    },
+    {
+      "id": "FRS-A-0006",
+      "handle": "knurl_diameter_mm",
+      "name": "Knurl Diameter",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Press-in stud knurl diameter in millimeters."
+    },
+    {
+      "id": "FRS-A-0007",
+      "handle": "under_head_length_mm",
+      "name": "Under-Head Length",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Stud or bolt usable length measured below the head in millimeters."
+    },
+    {
+      "id": "FRS-A-0008",
+      "handle": "brake_pad_compound",
+      "name": "Pad Compound",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Ceramic", "Semi-Metallic", "Organic", "Street / Autocross", "Track / Race"],
+      "description": "Friction formulation matched to street or track driving."
+    },
+    {
+      "id": "FRS-A-0009",
+      "handle": "wear_sensor_included",
+      "name": "Wear Sensor Included",
+      "value_type": "boolean",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Whether an electronic pad wear sensor is included in the box."
+    },
+    {
+      "id": "FRS-A-0010",
+      "handle": "carb_exempt",
+      "name": "CARB Exempt",
+      "value_type": "boolean",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Whether the part holds a California Air Resources Board Executive Order exemption."
+    },
+    {
+      "id": "FRS-A-0011",
+      "handle": "filter_type",
+      "name": "Air Filter Media",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Oiled Cotton", "Dry Synthetic", "Foam"],
+      "description": "Air filter element media type."
+    },
+    {
+      "id": "FRS-A-0012",
+      "handle": "bed_length",
+      "name": "Truck Bed Length",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "fitment_facet",
+      "values": ["5.5 ft", "5.8 ft", "6.5 ft", "6.6 ft", "8.0 ft"],
+      "description": "Clarifying truck bed length asked only for parts that depend on bed size, such as Tonneau Covers."
+    },
+    {
+      "id": "FRS-A-0013",
+      "handle": "cab_style",
+      "name": "Truck Cab Style",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "fitment_facet",
+      "values": ["Regular Cab", "Extended / SuperCab", "Crew / SuperCrew"],
+      "description": "Clarifying truck cab configuration asked only when a part depends on cab length."
+    },
+    {
+      "id": "FRS-A-0014",
+      "handle": "bolt_pattern",
+      "name": "Bolt Pattern (PCD)",
+      "value_type": "text",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Wheel or hub lug bolt circle pattern (for example 5x114.3, 5x100, or 6x139.7)."
+    },
+    {
+      "id": "FRS-A-0015",
+      "handle": "center_bore_mm",
+      "name": "Center Bore",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Hub or wheel center bore diameter in millimeters (for example 56.1, 67.1, or 73.1)."
+    },
+    {
+      "id": "FRS-A-0016",
+      "handle": "wheel_diameter_in",
+      "name": "Wheel Diameter",
+      "value_type": "number",
+      "unit": "in",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Wheel rim bead-seat diameter in inches."
+    },
+    {
+      "id": "FRS-A-0017",
+      "handle": "wheel_width_in",
+      "name": "Wheel Width",
+      "value_type": "number",
+      "unit": "in",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Wheel barrel width measured bead-to-bead in inches."
+    },
+    {
+      "id": "FRS-A-0018",
+      "handle": "wheel_offset_et",
+      "name": "Wheel Offset (ET)",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Distance in millimeters from wheel mounting pad to wheel centerline."
+    },
+    {
+      "id": "FRS-A-0019",
+      "handle": "brake_rotor_diameter_mm",
+      "name": "Rotor Diameter",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Outer friction ring diameter of a brake rotor in millimeters."
+    },
+    {
+      "id": "FRS-A-0020",
+      "handle": "rotor_style",
+      "name": "Rotor Surface Style",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Blank / Smooth", "Slotted", "Drilled", "Drilled & Slotted", "Two-Piece Floating"],
+      "description": "Friction face machining and hat construction style."
+    },
+    {
+      "id": "FRS-A-0021",
+      "handle": "spring_rate_kg_mm",
+      "name": "Spring Rate",
+      "value_type": "number",
+      "unit": "kg/mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Suspension spring stiffness rated in kilograms per millimeter."
+    },
+    {
+      "id": "FRS-A-0022",
+      "handle": "damping_adjustable",
+      "name": "Damping Adjustment",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Fixed / Non-Adjustable", "Single-Way Rebound", "2-Way Independent", "3-Way / 4-Way Motorsport"],
+      "description": "External shock or coilover damping adjustment circuit configuration."
+    },
+    {
+      "id": "FRS-A-0023",
+      "handle": "flow_rate_cc_min",
+      "name": "Injector Flow Rate",
+      "value_type": "number",
+      "unit": "cc/min",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Static fuel injector delivery rating in cubic centimeters per minute."
+    },
+    {
+      "id": "FRS-A-0024",
+      "handle": "clutch_disc_diameter_mm",
+      "name": "Clutch Disc Diameter",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Clutch friction disc outer diameter in millimeters."
+    },
+    {
+      "id": "FRS-A-0025",
+      "handle": "hose_size_an",
+      "name": "AN Fitting Size",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["-3 AN", "-4 AN", "-6 AN", "-8 AN", "-10 AN", "-12 AN", "-16 AN", "-20 AN"],
+      "description": "Standard dash size for braided fuel, oil, coolant, and brake lines."
+    },
+    {
+      "id": "FRS-A-0026",
+      "handle": "sensor_pin_count",
+      "name": "Connector Pin Count",
+      "value_type": "number",
+      "unit": "pins",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Number of electrical terminal cavities on a sensor, coil, or pigtail connector."
+    },
+    {
+      "id": "FRS-A-0027",
+      "handle": "bulb_size",
+      "name": "Bulb Trade Size",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["H1", "H3", "H4 / 9003", "H7", "H11", "9005 / HB3", "9006 / HB4", "D2S / D2R", "D4S", "7440 / 7443", "3157", "1156 / 1157", "194 / T10"],
+      "description": "Standard replacement automotive lamp socket and bulb fitment code."
+    },
+    {
+      "id": "FRS-A-0028",
+      "handle": "color_temperature_k",
+      "name": "Light Color Temperature",
+      "value_type": "number",
+      "unit": "K",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Visible lamp output warmth or coolness rated in Kelvin."
+    },
+    {
+      "id": "FRS-A-0029",
+      "handle": "hitch_class",
+      "name": "Trailer Hitch Class",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Class 1 (1.25 in)", "Class 2 (1.25 in)", "Class 3 (2.0 in)", "Class 4 (2.0 in)", "Class 5 (2.5 in)", "Gooseneck / Fifth-Wheel"],
+      "description": "Trailer receiver square tube opening size and SAE load duty class."
+    },
+    {
+      "id": "FRS-A-0030",
+      "handle": "fia_homologation",
+      "name": "Safety Certification Standard",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["FIA 8855-1999", "FIA 8859-2015", "FIA 8860-2018", "SFI 16.1", "SFI 16.5", "SFI 3.2A/5", "DOT / FMVSS"],
+      "description": "Motorsport sanctioning or street safety homologation standard."
+    },
+    {
+      "id": "FRS-A-0031",
+      "handle": "wheel_lug_seat_type",
+      "name": "Lug Seat Profile",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["60-Degree Conical / Acorn", "Ball / Radius", "Mag / Shank Washer"],
+      "description": "Taper or seat profile matched to the wheel mounting pocket."
+    },
+    {
+      "id": "FRS-A-0032",
+      "handle": "pipe_diameter_in",
+      "name": "Pipe Outer Diameter",
+      "value_type": "number",
+      "unit": "in",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Nominal exhaust, intake, or charge pipe tubing outer diameter in inches."
+    }
+  ]
+}

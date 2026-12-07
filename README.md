@@ -12,17 +12,23 @@ Terms use the words shoppers and mechanics actually search for, such as Brake Pa
 |---|---|
 | `data/terms.json` | All part types (`FRS-T-####`) with synonyms, category, subcategory, vehicle types, Shopify and Google links |
 | `data/categories.json` | The two-level navigation tree: categories and subcategories (`FRS-C-####`) |
-| `scripts/validate.py` | Checks the data. Must pass before a merge |
-| `scripts/build_site.py` | Builds the static site into `site/` |
+| `data/vehicles.json` | Colloquial 3-level Year / Make / Model vehicles (`FRS-V-####`) with generations, traits, and market tags (`US`, `CA`, `MX`, `JP`, `EU`, `UK`, `TRACK`) |
+| `data/brands.json` | Canonical short brand & automaker registry (`FRS-B-####`) with official names and sub-brands |
+| `data/attributes.json`, `data/term-attributes.json` | Typed Shopify-compatible product metafields (`FRS-A-####`) and part bindings |
+| `data/part-applicability.json`, `data/vehicle-part-edges.json` | Car ↔ part trait applicability rules and model/year explicit overrides |
+| `data/crosswalks/` | Official vehicle crosswalks (NHTSA vPIC, Japan MLIT, Canada NRCan, Wikipedia) and supplier crosswalks |
+| `scripts/validate.py`, `scripts/query_graph.py` | Validates schema/links (`validate.py`) and queries YMM + part fitment (`query_graph.py`) |
+| `scripts/build_site.py` | Builds the static site into `site/` (Explorer, `/vehicles/`, `/brands/`, guides, and JSON feeds) |
 | `wrangler.jsonc` | Cloudflare Workers static-assets config for taxonomy.frsport.com |
 | `contrib/` | Suggest-a-change form, Worker API, and review panel (see `docs/CONTRIBUTIONS.md`) |
-| `docs/` | How the data works, how to edit it, review flow, crosswalks, build and deploy |
+| `docs/` | How the data and [unified graph](docs/unified-graph-spec.md) work, crosswalks, build and deploy |
 | `AGENTS.md` | Short rules for AI agents and bots that work in this repo |
 
 ## Quick start
 
 ```bash
 python3 scripts/validate.py
+python3 scripts/test_explorer.py && python3 scripts/test_graph.py
 python3 scripts/build_site.py      # output in site/
 ```
 
@@ -36,6 +42,8 @@ Licensed third-party catalog identifiers, official term lists, hierarchies and d
 
 ## License
 
-MIT. See `LICENSE` and `NOTICE`. Shopify's Standard Product Taxonomy is copyright Shopify and is also MIT-licensed; attribution is retained.
+- **Data and documentation (`data/`, `docs/`):** [Creative Commons Attribution 4.0 International (`CC BY 4.0`)](LICENSE). Commercial use, sharing, and adaptation are permitted — credit **FR SPORT** and link to `https://taxonomy.frsport.com` (see [CITATION.cff](CITATION.cff) and https://taxonomy.frsport.com/license/).
+- **Code and scripts (`scripts/`, `contrib/`):** [MIT License](LICENSE-CODE).
+- **Upstream notices:** Shopify's Standard Product Taxonomy (`MIT`) and open government/Wikipedia crosswalks retain their notices in [NOTICE](NOTICE).
 
 Owned by FR SPORT (frsport.com).

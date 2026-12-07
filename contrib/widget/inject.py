@@ -30,6 +30,7 @@ if h is None:
          '<main class="w">' + MAIN + '</main></body></html>')
 h = re.sub(r'<meta name="description"[^>]*>', '<meta name="description" content="Suggest a change to the FR SPORT Parts Taxonomy.">', h, count=1)
 h = h.replace('<head>', '<head><meta name="robots" content="noindex">', 1)
+h = h.replace(' aria-current="page"', '').replace('<a href="/suggest/">Suggest a change</a>', '<a href="/suggest/" aria-current="page">Suggest a change</a>')
 (SITE / 'suggest').mkdir(exist_ok=True)
 (SITE / 'suggest' / 'index.html').write_text(h)
 

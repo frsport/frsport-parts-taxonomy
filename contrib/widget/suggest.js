@@ -3,8 +3,9 @@
    - On /suggest/ renders the form: verify email (6-digit code) -> proposal form.
    No cookies are set by this script; the session cookie is HttpOnly and set by the Worker. */
 (function () {
-  var TERM = (location.pathname.match(/\/t\/(FRS-T-\d{4,})\/?/) || [])[1] || '';
-  var TERM_NAME = TERM ? ((document.querySelector('h1') || {}).textContent || '') : '';
+  var TARGET = (location.pathname.match(/\/[tvb]\/(FRS-[TVB]-\d{4,})\/?/) || [])[1] || '';
+  var TERM = TARGET.indexOf('FRS-T-') === 0 ? TARGET : '';
+  var TERM_NAME = TARGET ? ((document.querySelector('h1') || {}).textContent || '') : '';
   function el(tag, attrs, kids) {
     var e = document.createElement(tag);
     Object.keys(attrs || {}).forEach(function (k) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); });
@@ -12,7 +13,9 @@
     return e;
   }
   function suggestUrl() {
-    return '/suggest/' + (TERM ? '?term=' + encodeURIComponent(TERM) + '&name=' + encodeURIComponent(TERM_NAME) : '');
+    if (!TARGET) return '/suggest/';
+    var kind = TARGET.indexOf('FRS-V-') === 0 ? '&kind=vehicle' : (TARGET.indexOf('FRS-B-') === 0 ? '&kind=brand' : '');
+    return '/suggest/?term=' + encodeURIComponent(TARGET) + '&name=' + encodeURIComponent(TERM_NAME) + kind;
   }
   function addLinks() {
     if (location.pathname.indexOf('/suggest') === 0) return;
@@ -23,16 +26,19 @@
       nav.appendChild(a);
     }
     var h1 = document.querySelector('h1');
-    if (TERM && h1 && !document.getElementById('frs-suggest-btn')) {
+    if (TARGET && h1 && !document.getElementById('frs-suggest-btn')) {
       var wrap = el('div', { id: 'frs-suggest-actions' });
       wrap.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px';
       var b = el('a', { id: 'frs-suggest-btn', href: suggestUrl(), text: 'Suggest a change / report an issue' });
       b.style.cssText = 'display:inline-block;padding:8px 14px;border:2px solid #d71920;border-radius:8px;font-weight:600;color:#d71920;text-decoration:none';
-      var missUrl = '/suggest/?term=' + encodeURIComponent(TERM) + '&name=' + encodeURIComponent(TERM_NAME) + '&kind=missing';
-      var m = el('a', { id: 'frs-missing-btn', href: missUrl, text: 'Missing term' });
-      m.style.cssText = 'display:inline-block;padding:8px 14px;border:2px solid #1a1a1a;border-radius:8px;font-weight:600;color:#1a1a1a;text-decoration:none';
-      m.title = 'Keep going: park this product on this closest term and tell us the name you need.';
-      wrap.appendChild(b); wrap.appendChild(m);
+      wrap.appendChild(b);
+      if (TERM) {
+        var missUrl = '/suggest/?term=' + encodeURIComponent(TERM) + '&name=' + encodeURIComponent(TERM_NAME) + '&kind=missing';
+        var m = el('a', { id: 'frs-missing-btn', href: missUrl, text: 'Missing term' });
+        m.style.cssText = 'display:inline-block;padding:8px 14px;border:2px solid #1a1a1a;border-radius:8px;font-weight:600;color:#1a1a1a;text-decoration:none';
+        m.title = 'Keep going: park this product on this closest term and tell us the name you need.';
+        wrap.appendChild(m);
+      }
       h1.insertAdjacentElement('afterend', wrap);
     }
   }
@@ -90,10 +96,10 @@
     function showProposalStep() {
       step2.innerHTML = '';
       var type = el('select');
-      [['new_term', 'New term'], ['missing_term', 'Missing term (keep classifying)'], ['rename', 'Rename'], ['synonym', 'Synonym'], ['mapping_fix', 'Mapping fix (Shopify / Google)'], ['move', 'Move to another group'], ['other', 'Other']]
+      [['new_term', 'New part term'], ['missing_term', 'Missing term (keep classifying)'], ['rename', 'Rename'], ['synonym', 'Synonym'], ['mapping_fix', 'Mapping fix (Shopify / Google)'], ['move', 'Move to another group'], ['vehicle', 'Vehicle (YMM / trim / chassis)'], ['brand', 'Canonical brand'], ['attribute', 'Product attribute / metafield'], ['part_vehicle_link', 'Car ↔ Part applicability link'], ['combined', 'Combined (part + vehicle + link)'], ['other', 'Other']]
         .forEach(function (o) { type.appendChild(el('option', { value: o[0], text: o[1] })); });
-      var term = el('input', { type: 'text', placeholder: 'FRS-T-0001 (leave empty for a new term)', value: params.get('term') || '' });
-      var prop = el('textarea', { rows: '6', maxlength: '2000', placeholder: 'What should change, and what do shoppers or mechanics actually call this part?' });
+      var term = el('input', { type: 'text', placeholder: 'FRS-T-0001, FRS-V-0001, or FRS-B-0001 (optional for new)', value: params.get('term') || '' });
+      var prop = el('textarea', { rows: '6', maxlength: '2000', placeholder: 'What should change across parts, vehicles, brands, attributes, or links?' });
       var ev = el('input', { type: 'url', placeholder: 'https://… (a page that shows the name in use)' });
       var hp = el('input', { type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off' }); hp.style.cssText = 'position:absolute;left:-9999px';
       var send = btn('Send suggestion');
@@ -110,11 +116,13 @@
       }
       type.addEventListener('change', syncMissing);
       if (params.get('kind') === 'missing') { type.value = 'missing_term'; }
-      if (params.get('name')) step2.appendChild(el('p', { text: 'Closest term: ' + params.get('name') + (params.get('term') ? ' (' + params.get('term') + ')' : '') }));
+      else if (params.get('kind') === 'vehicle') { type.value = 'vehicle'; }
+      else if (params.get('kind') === 'brand') { type.value = 'brand'; }
+      if (params.get('name')) step2.appendChild(el('p', { text: 'Target entry: ' + params.get('name') + (params.get('term') ? ' (' + params.get('term') + ')' : '') }));
       if (params.get('kind') === 'missing') {
         step2.appendChild(el('p', { text: 'Keep going. Tag the product with this closest term for now, tell us the name you need, and we will add the term and list the product for retagging.' }));
       }
-      step2.appendChild(field('Type', type)); step2.appendChild(field('Closest or existing term id', term));
+      step2.appendChild(field('Type', type)); step2.appendChild(field('Target or existing ID (part, vehicle, or brand)', term));
       missingBox.appendChild(field('Proposed part name', proposed));
       missingBox.appendChild(field('Product title', ptitle));
       missingBox.appendChild(field('Product SKU', psku));

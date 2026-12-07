@@ -33,7 +33,7 @@ def site_header(active="", skip_target="main-content", browse_url="/#categories"
 <header class="fr-header"><div class="shell">
 <a class="fr-brand" href="/">{wordmark()}<span class="brand-title">Parts Taxonomy</span></a>
 <nav aria-label="Main navigation">
-{link(browse_url, 'Browse parts', 'explorer')}{link('/search/', 'Search', 'search')}{link('/guide/', 'How to use', 'guide')}{link('/about/', 'About', 'about')}{link('/suggest/', 'Suggest a change', 'suggest')}
+{link(browse_url, 'Browse parts', 'explorer')}{link('/vehicles/', 'Vehicles', 'vehicles')}{link('/brands/', 'Brands', 'brands')}{link('/search/', 'Search', 'search')}{link('/guide/', 'How to use', 'guide')}{link('/about/', 'About', 'about')}{link('/suggest/', 'Suggest a change', 'suggest')}
 </nav><a class="get-data" href="/releases/#downloads">Get the data <span aria-hidden="true">↓</span></a>
 </div></header>"""
 
@@ -63,9 +63,21 @@ def layout(title, body, desc, *, version, active="", main_class="w", browse_url=
 {site_footer(version)}
 </body></html>"""
 
-def release_context(metadata, terms, categories):
+def release_context(metadata, terms, categories, data_dir=None):
     active_terms = [term for term in terms if not term.get("merged_into")]
     levels = Counter(c["level"] for c in categories if not c.get("merged_into"))
+    extra = {"vehicles": 0, "brands": 0, "attributes": 0}
+    if data_dir is not None:
+        from pathlib import Path
+        import json
+        dd = Path(data_dir)
+        for key, fname, arr in (("vehicles", "vehicles.json", "vehicles"),
+                                ("brands", "brands.json", "brands"),
+                                ("attributes", "attributes.json", "attributes")):
+            p = dd / fname
+            if p.is_file():
+                rows = json.loads(p.read_text(encoding="utf-8")).get(arr, [])
+                extra[key] = sum(1 for r in rows if not r.get("merged_into"))
     return {
         "release": metadata["version"],
         "terms": len(active_terms),
@@ -78,6 +90,7 @@ def release_context(metadata, terms, categories):
         "guide_term": next(iter(active_terms), None),
         "upstream_version": metadata.get("shopify_taxonomy_version", ""),
         "google_version": metadata.get("google_taxonomy_version", ""),
+        **extra,
     }
 
 
@@ -101,9 +114,20 @@ def homepage(context, terms, categories):
     if len(families) > 8:
         directory += (f'<details class="more-categories"><summary>More categories '
                       f'<span>({len(families) - 8})</span></summary>{category_list(families[8:])}</details>')
-    stats = "".join(f'<div><dt>{label}</dt><dd>{context[key]:,}</dd></div>' for key, label in (
-        ("terms", "Part terms"), ("categories", "Top categories"),
-        ("subcategories", "Subcategories"), ("synonyms", "Synonyms")))
+    stat_specs = [("terms", "Part terms", "/explorer/"), ("categories", "Top categories", "/#categories"),
+                  ("synonyms", "Synonyms", "/search/")]
+    if context.get("vehicles"):
+        stat_specs.append(("vehicles", "Vehicles", "/vehicles/"))
+    if context.get("brands"):
+        stat_specs.append(("brands", "Canonical brands", "/brands/"))
+    if context.get("attributes"):
+        stat_specs.append(("attributes", "Product metafields", "/releases/"))
+    if len(stat_specs) == 3:
+        stat_specs.insert(2, ("subcategories", "Subcategories", "/explorer/"))
+    stats = "".join(
+        f'<div><dt><a href="{href}">{label}</a></dt><dd><a href="{href}">{context[key]:,}</a></dd></div>'
+        for key, label, href in stat_specs
+    )
     version = escape(context["release"])
     rotor = next(t for t in terms if t["id"] == "FRS-T-0118")
     if rotor.get("merged_into"):
@@ -113,7 +137,7 @@ def homepage(context, terms, categories):
   <div class="hero-copy">
     <a class="release-tag" href="/releases/"><span aria-hidden="true"></span>Public release <b>{version}</b></a>
     <h1 id="home-title">Parts<br>Taxonomy</h1>
-    <p>A free field guide to the names people use at the parts counter. Find a part, see what else it’s called, and use the same name in your shop.</p>
+    <p>A free field guide to the names people use at the parts counter. Find a part, see what else it’s called, check vehicle applicability, and use canonical brands and metafields in your shop.</p>
     <form class="part-search" action="/search/" method="get" role="search">
       <span class="glass" aria-hidden="true"></span>
       <label class="visually-hidden" for="part-query">Search part names and synonyms</label>
@@ -121,7 +145,7 @@ def homepage(context, terms, categories):
       <button type="submit">Search <span aria-hidden="true">→</span></button>
     </form>
     <div class="suggested"><span>Try</span> <a href="/search/?q=brake+pads">brake pads</a>
-    <a href="/search/?q=alternator">alternator</a> <a href="/search/?q=CAI">CAI</a></div>
+    <a href="/search/?q=alternator">alternator</a> <a href="/vehicles/">Y/M/M vehicles</a> <a href="/brands/">brands</a></div>
   </div>
   <a class="specimen" href="/t/{escape(rotor["id"])}/">
     <div class="plate"><span class="plate-label">Part reference</span>
@@ -140,16 +164,18 @@ def homepage(context, terms, categories):
 <section class="story-band"><div class="shell story-grid">
   <div><h2>From our parts counter to yours</h2>
   <p>FR SPORT has been run by enthusiasts for enthusiasts since 2001. We’re sharing the vocabulary behind our shelves so that anyone, from a one-person bike shop to a performance warehouse, can build a catalog customers know how to search.</p>
-  <p>The data is free to use. Copy it, adapt it for your shop, and give FR SPORT credit with a link back.</p>
+  <p>The data is free to use under CC BY 4.0. Copy it, adapt it for your shop, and give FR SPORT credit with a link back.</p>
   <a class="text-link" href="/license/">How to credit FR SPORT <span aria-hidden="true">→</span></a></div>
   <div><h2>Where does a part belong?</h2>
   <p>Name it the way you’d ask for it. Brake pads for the rear axle go under <a href="/t/FRS-T-0116/">Brake Pads</a>, with Rear as the position. An exhaust front pipe keeps its name because it’s a distinct component.</p>
   <p>Browse two levels above the part. For example, you might file floor mats under Interior › Accessories › Floor Mats.</p>
   <a class="text-link" href="/guide/">How to use the taxonomy <span aria-hidden="true">→</span></a></div>
 </div></section>
-<section class="channels shell"><div><h2>Take it to your storefront</h2>
-<p>Shopify and Google Shopping mappings are available on matched terms. We plan to add other marketplaces, including eBay and Amazon, as coverage grows.</p></div>
-<a class="text-link" href="/releases/">See mapping coverage <span aria-hidden="true">→</span></a></section>
+<section class="channels shell"><div><h2>Connected graph &amp; storefront ready</h2>
+<p>Explore our <a href="/vehicles/">Year / Make / Model vehicle directory</a> (crosswalked to NHTSA, Japan MLIT, and Canada NRCan), deduplicated <a href="/brands/">canonical brands</a>, and Shopify-compatible metafields alongside Shopify and Google Shopping mappings.</p></div>
+<div class="channel-links"><a class="text-link" href="/vehicles/">Browse vehicles <span aria-hidden="true">→</span></a>
+<a class="text-link" href="/brands/">Browse brands <span aria-hidden="true">→</span></a>
+<a class="text-link" href="/releases/">Coverage &amp; downloads <span aria-hidden="true">→</span></a></div></section>
 """
 
 

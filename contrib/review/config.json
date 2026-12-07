@@ -27,7 +27,16 @@
     "max_rereviews": 2,
     "max_errors_per_item": 3
   },
-  "rules_files": ["AGENTS.md", "contrib/review/rubric.md"],
-  "data_files": { "terms": "data/terms.json", "categories": "data/categories.json" },
+  "rules_files": ["AGENTS.md", "contrib/review/rubric.md", "docs/unified-graph-spec.md"],
+  "data_files": {
+    "terms": "data/terms.json",
+    "categories": "data/categories.json",
+    "brands": "data/brands.json",
+    "vehicles": "data/vehicles.json",
+    "attributes": "data/attributes.json",
+    "term_attributes": "data/term-attributes.json",
+    "applicability": "data/part-applicability.json",
+    "edges": "data/vehicle-part-edges.json"
+  },
   "validate_cmd": ["python3", "scripts/validate.py"]
 }

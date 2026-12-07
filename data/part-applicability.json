@@ -1,0 +1,1886 @@
+{
+  "name": "FR SPORT Part Applicability Rules",
+  "version": "2026.12.07",
+  "license": "CC BY 4.0",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "rules": [
+    {
+      "term_id": "FRS-T-0156",
+      "term_name": "Spark Plugs",
+      "requires_any": [
+        "gasoline",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0159",
+      "term_name": "Ignition Coils",
+      "requires_any": [
+        "gasoline",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0169",
+      "term_name": "Oil Filter",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0078",
+      "term_name": "Oil Pan",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0001",
+      "term_name": "Cold Air Intake",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4552",
+      "term_name": "Air Filter",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0019",
+      "term_name": "Turbocharger",
+      "requires_all": [
+        "turbocharged"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0021",
+      "term_name": "Intercooler",
+      "requires_any": [
+        "turbocharged",
+        "supercharged"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0028",
+      "term_name": "Blow Off Valve",
+      "requires_all": [
+        "turbocharged"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0037",
+      "term_name": "Downpipe",
+      "requires_all": [
+        "turbocharged"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0036",
+      "term_name": "Headers",
+      "requires_any": [
+        "gasoline",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0034",
+      "term_name": "Cat-Back Exhaust",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0041",
+      "term_name": "Catalytic Converter",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0039",
+      "term_name": "Muffler",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0164",
+      "term_name": "Oxygen Sensor",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0059",
+      "term_name": "Fuel Pump",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0058",
+      "term_name": "Fuel Injectors",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0081",
+      "term_name": "Radiator",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1979",
+      "term_name": "Thermostat",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0085",
+      "term_name": "Water Pump",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0160",
+      "term_name": "Alternator",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4320",
+      "term_name": "Starter",
+      "requires_any": [
+        "gasoline",
+        "diesel",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0161",
+      "term_name": "Battery",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0089",
+      "term_name": "Clutch Kit",
+      "requires_all": [
+        "manual"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0091",
+      "term_name": "Flywheel",
+      "requires_all": [
+        "manual"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0094",
+      "term_name": "Short Shifter",
+      "requires_all": [
+        "manual"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2307",
+      "term_name": "Shift Knob",
+      "requires_any": [
+        "manual",
+        "automatic",
+        "dct"
+      ]
+    },
+    {
+      "term_id": "FRS-T-1073",
+      "term_name": "Torque Converter",
+      "requires_all": [
+        "automatic"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2761",
+      "term_name": "Automatic Transmissions",
+      "requires_all": [
+        "automatic"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0093",
+      "term_name": "Limited Slip Differential",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-3762",
+      "term_name": "Rotary Engine Front Cover Gaskets",
+      "requires_all": [
+        "rotary"
+      ]
+    },
+    {
+      "term_id": "FRS-T-5696",
+      "term_name": "Rotary Engine Rotor",
+      "requires_all": [
+        "rotary"
+      ]
+    },
+    {
+      "term_id": "FRS-T-5697",
+      "term_name": "Rotary Engine Rotor Housing",
+      "requires_all": [
+        "rotary"
+      ]
+    },
+    {
+      "term_id": "FRS-T-7398",
+      "term_name": "Timing Belt Kit with Water Pump",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4485",
+      "term_name": "High Voltage Battery Pack",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-8328",
+      "term_name": "Hybrid & EV Battery Cooling Radiators",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0116",
+      "term_name": "Brake Pads",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0118",
+      "term_name": "Brake Rotors",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0119",
+      "term_name": "Brake Calipers",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0120",
+      "term_name": "Braided Brake Lines",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4481",
+      "term_name": "Wheel Stud",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0126",
+      "term_name": "Lug Nuts",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0125",
+      "term_name": "Wheel Spacers",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0101",
+      "term_name": "Sway Bar",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0099",
+      "term_name": "Coilovers",
+      "requires_any": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0104",
+      "term_name": "Shocks",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0105",
+      "term_name": "Struts",
+      "requires_any": [
+        "car",
+        "light_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0100",
+      "term_name": "Lowering Springs",
+      "requires_all": [
+        "coil_spring"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0103",
+      "term_name": "Control Arms",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0111",
+      "term_name": "Tie Rod Ends",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0155",
+      "term_name": "Floor Mats",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0139",
+      "term_name": "Wiper Blades",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0140",
+      "term_name": "Headlights",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0141",
+      "term_name": "Tail Lights",
+      "requires_any": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0185",
+      "term_name": "Tonneau Cover",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0510",
+      "term_name": "Running Boards",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "cab_style"
+      ]
+    },
+    {
+      "term_id": "FRS-T-4334",
+      "term_name": "Trailer Hitch",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0147",
+      "term_name": "Roll Cage",
+      "requires_all": [
+        "factory_race_car"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0148",
+      "term_name": "Racing Harness",
+      "requires_all": [
+        "factory_race_car"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0145",
+      "term_name": "Racing Bucket Seat",
+      "requires_all": [
+        "factory_race_car"
+      ]
+    },
+    {
+      "term_id": "FRS-T-5729",
+      "term_name": "Engine Kill Switch",
+      "requires_all": [
+        "factory_race_car"
+      ]
+    },
+    {
+      "term_id": "FRS-T-2409",
+      "term_name": "Tow Straps",
+      "requires_all": [
+        "factory_race_car"
+      ]
+    },
+    {
+      "term_id": "FRS-T-10998",
+      "term_name": "Passenger Dash Airbags",
+      "requires_any": [
+        "car",
+        "light_truck"
+      ],
+      "excludes": [
+        "factory_race_car"
+      ]
+    },
+    {
+      "term_id": "FRS-T-0023",
+      "term_name": "Charge Pipe",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Charge pipe carries pressurized air from turbocharger to intercooler and throttle body."
+    },
+    {
+      "term_id": "FRS-T-0024",
+      "term_name": "Intercooler Hose",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Intercooler coupler hose on turbocharged charge piping."
+    },
+    {
+      "term_id": "FRS-T-0025",
+      "term_name": "Turbo Muffler Delete",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Replaces OE turbo compressor resonator/muffler chamber."
+    },
+    {
+      "term_id": "FRS-T-0029",
+      "term_name": "Wastegate",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "External or internal wastegate regulating exhaust gas bypass on a turbocharger."
+    },
+    {
+      "term_id": "FRS-T-0030",
+      "term_name": "Manual Boost Controller",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Bleed or ball-spring boost controller plumbed to turbo wastegate reference."
+    },
+    {
+      "term_id": "FRS-T-0031",
+      "term_name": "Turbo Manifold",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Exhaust manifold flanged for turbocharger turbine inlet."
+    },
+    {
+      "term_id": "FRS-T-0032",
+      "term_name": "Turbo Oil Lines",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Oil feed and drain lines lubricating the turbocharger CHRA."
+    },
+    {
+      "term_id": "FRS-T-0231",
+      "term_name": "Turbo Timer",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Turbo cooldown idle timer."
+    },
+    {
+      "term_id": "FRS-T-0238",
+      "term_name": "Turbo Up-Pipe",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Up-pipe feeding exhaust flow into the turbocharger on boxer/V layouts."
+    },
+    {
+      "term_id": "FRS-T-0239",
+      "term_name": "Turbo Heat Shield",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Heat shielding around a turbocharger turbine housing."
+    },
+    {
+      "term_id": "FRS-T-0250",
+      "term_name": "Turbo Compressor Outlet Pipe",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Outlet pipe routing compressed air from the turbo compressor housing."
+    },
+    {
+      "term_id": "FRS-T-0301",
+      "term_name": "Turbo Flange Adapter",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Flange adapter mating turbo turbine inlet or outlet patterns."
+    },
+    {
+      "term_id": "FRS-T-0314",
+      "term_name": "Turbo Inlet Pipe",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Inlet pipe between intake filter/MAF and turbo compressor wheel."
+    },
+    {
+      "term_id": "FRS-T-3539",
+      "term_name": "Boost Control Solenoids",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Electronic boost control solenoid valve."
+    },
+    {
+      "term_id": "FRS-T-3596",
+      "term_name": "Turbo Diverter Valves",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Turbocharger diverter valve recirculating pressurized charge air."
+    },
+    {
+      "term_id": "FRS-T-3732",
+      "term_name": "Turbo Cartridges",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Replacement center housing rotating assembly cartridges."
+    },
+    {
+      "term_id": "FRS-T-7547",
+      "term_name": "Turbocharger Cartridge",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Replacement turbocharger CHRA cartridge."
+    },
+    {
+      "term_id": "FRS-T-8127",
+      "term_name": "Turbocharger Bypass Valve",
+      "requires_all": [
+        "turbocharged"
+      ],
+      "notes": "Turbocharger compressor bypass valve."
+    },
+    {
+      "term_id": "FRS-T-0050",
+      "term_name": "Boost Gauge",
+      "requires_any": [
+        "turbocharged",
+        "supercharged"
+      ],
+      "notes": "Manifold pressure boost gauge for forced-induction builds."
+    },
+    {
+      "term_id": "FRS-T-0295",
+      "term_name": "Supercharger Gasket",
+      "requires_all": [
+        "supercharged"
+      ],
+      "notes": "Sealing gasket specific to supercharger blower and snout joints."
+    },
+    {
+      "term_id": "FRS-T-0326",
+      "term_name": "Supercharger Vacuum Line",
+      "requires_all": [
+        "supercharged"
+      ],
+      "notes": "Vacuum reference line for supercharger bypass valve actuation."
+    },
+    {
+      "term_id": "FRS-T-0341",
+      "term_name": "Supercharger Drive Shaft",
+      "requires_all": [
+        "supercharged"
+      ],
+      "notes": "Internal jackshaft or drive shaft inside a supercharger assembly."
+    },
+    {
+      "term_id": "FRS-T-2710",
+      "term_name": "Supercharger Upgrade Kits",
+      "requires_all": [
+        "supercharged"
+      ],
+      "notes": "Pulley and belt upgrade kits for factory supercharged applications."
+    },
+    {
+      "term_id": "FRS-T-3077",
+      "term_name": "Supercharger Brackets",
+      "requires_all": [
+        "supercharged"
+      ],
+      "notes": "Mounting brackets positioning a supercharger head unit on the engine block."
+    },
+    {
+      "term_id": "FRS-T-3532",
+      "term_name": "Supercharger Oil Lines",
+      "requires_all": [
+        "supercharged"
+      ],
+      "notes": "Oil feed and return plumbing for self-lubricated centrifugal superchargers."
+    },
+    {
+      "term_id": "FRS-T-3661",
+      "term_name": "Supercharger Spacers",
+      "requires_all": [
+        "supercharged"
+      ],
+      "notes": "Phenolic or billet spacer plates installed beneath a blower housing."
+    },
+    {
+      "term_id": "FRS-T-4005",
+      "term_name": "Supercharger Bearings",
+      "requires_all": [
+        "supercharged"
+      ],
+      "notes": "Replacement rotor or drive bearings inside a supercharger."
+    },
+    {
+      "term_id": "FRS-T-0018",
+      "term_name": "Turbo Kit",
+      "requires_any": [
+        "gasoline",
+        "diesel"
+      ],
+      "notes": "Complete aftermarket turbocharger conversion kit for ICE vehicles."
+    },
+    {
+      "term_id": "FRS-T-0020",
+      "term_name": "Supercharger Kit",
+      "requires_all": [
+        "gasoline",
+        "piston"
+      ],
+      "notes": "Complete bolt-on supercharger kit for gasoline piston engines."
+    },
+    {
+      "term_id": "FRS-T-0213",
+      "term_name": "Glow Plug Indicator",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Dash indicator warning for diesel pre-heat glow cycle."
+    },
+    {
+      "term_id": "FRS-T-0226",
+      "term_name": "Glow Plugs",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Compression-ignition pre-heat glow plugs used only in diesel engines."
+    },
+    {
+      "term_id": "FRS-T-0312",
+      "term_name": "Glow Plug Controller",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Relay module regulating diesel glow plug heating duration."
+    },
+    {
+      "term_id": "FRS-T-0868",
+      "term_name": "Glow Plug Harnesses",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Under-valve-cover or external harness powering diesel glow plugs."
+    },
+    {
+      "term_id": "FRS-T-1323",
+      "term_name": "Diesel Governor Controller",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Fueling governor control unit for diesel injection systems."
+    },
+    {
+      "term_id": "FRS-T-1349",
+      "term_name": "Fuel Water Separator",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Fuel/water separator protecting high-pressure diesel injection pumps."
+    },
+    {
+      "term_id": "FRS-T-1427",
+      "term_name": "Diesel Lift Pumps",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Low-pressure lift pump supplying the diesel high-pressure pump."
+    },
+    {
+      "term_id": "FRS-T-1434",
+      "term_name": "Diesel Injection Wiring Harnesses",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Wiring harness engineered for diesel injector banks."
+    },
+    {
+      "term_id": "FRS-T-1436",
+      "term_name": "DEF Control Modules",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Control module managing Diesel Exhaust Fluid dosing."
+    },
+    {
+      "term_id": "FRS-T-1502",
+      "term_name": "DEF Caps",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Fill cap sealing the Diesel Exhaust Fluid reservoir."
+    },
+    {
+      "term_id": "FRS-T-1506",
+      "term_name": "DEF Lines",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Heated supply lines carrying DEF urea solution to the SCR injector."
+    },
+    {
+      "term_id": "FRS-T-1536",
+      "term_name": "Diesel Oxidation Catalysts",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Diesel Oxidation Catalyst canister in diesel exhaust aftertreatment."
+    },
+    {
+      "term_id": "FRS-T-1537",
+      "term_name": "DEF Supply Modules",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Supply pump module feeding Diesel Exhaust Fluid under pressure."
+    },
+    {
+      "term_id": "FRS-T-1538",
+      "term_name": "DPF Regeneration Modules",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Regeneration control module clearing soot from a diesel particulate filter."
+    },
+    {
+      "term_id": "FRS-T-2117",
+      "term_name": "Diesel Air Shutoff Valves",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Emergency runaway intake shutoff valve for compression-ignition diesels."
+    },
+    {
+      "term_id": "FRS-T-2229",
+      "term_name": "DPF Pressure Sensors",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Differential pressure sensor measuring DPF soot restriction."
+    },
+    {
+      "term_id": "FRS-T-2235",
+      "term_name": "DEF Injectors",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "DEF dosing injector mounted upstream of the SCR catalyst."
+    },
+    {
+      "term_id": "FRS-T-2286",
+      "term_name": "DPF Cleaner",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Service cleaner formulated to remove soot from diesel particulate filters."
+    },
+    {
+      "term_id": "FRS-T-2669",
+      "term_name": "Diesel Injection Pumps",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "High-pressure diesel fuel injection pump (CP3/CP4/VE)."
+    },
+    {
+      "term_id": "FRS-T-2716",
+      "term_name": "DPF Control Modules",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Electronic DPF management module."
+    },
+    {
+      "term_id": "FRS-T-2840",
+      "term_name": "Diesel Injector Driver Modules",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Injector driver module supplying high-voltage pulses to diesel injectors."
+    },
+    {
+      "term_id": "FRS-T-3400",
+      "term_name": "Exhaust Brakes",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Diesel exhaust brake valve increasing backpressure for downhill braking."
+    },
+    {
+      "term_id": "FRS-T-4141",
+      "term_name": "Exhaust Fluid Pump",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Pump delivering urea exhaust fluid from tank to injector."
+    },
+    {
+      "term_id": "FRS-T-4142",
+      "term_name": "Exhaust Fluid Tank",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Onboard reservoir holding Diesel Exhaust Fluid."
+    },
+    {
+      "term_id": "FRS-T-10391",
+      "term_name": "Grid Heater Delete Kits",
+      "requires_all": [
+        "diesel"
+      ],
+      "notes": "Intake grid heater delete kit used on diesel pickup plenums."
+    },
+    {
+      "term_id": "FRS-T-0299",
+      "term_name": "Eccentric Shaft Sensor",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Eccentric shaft crank trigger pickup unique to Wankel rotary engines."
+    },
+    {
+      "term_id": "FRS-T-2107",
+      "term_name": "Eccentric Shaft Pulleys",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Accessory drive pulley keyed to the rotary eccentric shaft."
+    },
+    {
+      "term_id": "FRS-T-3763",
+      "term_name": "Rotary Engine Rotor Bearings",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Precision rotor journal bearings for Wankel rotary rebuilds."
+    },
+    {
+      "term_id": "FRS-T-5660",
+      "term_name": "Rotary Engine Bearings",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Stationary gear and main bearings for rotary engines."
+    },
+    {
+      "term_id": "FRS-T-5695",
+      "term_name": "Rotary Engine Eccentric Shaft",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Central rotating eccentric shaft unique to Wankel rotary engines."
+    },
+    {
+      "term_id": "FRS-T-5698",
+      "term_name": "Rotary Engine End Housing Cover",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Front/end housing cover on a rotary engine block."
+    },
+    {
+      "term_id": "FRS-T-5699",
+      "term_name": "Rotary Stationary Gear Spacer",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Spacer setting endplay on rotary stationary gears."
+    },
+    {
+      "term_id": "FRS-T-8532",
+      "term_name": "Rotary Engine Rotor Gears",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Internal ring gear pressed inside a Wankel rotor."
+    },
+    {
+      "term_id": "FRS-T-8533",
+      "term_name": "Rotary Engine Side Housings",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Front, intermediate, and rear side iron housings of a rotary engine."
+    },
+    {
+      "term_id": "FRS-T-8534",
+      "term_name": "Rotary Engine Stationary Gears",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Fixed stationary gear meshing with the internal rotor gear."
+    },
+    {
+      "term_id": "FRS-T-11380",
+      "term_name": "Rotary Eccentric Shaft Oil Seal",
+      "requires_all": [
+        "rotary"
+      ],
+      "notes": "Front and rear oil seals riding on the rotary eccentric shaft."
+    },
+    {
+      "term_id": "FRS-T-0066",
+      "term_name": "Pistons",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Reciprocating pistons apply only to piston engines."
+    },
+    {
+      "term_id": "FRS-T-0068",
+      "term_name": "Cams",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Camshafts apply to poppet-valve piston engines; rotary Wankels use ports."
+    },
+    {
+      "term_id": "FRS-T-0069",
+      "term_name": "Valve Springs",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Poppet valve springs apply to piston cylinder heads only."
+    },
+    {
+      "term_id": "FRS-T-0070",
+      "term_name": "Valve Cover Gasket",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Valve cover sealing gasket for piston cylinder heads."
+    },
+    {
+      "term_id": "FRS-T-0074",
+      "term_name": "Head Gasket",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Head gasket sealing piston block to cylinder head; rotaries use rotor/coolant o-rings."
+    },
+    {
+      "term_id": "FRS-T-0075",
+      "term_name": "Timing Chain",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Cam-to-crank timing chain for piston engines."
+    },
+    {
+      "term_id": "FRS-T-0076",
+      "term_name": "Timing Belt",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Cam-to-crank timing belt for piston engines."
+    },
+    {
+      "term_id": "FRS-T-0163",
+      "term_name": "Camshaft Position Sensor",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Camshaft position sensor for piston valvetrain synchronization."
+    },
+    {
+      "term_id": "FRS-T-0203",
+      "term_name": "Rocker Arm Shaft",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Rocker arm pivot shaft in piston valvetrains."
+    },
+    {
+      "term_id": "FRS-T-0246",
+      "term_name": "Camshaft Seal",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Oil seal riding on a piston engine camshaft nose."
+    },
+    {
+      "term_id": "FRS-T-0249",
+      "term_name": "Valve Spring Retainers",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Valvetrain retainers capturing valve springs on poppet valves."
+    },
+    {
+      "term_id": "FRS-T-0252",
+      "term_name": "Engine Valves",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Intake and exhaust poppet valves in piston cylinder heads."
+    },
+    {
+      "term_id": "FRS-T-0291",
+      "term_name": "Rocker Arms",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Valvetrain rocker arms actuating poppet valves."
+    },
+    {
+      "term_id": "FRS-T-0297",
+      "term_name": "Cylinder Head",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Piston engine cylinder head assembly."
+    },
+    {
+      "term_id": "FRS-T-6685",
+      "term_name": "Piston Rings",
+      "requires_all": [
+        "piston"
+      ],
+      "excludes": [
+        "rotary"
+      ],
+      "notes": "Compression and oil-control rings installed on reciprocating pistons."
+    },
+    {
+      "term_id": "FRS-T-0157",
+      "term_name": "Spark Plug Wires",
+      "requires_any": [
+        "gasoline",
+        "hybrid"
+      ],
+      "notes": "High-tension ignition wires delivering spark in spark-ignited engines."
+    },
+    {
+      "term_id": "FRS-T-0158",
+      "term_name": "Distributor Cap",
+      "requires_all": [
+        "gasoline"
+      ],
+      "notes": "Mechanical distributor cap for older spark-ignition vehicles."
+    },
+    {
+      "term_id": "FRS-T-0205",
+      "term_name": "Ignition Coil Boots",
+      "requires_any": [
+        "gasoline",
+        "hybrid"
+      ],
+      "notes": "Insulating boots shielding ignition coil secondary towers."
+    },
+    {
+      "term_id": "FRS-T-0217",
+      "term_name": "Ignition Coil Harness",
+      "requires_any": [
+        "gasoline",
+        "hybrid"
+      ],
+      "notes": "Wiring sub-harness powering ignition coils."
+    },
+    {
+      "term_id": "FRS-T-0218",
+      "term_name": "Spark Plug Tube Seals",
+      "requires_any": [
+        "gasoline",
+        "hybrid"
+      ],
+      "notes": "Valve cover spark plug well tube seals."
+    },
+    {
+      "term_id": "FRS-T-0065",
+      "term_name": "Carburetor Rebuild Kit",
+      "requires_all": [
+        "gasoline"
+      ],
+      "notes": "Rebuild kit for classic carbureted gasoline engines."
+    },
+    {
+      "term_id": "FRS-T-0254",
+      "term_name": "Inverter Cooler",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Heat exchanger cooling traction power electronics."
+    },
+    {
+      "term_id": "FRS-T-0797",
+      "term_name": "Electric Drive Motor Seals",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Drive unit shaft seals on electric traction motors."
+    },
+    {
+      "term_id": "FRS-T-0872",
+      "term_name": "Battery Cooling Fans",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Cooling blower or fan cooling high-voltage traction battery packs."
+    },
+    {
+      "term_id": "FRS-T-0949",
+      "term_name": "EV Motor Position Sensor",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Resolver/encoder tracking traction motor rotor angle."
+    },
+    {
+      "term_id": "FRS-T-0967",
+      "term_name": "Electric Drive Motor",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "High-voltage electric propulsion motor assembly."
+    },
+    {
+      "term_id": "FRS-T-0972",
+      "term_name": "EV Battery Coolant Hoses",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Coolant hoses routing thermal fluid through high-voltage battery packs."
+    },
+    {
+      "term_id": "FRS-T-0975",
+      "term_name": "EV Charge Port",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Plug-in AC/DC vehicle charging inlet port."
+    },
+    {
+      "term_id": "FRS-T-0976",
+      "term_name": "DC-DC Converter",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "DC-to-DC converter stepping down traction pack voltage to 12V."
+    },
+    {
+      "term_id": "FRS-T-1986",
+      "term_name": "Hybrid & EV Coolant Reservoirs",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Expansion reservoir dedicated to inverter or battery coolant loops."
+    },
+    {
+      "term_id": "FRS-T-2516",
+      "term_name": "EV Drive Motor Stators",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Wound stator core inside an EV drive motor."
+    },
+    {
+      "term_id": "FRS-T-3104",
+      "term_name": "Onboard EV Chargers",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Onboard rectifier converting AC wall power to charge the traction battery."
+    },
+    {
+      "term_id": "FRS-T-3388",
+      "term_name": "Power Inverters",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Traction inverter driving electric propulsion motors."
+    },
+    {
+      "term_id": "FRS-T-3907",
+      "term_name": "Drive Motor Inverter Cables",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Shielded high-voltage orange phase cables linking inverter and drive motor."
+    },
+    {
+      "term_id": "FRS-T-3914",
+      "term_name": "Electric Drive Motor Mounts",
+      "requires_any": [
+        "ev",
+        "hybrid"
+      ],
+      "notes": "Isolating mounts supporting electric drive unit housings."
+    },
+    {
+      "term_id": "FRS-T-0121",
+      "term_name": "Brake Shoes",
+      "requires_all": [
+        "rear_drum"
+      ],
+      "notes": "Curved friction brake shoes inside rear drum assemblies."
+    },
+    {
+      "term_id": "FRS-T-1226",
+      "term_name": "Drum Brake Hardware Kits",
+      "requires_all": [
+        "rear_drum"
+      ],
+      "notes": "Return springs, hold-downs, and pins for drum brake rebuilds."
+    },
+    {
+      "term_id": "FRS-T-1265",
+      "term_name": "Wheel Cylinder",
+      "requires_all": [
+        "rear_drum"
+      ],
+      "notes": "Hydraulic wheel cylinder expanding drum brake shoes."
+    },
+    {
+      "term_id": "FRS-T-1282",
+      "term_name": "Wheel Cylinder Rebuild Kits",
+      "requires_all": [
+        "rear_drum"
+      ],
+      "notes": "Piston cup and dust boot rebuild kit for drum wheel cylinders."
+    },
+    {
+      "term_id": "FRS-T-1283",
+      "term_name": "Drum Brake Adjusters",
+      "requires_all": [
+        "rear_drum"
+      ],
+      "notes": "Self-adjuster star-wheel mechanism inside rear brake drums."
+    },
+    {
+      "term_id": "FRS-T-4458",
+      "term_name": "Brake Drum",
+      "requires_all": [
+        "rear_drum"
+      ],
+      "notes": "Cast friction brake drum rotating with the rear hub."
+    },
+    {
+      "term_id": "FRS-T-7390",
+      "term_name": "Brake Pad and Rotor / Drum Brake Shoe and Drum Kit",
+      "requires_all": [
+        "rear_drum"
+      ],
+      "notes": "Mixed front pad/rotor with rear shoe/drum service kit."
+    },
+    {
+      "term_id": "FRS-T-0625",
+      "term_name": "Leaf Spring Bushings",
+      "requires_all": [
+        "leaf_spring"
+      ],
+      "notes": "Leaf spring eye and shackle bushings."
+    },
+    {
+      "term_id": "FRS-T-0645",
+      "term_name": "Leaf Spring U-Bolts",
+      "requires_all": [
+        "leaf_spring"
+      ],
+      "notes": "Square or round U-bolts clamping leaf spring packs to solid axles."
+    },
+    {
+      "term_id": "FRS-T-0661",
+      "term_name": "Leaf Springs",
+      "requires_all": [
+        "leaf_spring"
+      ],
+      "notes": "Multi-leaf or parabolic rear suspension springs."
+    },
+    {
+      "term_id": "FRS-T-0667",
+      "term_name": "Leaf Spring Pads",
+      "requires_all": [
+        "leaf_spring"
+      ],
+      "notes": "Isolator pads and axle perches locating leaf spring packs."
+    },
+    {
+      "term_id": "FRS-T-0669",
+      "term_name": "Leaf Spring Hangers",
+      "requires_all": [
+        "leaf_spring"
+      ],
+      "notes": "Frame-mounted hangers anchoring leaf spring eyelets."
+    },
+    {
+      "term_id": "FRS-T-0685",
+      "term_name": "Leaf Spring Shackles",
+      "requires_all": [
+        "leaf_spring"
+      ],
+      "notes": "Pivoting rear shackles allowing leaf spring articulation under load."
+    },
+    {
+      "term_id": "FRS-T-0781",
+      "term_name": "Leaf Spring Blocks",
+      "requires_all": [
+        "leaf_spring"
+      ],
+      "notes": "Lift or lowering spacer blocks installed between axle pad and leaf pack."
+    },
+    {
+      "term_id": "FRS-T-4565",
+      "term_name": "Leaf and Parabolic Leaf Spring",
+      "requires_all": [
+        "leaf_spring"
+      ],
+      "notes": "Replacement parabolic or multi-leaf spring assembly."
+    },
+    {
+      "term_id": "FRS-T-0655",
+      "term_name": "Air Suspension Line Clamps",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Retention clamps securing pneumatic air suspension lines."
+    },
+    {
+      "term_id": "FRS-T-0695",
+      "term_name": "Air Suspension Switches",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Dash or manifold switches controlling air spring ride height."
+    },
+    {
+      "term_id": "FRS-T-0708",
+      "term_name": "Air Suspension Compressors",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Onboard air compressor pressurizing factory air suspension tanks."
+    },
+    {
+      "term_id": "FRS-T-0717",
+      "term_name": "Air Suspension Controllers",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Electronic ride-height management controller for air suspension."
+    },
+    {
+      "term_id": "FRS-T-0757",
+      "term_name": "Air Struts",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Air-sprung strut assembly integrating damper and pneumatic bag."
+    },
+    {
+      "term_id": "FRS-T-0763",
+      "term_name": "Air Suspension Leveling Valves",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Height leveling valves balancing air spring pressure under load."
+    },
+    {
+      "term_id": "FRS-T-0793",
+      "term_name": "Air Spring Brackets",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Upper and lower brackets mounting air springs to control arms or axles."
+    },
+    {
+      "term_id": "FRS-T-1928",
+      "term_name": "Air Suspension Pressure Sensor",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Pressure transducer monitoring air suspension manifold pressure."
+    },
+    {
+      "term_id": "FRS-T-3652",
+      "term_name": "Air Springs",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Pneumatic air spring bellows supporting vehicle curb weight."
+    },
+    {
+      "term_id": "FRS-T-7452",
+      "term_name": "Air Spring to Coil Spring Conversion Kit",
+      "requires_all": [
+        "air_suspension"
+      ],
+      "notes": "Conversion kit replacing failing factory air springs with coil springs."
+    },
+    {
+      "term_id": "FRS-T-0353",
+      "term_name": "Truck Bed",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "Complete pickup cargo bed assembly dimensioned by truck bed length."
+    },
+    {
+      "term_id": "FRS-T-0375",
+      "term_name": "Truck Bed Drawers",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "Slide-out storage drawer system sized specifically for pickup bed length."
+    },
+    {
+      "term_id": "FRS-T-0418",
+      "term_name": "Truck Bedside Panel",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "Replacement outer bedside sheet metal stamped to bed length."
+    },
+    {
+      "term_id": "FRS-T-0422",
+      "term_name": "Bed Rail Caps",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "Molded protective caps sized to pickup bed rail length."
+    },
+    {
+      "term_id": "FRS-T-0469",
+      "term_name": "Camper Shells",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length",
+        "cab_style"
+      ],
+      "notes": "Camper topper shell matched to both pickup bed length and cab back angle."
+    },
+    {
+      "term_id": "FRS-T-0506",
+      "term_name": "Truck Bed Liners",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "Drop-in or molded bed liner matched to pickup bed length."
+    },
+    {
+      "term_id": "FRS-T-2458",
+      "term_name": "Truck Bed Racks",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "Over-bed cargo rack rails sized to truck bed length."
+    },
+    {
+      "term_id": "FRS-T-2466",
+      "term_name": "Tonneau Cover & Rack Kits",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "Integrated tonneau cover and rack system sized by bed length."
+    },
+    {
+      "term_id": "FRS-T-3010",
+      "term_name": "Gooseneck Hitches",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "In-bed gooseneck hitch ball assembly requiring bed clearance by length."
+    },
+    {
+      "term_id": "FRS-T-2658",
+      "term_name": "Fifth-Wheel Hitch Covers",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "notes": "Fifth-wheel hitch bed opening cover."
+    },
+    {
+      "term_id": "FRS-T-7652",
+      "term_name": "Nerf Step Bars",
+      "requires_any": [
+        "light_truck",
+        "hd_truck"
+      ],
+      "fitment_facets": [
+        "cab_style"
+      ],
+      "notes": "Side nerf step bars spanning rocker panel length determined by cab style."
+    },
+    {
+      "term_id": "FRS-T-0090",
+      "term_name": "Clutch Disc",
+      "requires_all": [
+        "manual"
+      ],
+      "notes": "Manual clutch friction disc mating engine flywheel to transmission input shaft."
+    },
+    {
+      "term_id": "FRS-T-0092",
+      "term_name": "Clutch Master Cylinder",
+      "requires_all": [
+        "manual"
+      ],
+      "notes": "Hydraulic clutch pedal master cylinder actuating the release bearing."
+    },
+    {
+      "term_id": "FRS-T-1007",
+      "term_name": "Flywheel Bolts",
+      "requires_all": [
+        "manual"
+      ],
+      "notes": "High-tensile bolts clamping a manual flywheel to crankshaft flange."
+    },
+    {
+      "term_id": "FRS-T-1008",
+      "term_name": "Single-Mass Flywheel Conversion Kits",
+      "requires_all": [
+        "manual"
+      ],
+      "notes": "Single-mass solid flywheel kit replacing dual-mass units on manual builds."
+    },
+    {
+      "term_id": "FRS-T-1013",
+      "term_name": "Clutch Lines",
+      "requires_all": [
+        "manual"
+      ],
+      "notes": "Hydraulic braided line linking clutch master to slave cylinder."
+    },
+    {
+      "term_id": "FRS-T-1045",
+      "term_name": "Throwout Bearing",
+      "requires_all": [
+        "manual"
+      ],
+      "notes": "Release bearing disengaging diaphragm pressure plate fingers."
+    },
+    {
+      "term_id": "FRS-T-1060",
+      "term_name": "Pilot Bearings and Bushings",
+      "requires_all": [
+        "manual"
+      ],
+      "notes": "Pilot bearing supporting manual transmission input shaft nose inside crank."
+    },
+    {
+      "term_id": "FRS-T-1061",
+      "term_name": "Hydraulic Throwout Bearing",
+      "requires_all": [
+        "manual"
+      ],
+      "notes": "Concentric hydraulic release bearing inside manual bellhousings."
+    },
+    {
+      "term_id": "FRS-T-1021",
+      "term_name": "Transmission Valve Body",
+      "requires_all": [
+        "automatic"
+      ],
+      "notes": "Hydraulic valve body directing fluid pressure inside planetary automatics."
+    },
+    {
+      "term_id": "FRS-T-1025",
+      "term_name": "Transmission Bands",
+      "requires_all": [
+        "automatic"
+      ],
+      "notes": "Friction bands clamping planetary drums inside automatic gearboxes."
+    },
+    {
+      "term_id": "FRS-T-1036",
+      "term_name": "Flexplate",
+      "requires_all": [
+        "automatic"
+      ],
+      "notes": "Stamped steel flexplate bolting crankshaft to automatic torque converter."
+    },
+    {
+      "term_id": "FRS-T-1065",
+      "term_name": "Automatic Transmission Rebuild Kits",
+      "requires_all": [
+        "automatic"
+      ],
+      "notes": "Overhaul seals and friction steels for automatic transmissions."
+    },
+    {
+      "term_id": "FRS-T-1150",
+      "term_name": "Shift Interlock Solenoid",
+      "requires_all": [
+        "automatic"
+      ],
+      "notes": "Brake-shift interlock solenoid locking automatic gear selector in Park."
+    },
+    {
+      "term_id": "FRS-T-2322",
+      "term_name": "Automatic Transmission Fluid",
+      "requires_all": [
+        "automatic"
+      ],
+      "notes": "Automatic transmission hydraulic fluid."
+    },
+    {
+      "term_id": "FRS-T-0327",
+      "term_name": "Transmission Cooler Lines",
+      "requires_all": [
+        "automatic"
+      ],
+      "notes": "Fluid lines routing hot ATF between transmission case and cooler."
+    },
+    {
+      "term_id": "FRS-T-0384",
+      "term_name": "Roll Cage Padding",
+      "requires_any": [
+        "factory_race_car",
+        "car"
+      ],
+      "notes": "High-density impact foam protecting helmet contact on roll cage tubing."
+    },
+    {
+      "term_id": "FRS-T-0417",
+      "term_name": "Roll Cage Mounts",
+      "requires_any": [
+        "factory_race_car",
+        "car"
+      ],
+      "notes": "Weld-in or bolt-in base plates anchoring roll cage legs to chassis."
+    },
+    {
+      "term_id": "FRS-T-2422",
+      "term_name": "Window Nets",
+      "requires_any": [
+        "factory_race_car",
+        "car"
+      ],
+      "notes": "SFI-rated driver window safety net for track and competition builds."
+    }
+  ]
+}

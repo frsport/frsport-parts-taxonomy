@@ -1,0 +1,1324 @@
+{
+  "name": "FR SPORT Canonical Brands",
+  "version": "2026.12.07",
+  "license": "CC BY 4.0",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "brand_count": 81,
+  "brands": [
+    {
+      "id": "FRS-B-0001",
+      "name": "Subaru",
+      "official_name": "Subaru Corporation",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Subaru OEM",
+        "Subaru Genuine"
+      ],
+      "sub_brands": [
+        "STi",
+        "Subaru Tecnica International"
+      ],
+      "notes": "Japanese automaker and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-0002",
+      "name": "Mazda",
+      "official_name": "Mazda Motor Corporation",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mazda OEM",
+        "Mazda Genuine",
+        "Eunos"
+      ],
+      "sub_brands": [
+        "Mazdaspeed"
+      ],
+      "notes": "Japanese automaker and OEM parts brand; Eunos was used for early JDM Miata/Roadster models."
+    },
+    {
+      "id": "FRS-B-0003",
+      "name": "Nissan",
+      "official_name": "Nissan Motor Co., Ltd.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nissan OEM",
+        "Nissan Genuine"
+      ],
+      "sub_brands": [
+        "NISMO"
+      ],
+      "notes": "Japanese automaker and OEM parts brand; see Datsun for pre-1984 US heritage models."
+    },
+    {
+      "id": "FRS-B-0004",
+      "name": "Ford",
+      "official_name": "Ford Motor Company",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ford OEM",
+        "Ford Racing"
+      ],
+      "sub_brands": [
+        "Ford Performance",
+        "Motorcraft"
+      ],
+      "notes": "US automaker and OEM parts maker; Motorcraft and Ford Performance parts may appear under Ford."
+    },
+    {
+      "id": "FRS-B-0005",
+      "name": "Chevy",
+      "official_name": "Chevrolet",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Chevrolet",
+        "GM Chevrolet",
+        "Chevy OEM",
+        "Chevrolet Performance"
+      ],
+      "sub_brands": [
+        "Chevrolet Performance"
+      ],
+      "notes": "Short name people type and say at the counter; official GM division name is Chevrolet."
+    },
+    {
+      "id": "FRS-B-0006",
+      "name": "VW",
+      "official_name": "Volkswagen",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Volkswagen",
+        "VW OEM",
+        "Volkswagen Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "Short name customers search and say; official manufacturer name is Volkswagen."
+    },
+    {
+      "id": "FRS-B-0007",
+      "name": "Honda",
+      "official_name": "Honda Motor Co., Ltd.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Honda OEM",
+        "Honda Genuine"
+      ],
+      "sub_brands": [
+        "HFP",
+        "Honda Racing"
+      ],
+      "notes": "Japanese automaker and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-0008",
+      "name": "Tesla",
+      "official_name": "Tesla, Inc.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tesla Motors",
+        "Tesla OEM"
+      ],
+      "sub_brands": [],
+      "notes": "Electric vehicle manufacturer and OEM parts maker."
+    },
+    {
+      "id": "FRS-B-0009",
+      "name": "Dorman",
+      "official_name": "Dorman Products, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Dorman Products",
+        "Dorman - HELP!",
+        "Dorman HELP",
+        "Dorman OE Solutions",
+        "Dorman - First Stop",
+        "Dorman HD Solutions"
+      ],
+      "sub_brands": [
+        "HELP!",
+        "OE Solutions",
+        "First Stop",
+        "HD Solutions"
+      ],
+      "notes": "Shoppers and mechanics ask simply for 'Dorman' (for example, 'that Dorman wheel stud') rather than its sub-line packaging labels."
+    },
+    {
+      "id": "FRS-B-0010",
+      "name": "Whiteline",
+      "official_name": "Whiteline",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Whiteline Performance",
+        "Whiteline Suspension"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket suspension bushings, sway bars, and chassis hardware; known simply as Whiteline."
+    },
+    {
+      "id": "FRS-B-0011",
+      "name": "HPS",
+      "official_name": "HPS Performance Products",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "HPS Performance",
+        "HPS Silicone Hoses"
+      ],
+      "sub_brands": [],
+      "notes": "Aftermarket intake kits and silicone hoses; aligns with brand:HPS tags in data/synonym-sources.json."
+    },
+    {
+      "id": "FRS-B-0012",
+      "name": "Toyota",
+      "official_name": "Toyota Motor Corporation",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Toyota OEM",
+        "Toyota Genuine",
+        "TRD",
+        "Gazoo Racing"
+      ],
+      "sub_brands": [
+        "TRD",
+        "GR"
+      ],
+      "notes": "Japanese automaker and OEM parts brand including TRD and Gazoo Racing lines."
+    },
+    {
+      "id": "FRS-B-0013",
+      "name": "Scion",
+      "official_name": "Scion (Toyota Motor Sales, U.S.A.)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Toyota Scion"
+      ],
+      "sub_brands": [],
+      "notes": "Kept as a separate shop-facing make (FR-S, tC, xB, xD) even though NHTSA lists Scion models under Toyota."
+    },
+    {
+      "id": "FRS-B-0014",
+      "name": "Acura",
+      "official_name": "Acura (Honda Motor Co.)",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Acura OEM",
+        "Acura Genuine"
+      ],
+      "sub_brands": [
+        "A-Spec",
+        "Type S"
+      ],
+      "notes": "Honda's North American luxury and performance marque."
+    },
+    {
+      "id": "FRS-B-0015",
+      "name": "Lexus",
+      "official_name": "Lexus (Toyota Motor Corporation)",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Lexus OEM"
+      ],
+      "sub_brands": [
+        "F Sport"
+      ],
+      "notes": "Toyota's luxury and performance marque."
+    },
+    {
+      "id": "FRS-B-0016",
+      "name": "Infiniti",
+      "official_name": "Infiniti (Nissan Motor Co.)",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Infiniti OEM"
+      ],
+      "sub_brands": [
+        "IPL",
+        "Red Sport"
+      ],
+      "notes": "Nissan's North American luxury and performance marque."
+    },
+    {
+      "id": "FRS-B-0017",
+      "name": "Mitsubishi",
+      "official_name": "Mitsubishi Motors Corporation",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mitsu",
+        "Mitsubishi OEM",
+        "Ralliart"
+      ],
+      "sub_brands": [
+        "Ralliart"
+      ],
+      "notes": "Japanese automaker including Evo, Eclipse, and 3000GT platforms."
+    },
+    {
+      "id": "FRS-B-0018",
+      "name": "Datsun",
+      "official_name": "Datsun (Nissan Motor Co.)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Nissan Datsun"
+      ],
+      "sub_brands": [],
+      "notes": "Historic US brand name used by Nissan for classic Z-cars, 510, and compact pickups through the early 1980s."
+    },
+    {
+      "id": "FRS-B-0019",
+      "name": "BMW",
+      "official_name": "Bayerische Motoren Werke AG",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "BMW OEM",
+        "BMW Genuine",
+        "Bimmer"
+      ],
+      "sub_brands": [
+        "BMW M",
+        "M Performance"
+      ],
+      "notes": "German automaker and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-0020",
+      "name": "Audi",
+      "official_name": "Audi AG",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Audi OEM",
+        "Audi Genuine"
+      ],
+      "sub_brands": [
+        "Audi Sport",
+        "S Line"
+      ],
+      "notes": "German automaker and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-0021",
+      "name": "Porsche",
+      "official_name": "Dr. Ing. h.c. F. Porsche AG",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Porsche OEM",
+        "Porsche Genuine"
+      ],
+      "sub_brands": [
+        "Porsche Classic"
+      ],
+      "notes": "German sports car maker and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-0022",
+      "name": "Mercedes",
+      "official_name": "Mercedes-Benz AG",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mercedes-Benz",
+        "MB",
+        "Merc",
+        "Mercedes OEM"
+      ],
+      "sub_brands": [
+        "AMG",
+        "Mercedes-AMG"
+      ],
+      "notes": "Short name shoppers type; official manufacturer name is Mercedes-Benz."
+    },
+    {
+      "id": "FRS-B-0023",
+      "name": "Mini",
+      "official_name": "MINI (BMW Group)",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mini Cooper",
+        "MINI OEM"
+      ],
+      "sub_brands": [
+        "John Cooper Works",
+        "JCW"
+      ],
+      "notes": "Compact performance hatch marque owned by BMW Group."
+    },
+    {
+      "id": "FRS-B-0024",
+      "name": "Dodge",
+      "official_name": "Dodge (Stellantis)",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Dodge OEM",
+        "Mopar"
+      ],
+      "sub_brands": [
+        "SRT",
+        "Mopar"
+      ],
+      "notes": "US performance car and truck marque; Ram separated into its own truck make in 2011."
+    },
+    {
+      "id": "FRS-B-0025",
+      "name": "Ram",
+      "official_name": "Ram Trucks (Stellantis)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Dodge Ram",
+        "Ram Trucks"
+      ],
+      "sub_brands": [
+        "TRX"
+      ],
+      "notes": "Full-size pickup truck marque split from Dodge starting in model year 2011."
+    },
+    {
+      "id": "FRS-B-0026",
+      "name": "Jeep",
+      "official_name": "Jeep (Stellantis)",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Jeep OEM",
+        "Mopar Jeep"
+      ],
+      "sub_brands": [
+        "Rubicon"
+      ],
+      "notes": "US off-road SUV and truck marque."
+    },
+    {
+      "id": "FRS-B-0027",
+      "name": "GMC",
+      "official_name": "GMC (General Motors)",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "GM Truck",
+        "GMC OEM"
+      ],
+      "sub_brands": [
+        "AT4",
+        "Denali"
+      ],
+      "notes": "General Motors truck and SUV division."
+    },
+    {
+      "id": "FRS-B-0028",
+      "name": "Pontiac",
+      "official_name": "Pontiac (General Motors)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "GM Pontiac"
+      ],
+      "sub_brands": [],
+      "notes": "Historic General Motors performance division including Firebird, GTO, and G8."
+    },
+    {
+      "id": "FRS-B-0029",
+      "name": "Hyundai",
+      "official_name": "Hyundai Motor Company",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Hyundai OEM"
+      ],
+      "sub_brands": [
+        "Hyundai N"
+      ],
+      "notes": "South Korean automaker including Veloster N, Elantra N, and Ioniq EV models."
+    },
+    {
+      "id": "FRS-B-0030",
+      "name": "Kia",
+      "official_name": "Kia Corporation",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Kia OEM"
+      ],
+      "sub_brands": [],
+      "notes": "South Korean automaker including Stinger, Forte, and EV6."
+    },
+    {
+      "id": "FRS-B-0031",
+      "name": "Genesis",
+      "official_name": "Genesis Motor (Hyundai Motor Group)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Hyundai Genesis"
+      ],
+      "sub_brands": [],
+      "notes": "Luxury and sport sedan/SUV marque spun out from Hyundai."
+    },
+    {
+      "id": "FRS-B-0032",
+      "name": "Volvo",
+      "official_name": "Volvo Car Corporation",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Volvo OEM",
+        "Polestar Engineered"
+      ],
+      "sub_brands": [],
+      "notes": "Swedish automaker."
+    },
+    {
+      "id": "FRS-B-0033",
+      "name": "Eagle",
+      "official_name": "Eagle (Chrysler Corporation)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "DSM Eagle"
+      ],
+      "sub_brands": [],
+      "notes": "Historic marque including Talon (DSM sibling to Mitsubishi Eclipse)."
+    },
+    {
+      "id": "FRS-B-0034",
+      "name": "Saab",
+      "official_name": "Saab Automobile AB",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Saabaru"
+      ],
+      "sub_brands": [],
+      "notes": "Swedish marque including 9-2X (Subaru Impreza platform) and 9-3 / 9-5 turbo models."
+    },
+    {
+      "id": "FRS-B-0035",
+      "name": "Brembo",
+      "official_name": "Brembo S.p.A.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Brembo Brakes",
+        "Brembo GT"
+      ],
+      "sub_brands": [
+        "Brembo Upgrade",
+        "Brembo Racing"
+      ],
+      "notes": "OEM and aftermarket brake calipers, rotors, and pads."
+    },
+    {
+      "id": "FRS-B-0036",
+      "name": "Bilstein",
+      "official_name": "thyssenkrupp Bilstein GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Bilstein Shocks",
+        "Bilstein Suspension"
+      ],
+      "sub_brands": [
+        "B6",
+        "B8",
+        "B14",
+        "B16"
+      ],
+      "notes": "Gas-pressure shocks, struts, and coilover suspension kits."
+    },
+    {
+      "id": "FRS-B-0037",
+      "name": "KW",
+      "official_name": "KW automotive GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "KW Suspensions",
+        "KW Coilovers"
+      ],
+      "sub_brands": [
+        "Variant 1",
+        "Variant 3",
+        "Clubsport"
+      ],
+      "notes": "Known simply as KW at the counter for coilovers and suspension kits."
+    },
+    {
+      "id": "FRS-B-0038",
+      "name": "Tein",
+      "official_name": "TEIN, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "TEIN Suspension",
+        "Tein Coilovers"
+      ],
+      "sub_brands": [
+        "Flex Z",
+        "Street Basis Z"
+      ],
+      "notes": "Japanese coilover, lowering spring, and shock absorber brand."
+    },
+    {
+      "id": "FRS-B-0039",
+      "name": "BC Racing",
+      "official_name": "BC Racing NA",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "BC Coilovers",
+        "BC Racing Coilovers"
+      ],
+      "sub_brands": [
+        "BR Series",
+        "DS Series"
+      ],
+      "notes": "Aftermarket coilovers and camber plates."
+    },
+    {
+      "id": "FRS-B-0040",
+      "name": "Ohlins",
+      "official_name": "Öhlins Racing AB",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Öhlins",
+        "Ohlins Suspension"
+      ],
+      "sub_brands": [
+        "Road & Track"
+      ],
+      "notes": "High-performance dampers and coilover systems."
+    },
+    {
+      "id": "FRS-B-0041",
+      "name": "Cusco",
+      "official_name": "Carrosser Co., Ltd. (CUSCO)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Cusco USA",
+        "Carrosser"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese chassis bracing, LSDs, sway bars, and coilovers."
+    },
+    {
+      "id": "FRS-B-0042",
+      "name": "K&N",
+      "official_name": "K&N Engineering, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "K&N Filters",
+        "KN",
+        "K and N"
+      ],
+      "sub_brands": [
+        "Typhoon",
+        "57 Series FIPK"
+      ],
+      "notes": "Reusable air filters, cold air intakes, and oil filters."
+    },
+    {
+      "id": "FRS-B-0043",
+      "name": "Mishimoto",
+      "official_name": "Mishimoto Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mishimoto Cooling"
+      ],
+      "sub_brands": [],
+      "notes": "Aluminum radiators, intercoolers, oil coolers, and silicone hoses."
+    },
+    {
+      "id": "FRS-B-0044",
+      "name": "Koyorad",
+      "official_name": "Koyo Radiator / Koyo Cooling Systems",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Koyo",
+        "Koyo Radiator",
+        "Koyo Racing"
+      ],
+      "sub_brands": [],
+      "notes": "Known as Koyorad or Koyo for aluminum performance radiators."
+    },
+    {
+      "id": "FRS-B-0045",
+      "name": "AEM",
+      "official_name": "AEM Performance Electronics",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "AEM Electronics",
+        "AEM Induction",
+        "AEM Intakes"
+      ],
+      "sub_brands": [],
+      "notes": "Air intakes, wideband gauges, fuel pumps, and standalone ECUs."
+    },
+    {
+      "id": "FRS-B-0046",
+      "name": "Cobb",
+      "official_name": "COBB Tuning",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "COBB Tuning",
+        "Cobb Accessport"
+      ],
+      "sub_brands": [],
+      "notes": "ECU tuning (Accessport), intakes, and turbo bolt-ons for Subaru, Ford, Porsche, and VW."
+    },
+    {
+      "id": "FRS-B-0047",
+      "name": "Garrett",
+      "official_name": "Garrett Advancing Motion",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Garrett Turbo",
+        "Garrett Motion",
+        "Honeywell Garrett"
+      ],
+      "sub_brands": [
+        "GTX",
+        "G-Series"
+      ],
+      "notes": "OEM and aftermarket turbochargers and intercooler cores."
+    },
+    {
+      "id": "FRS-B-0048",
+      "name": "BorgWarner",
+      "official_name": "BorgWarner Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Borg Warner",
+        "EFR",
+        "AirWerks"
+      ],
+      "sub_brands": [
+        "EFR",
+        "AirWerks"
+      ],
+      "notes": "OEM and performance turbochargers and drivetrain components."
+    },
+    {
+      "id": "FRS-B-0049",
+      "name": "Exedy",
+      "official_name": "EXEDY Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Exedy Clutch",
+        "Daikin Clutch"
+      ],
+      "sub_brands": [
+        "Exedy Racing",
+        "Daikin"
+      ],
+      "notes": "OEM replacement and performance clutch kits and flywheels."
+    },
+    {
+      "id": "FRS-B-0050",
+      "name": "ACT",
+      "official_name": "Advanced Clutch Technology",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Advanced Clutch Technology",
+        "ACT Clutch"
+      ],
+      "sub_brands": [],
+      "notes": "Performance clutches and lightweight flywheels."
+    },
+    {
+      "id": "FRS-B-0051",
+      "name": "NGK",
+      "official_name": "Niterra / NGK Spark Plugs",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "NGK Spark Plugs",
+        "NTK"
+      ],
+      "sub_brands": [
+        "NTK",
+        "Laser Iridium"
+      ],
+      "notes": "Spark plugs, ignition coils, and NTK oxygen sensors."
+    },
+    {
+      "id": "FRS-B-0052",
+      "name": "Denso",
+      "official_name": "DENSO Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Nippondenso",
+        "Denso Auto Parts"
+      ],
+      "sub_brands": [],
+      "notes": "OE ignition, fuel, cooling, and sensor components."
+    },
+    {
+      "id": "FRS-B-0053",
+      "name": "Bosch",
+      "official_name": "Robert Bosch GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Bosch Automotive",
+        "Bosch Motorsport"
+      ],
+      "sub_brands": [
+        "Bosch Motorsport"
+      ],
+      "notes": "Fuel injectors, sensors, ignition, wiper blades, and braking parts."
+    },
+    {
+      "id": "FRS-B-0054",
+      "name": "Moog",
+      "official_name": "MOOG Chassis Parts (DRiV)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Moog Chassis",
+        "Moog Problem Solver"
+      ],
+      "sub_brands": [
+        "Problem Solver"
+      ],
+      "notes": "Steering and suspension ball joints, tie rods, control arms, and wheel bearings."
+    },
+    {
+      "id": "FRS-B-0055",
+      "name": "Timken",
+      "official_name": "The Timken Company",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Timken Bearings"
+      ],
+      "sub_brands": [],
+      "notes": "Wheel bearings, hub assemblies, differential bearings, and seals."
+    },
+    {
+      "id": "FRS-B-0056",
+      "name": "StopTech",
+      "official_name": "StopTech (Centric Parts)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "StopTech Brakes",
+        "Centric StopTech"
+      ],
+      "sub_brands": [
+        "Sport",
+        "Street"
+      ],
+      "notes": "Performance brake rotors, braided lines, pads, and big brake kits."
+    },
+    {
+      "id": "FRS-B-0057",
+      "name": "Hawk",
+      "official_name": "Hawk Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Hawk Performance",
+        "Hawk Brakes",
+        "Hawk Brake Pads"
+      ],
+      "sub_brands": [
+        "HPS",
+        "HP Plus",
+        "DTC"
+      ],
+      "notes": "Street and track brake pads and rotors."
+    },
+    {
+      "id": "FRS-B-0058",
+      "name": "EBC",
+      "official_name": "EBC Brakes",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "EBC Brakes",
+        "EBC Redstuff",
+        "EBC Yellowstuff"
+      ],
+      "sub_brands": [
+        "Greenstuff",
+        "Redstuff",
+        "Yellowstuff"
+      ],
+      "notes": "Aftermarket street and track brake pads and rotors."
+    },
+    {
+      "id": "FRS-B-0059",
+      "name": "Enkei",
+      "official_name": "Enkei Corporation",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Enkei Wheels",
+        "Enkei Racing"
+      ],
+      "sub_brands": [
+        "RPF1",
+        "NT03"
+      ],
+      "notes": "OEM and aftermarket cast and flow-formed wheels."
+    },
+    {
+      "id": "FRS-B-0060",
+      "name": "Volk Racing",
+      "official_name": "RAYS Co., Ltd. (Volk Racing)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "RAYS",
+        "Rays Engineering",
+        "Volk",
+        "Gram Lights"
+      ],
+      "sub_brands": [
+        "TE37",
+        "Gram Lights"
+      ],
+      "notes": "Shoppers search 'Volk Racing' or 'RAYS' for forged Japanese wheels and lug nuts."
+    },
+    {
+      "id": "FRS-B-0061",
+      "name": "HKS",
+      "official_name": "HKS Co., Ltd.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "HKS USA",
+        "HKS Japan"
+      ],
+      "sub_brands": [
+        "Hi-Power",
+        "Super SQV"
+      ],
+      "notes": "Japanese exhausts, blow off valves, turbo kits, and coilovers."
+    },
+    {
+      "id": "FRS-B-0062",
+      "name": "GReddy",
+      "official_name": "Trust Co., Ltd. / GReddy Performance Products",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Trust",
+        "GReddy Performance"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese exhausts, intercoolers, turbo hardware, and electronics."
+    },
+    {
+      "id": "FRS-B-0063",
+      "name": "Invidia",
+      "official_name": "Invidia Exhaust",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Invidia Performance"
+      ],
+      "sub_brands": [
+        "Q300",
+        "N1",
+        "R400"
+      ],
+      "notes": "Stainless steel cat-back exhausts, downpipes, and front pipes."
+    },
+    {
+      "id": "FRS-B-0064",
+      "name": "Borla",
+      "official_name": "Borla Performance Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Borla Exhaust"
+      ],
+      "sub_brands": [
+        "ATAK",
+        "S-Type",
+        "Touring"
+      ],
+      "notes": "Stainless steel exhaust systems and mufflers."
+    },
+    {
+      "id": "FRS-B-0065",
+      "name": "MagnaFlow",
+      "official_name": "MagnaFlow",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Magnaflow Exhaust"
+      ],
+      "sub_brands": [],
+      "notes": "Exhaust systems, catalytic converters, and mufflers."
+    },
+    {
+      "id": "FRS-B-0066",
+      "name": "Suzuki",
+      "official_name": "Suzuki Motor Corporation",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Suzuki OEM",
+        "Suzuki Genuine"
+      ],
+      "sub_brands": [
+        "Suzuki Sport"
+      ],
+      "notes": "Japanese automaker and kei/compact SUV maker; known for Swift, Jimny, Cappuccino, and Carry."
+    },
+    {
+      "id": "FRS-B-0067",
+      "name": "Daihatsu",
+      "official_name": "Daihatsu Motor Co., Ltd.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Daihatsu OEM",
+        "Daihatsu Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese kei and compact vehicle maker (Copen, Hijet) under Toyota Group."
+    },
+    {
+      "id": "FRS-B-0068",
+      "name": "Autozam",
+      "official_name": "Autozam (Mazda)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Mazda Autozam"
+      ],
+      "sub_brands": [],
+      "notes": "Mazda JDM badge used in the 1990s (Autozam AZ-1)."
+    },
+    {
+      "id": "FRS-B-0069",
+      "name": "Land Rover",
+      "official_name": "Jaguar Land Rover Limited",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Land Rover OEM",
+        "Land Rover Genuine",
+        "Range Rover"
+      ],
+      "sub_brands": [],
+      "notes": "British 4x4 automaker."
+    },
+    {
+      "id": "FRS-B-0070",
+      "name": "Lotus",
+      "official_name": "Group Lotus plc",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Lotus Cars",
+        "Lotus OEM"
+      ],
+      "sub_brands": [],
+      "notes": "British lightweight sports car and engineering brand."
+    },
+    {
+      "id": "FRS-B-0071",
+      "name": "Alfa Romeo",
+      "official_name": "Alfa Romeo S.p.A.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Alfa",
+        "Alfa Romeo OEM",
+        "Alfa OEM"
+      ],
+      "sub_brands": [
+        "Quadrifoglio"
+      ],
+      "notes": "Italian performance automaker."
+    },
+    {
+      "id": "FRS-B-0072",
+      "name": "Fiat",
+      "official_name": "FIAT S.p.A.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Fiat OEM",
+        "Fiat Chrysler"
+      ],
+      "sub_brands": [
+        "Abarth"
+      ],
+      "notes": "Italian compact automaker; includes Abarth performance trims."
+    },
+    {
+      "id": "FRS-B-0073",
+      "name": "Renault",
+      "official_name": "Renault S.A.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Renault OEM",
+        "Renault Sport"
+      ],
+      "sub_brands": [
+        "Renault Sport",
+        "Alpine"
+      ],
+      "notes": "French automaker known for Clio RS and Megane RS hot hatches."
+    },
+    {
+      "id": "FRS-B-0074",
+      "name": "Peugeot",
+      "official_name": "Automobiles Peugeot",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Peugeot OEM",
+        "Peugeot Sport"
+      ],
+      "sub_brands": [
+        "Peugeot Talbot Sport"
+      ],
+      "notes": "French automaker known for the 205 GTI."
+    },
+    {
+      "id": "FRS-B-0075",
+      "name": "SEAT",
+      "official_name": "SEAT, S.A.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "SEAT OEM"
+      ],
+      "sub_brands": [
+        "Cupra"
+      ],
+      "notes": "Spanish automaker under Volkswagen Group popular in Mexico and Europe."
+    },
+    {
+      "id": "FRS-B-0076",
+      "name": "Buick",
+      "official_name": "Buick Motor Division",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Buick OEM",
+        "GM Buick"
+      ],
+      "sub_brands": [],
+      "notes": "GM division sold in US and Canada."
+    },
+    {
+      "id": "FRS-B-0077",
+      "name": "Sparco",
+      "official_name": "Sparco S.p.A.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sparco Racing",
+        "Sparco Motorsport"
+      ],
+      "sub_brands": [],
+      "notes": "Italian motorsport safety gear, seats, harnesses, and steering wheels."
+    },
+    {
+      "id": "FRS-B-0078",
+      "name": "Recaro",
+      "official_name": "RECARO Automotive GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "RECARO Automotive",
+        "Recaro Seats"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM and motorsport bucket seat maker."
+    },
+    {
+      "id": "FRS-B-0079",
+      "name": "Tilton",
+      "official_name": "Tilton Engineering, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tilton Engineering"
+      ],
+      "sub_brands": [],
+      "notes": "US racing clutches, flywheels, pedal assemblies, and hydraulics."
+    },
+    {
+      "id": "FRS-B-0080",
+      "name": "OMP",
+      "official_name": "OMP Racing S.p.A.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "OMP Racing"
+      ],
+      "sub_brands": [],
+      "notes": "Italian motorsport roll cages, seats, harnesses, and race hardware."
+    },
+    {
+      "id": "FRS-B-0081",
+      "name": "Isuzu",
+      "official_name": "Isuzu Motors Limited",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Isuzu OEM",
+        "Isuzu Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese commercial truck, diesel engine, and classic 4x4/SUV manufacturer."
+    }
+  ]
+}

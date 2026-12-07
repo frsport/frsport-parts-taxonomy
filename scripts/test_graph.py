@@ -1,0 +1,377 @@
+"""Regression tests for the unified vehicle, brand, attribute, and applicability graph.
+Run with: python3 scripts/test_graph.py"""
+import unittest
+
+from query_graph import evaluate_parts, load_graph, part_summary, resolve_brand, resolve_ymm
+
+
+class UnifiedGraphTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.graph = load_graph()
+
+    def test_colloquial_ymm_resolution(self):
+        year, hits = resolve_ymm(self.graph, '05 sti')
+        self.assertEqual(year, 2005)
+        self.assertEqual(hits[0]['id'], 'FRS-V-0003')
+        self.assertEqual(hits[0]['name'], 'STI')
+
+        year, hits = resolve_ymm(self.graph, '2005 wrx sti')
+        self.assertEqual(year, 2005)
+        self.assertEqual(hits[0]['id'], 'FRS-V-0003')
+
+        year, hits = resolve_ymm(self.graph, '2001 mx5')
+        self.assertEqual(year, 2001)
+        self.assertEqual(hits[0]['id'], 'FRS-V-0004')
+        self.assertEqual(hits[0]['name'], 'Miata')
+
+        year, hits = resolve_ymm(self.graph, '1998 miata')
+        self.assertEqual(year, 1998)
+        self.assertEqual(hits, [])  # No 1998 US Miata
+
+        year, hits = resolve_ymm(self.graph, '1999 silvia')
+        self.assertEqual(year, 1999)
+        self.assertEqual(hits[0]['id'], 'FRS-V-0008')
+
+    def test_canonical_brands(self):
+        self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
+        self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')
+        self.assertEqual(resolve_brand(self.graph, 'volkswagen')[0]['name'], 'VW')
+        self.assertEqual(resolve_brand(self.graph, 'whiteline performance')[0]['name'], 'Whiteline')
+
+    def test_car_part_applicability_and_overrides(self):
+        sti = self.graph['vehicles_by_id']['FRS-V-0003']
+        inc, exc, _, _ = evaluate_parts(self.graph, sti, 2005)
+        inc_ids = {x['term_id'] for x in inc}
+        exc_ids = {x['term_id'] for x in exc}
+        self.assertIn('FRS-T-0019', inc_ids)  # Turbocharger
+        self.assertIn('FRS-T-2674', inc_ids)  # Intercooler Sprayers (2004-2007 STI)
+        self.assertIn('FRS-T-1073', exc_ids)  # Torque Converter (manual-only)
+        self.assertIn('FRS-T-5696', exc_ids)  # Rotary Engine Rotor
+
+        wrx = self.graph['vehicles_by_id']['FRS-V-0002']
+        wrx_inc, wrx_exc, _, _ = evaluate_parts(self.graph, wrx, 2005)
+        self.assertIn('FRS-T-2674', {x['term_id'] for x in wrx_exc})  # No IC sprayer on WRX
+        wrx_16_inc, wrx_16_exc, _, _ = evaluate_parts(self.graph, wrx, 2016)
+        self.assertIn('FRS-T-7398', {x['term_id'] for x in wrx_16_exc})  # FA20 timing chain
+
+        model3 = self.graph['vehicles_by_id']['FRS-V-0013']
+        m3_inc, m3_exc, _, _ = evaluate_parts(self.graph, model3, 2023)
+        self.assertIn('FRS-T-4485', {x['term_id'] for x in m3_inc})  # HV Battery Pack
+        self.assertIn('FRS-T-0156', {x['term_id'] for x in m3_exc})  # Spark Plugs excluded
+
+    def test_part_attributes_and_truck_facets(self):
+        stud = part_summary(self.graph, 'FRS-T-4481')
+        self.assertIn('thread_size', [a['handle'] for a in stud['attributes']])
+        tonneau = part_summary(self.graph, 'FRS-T-0185')
+        self.assertIn('bed_length', [a['handle'] for a in tonneau['attributes']])
+        f150 = self.graph['vehicles_by_id']['FRS-V-0009']
+        f_inc, _, _, _ = evaluate_parts(self.graph, f150, 2020)
+        f_inc_ids = {x['term_id'] for x in f_inc}
+        self.assertIn('FRS-T-0156', f_inc_ids)  # Spark Plugs apply on gas/hybrid F-150s
+        tonneau_row = next(x for x in f_inc if x['term_id'] == 'FRS-T-0185')
+        self.assertEqual(tonneau_row['fitment_facets'], ['bed_length'])
+
+    def test_expanded_seed_coverage(self):
+        self.assertGreaterEqual(len(self.graph['vehicles']), 150)
+        self.assertGreaterEqual(len(self.graph['brands']), 60)
+
+        y, hits = resolve_ymm(self.graph, '2013 fr-s')
+        self.assertEqual(y, 2013)
+        self.assertEqual((hits[0]['make']['name'], hits[0]['name']), ('Scion', 'FR-S'))
+
+        _, hits = resolve_ymm(self.graph, 'e46 m3')
+        self.assertEqual((hits[0]['make']['name'], hits[0]['name']), ('BMW', 'M3'))
+
+        _, hits = resolve_ymm(self.graph, 'evo viii')
+        self.assertEqual((hits[0]['make']['name'], hits[0]['name']), ('Mitsubishi', 'Evo'))
+
+        self.assertEqual(resolve_brand(self.graph, 'mercedes-benz')[0]['name'], 'Mercedes')
+        self.assertEqual(resolve_brand(self.graph, 'rays')[0]['name'], 'Volk Racing')
+
+    def test_batch_apply_change_across_part_vehicle_brand_and_edge(self):
+        import json
+        from pathlib import Path
+        import shutil
+        import subprocess
+        import sys
+        from tempfile import TemporaryDirectory
+
+        root = Path(__file__).resolve().parent.parent
+        apply_script = root / 'contrib/review/apply_change.py'
+        with TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            shutil.copytree(root / 'data', repo / 'data')
+            batch = {
+                'op': 'batch',
+                'changes': [
+                    {
+                        'op': 'add_brand',
+                        'name': 'Polestar',
+                        'official_name': 'Polestar Automotive',
+                        'roles': ['vehicle_make', 'part_brand'],
+                        'synonyms': ['Polestar OEM'],
+                        'sub_brands': [],
+                        'notes': 'Electric performance marque.',
+                    },
+                    {
+                        'op': 'add_vehicle',
+                        'make_id': '$last_brand',
+                        'name': 'Polestar 2',
+                        'synonyms': ['PS2'],
+                        'vehicle_type': 'car',
+                        'years': [2021, 2022, 2023, 2024, 2025],
+                        'traits': ['ev', 'fwd', 'awd', 'rear_disc', 'eps', 'coil_spring'],
+                    },
+                    {
+                        'op': 'add_term',
+                        'name': 'Charge Port Door Actuator',
+                        'definition': 'An electric latch actuator that opens and locks an EV charge port flap.',
+                        'synonyms': ['EV Charge Door Latch'],
+                        'group_id': 'FRS-C-0002',
+                        'vehicle_types': ['car', 'light_truck'],
+                    },
+                    {
+                        'op': 'attach_term_attributes',
+                        'term_id': '$last_term',
+                        'attribute_ids': ['FRS-A-0002', 'FRS-A-0004'],
+                    },
+                    {
+                        'op': 'link_part_vehicle',
+                        'vehicle_id': '$last_vehicle',
+                        'term_id': '$last_term',
+                        'relation': 'include',
+                        'years': [2021, 2025],
+                        'note': 'EV-specific motorized charge port latch.',
+                    },
+                ],
+            }
+            ch_file = repo / 'change.json'
+            ch_file.write_text(json.dumps(batch), encoding='utf-8')
+            res = subprocess.run([sys.executable, str(apply_script), str(repo), str(ch_file)], capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+
+            from validate import VT, validate, walk_keys
+            from validate_graph import validate_graph
+
+            terms_root = json.loads((repo / 'data/terms.json').read_text(encoding='utf-8'))
+            cats_root = json.loads((repo / 'data/categories.json').read_text(encoding='utf-8'))
+            errs = validate(terms_root, cats_root)
+            terms_by_id = {r['id']: r for r in terms_root['terms']}
+            validate_graph(repo / 'data', terms_by_id, VT, walk_keys, errs)
+            self.assertEqual(errs, [])
+
+    def test_international_jdm_canada_mexico_eu_and_race_cars(self):
+        self.assertGreaterEqual(len(self.graph['vehicles']), 220)
+        self.assertGreaterEqual(len(self.graph['brands']), 80)
+
+        # JDM / 25-year imports & MLIT Japan crosswalk
+        y, hits = resolve_ymm(self.graph, '1994 acty', market='JP')
+        self.assertEqual(y, 1994)
+        self.assertEqual((hits[0]['make']['name'], hits[0]['name']), ('Honda', 'Acty'))
+        self.assertIn('kei', hits[0]['traits'])
+
+        _, us_hits = resolve_ymm(self.graph, '1995 cappuccino', market='US')
+        self.assertEqual(us_hits, [])
+
+        _, gy_hits = resolve_ymm(self.graph, '2022 gr yaris', market='JP')
+        self.assertEqual((gy_hits[0]['make']['name'], gy_hits[0]['name']), ('Toyota', 'GR Yaris'))
+        self.assertIn(gy_hits[0]['id'], self.graph['mlit'])
+        self.assertIn('4BA-GXPA16', self.graph['mlit'][gy_hits[0]['id']][0]['kata_shiki'])
+
+        # Canada NRCan
+        y, ca_hits = resolve_ymm(self.graph, '2007 csx', market='CA')
+        self.assertEqual(y, 2007)
+        self.assertEqual((ca_hits[0]['make']['name'], ca_hits[0]['name']), ('Acura', 'CSX'))
+        self.assertIn(ca_hits[0]['id'], self.graph['nrcan'])
+
+        # Mexico & EU/UK
+        _, mx_hits = resolve_ymm(self.graph, '1999 vocho', market='MX')
+        self.assertEqual((mx_hits[0]['make']['name'], mx_hits[0]['name']), ('VW', 'Vocho'))
+
+        _, eu_hits = resolve_ymm(self.graph, '1994 rs2', market='EU')
+        self.assertEqual((eu_hits[0]['make']['name'], eu_hits[0]['name']), ('Audi', 'RS2 Avant'))
+
+        # Factory race car applicability vs street vehicle
+        y, cup_hits = resolve_ymm(self.graph, '2023 gt3 cup', market='TRACK')
+        self.assertEqual(y, 2023)
+        cup = cup_hits[0]
+        self.assertEqual((cup['make']['name'], cup['name']), ('Porsche', '911 GT3 Cup'))
+        cup_inc, cup_exc, _, _ = evaluate_parts(self.graph, cup, 2023)
+        self.assertIn('FRS-T-0147', {x['term_id'] for x in cup_inc})   # Roll Cage
+        self.assertIn('FRS-T-0148', {x['term_id'] for x in cup_inc})   # Racing Harness
+        self.assertIn('FRS-T-5729', {x['term_id'] for x in cup_inc})   # Engine Kill Switch
+        self.assertIn('FRS-T-10998', {x['term_id'] for x in cup_exc})  # Passenger Dash Airbags excluded
+
+        sti = self.graph['vehicles_by_id']['FRS-V-0003']
+        sti_inc, _, _, _ = evaluate_parts(self.graph, sti, 2005)
+        self.assertIn('FRS-T-10998', {x['term_id'] for x in sti_inc})  # Street car keeps Passenger Dash Airbags
+
+    def test_full_japan_mlit_catalog_coverage(self):
+        import json
+        from pathlib import Path
+
+        self.assertGreaterEqual(len(self.graph['vehicles']), 340)
+
+        for query, expected in [
+            ('2024 n-box', ('Honda', 'N-BOX')),
+            ('2022 crown', ('Toyota', 'Crown')),
+            ('2023 hustler', ('Suzuki', 'Hustler')),
+            ('2022 note aura', ('Nissan', 'Note')),
+            ('2021 levorg', ('Subaru', 'Levorg')),
+            ('2024 rx500h', ('Lexus', 'RX')),
+            ('2024 delica mini', ('Mitsubishi', 'Delica Mini')),
+            ('2024 elf mio', ('Isuzu', 'Elf')),
+        ]:
+            _, hits = resolve_ymm(self.graph, query, market='JP')
+            self.assertTrue(hits, f'Missing JP match for {query!r}')
+            self.assertEqual((hits[0]['make']['name'], hits[0]['name']), expected)
+            self.assertIn(hits[0]['id'], self.graph['mlit'])
+
+        mlit_snap_path = Path(__file__).resolve().parent.parent / 'references/mlit-japan-2026-12-07.json'
+        if mlit_snap_path.is_file():
+            mlit_recs = json.loads(mlit_snap_path.read_text(encoding='utf-8'))['records']
+            mapped_pairs = {
+                (sp['mlit_make_name'], sp['mlit_model_name'])
+                for spans in self.graph['mlit'].values()
+                for sp in spans
+            }
+            jp_makes = {
+                'トヨタ', 'レクサス', 'ニッサン', 'ニッサンMT', 'ホンダ', 'マツダ',
+                'スバル', 'スズキ', 'ダイハツ', '三菱', 'いすゞ', 'TMT', '国瑞',
+            }
+            unmapped = [
+                (r['make_jp'], r['model_jp'])
+                for r in mlit_recs
+                if r['make_jp'] in jp_makes and (r['make_jp'], r['model_jp']) not in mapped_pairs
+            ]
+            self.assertEqual(unmapped, [])
+
+    def test_cc_by_4_data_licensing(self):
+        import json
+        from pathlib import Path
+        from content_pages import attribution
+
+        root = Path(__file__).resolve().parent.parent
+        for rel in (
+            'data/terms.json',
+            'data/categories.json',
+            'data/vehicles.json',
+            'data/brands.json',
+            'data/attributes.json',
+            'data/term-attributes.json',
+            'data/part-applicability.json',
+            'data/vehicle-part-edges.json',
+        ):
+            doc = json.loads((root / rel).read_text(encoding='utf-8'))
+            self.assertEqual(doc.get('license'), 'CC BY 4.0', rel)
+
+        self.assertIn('Attribution 4.0 International', (root / 'LICENSE').read_text(encoding='utf-8'))
+        self.assertIn('MIT License', (root / 'LICENSE-CODE').read_text(encoding='utf-8'))
+        self.assertIn('CC-BY-4.0', (root / 'CITATION.cff').read_text(encoding='utf-8'))
+
+        html = attribution('2026.12.07', 'CC BY 4.0')
+        self.assertIn('Creative Commons', html)
+        self.assertIn('https://taxonomy.frsport.com', html)
+        self.assertIn('/data/LICENSE.txt', html)
+        self.assertIn('/data/CODE-LICENSE.txt', html)
+
+    def test_graduated_graph_expansion_and_bidirectional_links(self):
+        import json
+        from pathlib import Path
+        from build_explorer import optional_graph_sidecars
+        from explorer_details import detail_html
+        from site_content import homepage, release_context
+
+        root = Path(__file__).resolve().parent.parent
+        data_dir = root / 'data'
+        for rel in (
+            'data/vehicles.json',
+            'data/brands.json',
+            'data/attributes.json',
+            'data/term-attributes.json',
+            'data/part-applicability.json',
+            'data/vehicle-part-edges.json',
+            'data/crosswalks/nhtsa-vehicles.json',
+            'data/crosswalks/mlit-vehicles.json',
+            'data/crosswalks/canada-nrcan-vehicles.json',
+            'data/crosswalks/wikipedia-vehicles.json',
+        ):
+            doc = json.loads((root / rel).read_text(encoding='utf-8'))
+            self.assertEqual(doc.get('version'), '2026.12.07', rel)
+            self.assertNotIn('proto', str(doc.get('version')), rel)
+
+        self.assertGreaterEqual(len(self.graph['attrs']), 30)
+        self.assertGreaterEqual(len(self.graph['term_attrs']), 200)
+        self.assertGreaterEqual(len(self.graph['rules']), 200)
+        self.assertGreaterEqual(len(self.graph['edges']), 30)
+
+        # Vocho (air-cooled) must not receive Radiator; Evo VIII includes Intercooler Sprayers
+        from query_graph import evaluate_parts
+        vocho_fits, vocho_exc, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id']['FRS-V-0195'], year=1998)
+        self.assertNotIn('FRS-T-0081', {p['term_id'] for p in vocho_fits})
+        self.assertIn('FRS-T-0081', {p['term_id'] for p in vocho_exc})
+        evo_fits, _, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id']['FRS-V-0075'], year=2005)
+        self.assertIn('FRS-T-2674', {p['term_id'] for p in evo_fits})
+
+        # Bidirectional rendering helpers (/t/ -> /b/ and /t/ -> /v/, plus homepage / -> /vehicles/, /brands/)
+        term_attrs, app_rules, brand_links, term_edges = optional_graph_sidecars(data_dir)
+        self.assertEqual(brand_links.get('hps'), 'FRS-B-0011')
+        self.assertIn('FRS-T-2674', term_edges)
+
+        cats_data = json.loads((data_dir / 'categories.json').read_text(encoding='utf-8'))['categories']
+        terms_meta = json.loads((data_dir / 'terms.json').read_text(encoding='utf-8'))
+        by_tid = {t['id']: t for t in terms_meta['terms']}
+        cat_anc = {'id': 'FRS-C-0001', 'name': 'Air Intake & Boost'}
+        sub_anc = {'id': 'FRS-C-0011', 'name': 'Intercoolers & Charge Pipes'}
+
+        ic_node = dict(by_tid['FRS-T-2674'])
+        ic_node['vehicle_edges'] = term_edges['FRS-T-2674']
+        ic_html = detail_html(ic_node, [cat_anc, sub_anc], [], brand_links=brand_links)
+        self.assertIn('href="/v/FRS-V-0003/"', ic_html)
+        self.assertIn('href="/v/FRS-V-0075/"', ic_html)
+        self.assertIn('Subaru STI', ic_html)
+
+        cai_node = dict(by_tid['FRS-T-0001'])
+        cai_node['synonyms'] = [{'name': 'HPS Cold Air Intake', 'tags': ['brand:HPS']}]
+        cai_node['metafields'] = term_attrs['FRS-T-0001']
+        cai_html = detail_html(cai_node, [cat_anc, {'id': 'FRS-C-0002', 'name': 'Intake Kits'}], [], brand_links=brand_links)
+        self.assertIn('href="/b/FRS-B-0011/"', cai_html)
+        self.assertIn('Product metafields', cai_html)
+
+        ctx = release_context(terms_meta, terms_meta['terms'], cats_data, data_dir=data_dir)
+        self.assertGreaterEqual(ctx['vehicles'], 350)
+        self.assertGreaterEqual(ctx['brands'], 80)
+        self.assertGreaterEqual(ctx['attributes'], 30)
+        home_html = homepage(ctx, terms_meta['terms'], cats_data)
+        self.assertIn('href="/vehicles/"', home_html)
+        self.assertIn('href="/brands/"', home_html)
+
+        # Multi-powertrain trucks/cars (F-150 gas+diesel, Charger gas+ev, Cooper gas+ev) keep ICE parts;
+        # pure EVs (Model 3) and pure rotaries (RX-7) exclude them cleanly.
+        for vid, yr in (('FRS-V-0009', 2020), ('FRS-V-0111', 2018), ('FRS-V-0146', 2006)):
+            inc, _, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id'][vid], year=yr)
+            inc_ids = {p['term_id'] for p in inc}
+            self.assertIn('FRS-T-0066', inc_ids, f'{vid} should include Pistons')
+            self.assertIn('FRS-T-0157', inc_ids, f'{vid} should include Spark Plug Wires')
+        m3_inc, _, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id']['FRS-V-0013'], year=2022)
+        m3_ids = {p['term_id'] for p in m3_inc}
+        self.assertNotIn('FRS-T-0066', m3_ids)
+        self.assertNotIn('FRS-T-0157', m3_ids)
+        rx7_inc, _, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id']['FRS-V-0006'], year=1993)
+        rx7_ids = {p['term_id'] for p in rx7_inc}
+        self.assertNotIn('FRS-T-0066', rx7_ids)
+        self.assertNotIn('FRS-T-0068', rx7_ids)
+
+        # /releases/ exposes download links for every graph JSON artifact
+        from content_pages import release_downloads
+        graph_files = ('terms.json', 'categories.json', 'vehicles.json', 'brands.json', 'attributes.json',
+                       'term-attributes.json', 'part-applicability.json', 'vehicle-part-edges.json')
+        ctx['download_bytes'] = {name: (data_dir / name).stat().st_size for name in graph_files}
+        dl_html = release_downloads(ctx)
+        for name in graph_files:
+            self.assertIn(f'/data/{name}', dl_html)
+
+
+if __name__ == '__main__':
+    unittest.main()

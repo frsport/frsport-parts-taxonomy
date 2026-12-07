@@ -3,7 +3,7 @@
 // No emails are ever written to GitHub. Secrets (Worker secrets): RESEND_API_KEY, PEPPER, ADMIN_KEY,
 // TURNSTILE_SECRET (optional), GITHUB_TOKEN (optional; without it proposals are queued and filed by review-once).
 
-const TYPES = ['new_term', 'missing_term', 'rename', 'synonym', 'mapping_fix', 'move', 'other'];
+const TYPES = ['new_term', 'missing_term', 'rename', 'synonym', 'mapping_fix', 'move', 'vehicle', 'brand', 'attribute', 'part_vehicle_link', 'combined', 'other'];
 const COOKIE = '__Host-frs_session';
 const enc = new TextEncoder();
 
@@ -180,8 +180,8 @@ async function handle(request, env) {
     const type = String(body.type || '');
     if (!TYPES.includes(type)) return json({ error: 'Pick a type.' }, 400);
     const termId = cleanText(body.term_id, 20).toUpperCase();
-    if (termId && !/^FRS-T-\d{4,}$/.test(termId)) return json({ error: 'Term id looks like FRS-T-0001 (or leave it empty for a new term).' }, 400);
-    if (type !== 'new_term' && type !== 'other' && !termId) return json({ error: 'This type needs a term id.' }, 400);
+    if (termId && !/^FRS-[TCVBA]-\d{4,}$/.test(termId)) return json({ error: 'Target id looks like FRS-T-0001, FRS-V-0001, FRS-B-0001, or FRS-A-0001 (or leave empty for new).' }, 400);
+    if (!['new_term', 'vehicle', 'brand', 'attribute', 'combined', 'other'].includes(type) && !termId) return json({ error: 'This type needs an existing target id.' }, 400);
     if (type === 'missing_term' && !termId) return json({ error: 'Pick the closest existing term, then send the name you need.' }, 400);
     let proposal = cleanText(body.proposal, 2000);
     if (type === 'missing_term') {

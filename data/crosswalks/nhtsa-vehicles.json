@@ -1,0 +1,4604 @@
+{
+  "name": "NHTSA vPIC Vehicle Crosswalk",
+  "version": "2026.12.07",
+  "source": "NHTSA vPIC API (https://vpic.nhtsa.dot.gov/api/)",
+  "license": "Public Domain (U.S. Government Work)",
+  "mappings": [
+    {
+      "frs_id": "FRS-V-0001",
+      "spans": [
+        {
+          "years": [
+            1993,
+            2026
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2235,
+          "nhtsa_model_name": "Impreza",
+          "official_trims": [
+            "Base",
+            "2.5RS",
+            "2.5i",
+            "Outback Sport",
+            "Premium",
+            "Sport",
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0002",
+      "spans": [
+        {
+          "years": [
+            2002,
+            2014
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2235,
+          "nhtsa_model_name": "Impreza",
+          "official_trims": [
+            "WRX",
+            "WRX TR",
+            "WRX Premium",
+            "WRX Limited"
+          ]
+        },
+        {
+          "years": [
+            2015,
+            2026
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2237,
+          "nhtsa_model_name": "WRX",
+          "official_trims": [
+            "Base",
+            "Premium",
+            "Limited",
+            "TR",
+            "GT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0003",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2014
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2235,
+          "nhtsa_model_name": "Impreza",
+          "official_trims": [
+            "WRX STI",
+            "WRX STI Limited"
+          ]
+        },
+        {
+          "years": [
+            2015,
+            2021
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2237,
+          "nhtsa_model_name": "WRX",
+          "official_trims": [
+            "STI",
+            "STI Limited",
+            "Type RA",
+            "S209"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0004",
+      "spans": [
+        {
+          "years": [
+            1990,
+            2026
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 2072,
+          "nhtsa_model_name": "MX-5",
+          "official_trims": [
+            "Base",
+            "Sport",
+            "Club",
+            "Touring",
+            "Grand Touring",
+            "LS",
+            "Shinsen",
+            "RF"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0005",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2005
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 2072,
+          "nhtsa_model_name": "MX-5",
+          "official_trims": [
+            "Mazdaspeed"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0006",
+      "spans": [
+        {
+          "years": [
+            1981,
+            1995
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 5497,
+          "nhtsa_model_name": "RX-7",
+          "official_trims": [
+            "S",
+            "GS",
+            "GSL",
+            "GSL-SE",
+            "GTU",
+            "Turbo II",
+            "Touring",
+            "R1",
+            "R2"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0007",
+      "spans": [
+        {
+          "years": [
+            1989,
+            1998
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 5565,
+          "nhtsa_model_name": "240SX",
+          "official_trims": [
+            "Base",
+            "SE",
+            "LE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0009",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1801,
+          "nhtsa_model_name": "F-150",
+          "official_trims": [
+            "XL",
+            "XLT",
+            "Lariat",
+            "King Ranch",
+            "Platinum",
+            "Limited",
+            "Tremor"
+          ]
+        },
+        {
+          "years": [
+            2004,
+            2004
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 7331,
+          "nhtsa_model_name": "F-150 Heritage",
+          "official_trims": [
+            "XL",
+            "XLT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0010",
+      "spans": [
+        {
+          "years": [
+            2010,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1801,
+          "nhtsa_model_name": "F-150",
+          "official_trims": [
+            "SVT Raptor",
+            "Raptor",
+            "Raptor R"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0011",
+      "spans": [
+        {
+          "years": [
+            1999,
+            2026
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 1850,
+          "nhtsa_model_name": "Silverado",
+          "official_trims": [
+            "WT",
+            "Custom",
+            "LT",
+            "RST",
+            "LTZ",
+            "Trail Boss",
+            "ZR2",
+            "High Country"
+          ]
+        },
+        {
+          "years": [
+            2019,
+            2019
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 25279,
+          "nhtsa_model_name": "Silverado LD",
+          "official_trims": [
+            "WT",
+            "Custom",
+            "LT"
+          ]
+        },
+        {
+          "years": [
+            2022,
+            2022
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 29076,
+          "nhtsa_model_name": "Silverado LTD",
+          "official_trims": [
+            "WT",
+            "Custom",
+            "LT",
+            "RST",
+            "LTZ"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0012",
+      "spans": [
+        {
+          "years": [
+            1983,
+            2014
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 3140,
+          "nhtsa_model_name": "GTI",
+          "official_trims": [
+            "Base",
+            "VR6",
+            "1.8T",
+            "Autobahn"
+          ]
+        },
+        {
+          "years": [
+            2015,
+            2026
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 13670,
+          "nhtsa_model_name": "Golf GTI",
+          "official_trims": [
+            "S",
+            "SE",
+            "Autobahn"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0013",
+      "spans": [
+        {
+          "years": [
+            2017,
+            2026
+          ],
+          "nhtsa_make_id": 441,
+          "nhtsa_make_name": "Tesla",
+          "nhtsa_model_id": 17834,
+          "nhtsa_model_name": "Model 3",
+          "official_trims": [
+            "Standard Range",
+            "Long Range",
+            "Performance"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0014",
+      "spans": [
+        {
+          "years": [
+            2013,
+            2026
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2238,
+          "nhtsa_model_name": "BRZ",
+          "official_trims": [
+            "Premium",
+            "Limited",
+            "tS"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0015",
+      "spans": [
+        {
+          "years": [
+            2013,
+            2015
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2236,
+          "nhtsa_model_name": "XV CrossTrek",
+          "official_trims": [
+            "Premium",
+            "Limited",
+            "Hybrid"
+          ]
+        },
+        {
+          "years": [
+            2016,
+            2026
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 13580,
+          "nhtsa_model_name": "Crosstrek",
+          "official_trims": [
+            "Base",
+            "Premium",
+            "Sport",
+            "Limited",
+            "Wilderness"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0016",
+      "spans": [
+        {
+          "years": [
+            1998,
+            2026
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2234,
+          "nhtsa_model_name": "Forester",
+          "official_trims": [
+            "Base",
+            "2.5X",
+            "2.5XT",
+            "Wilderness",
+            "Touring"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0017",
+      "spans": [
+        {
+          "years": [
+            2005,
+            2026
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2233,
+          "nhtsa_model_name": "Outback",
+          "official_trims": [
+            "2.5i",
+            "XT",
+            "3.6R",
+            "Wilderness",
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0018",
+      "spans": [
+        {
+          "years": [
+            1990,
+            2025
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2232,
+          "nhtsa_model_name": "Legacy",
+          "official_trims": [
+            "Base",
+            "2.5i",
+            "GT",
+            "Spec.B",
+            "3.6R",
+            "Touring XT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0019",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2006
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 2319,
+          "nhtsa_model_name": "Baja",
+          "official_trims": [
+            "Sport",
+            "Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0020",
+      "spans": [
+        {
+          "years": [
+            2023,
+            2026
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 30191,
+          "nhtsa_model_name": "Solterra",
+          "official_trims": [
+            "Premium",
+            "Limited",
+            "Touring"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0021",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2011
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 2073,
+          "nhtsa_model_name": "RX-8",
+          "official_trims": [
+            "Sport",
+            "Touring",
+            "Grand Touring",
+            "R3"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0022",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2026
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 2074,
+          "nhtsa_model_name": "Mazda3",
+          "official_trims": [
+            "i",
+            "s",
+            "Select",
+            "Preferred",
+            "Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0023",
+      "spans": [
+        {
+          "years": [
+            2007,
+            2013
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 2074,
+          "nhtsa_model_name": "Mazda3",
+          "official_trims": [
+            "Mazdaspeed"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0024",
+      "spans": [
+        {
+          "years": [
+            2013,
+            2026
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 2369,
+          "nhtsa_model_name": "CX-5",
+          "official_trims": [
+            "Sport",
+            "Touring",
+            "Grand Touring",
+            "Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0027",
+      "spans": [
+        {
+          "years": [
+            2009,
+            2024
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 1890,
+          "nhtsa_model_name": "GT-R",
+          "official_trims": [
+            "Premium",
+            "Black Edition",
+            "Track Edition",
+            "NISMO"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0028",
+      "spans": [
+        {
+          "years": [
+            1984,
+            1996
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 5566,
+          "nhtsa_model_name": "300ZX",
+          "official_trims": [
+            "Base",
+            "2+2",
+            "Turbo",
+            "Twin Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0029",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2009
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 2303,
+          "nhtsa_model_name": "350Z",
+          "official_trims": [
+            "Base",
+            "Enthusiast",
+            "Performance",
+            "Touring",
+            "Track",
+            "NISMO"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0030",
+      "spans": [
+        {
+          "years": [
+            2009,
+            2020
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 1906,
+          "nhtsa_model_name": "370Z",
+          "official_trims": [
+            "Base",
+            "Sport",
+            "Touring",
+            "NISMO"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0031",
+      "spans": [
+        {
+          "years": [
+            2023,
+            2026
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 30039,
+          "nhtsa_model_name": "Nissan Z",
+          "official_trims": [
+            "Sport",
+            "Performance",
+            "NISMO"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0032",
+      "spans": [
+        {
+          "years": [
+            1982,
+            2026
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 1907,
+          "nhtsa_model_name": "Sentra",
+          "official_trims": [
+            "S",
+            "SV",
+            "SR",
+            "SE-R",
+            "SE-R Spec V"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0033",
+      "spans": [
+        {
+          "years": [
+            1993,
+            2026
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 1904,
+          "nhtsa_model_name": "Altima",
+          "official_trims": [
+            "S",
+            "SV",
+            "SL",
+            "SR",
+            "SE-R"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0034",
+      "spans": [
+        {
+          "years": [
+            1982,
+            2023
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 2302,
+          "nhtsa_model_name": "Maxima",
+          "official_trims": [
+            "GLE",
+            "SE",
+            "SL",
+            "SR",
+            "Platinum"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0035",
+      "spans": [
+        {
+          "years": [
+            1998,
+            2026
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 1919,
+          "nhtsa_model_name": "Frontier",
+          "official_trims": [
+            "S",
+            "SV",
+            "PRO-4X",
+            "SL"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0036",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2024
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 1920,
+          "nhtsa_model_name": "Titan",
+          "official_trims": [
+            "S",
+            "SV",
+            "PRO-4X",
+            "SL",
+            "Platinum Reserve"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0037",
+      "spans": [
+        {
+          "years": [
+            2011,
+            2026
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 1905,
+          "nhtsa_model_name": "Leaf",
+          "official_trims": [
+            "S",
+            "SV",
+            "SL",
+            "SV Plus"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0038",
+      "spans": [
+        {
+          "years": [
+            1981,
+            1983
+          ],
+          "nhtsa_make_id": 5657,
+          "nhtsa_make_name": "Datsun",
+          "nhtsa_model_id": 14567,
+          "nhtsa_model_name": "280ZX",
+          "official_trims": [
+            "Base",
+            "2+2",
+            "Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0039",
+      "spans": [
+        {
+          "years": [
+            1981,
+            1981
+          ],
+          "nhtsa_make_id": 5657,
+          "nhtsa_make_name": "Datsun",
+          "nhtsa_model_id": 14565,
+          "nhtsa_model_name": "510",
+          "official_trims": [
+            "Base"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0040",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2208,
+          "nhtsa_model_name": "Corolla",
+          "official_trims": [
+            "DX",
+            "LE",
+            "SE",
+            "XSE",
+            "XRS",
+            "GT-S"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0041",
+      "spans": [
+        {
+          "years": [
+            2023,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 31079,
+          "nhtsa_model_name": "GR Corolla",
+          "official_trims": [
+            "Core",
+            "Circuit Edition",
+            "Morizo",
+            "Premium"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0042",
+      "spans": [
+        {
+          "years": [
+            2017,
+            2020
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 13602,
+          "nhtsa_model_name": "86",
+          "official_trims": [
+            "Base",
+            "GT",
+            "TRD Special Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0043",
+      "spans": [
+        {
+          "years": [
+            2022,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 29364,
+          "nhtsa_model_name": "GR86",
+          "official_trims": [
+            "Base",
+            "Premium",
+            "TRUENO Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0044",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 3647,
+          "nhtsa_model_name": "Supra",
+          "official_trims": [
+            "Turbo",
+            "3.0",
+            "2.0",
+            "A91 Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0045",
+      "spans": [
+        {
+          "years": [
+            1985,
+            2005
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 3648,
+          "nhtsa_model_name": "MR2",
+          "official_trims": [
+            "Base",
+            "Supercharged",
+            "Turbo",
+            "Spyder"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0046",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2005
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 3645,
+          "nhtsa_model_name": "Celica",
+          "official_trims": [
+            "ST",
+            "GT",
+            "GT-S",
+            "All-Trac Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0048",
+      "spans": [
+        {
+          "years": [
+            1983,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2469,
+          "nhtsa_model_name": "Camry",
+          "official_trims": [
+            "LE",
+            "SE",
+            "XLE",
+            "XSE",
+            "TRD"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0049",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2223,
+          "nhtsa_model_name": "Tacoma",
+          "official_trims": [
+            "SR",
+            "SR5",
+            "TRD Sport",
+            "TRD Off-Road",
+            "TRD Pro",
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0050",
+      "spans": [
+        {
+          "years": [
+            2000,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2467,
+          "nhtsa_model_name": "Tundra",
+          "official_trims": [
+            "SR",
+            "SR5",
+            "Limited",
+            "Platinum",
+            "1794",
+            "TRD Pro"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0051",
+      "spans": [
+        {
+          "years": [
+            1984,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2216,
+          "nhtsa_model_name": "4Runner",
+          "official_trims": [
+            "SR5",
+            "TRD Off-Road",
+            "TRD Pro",
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0052",
+      "spans": [
+        {
+          "years": [
+            1996,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2217,
+          "nhtsa_model_name": "RAV4",
+          "official_trims": [
+            "LE",
+            "XLE",
+            "Adventure",
+            "TRD Off-Road",
+            "Limited"
+          ]
+        },
+        {
+          "years": [
+            2021,
+            2025
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 28070,
+          "nhtsa_model_name": "RAV4 Prime (PHEV)",
+          "official_trims": [
+            "SE",
+            "XSE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0053",
+      "spans": [
+        {
+          "years": [
+            2001,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2209,
+          "nhtsa_model_name": "Prius",
+          "official_trims": [
+            "Two",
+            "Three",
+            "Four",
+            "LE",
+            "XLE",
+            "Limited"
+          ]
+        },
+        {
+          "years": [
+            2017,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 21950,
+          "nhtsa_model_name": "Prius Prime (PHEV)",
+          "official_trims": [
+            "SE",
+            "XSE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0054",
+      "spans": [
+        {
+          "years": [
+            2013,
+            2016
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2315,
+          "nhtsa_model_name": "Scion FR-S",
+          "official_trims": [
+            "Base",
+            "10 Series",
+            "Release Series 1.0",
+            "Release Series 2.0"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0055",
+      "spans": [
+        {
+          "years": [
+            2005,
+            2016
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2207,
+          "nhtsa_model_name": "Scion tC",
+          "official_trims": [
+            "Base",
+            "Spec",
+            "Release Series"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0056",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2015
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2210,
+          "nhtsa_model_name": "Scion xB",
+          "official_trims": [
+            "Base",
+            "Release Series"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0057",
+      "spans": [
+        {
+          "years": [
+            2008,
+            2014
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2933,
+          "nhtsa_model_name": "Scion xD",
+          "official_trims": [
+            "Base"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0058",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1863,
+          "nhtsa_model_name": "Civic",
+          "official_trims": [
+            "DX",
+            "LX",
+            "EX",
+            "EX-L",
+            "Sport",
+            "Touring"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0059",
+      "spans": [
+        {
+          "years": [
+            1986,
+            2020
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1863,
+          "nhtsa_model_name": "Civic",
+          "official_trims": [
+            "Si"
+          ]
+        },
+        {
+          "years": [
+            2022,
+            2026
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 29417,
+          "nhtsa_model_name": "Civic Si",
+          "official_trims": [
+            "Base"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0060",
+      "spans": [
+        {
+          "years": [
+            2017,
+            2021
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1863,
+          "nhtsa_model_name": "Civic",
+          "official_trims": [
+            "Type R",
+            "Limited Edition"
+          ]
+        },
+        {
+          "years": [
+            2023,
+            2026
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 31535,
+          "nhtsa_model_name": "Civic Type R",
+          "official_trims": [
+            "Base"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0061",
+      "spans": [
+        {
+          "years": [
+            1984,
+            1991
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1863,
+          "nhtsa_model_name": "Civic",
+          "official_trims": [
+            "CRX",
+            "CRX HF",
+            "CRX Si"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0062",
+      "spans": [
+        {
+          "years": [
+            1993,
+            1997
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 9577,
+          "nhtsa_model_name": "del Sol",
+          "official_trims": [
+            "S",
+            "Si",
+            "VTEC"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0063",
+      "spans": [
+        {
+          "years": [
+            2000,
+            2009
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 3153,
+          "nhtsa_model_name": "S2000",
+          "official_trims": [
+            "Base",
+            "CR"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0064",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2001
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 5107,
+          "nhtsa_model_name": "Prelude",
+          "official_trims": [
+            "S",
+            "Si",
+            "VTEC",
+            "Type SH"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0065",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1861,
+          "nhtsa_model_name": "Accord",
+          "official_trims": [
+            "LX",
+            "EX",
+            "EX-L",
+            "Sport",
+            "Touring",
+            "2.0T"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0066",
+      "spans": [
+        {
+          "years": [
+            2007,
+            2020
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 2127,
+          "nhtsa_model_name": "Fit",
+          "official_trims": [
+            "Base",
+            "Sport",
+            "LX",
+            "EX"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0067",
+      "spans": [
+        {
+          "years": [
+            1997,
+            2026
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1865,
+          "nhtsa_model_name": "CR-V",
+          "official_trims": [
+            "LX",
+            "EX",
+            "EX-L",
+            "Sport",
+            "Touring"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0068",
+      "spans": [
+        {
+          "years": [
+            2006,
+            2026
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1866,
+          "nhtsa_model_name": "Ridgeline",
+          "official_trims": [
+            "RT",
+            "RTS",
+            "RTL",
+            "Black Edition",
+            "TrailSport"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0069",
+      "spans": [
+        {
+          "years": [
+            1986,
+            2026
+          ],
+          "nhtsa_make_id": 475,
+          "nhtsa_make_name": "Acura",
+          "nhtsa_model_id": 5063,
+          "nhtsa_model_name": "Integra",
+          "official_trims": [
+            "RS",
+            "LS",
+            "GS",
+            "GS-R",
+            "A-Spec",
+            "Type S"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0070",
+      "spans": [
+        {
+          "years": [
+            1997,
+            2001
+          ],
+          "nhtsa_make_id": 475,
+          "nhtsa_make_name": "Acura",
+          "nhtsa_model_id": 5063,
+          "nhtsa_model_name": "Integra",
+          "official_trims": [
+            "Type R"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0071",
+      "spans": [
+        {
+          "years": [
+            2002,
+            2006
+          ],
+          "nhtsa_make_id": 475,
+          "nhtsa_make_name": "Acura",
+          "nhtsa_model_id": 3183,
+          "nhtsa_model_name": "RSX",
+          "official_trims": [
+            "Base",
+            "Type-S"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0072",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2014
+          ],
+          "nhtsa_make_id": 475,
+          "nhtsa_make_name": "Acura",
+          "nhtsa_model_id": 1874,
+          "nhtsa_model_name": "TSX",
+          "official_trims": [
+            "Base",
+            "Tech",
+            "V6",
+            "Special Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0073",
+      "spans": [
+        {
+          "years": [
+            1996,
+            2014
+          ],
+          "nhtsa_make_id": 475,
+          "nhtsa_make_name": "Acura",
+          "nhtsa_model_id": 1873,
+          "nhtsa_model_name": "TL",
+          "official_trims": [
+            "Base",
+            "Type-S",
+            "SH-AWD"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0074",
+      "spans": [
+        {
+          "years": [
+            1991,
+            2022
+          ],
+          "nhtsa_make_id": 475,
+          "nhtsa_make_name": "Acura",
+          "nhtsa_model_id": 5168,
+          "nhtsa_model_name": "NSX",
+          "official_trims": [
+            "Base",
+            "NSX-T",
+            "Zanardi",
+            "Type S"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0075",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2015
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 5809,
+          "nhtsa_model_name": "Lancer Evolution",
+          "official_trims": [
+            "VIII",
+            "RS",
+            "MR",
+            "IX",
+            "GSR",
+            "Final Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0076",
+      "spans": [
+        {
+          "years": [
+            2002,
+            2017
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 2164,
+          "nhtsa_model_name": "Lancer",
+          "official_trims": [
+            "ES",
+            "OZ Rally",
+            "GTS",
+            "Ralliart"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0077",
+      "spans": [
+        {
+          "years": [
+            1990,
+            2012
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 2166,
+          "nhtsa_model_name": "Eclipse",
+          "official_trims": [
+            "RS",
+            "GS",
+            "GS-T",
+            "GSX",
+            "GT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0078",
+      "spans": [
+        {
+          "years": [
+            1991,
+            1999
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 5423,
+          "nhtsa_model_name": "3000GT",
+          "official_trims": [
+            "Base",
+            "SL",
+            "VR-4"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0079",
+      "spans": [
+        {
+          "years": [
+            1990,
+            1998
+          ],
+          "nhtsa_make_id": 2408,
+          "nhtsa_make_name": "Eagle",
+          "nhtsa_model_id": 6269,
+          "nhtsa_model_name": "Talon",
+          "official_trims": [
+            "DL",
+            "ES",
+            "ESi",
+            "TSi",
+            "TSi AWD"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0080",
+      "spans": [
+        {
+          "years": [
+            2001,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 2184,
+          "nhtsa_model_name": "IS",
+          "official_trims": [
+            "IS 300",
+            "IS 250",
+            "IS 350",
+            "IS F",
+            "IS 500"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0081",
+      "spans": [
+        {
+          "years": [
+            1993,
+            2020
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 2180,
+          "nhtsa_model_name": "GS",
+          "official_trims": [
+            "GS 300",
+            "GS 400",
+            "GS 430",
+            "GS 350",
+            "GS F"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0082",
+      "spans": [
+        {
+          "years": [
+            1992,
+            2010
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 2183,
+          "nhtsa_model_name": "SC",
+          "official_trims": [
+            "SC 300",
+            "SC 400",
+            "SC 430"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0083",
+      "spans": [
+        {
+          "years": [
+            2015,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 3406,
+          "nhtsa_model_name": "RC",
+          "official_trims": [
+            "RC 300",
+            "RC 350",
+            "RC F"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0084",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2008
+          ],
+          "nhtsa_make_id": 480,
+          "nhtsa_make_name": "Infiniti",
+          "nhtsa_model_id": 2305,
+          "nhtsa_model_name": "G35",
+          "official_trims": [
+            "Base",
+            "Journey",
+            "x",
+            "Sport",
+            "6MT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0085",
+      "spans": [
+        {
+          "years": [
+            2008,
+            2013
+          ],
+          "nhtsa_make_id": 480,
+          "nhtsa_make_name": "Infiniti",
+          "nhtsa_model_id": 2337,
+          "nhtsa_model_name": "G37",
+          "official_trims": [
+            "Base",
+            "Journey",
+            "x",
+            "Sport",
+            "IPL"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0086",
+      "spans": [
+        {
+          "years": [
+            2014,
+            2024
+          ],
+          "nhtsa_make_id": 480,
+          "nhtsa_make_name": "Infiniti",
+          "nhtsa_model_id": 1901,
+          "nhtsa_model_name": "Q50",
+          "official_trims": [
+            "Pure",
+            "Luxe",
+            "Sport",
+            "Red Sport 400"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0087",
+      "spans": [
+        {
+          "years": [
+            2014,
+            2022
+          ],
+          "nhtsa_make_id": 480,
+          "nhtsa_make_name": "Infiniti",
+          "nhtsa_model_id": 1902,
+          "nhtsa_model_name": "Q60",
+          "official_trims": [
+            "Pure",
+            "Luxe",
+            "Red Sport 400"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0088",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1805,
+          "nhtsa_model_name": "F-250",
+          "official_trims": [
+            "XL",
+            "XLT",
+            "Lariat",
+            "King Ranch",
+            "Platinum",
+            "Tremor"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0089",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1806,
+          "nhtsa_model_name": "F-350",
+          "official_trims": [
+            "XL",
+            "XLT",
+            "Lariat",
+            "King Ranch",
+            "Platinum"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0090",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1781,
+          "nhtsa_model_name": "Mustang",
+          "official_trims": [
+            "EcoBoost",
+            "GT",
+            "Bullitt",
+            "Mach 1",
+            "Dark Horse"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0091",
+      "spans": [
+        {
+          "years": [
+            2015,
+            2020
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1781,
+          "nhtsa_model_name": "Mustang",
+          "official_trims": [
+            "Shelby GT350",
+            "Shelby GT350R"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0092",
+      "spans": [
+        {
+          "years": [
+            2007,
+            2022
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1781,
+          "nhtsa_model_name": "Mustang",
+          "official_trims": [
+            "Shelby GT500"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0093",
+      "spans": [
+        {
+          "years": [
+            2021,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 27440,
+          "nhtsa_model_name": "Mustang Mach-E",
+          "official_trims": [
+            "Select",
+            "Premium",
+            "California Route 1",
+            "GT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0094",
+      "spans": [
+        {
+          "years": [
+            2000,
+            2018
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1779,
+          "nhtsa_model_name": "Focus",
+          "official_trims": [
+            "S",
+            "SE",
+            "SEL",
+            "Titanium",
+            "SVT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0095",
+      "spans": [
+        {
+          "years": [
+            2013,
+            2018
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1779,
+          "nhtsa_model_name": "Focus",
+          "official_trims": [
+            "ST"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0096",
+      "spans": [
+        {
+          "years": [
+            2016,
+            2018
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1779,
+          "nhtsa_model_name": "Focus",
+          "official_trims": [
+            "RS"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0097",
+      "spans": [
+        {
+          "years": [
+            2011,
+            2019
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 3267,
+          "nhtsa_model_name": "Fiesta",
+          "official_trims": [
+            "S",
+            "SE",
+            "Titanium"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0098",
+      "spans": [
+        {
+          "years": [
+            2014,
+            2019
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 3267,
+          "nhtsa_model_name": "Fiesta",
+          "official_trims": [
+            "ST"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0099",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 6825,
+          "nhtsa_model_name": "Bronco",
+          "official_trims": [
+            "Base",
+            "Big Bend",
+            "Black Diamond",
+            "Outer Banks",
+            "Badlands",
+            "Wildtrak",
+            "Raptor"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0100",
+      "spans": [
+        {
+          "years": [
+            1983,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 1803,
+          "nhtsa_model_name": "Ranger",
+          "official_trims": [
+            "XL",
+            "XLT",
+            "Lariat",
+            "Tremor",
+            "Raptor"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0101",
+      "spans": [
+        {
+          "years": [
+            2022,
+            2026
+          ],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "Ford",
+          "nhtsa_model_id": 28967,
+          "nhtsa_model_name": "Maverick",
+          "official_trims": [
+            "XL",
+            "XLT",
+            "Lariat",
+            "Tremor"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0102",
+      "spans": [
+        {
+          "years": [
+            2019,
+            2026
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 24906,
+          "nhtsa_model_name": "Silverado HD",
+          "official_trims": [
+            "2500HD",
+            "3500HD",
+            "WT",
+            "LT",
+            "LTZ",
+            "High Country",
+            "ZR2"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0103",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2024
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 1829,
+          "nhtsa_model_name": "Camaro",
+          "official_trims": [
+            "LS",
+            "LT",
+            "Z28",
+            "IROC-Z",
+            "SS",
+            "1LE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0104",
+      "spans": [
+        {
+          "years": [
+            2012,
+            2024
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 1829,
+          "nhtsa_model_name": "Camaro",
+          "official_trims": [
+            "ZL1",
+            "ZL1 1LE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0105",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 1831,
+          "nhtsa_model_name": "Corvette",
+          "official_trims": [
+            "Base",
+            "Stingray",
+            "Grand Sport"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0106",
+      "spans": [
+        {
+          "years": [
+            2001,
+            2026
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 1831,
+          "nhtsa_model_name": "Corvette",
+          "official_trims": [
+            "Z06"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0107",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2026
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 4086,
+          "nhtsa_model_name": "Colorado",
+          "official_trims": [
+            "WT",
+            "LT",
+            "Z71",
+            "ZR2"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0108",
+      "spans": [
+        {
+          "years": [
+            2017,
+            2023
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 13672,
+          "nhtsa_model_name": "Bolt EV",
+          "official_trims": [
+            "LT",
+            "Premier",
+            "1LT",
+            "2LT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0109",
+      "spans": [
+        {
+          "years": [
+            1999,
+            2026
+          ],
+          "nhtsa_make_id": 472,
+          "nhtsa_make_name": "GMC",
+          "nhtsa_model_id": 1857,
+          "nhtsa_model_name": "Sierra",
+          "official_trims": [
+            "Pro",
+            "SLE",
+            "Elevation",
+            "SLT",
+            "AT4",
+            "Denali"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0110",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2026
+          ],
+          "nhtsa_make_id": 472,
+          "nhtsa_make_name": "GMC",
+          "nhtsa_model_id": 4093,
+          "nhtsa_model_name": "Canyon",
+          "official_trims": [
+            "Elevation",
+            "AT4",
+            "AT4X",
+            "Denali"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0111",
+      "spans": [
+        {
+          "years": [
+            2006,
+            2026
+          ],
+          "nhtsa_make_id": 476,
+          "nhtsa_make_name": "Dodge",
+          "nhtsa_model_id": 1895,
+          "nhtsa_model_name": "Charger",
+          "official_trims": [
+            "SXT",
+            "GT",
+            "R/T",
+            "Scat Pack",
+            "SRT Hellcat"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0112",
+      "spans": [
+        {
+          "years": [
+            2008,
+            2023
+          ],
+          "nhtsa_make_id": 476,
+          "nhtsa_make_name": "Dodge",
+          "nhtsa_model_id": 1893,
+          "nhtsa_model_name": "Challenger",
+          "official_trims": [
+            "SXT",
+            "GT",
+            "R/T",
+            "Scat Pack",
+            "SRT Hellcat",
+            "Demon"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0113",
+      "spans": [
+        {
+          "years": [
+            1992,
+            2017
+          ],
+          "nhtsa_make_id": 476,
+          "nhtsa_make_name": "Dodge",
+          "nhtsa_model_id": 1897,
+          "nhtsa_model_name": "Viper",
+          "official_trims": [
+            "RT/10",
+            "GTS",
+            "SRT-10",
+            "ACR"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0114",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2005
+          ],
+          "nhtsa_make_id": 476,
+          "nhtsa_make_name": "Dodge",
+          "nhtsa_model_id": 5880,
+          "nhtsa_model_name": "Neon",
+          "official_trims": [
+            "Base",
+            "Highline",
+            "SXT",
+            "ACR",
+            "R/T"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0115",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2005
+          ],
+          "nhtsa_make_id": 476,
+          "nhtsa_make_name": "Dodge",
+          "nhtsa_model_id": 5880,
+          "nhtsa_model_name": "Neon",
+          "official_trims": [
+            "SRT-4"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0116",
+      "spans": [
+        {
+          "years": [
+            2011,
+            2026
+          ],
+          "nhtsa_make_id": 496,
+          "nhtsa_make_name": "Ram",
+          "nhtsa_model_id": 13620,
+          "nhtsa_model_name": "1500",
+          "official_trims": [
+            "Tradesman",
+            "Big Horn",
+            "Laramie",
+            "Rebel",
+            "Limited",
+            "TRX"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0117",
+      "spans": [
+        {
+          "years": [
+            2011,
+            2026
+          ],
+          "nhtsa_make_id": 496,
+          "nhtsa_make_name": "Ram",
+          "nhtsa_model_id": 13621,
+          "nhtsa_model_name": "2500",
+          "official_trims": [
+            "Tradesman",
+            "Big Horn",
+            "Laramie",
+            "Power Wagon",
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0118",
+      "spans": [
+        {
+          "years": [
+            1987,
+            2026
+          ],
+          "nhtsa_make_id": 483,
+          "nhtsa_make_name": "Jeep",
+          "nhtsa_model_id": 1943,
+          "nhtsa_model_name": "Wrangler",
+          "official_trims": [
+            "Sport",
+            "Sahara",
+            "Rubicon",
+            "Willys"
+          ]
+        },
+        {
+          "years": [
+            2018,
+            2018
+          ],
+          "nhtsa_make_id": 483,
+          "nhtsa_make_name": "Jeep",
+          "nhtsa_model_id": 25197,
+          "nhtsa_model_name": "Wrangler JK",
+          "official_trims": [
+            "Sport",
+            "Sahara",
+            "Rubicon"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0119",
+      "spans": [
+        {
+          "years": [
+            2020,
+            2026
+          ],
+          "nhtsa_make_id": 483,
+          "nhtsa_make_name": "Jeep",
+          "nhtsa_model_id": 25919,
+          "nhtsa_model_name": "Gladiator",
+          "official_trims": [
+            "Sport",
+            "Overland",
+            "Mojave",
+            "Rubicon"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0120",
+      "spans": [
+        {
+          "years": [
+            1993,
+            2026
+          ],
+          "nhtsa_make_id": 483,
+          "nhtsa_make_name": "Jeep",
+          "nhtsa_model_id": 1949,
+          "nhtsa_model_name": "Grand Cherokee",
+          "official_trims": [
+            "Laredo",
+            "Limited",
+            "Overland",
+            "Summit",
+            "SRT",
+            "Trackhawk"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0121",
+      "spans": [
+        {
+          "years": [
+            2012,
+            2026
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 13844,
+          "nhtsa_model_name": "Golf R",
+          "official_trims": [
+            "Base",
+            "DCC & Navigation"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0122",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2008
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 3141,
+          "nhtsa_model_name": "R32",
+          "official_trims": [
+            "Base"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0123",
+      "spans": [
+        {
+          "years": [
+            1985,
+            2021
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 3133,
+          "nhtsa_model_name": "Golf",
+          "official_trims": [
+            "GL",
+            "GLS",
+            "TDI",
+            "TSI",
+            "S",
+            "SE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0124",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 3137,
+          "nhtsa_model_name": "Jetta",
+          "official_trims": [
+            "S",
+            "SE",
+            "SEL",
+            "TDI",
+            "Wolfsburg"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0125",
+      "spans": [
+        {
+          "years": [
+            1984,
+            2018
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 3137,
+          "nhtsa_model_name": "Jetta",
+          "official_trims": [
+            "GLI"
+          ]
+        },
+        {
+          "years": [
+            2019,
+            2026
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 26088,
+          "nhtsa_model_name": "GLI",
+          "official_trims": [
+            "S",
+            "Autobahn"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0126",
+      "spans": [
+        {
+          "years": [
+            1987,
+            2006
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 2764,
+          "nhtsa_model_name": "325i",
+          "official_trims": [
+            "Sedan",
+            "Coupe"
+          ]
+        },
+        {
+          "years": [
+            1996,
+            2016
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 1709,
+          "nhtsa_model_name": "328i",
+          "official_trims": [
+            "Sedan",
+            "Coupe",
+            "Wagon"
+          ]
+        },
+        {
+          "years": [
+            2007,
+            2015
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 1711,
+          "nhtsa_model_name": "335i",
+          "official_trims": [
+            "Sedan",
+            "Coupe",
+            "xDrive"
+          ]
+        },
+        {
+          "years": [
+            2020,
+            2026
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 26481,
+          "nhtsa_model_name": "M340i",
+          "official_trims": [
+            "Sedan",
+            "xDrive"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0127",
+      "spans": [
+        {
+          "years": [
+            1988,
+            2026
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 1710,
+          "nhtsa_model_name": "M3",
+          "official_trims": [
+            "Base",
+            "Competition",
+            "CS"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0128",
+      "spans": [
+        {
+          "years": [
+            2016,
+            2026
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 9567,
+          "nhtsa_model_name": "M2",
+          "official_trims": [
+            "Base",
+            "Competition",
+            "CS"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0129",
+      "spans": [
+        {
+          "years": [
+            2015,
+            2026
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 9570,
+          "nhtsa_model_name": "M4",
+          "official_trims": [
+            "Base",
+            "Competition",
+            "GTS",
+            "CSL"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0130",
+      "spans": [
+        {
+          "years": [
+            1988,
+            2026
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 2024,
+          "nhtsa_model_name": "M5",
+          "official_trims": [
+            "Base",
+            "Competition",
+            "CS"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0131",
+      "spans": [
+        {
+          "years": [
+            2014,
+            2016
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 2171,
+          "nhtsa_model_name": "M235i",
+          "official_trims": [
+            "Coupe",
+            "xDrive"
+          ]
+        },
+        {
+          "years": [
+            2017,
+            2026
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 13826,
+          "nhtsa_model_name": "M240i",
+          "official_trims": [
+            "Coupe",
+            "xDrive"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0132",
+      "spans": [
+        {
+          "years": [
+            1996,
+            2002
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 5239,
+          "nhtsa_model_name": "Z3",
+          "official_trims": [
+            "1.9",
+            "2.3",
+            "2.5i",
+            "2.8",
+            "3.0i",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0133",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2026
+          ],
+          "nhtsa_make_id": 452,
+          "nhtsa_make_name": "BMW",
+          "nhtsa_model_id": 1725,
+          "nhtsa_model_name": "Z4",
+          "official_trims": [
+            "2.5i",
+            "3.0i",
+            "sDrive35i",
+            "M40i"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0134",
+      "spans": [
+        {
+          "years": [
+            1996,
+            2025
+          ],
+          "nhtsa_make_id": 582,
+          "nhtsa_make_name": "Audi",
+          "nhtsa_model_id": 3146,
+          "nhtsa_model_name": "A4",
+          "official_trims": [
+            "1.8T",
+            "2.0T",
+            "Premium",
+            "Prestige",
+            "quattro"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0135",
+      "spans": [
+        {
+          "years": [
+            1992,
+            2025
+          ],
+          "nhtsa_make_id": 582,
+          "nhtsa_make_name": "Audi",
+          "nhtsa_model_id": 3147,
+          "nhtsa_model_name": "S4",
+          "official_trims": [
+            "quattro",
+            "Premium Plus",
+            "Prestige"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0136",
+      "spans": [
+        {
+          "years": [
+            2006,
+            2026
+          ],
+          "nhtsa_make_id": 582,
+          "nhtsa_make_name": "Audi",
+          "nhtsa_model_id": 3676,
+          "nhtsa_model_name": "A3",
+          "official_trims": [
+            "2.0T",
+            "TDI",
+            "Premium",
+            "quattro"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0137",
+      "spans": [
+        {
+          "years": [
+            2015,
+            2026
+          ],
+          "nhtsa_make_id": 582,
+          "nhtsa_make_name": "Audi",
+          "nhtsa_model_id": 8173,
+          "nhtsa_model_name": "S3",
+          "official_trims": [
+            "Premium Plus",
+            "Prestige"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0138",
+      "spans": [
+        {
+          "years": [
+            2000,
+            2023
+          ],
+          "nhtsa_make_id": 582,
+          "nhtsa_make_name": "Audi",
+          "nhtsa_model_id": 3145,
+          "nhtsa_model_name": "TT",
+          "official_trims": [
+            "1.8T",
+            "2.0T",
+            "3.2",
+            "quattro"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0139",
+      "spans": [
+        {
+          "years": [
+            2008,
+            2023
+          ],
+          "nhtsa_make_id": 582,
+          "nhtsa_make_name": "Audi",
+          "nhtsa_model_id": 3789,
+          "nhtsa_model_name": "R8",
+          "official_trims": [
+            "V8",
+            "V10",
+            "V10 Plus",
+            "Performance"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0140",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 584,
+          "nhtsa_make_name": "Porsche",
+          "nhtsa_model_id": 7832,
+          "nhtsa_model_name": "911",
+          "official_trims": [
+            "Carrera",
+            "Carrera S",
+            "Targa",
+            "Turbo",
+            "GT3",
+            "GT3 RS",
+            "GT2 RS"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0141",
+      "spans": [
+        {
+          "years": [
+            1997,
+            2016
+          ],
+          "nhtsa_make_id": 584,
+          "nhtsa_make_name": "Porsche",
+          "nhtsa_model_id": 7847,
+          "nhtsa_model_name": "Boxster",
+          "official_trims": [
+            "Base",
+            "S",
+            "GTS",
+            "Spyder"
+          ]
+        },
+        {
+          "years": [
+            2017,
+            2026
+          ],
+          "nhtsa_make_id": 584,
+          "nhtsa_make_name": "Porsche",
+          "nhtsa_model_id": 31222,
+          "nhtsa_model_name": "718 Boxster",
+          "official_trims": [
+            "Base",
+            "T",
+            "S",
+            "GTS",
+            "Spyder"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0142",
+      "spans": [
+        {
+          "years": [
+            2006,
+            2016
+          ],
+          "nhtsa_make_id": 584,
+          "nhtsa_make_name": "Porsche",
+          "nhtsa_model_id": 7900,
+          "nhtsa_model_name": "Cayman",
+          "official_trims": [
+            "Base",
+            "S",
+            "R",
+            "GTS",
+            "GT4"
+          ]
+        },
+        {
+          "years": [
+            2017,
+            2026
+          ],
+          "nhtsa_make_id": 584,
+          "nhtsa_make_name": "Porsche",
+          "nhtsa_model_id": 31224,
+          "nhtsa_model_name": "718 Cayman",
+          "official_trims": [
+            "Base",
+            "T",
+            "S",
+            "GTS",
+            "GT4",
+            "GT4 RS"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0143",
+      "spans": [
+        {
+          "years": [
+            2020,
+            2026
+          ],
+          "nhtsa_make_id": 584,
+          "nhtsa_make_name": "Porsche",
+          "nhtsa_model_id": 28090,
+          "nhtsa_model_name": "Taycan",
+          "official_trims": [
+            "Base",
+            "4S",
+            "GTS",
+            "Turbo",
+            "Turbo S"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0144",
+      "spans": [
+        {
+          "years": [
+            1994,
+            2026
+          ],
+          "nhtsa_make_id": 449,
+          "nhtsa_make_name": "Mercedes-Benz",
+          "nhtsa_model_id": 2085,
+          "nhtsa_model_name": "C-Class",
+          "official_trims": [
+            "C230",
+            "C300",
+            "C350",
+            "C43 AMG",
+            "C63 AMG"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0145",
+      "spans": [
+        {
+          "years": [
+            1994,
+            2026
+          ],
+          "nhtsa_make_id": 449,
+          "nhtsa_make_name": "Mercedes-Benz",
+          "nhtsa_model_id": 2081,
+          "nhtsa_model_name": "E-Class",
+          "official_trims": [
+            "E320",
+            "E350",
+            "E450",
+            "E55 AMG",
+            "E63 AMG"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0146",
+      "spans": [
+        {
+          "years": [
+            2002,
+            2026
+          ],
+          "nhtsa_make_id": 456,
+          "nhtsa_make_name": "MINI",
+          "nhtsa_model_id": 1761,
+          "nhtsa_model_name": "Cooper",
+          "official_trims": [
+            "Base",
+            "S",
+            "John Cooper Works"
+          ]
+        },
+        {
+          "years": [
+            2014,
+            2024
+          ],
+          "nhtsa_make_id": 456,
+          "nhtsa_make_name": "MINI",
+          "nhtsa_model_id": 1862,
+          "nhtsa_model_name": "Hardtop",
+          "official_trims": [
+            "2-Door",
+            "4-Door",
+            "S",
+            "JCW"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0147",
+      "spans": [
+        {
+          "years": [
+            2010,
+            2016
+          ],
+          "nhtsa_make_id": 498,
+          "nhtsa_make_name": "Hyundai",
+          "nhtsa_model_id": 2458,
+          "nhtsa_model_name": "Genesis Coupe",
+          "official_trims": [
+            "2.0T",
+            "3.8",
+            "R-Spec",
+            "Track"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0148",
+      "spans": [
+        {
+          "years": [
+            2022,
+            2026
+          ],
+          "nhtsa_make_id": 498,
+          "nhtsa_make_name": "Hyundai",
+          "nhtsa_model_id": 29258,
+          "nhtsa_model_name": "Elantra N",
+          "official_trims": [
+            "Base"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0149",
+      "spans": [
+        {
+          "years": [
+            2019,
+            2022
+          ],
+          "nhtsa_make_id": 498,
+          "nhtsa_make_name": "Hyundai",
+          "nhtsa_model_id": 28077,
+          "nhtsa_model_name": "Veloster N",
+          "official_trims": [
+            "Base",
+            "Performance Package"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0150",
+      "spans": [
+        {
+          "years": [
+            2022,
+            2026
+          ],
+          "nhtsa_make_id": 498,
+          "nhtsa_make_name": "Hyundai",
+          "nhtsa_model_id": 28983,
+          "nhtsa_model_name": "Ioniq 5",
+          "official_trims": [
+            "SE",
+            "SEL",
+            "Limited",
+            "N"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0151",
+      "spans": [
+        {
+          "years": [
+            2018,
+            2023
+          ],
+          "nhtsa_make_id": 499,
+          "nhtsa_make_name": "Kia",
+          "nhtsa_model_id": 21370,
+          "nhtsa_model_name": "Stinger",
+          "official_trims": [
+            "GT-Line",
+            "GT",
+            "GT1",
+            "GT2"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0152",
+      "spans": [
+        {
+          "years": [
+            2022,
+            2026
+          ],
+          "nhtsa_make_id": 499,
+          "nhtsa_make_name": "Kia",
+          "nhtsa_model_id": 29462,
+          "nhtsa_model_name": "EV6",
+          "official_trims": [
+            "Light",
+            "Wind",
+            "GT-Line",
+            "GT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0153",
+      "spans": [
+        {
+          "years": [
+            2019,
+            2026
+          ],
+          "nhtsa_make_id": 5083,
+          "nhtsa_make_name": "Genesis",
+          "nhtsa_model_id": 23521,
+          "nhtsa_model_name": "G70",
+          "official_trims": [
+            "2.0T",
+            "2.5T",
+            "3.3T"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0154",
+      "spans": [
+        {
+          "years": [
+            2020,
+            2026
+          ],
+          "nhtsa_make_id": 441,
+          "nhtsa_make_name": "Tesla",
+          "nhtsa_model_id": 27027,
+          "nhtsa_model_name": "Model Y",
+          "official_trims": [
+            "Standard Range",
+            "Long Range",
+            "Performance"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0155",
+      "spans": [
+        {
+          "years": [
+            2012,
+            2026
+          ],
+          "nhtsa_make_id": 441,
+          "nhtsa_make_name": "Tesla",
+          "nhtsa_model_id": 1685,
+          "nhtsa_model_name": "Model S",
+          "official_trims": [
+            "Long Range",
+            "Plaid"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0156",
+      "spans": [
+        {
+          "years": [
+            2016,
+            2026
+          ],
+          "nhtsa_make_id": 441,
+          "nhtsa_make_name": "Tesla",
+          "nhtsa_model_id": 10199,
+          "nhtsa_model_name": "Model X",
+          "official_trims": [
+            "Long Range",
+            "Plaid"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0157",
+      "spans": [
+        {
+          "years": [
+            2024,
+            2026
+          ],
+          "nhtsa_make_id": 441,
+          "nhtsa_make_name": "Tesla",
+          "nhtsa_model_id": 33135,
+          "nhtsa_model_name": "Cybertruck",
+          "official_trims": [
+            "AWD",
+            "Cyberbeast"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0158",
+      "spans": [
+        {
+          "years": [
+            1981,
+            1993
+          ],
+          "nhtsa_make_id": 485,
+          "nhtsa_make_name": "Volvo",
+          "nhtsa_model_id": 14118,
+          "nhtsa_model_name": "240 Series",
+          "official_trims": [
+            "DL",
+            "GL",
+            "Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0159",
+      "spans": [
+        {
+          "years": [
+            2005,
+            2006
+          ],
+          "nhtsa_make_id": 572,
+          "nhtsa_make_name": "SAAB",
+          "nhtsa_model_id": 11604,
+          "nhtsa_model_name": "9-2X",
+          "official_trims": [
+            "Linear",
+            "Aero"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0161",
+      "spans": [
+        {
+          "years": [
+            1981,
+            1984
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 14510,
+          "nhtsa_model_name": "Starlet",
+          "official_trims": [
+            "Base"
+          ],
+          "notes": "US received KP61 1981-1984; EP82/EP91 GT Turbo & Glanza V are 25-year JDM imports."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0166",
+      "spans": [
+        {
+          "years": [
+            1981,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2211,
+          "nhtsa_model_name": "Land Cruiser",
+          "official_trims": [
+            "Base",
+            "70 Series",
+            "200 Series",
+            "250 Series"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0175",
+      "spans": [
+        {
+          "years": [
+            1985,
+            1995
+          ],
+          "nhtsa_make_id": 509,
+          "nhtsa_make_name": "Suzuki",
+          "nhtsa_model_id": 11605,
+          "nhtsa_model_name": "Samurai",
+          "official_trims": [
+            "JA",
+            "JL",
+            "JX"
+          ],
+          "notes": "US Samurai badge; global/JDM markets use Jimny."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0187",
+      "spans": [
+        {
+          "years": [
+            2015,
+            2019
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 17817,
+          "nhtsa_model_name": "Micra",
+          "official_trims": [
+            "S",
+            "SV",
+            "SR"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0189",
+      "spans": [
+        {
+          "years": [
+            2012,
+            2014
+          ],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "Chevrolet",
+          "nhtsa_model_id": 1849,
+          "nhtsa_model_name": "Orlando",
+          "official_trims": [
+            "LS",
+            "LT",
+            "LTZ"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0190",
+      "spans": [
+        {
+          "years": [
+            2005,
+            2009
+          ],
+          "nhtsa_make_id": 468,
+          "nhtsa_make_name": "Buick",
+          "nhtsa_model_id": 4287,
+          "nhtsa_model_name": "Allure",
+          "official_trims": [
+            "CX",
+            "CXL",
+            "CXS",
+            "Super"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0191",
+      "spans": [
+        {
+          "years": [
+            1985,
+            2000
+          ],
+          "nhtsa_make_id": 536,
+          "nhtsa_make_name": "Pontiac",
+          "nhtsa_model_id": 14169,
+          "nhtsa_model_name": "Firefly",
+          "official_trims": [
+            "Base",
+            "Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0192",
+      "spans": [
+        {
+          "years": [
+            1989,
+            2001
+          ],
+          "nhtsa_make_id": 509,
+          "nhtsa_make_name": "Suzuki",
+          "nhtsa_model_id": 6105,
+          "nhtsa_model_name": "Swift",
+          "official_trims": [
+            "GA",
+            "GL",
+            "GT",
+            "GTi"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0203",
+      "spans": [
+        {
+          "years": [
+            1993,
+            2026
+          ],
+          "nhtsa_make_id": 444,
+          "nhtsa_make_name": "Land Rover",
+          "nhtsa_model_id": 9345,
+          "nhtsa_model_name": "Defender",
+          "official_trims": [
+            "90",
+            "110",
+            "130",
+            "V8"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0204",
+      "spans": [
+        {
+          "years": [
+            1981,
+            1988
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 14262,
+          "nhtsa_model_name": "Scirocco",
+          "official_trims": [
+            "Base",
+            "16V"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0205",
+      "spans": [
+        {
+          "years": [
+            1990,
+            1994
+          ],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "Volkswagen",
+          "nhtsa_model_id": 8053,
+          "nhtsa_model_name": "Corrado",
+          "official_trims": [
+            "G60",
+            "SLC VR6"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0207",
+      "spans": [
+        {
+          "years": [
+            2007,
+            2008
+          ],
+          "nhtsa_make_id": 582,
+          "nhtsa_make_name": "Audi",
+          "nhtsa_model_id": 3675,
+          "nhtsa_model_name": "RS 4",
+          "official_trims": [
+            "Base",
+            "Cabriolet"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0212",
+      "spans": [
+        {
+          "years": [
+            1993,
+            1997
+          ],
+          "nhtsa_make_id": 485,
+          "nhtsa_make_name": "Volvo",
+          "nhtsa_model_id": 9343,
+          "nhtsa_model_name": "850 Series",
+          "official_trims": [
+            "GLT",
+            "Turbo",
+            "T-5R",
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0213",
+      "spans": [
+        {
+          "years": [
+            2005,
+            2011
+          ],
+          "nhtsa_make_id": 466,
+          "nhtsa_make_name": "Lotus",
+          "nhtsa_model_id": 3106,
+          "nhtsa_model_name": "Elise",
+          "official_trims": [
+            "Base",
+            "SC"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0214",
+      "spans": [
+        {
+          "years": [
+            2012,
+            2019
+          ],
+          "nhtsa_make_id": 492,
+          "nhtsa_make_name": "Fiat",
+          "nhtsa_model_id": 2055,
+          "nhtsa_model_name": "500",
+          "official_trims": [
+            "Pop",
+            "Sport",
+            "Lounge",
+            "Abarth"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0215",
+      "spans": [
+        {
+          "years": [
+            2017,
+            2026
+          ],
+          "nhtsa_make_id": 493,
+          "nhtsa_make_name": "Alfa Romeo",
+          "nhtsa_model_id": 10326,
+          "nhtsa_model_name": "Giulia (952)",
+          "official_trims": [
+            "Base",
+            "Ti",
+            "Veloce",
+            "Quadrifoglio"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0225",
+      "spans": [
+        {
+          "years": [
+            2023,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 31077,
+          "nhtsa_model_name": "Crown",
+          "official_trims": [
+            "XLE",
+            "Limited",
+            "Platinum",
+            "Signia"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0226",
+      "spans": [
+        {
+          "years": [
+            2007,
+            2020
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 2464,
+          "nhtsa_model_name": "Yaris",
+          "official_trims": [
+            "Base",
+            "LE",
+            "SE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0228",
+      "spans": [
+        {
+          "years": [
+            2022,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 29274,
+          "nhtsa_model_name": "Corolla Cross",
+          "official_trims": [
+            "L",
+            "LE",
+            "XLE",
+            "S",
+            "SE",
+            "XSE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0229",
+      "spans": [
+        {
+          "years": [
+            2018,
+            2022
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 17213,
+          "nhtsa_model_name": "C-HR",
+          "official_trims": [
+            "LE",
+            "XLE",
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0250",
+      "spans": [
+        {
+          "years": [
+            2023,
+            2026
+          ],
+          "nhtsa_make_id": 448,
+          "nhtsa_make_name": "Toyota",
+          "nhtsa_model_id": 30041,
+          "nhtsa_model_name": "bZ4X",
+          "official_trims": [
+            "XLE",
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0251",
+      "spans": [
+        {
+          "years": [
+            1990,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 2475,
+          "nhtsa_model_name": "ES",
+          "official_trims": [
+            "ES 250",
+            "ES 300h",
+            "ES 350"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0252",
+      "spans": [
+        {
+          "years": [
+            1990,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 2182,
+          "nhtsa_model_name": "LS",
+          "official_trims": [
+            "LS 400",
+            "LS 430",
+            "LS 460",
+            "LS 500",
+            "LS 500h"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0253",
+      "spans": [
+        {
+          "years": [
+            1996,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 2212,
+          "nhtsa_model_name": "LX",
+          "official_trims": [
+            "LX 570",
+            "LX 600",
+            "LX 700h"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0254",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 2215,
+          "nhtsa_model_name": "GX",
+          "official_trims": [
+            "GX 460",
+            "GX 550",
+            "Overtrail"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0255",
+      "spans": [
+        {
+          "years": [
+            1999,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 2214,
+          "nhtsa_model_name": "RX",
+          "official_trims": [
+            "RX 350",
+            "RX 350h",
+            "RX 500h"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0256",
+      "spans": [
+        {
+          "years": [
+            2015,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 3653,
+          "nhtsa_model_name": "NX",
+          "official_trims": [
+            "NX 250",
+            "NX 350",
+            "NX 350h",
+            "NX 450h+"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0257",
+      "spans": [
+        {
+          "years": [
+            2019,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 24984,
+          "nhtsa_model_name": "UX",
+          "official_trims": [
+            "UX 200",
+            "UX 250h",
+            "UX 300h"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0258",
+      "spans": [
+        {
+          "years": [
+            2018,
+            2026
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 24941,
+          "nhtsa_model_name": "LC",
+          "official_trims": [
+            "LC 500",
+            "LC 500h"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0261",
+      "spans": [
+        {
+          "years": [
+            2011,
+            2017
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 3154,
+          "nhtsa_model_name": "CT",
+          "official_trims": [
+            "CT 200h",
+            "F Sport"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0262",
+      "spans": [
+        {
+          "years": [
+            2012,
+            2012
+          ],
+          "nhtsa_make_id": 515,
+          "nhtsa_make_name": "Lexus",
+          "nhtsa_model_id": 3652,
+          "nhtsa_model_name": "LFA",
+          "official_trims": [
+            "Base",
+            "Nurburgring Edition"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0267",
+      "spans": [
+        {
+          "years": [
+            2002,
+            2020
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 2323,
+          "nhtsa_model_name": "X-Trail",
+          "official_trims": [
+            "XE",
+            "SE",
+            "LE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0268",
+      "spans": [
+        {
+          "years": [
+            2018,
+            2026
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 22791,
+          "nhtsa_model_name": "Kicks",
+          "official_trims": [
+            "S",
+            "SV",
+            "SR"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0271",
+      "spans": [
+        {
+          "years": [
+            2013,
+            2021
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 1918,
+          "nhtsa_model_name": "NV200",
+          "official_trims": [
+            "S",
+            "SV"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0276",
+      "spans": [
+        {
+          "years": [
+            2009,
+            2014
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 2341,
+          "nhtsa_model_name": "Cube",
+          "official_trims": [
+            "1.8",
+            "1.8 S",
+            "1.8 SL",
+            "Krom"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0281",
+      "spans": [
+        {
+          "years": [
+            2023,
+            2026
+          ],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "Nissan",
+          "nhtsa_model_id": 30884,
+          "nhtsa_model_name": "Ariya Hatchback",
+          "official_trims": [
+            "Engage",
+            "Venture+",
+            "Evolve+",
+            "Platinum+"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0288",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2026
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1869,
+          "nhtsa_model_name": "Odyssey",
+          "official_trims": [
+            "LX",
+            "EX",
+            "Touring",
+            "Elite"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0289",
+      "spans": [
+        {
+          "years": [
+            2016,
+            2026
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 9212,
+          "nhtsa_model_name": "HR-V",
+          "official_trims": [
+            "LX",
+            "Sport",
+            "EX",
+            "EX-L"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0292",
+      "spans": [
+        {
+          "years": [
+            2011,
+            2016
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 2128,
+          "nhtsa_model_name": "CR-Z",
+          "official_trims": [
+            "Base",
+            "EX"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0293",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2011
+          ],
+          "nhtsa_make_id": 474,
+          "nhtsa_make_name": "Honda",
+          "nhtsa_model_id": 1868,
+          "nhtsa_model_name": "Element",
+          "official_trims": [
+            "DX",
+            "LX",
+            "EX",
+            "SC"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0294",
+      "spans": [
+        {
+          "years": [
+            2011,
+            2014
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 2153,
+          "nhtsa_model_name": "Mazda2",
+          "official_trims": [
+            "Sport",
+            "Touring"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0295",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2021
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 2078,
+          "nhtsa_model_name": "Mazda6",
+          "official_trims": [
+            "Sport",
+            "Touring",
+            "Grand Touring",
+            "Mazdaspeed"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0296",
+      "spans": [
+        {
+          "years": [
+            2016,
+            2021
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 10202,
+          "nhtsa_model_name": "CX-3",
+          "official_trims": [
+            "Sport",
+            "Touring",
+            "Grand Touring"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0297",
+      "spans": [
+        {
+          "years": [
+            2020,
+            2026
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 26914,
+          "nhtsa_model_name": "CX-30",
+          "official_trims": [
+            "Base",
+            "Select",
+            "Preferred",
+            "Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0301",
+      "spans": [
+        {
+          "years": [
+            2022,
+            2023
+          ],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "Mazda",
+          "nhtsa_model_id": 29125,
+          "nhtsa_model_name": "MX-30",
+          "official_trims": [
+            "Base",
+            "Premium Plus"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0309",
+      "spans": [
+        {
+          "years": [
+            1987,
+            1994
+          ],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "Subaru",
+          "nhtsa_model_id": 14213,
+          "nhtsa_model_name": "Justy",
+          "official_trims": [
+            "DL",
+            "GL"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0324",
+      "spans": [
+        {
+          "years": [
+            1999,
+            2004
+          ],
+          "nhtsa_make_id": 509,
+          "nhtsa_make_name": "Suzuki",
+          "nhtsa_model_id": 8568,
+          "nhtsa_model_name": "Vitara",
+          "official_trims": [
+            "JS",
+            "JX",
+            "JLX"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0339",
+      "spans": [
+        {
+          "years": [
+            2011,
+            2026
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 13867,
+          "nhtsa_model_name": "Outlander Sport",
+          "official_trims": [
+            "ES",
+            "LE",
+            "SE",
+            "GT"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0340",
+      "spans": [
+        {
+          "years": [
+            2018,
+            2026
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 17617,
+          "nhtsa_model_name": "Eclipse Cross",
+          "official_trims": [
+            "ES",
+            "LE",
+            "SE",
+            "SEL"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0341",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2026
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 2163,
+          "nhtsa_model_name": "Outlander",
+          "official_trims": [
+            "ES",
+            "SE",
+            "SEL",
+            "PHEV"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0342",
+      "spans": [
+        {
+          "years": [
+            1983,
+            2006
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 2318,
+          "nhtsa_model_name": "Montero",
+          "official_trims": [
+            "LS",
+            "SR",
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0344",
+      "spans": [
+        {
+          "years": [
+            1985,
+            2024
+          ],
+          "nhtsa_make_id": 481,
+          "nhtsa_make_name": "Mitsubishi",
+          "nhtsa_model_id": 2342,
+          "nhtsa_model_name": "Mirage",
+          "official_trims": [
+            "ES",
+            "LE",
+            "SE",
+            "BE"
+          ]
+        }
+      ]
+    }
+  ]
+}
