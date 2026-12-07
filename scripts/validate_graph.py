@@ -18,10 +18,13 @@ VEHICLE_TRAITS = {
     # Drivetrain
     'fwd', 'rwd', 'awd', '4wd',
     # Transmission
-    'manual', 'automatic', 'dct', 'cvt',
+    'manual', 'automatic', 'dct', 'cvt', 'sequential',
     # Brakes, steering & suspension
     'rear_disc', 'rear_drum', 'hydraulic_ps', 'eps', 'coil_spring', 'leaf_spring', 'air_suspension',
+    # Market configuration & platform class
+    'rhd', 'lhd', 'kei', 'factory_race_car',
 }
+VEHICLE_MARKETS = {'US', 'CA', 'MX', 'JP', 'EU', 'UK', 'TRACK'}
 REPO_URL = 'https://github.com/frsport/frsport-parts-taxonomy'
 
 
@@ -183,7 +186,7 @@ def _check_vehicles(vehicles, brands, attr_by_handle, vt_set, errors):
             {'id', 'make', 'name', 'synonyms', 'vehicle_type', 'years', 'traits'},
             vid,
             errors,
-            optional={'generations', 'fitment_facets', 'notes'},
+            optional={'generations', 'fitment_facets', 'markets', 'notes'},
         )
         make = row.get('make')
         if not isinstance(make, dict) or set(make) != {'id', 'name'}:
@@ -207,6 +210,11 @@ def _check_vehicles(vehicles, brands, attr_by_handle, vt_set, errors):
         bad_traits = set(traits) - VEHICLE_TRAITS
         if bad_traits:
             errors.append(f'{vid}: unknown traits {sorted(bad_traits)}')
+        if 'markets' in row:
+            markets = _text_list(row, 'markets', vid, errors, allow_empty=False)
+            bad_markets = set(markets) - VEHICLE_MARKETS
+            if bad_markets:
+                errors.append(f'{vid}: unknown markets {sorted(bad_markets)}')
         if _has_text(row.get('name')) and _norm(row['name']) in {_norm(s) for s in syns}:
             errors.append(f'{vid}: synonyms repeat model name')
         if isinstance(make, dict) and _has_text(make.get('id')) and _has_text(row.get('name')):
@@ -391,6 +399,54 @@ def _check_vehicle_crosswalks(data_dir, vehicles, errors, walk_keys):
                 errors.append(f'{path}: pageid and revid must be integers')
             if not isinstance(row.get('url'), str) or not row['url'].startswith('https://en.wikipedia.org/wiki/'):
                 errors.append(f'{path}: url must point to en.wikipedia.org')
+
+    mlit_path = data_dir / 'crosswalks/mlit-vehicles.json'
+    if mlit_path.is_file():
+        mlit = json.loads(mlit_path.read_text(encoding='utf-8'))
+        walk_keys(mlit, 'mlit-vehicles.json', errors)
+        for idx, row in enumerate(mlit.get('mappings', [])):
+            path = f'mlit-vehicles.json[{idx}]'
+            fid = row.get('frs_id')
+            veh = vehicles.get(fid, {})
+            if not veh or 'merged_into' in veh:
+                errors.append(f'{path}: unknown or retired frs_id {fid}')
+            for sidx, sp in enumerate(row.get('spans', [])):
+                spath = f'{path}.spans[{sidx}]'
+                _check_fields(
+                    sp,
+                    {'mlit_make_name', 'mlit_model_name', 'kata_shiki'},
+                    spath,
+                    errors,
+                    optional={'years', 'engines', 'notes'},
+                )
+                if not _has_text(sp.get('mlit_make_name')) or not _has_text(sp.get('mlit_model_name')):
+                    errors.append(f'{spath}: mlit_make_name and mlit_model_name required')
+                _text_list(sp, 'kata_shiki', spath, errors)
+                if 'engines' in sp:
+                    _text_list(sp, 'engines', spath, errors)
+
+    ca_path = data_dir / 'crosswalks/canada-nrcan-vehicles.json'
+    if ca_path.is_file():
+        ca = json.loads(ca_path.read_text(encoding='utf-8'))
+        walk_keys(ca, 'canada-nrcan-vehicles.json', errors)
+        for idx, row in enumerate(ca.get('mappings', [])):
+            path = f'canada-nrcan-vehicles.json[{idx}]'
+            fid = row.get('frs_id')
+            veh = vehicles.get(fid, {})
+            if not veh or 'merged_into' in veh:
+                errors.append(f'{path}: unknown or retired frs_id {fid}')
+            for sidx, sp in enumerate(row.get('spans', [])):
+                spath = f'{path}.spans[{sidx}]'
+                _check_fields(
+                    sp,
+                    {'years', 'nrcan_make', 'nrcan_models'},
+                    spath,
+                    errors,
+                    optional={'notes'},
+                )
+                if not _has_text(sp.get('nrcan_make')):
+                    errors.append(f'{spath}: nrcan_make required')
+                _text_list(sp, 'nrcan_models', spath, errors, allow_empty=False)
 
 
 def validate_graph(data_dir, terms, vt_set, walk_keys, errors):

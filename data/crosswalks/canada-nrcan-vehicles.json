@@ -1,0 +1,407 @@
+{
+  "name": "Canada NRCan Fuel Consumption Vehicle Crosswalk",
+  "version": "2026.12.07-proto",
+  "source": "Natural Resources Canada Fuel Consumption Ratings",
+  "source_url": "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+  "license": "Open Government Licence - Canada",
+  "mappings": [
+    {
+      "frs_id": "FRS-V-0002",
+      "spans": [
+        {
+          "years": [
+            2015,
+            2026
+          ],
+          "nrcan_make": "Subaru",
+          "nrcan_models": [
+            "WRX"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0003",
+      "spans": [
+        {
+          "years": [
+            2004,
+            2008
+          ],
+          "nrcan_make": "Subaru",
+          "nrcan_models": [
+            "Impreza AWD WRX STI",
+            "Impreza WRX STI"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0004",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2026
+          ],
+          "nrcan_make": "Mazda",
+          "nrcan_models": [
+            "MX-5 Miata",
+            "MX-5"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0005",
+      "spans": [
+        {
+          "years": [
+            2005,
+            2005
+          ],
+          "nrcan_make": "Mazda",
+          "nrcan_models": [
+            "Mazdaspeed MX-5 Turbo"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0009",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2026
+          ],
+          "nrcan_make": "Ford",
+          "nrcan_models": [
+            "F-150"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0012",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2026
+          ],
+          "nrcan_make": "Volkswagen",
+          "nrcan_models": [
+            "GTI",
+            "Golf GTI"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0014",
+      "spans": [
+        {
+          "years": [
+            2013,
+            2026
+          ],
+          "nrcan_make": "Subaru",
+          "nrcan_models": [
+            "BRZ"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0029",
+      "spans": [
+        {
+          "years": [
+            2003,
+            2009
+          ],
+          "nrcan_make": "Nissan",
+          "nrcan_models": [
+            "350Z",
+            "350Z Roadster"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0030",
+      "spans": [
+        {
+          "years": [
+            2009,
+            2020
+          ],
+          "nrcan_make": "Nissan",
+          "nrcan_models": [
+            "370Z",
+            "370Z Coupe"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0040",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2022
+          ],
+          "nrcan_make": "Toyota",
+          "nrcan_models": [
+            "Corolla"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0042",
+      "spans": [
+        {
+          "years": [
+            2017,
+            2020
+          ],
+          "nrcan_make": "Toyota",
+          "nrcan_models": [
+            "86"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0058",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2015
+          ],
+          "nrcan_make": "Honda",
+          "nrcan_models": [
+            "Civic"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0059",
+      "spans": [
+        {
+          "years": [
+            1996,
+            2015
+          ],
+          "nrcan_make": "Honda",
+          "nrcan_models": [
+            "Civic Si",
+            "Civic SiR"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0060",
+      "spans": [
+        {
+          "years": [
+            2018,
+            2026
+          ],
+          "nrcan_make": "Honda",
+          "nrcan_models": [
+            "Civic Type R"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0069",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2023
+          ],
+          "nrcan_make": "Acura",
+          "nrcan_models": [
+            "Integra"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0121",
+      "spans": [
+        {
+          "years": [
+            2012,
+            2026
+          ],
+          "nrcan_make": "Volkswagen",
+          "nrcan_models": [
+            "Golf R"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0185",
+      "spans": [
+        {
+          "years": [
+            1997,
+            2005
+          ],
+          "nrcan_make": "Acura",
+          "nrcan_models": [
+            "1.6EL",
+            "1.7EL"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0186",
+      "spans": [
+        {
+          "years": [
+            2006,
+            2011
+          ],
+          "nrcan_make": "Acura",
+          "nrcan_models": [
+            "CSX"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0187",
+      "spans": [
+        {
+          "years": [
+            2015,
+            2019
+          ],
+          "nrcan_make": "Nissan",
+          "nrcan_models": [
+            "Micra"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0188",
+      "spans": [
+        {
+          "years": [
+            2017,
+            2023
+          ],
+          "nrcan_make": "Nissan",
+          "nrcan_models": [
+            "Qashqai"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0189",
+      "spans": [
+        {
+          "years": [
+            2012,
+            2014
+          ],
+          "nrcan_make": "Chevrolet",
+          "nrcan_models": [
+            "Orlando"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0190",
+      "spans": [
+        {
+          "years": [
+            2005,
+            2009
+          ],
+          "nrcan_make": "Buick",
+          "nrcan_models": [
+            "Allure"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0191",
+      "spans": [
+        {
+          "years": [
+            1995,
+            2000
+          ],
+          "nrcan_make": "Pontiac",
+          "nrcan_models": [
+            "Firefly"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0192",
+      "spans": [
+        {
+          "years": [
+            1996,
+            2011
+          ],
+          "nrcan_make": "Suzuki",
+          "nrcan_models": [
+            "Swift",
+            "Swift+"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0193",
+      "spans": [
+        {
+          "years": [
+            2007,
+            2010
+          ],
+          "nrcan_make": "Volkswagen",
+          "nrcan_models": [
+            "City Golf"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0194",
+      "spans": [
+        {
+          "years": [
+            2007,
+            2009
+          ],
+          "nrcan_make": "Volkswagen",
+          "nrcan_models": [
+            "City Jetta"
+          ]
+        }
+      ]
+    }
+  ]
+}

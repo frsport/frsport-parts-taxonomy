@@ -161,6 +161,52 @@ class UnifiedGraphTest(unittest.TestCase):
             validate_graph(repo / 'data', terms_by_id, VT, walk_keys, errs)
             self.assertEqual(errs, [])
 
+    def test_international_jdm_canada_mexico_eu_and_race_cars(self):
+        self.assertGreaterEqual(len(self.graph['vehicles']), 220)
+        self.assertGreaterEqual(len(self.graph['brands']), 80)
+
+        # JDM / 25-year imports & MLIT Japan crosswalk
+        y, hits = resolve_ymm(self.graph, '1994 acty', market='JP')
+        self.assertEqual(y, 1994)
+        self.assertEqual((hits[0]['make']['name'], hits[0]['name']), ('Honda', 'Acty'))
+        self.assertIn('kei', hits[0]['traits'])
+
+        _, us_hits = resolve_ymm(self.graph, '1995 cappuccino', market='US')
+        self.assertEqual(us_hits, [])
+
+        _, gy_hits = resolve_ymm(self.graph, '2022 gr yaris', market='JP')
+        self.assertEqual((gy_hits[0]['make']['name'], gy_hits[0]['name']), ('Toyota', 'GR Yaris'))
+        self.assertIn(gy_hits[0]['id'], self.graph['mlit'])
+        self.assertIn('4BA-GXPA16', self.graph['mlit'][gy_hits[0]['id']][0]['kata_shiki'])
+
+        # Canada NRCan
+        y, ca_hits = resolve_ymm(self.graph, '2007 csx', market='CA')
+        self.assertEqual(y, 2007)
+        self.assertEqual((ca_hits[0]['make']['name'], ca_hits[0]['name']), ('Acura', 'CSX'))
+        self.assertIn(ca_hits[0]['id'], self.graph['nrcan'])
+
+        # Mexico & EU/UK
+        _, mx_hits = resolve_ymm(self.graph, '1999 vocho', market='MX')
+        self.assertEqual((mx_hits[0]['make']['name'], mx_hits[0]['name']), ('VW', 'Vocho'))
+
+        _, eu_hits = resolve_ymm(self.graph, '1994 rs2', market='EU')
+        self.assertEqual((eu_hits[0]['make']['name'], eu_hits[0]['name']), ('Audi', 'RS2 Avant'))
+
+        # Factory race car applicability vs street vehicle
+        y, cup_hits = resolve_ymm(self.graph, '2023 gt3 cup', market='TRACK')
+        self.assertEqual(y, 2023)
+        cup = cup_hits[0]
+        self.assertEqual((cup['make']['name'], cup['name']), ('Porsche', '911 GT3 Cup'))
+        cup_inc, cup_exc, _, _ = evaluate_parts(self.graph, cup, 2023)
+        self.assertIn('FRS-T-0147', {x['term_id'] for x in cup_inc})   # Roll Cage
+        self.assertIn('FRS-T-0148', {x['term_id'] for x in cup_inc})   # Racing Harness
+        self.assertIn('FRS-T-5729', {x['term_id'] for x in cup_inc})   # Engine Kill Switch
+        self.assertIn('FRS-T-10998', {x['term_id'] for x in cup_exc})  # Passenger Dash Airbags excluded
+
+        sti = self.graph['vehicles_by_id']['FRS-V-0003']
+        sti_inc, _, _, _ = evaluate_parts(self.graph, sti, 2005)
+        self.assertIn('FRS-T-10998', {x['term_id'] for x in sti_inc})  # Street car keeps Passenger Dash Airbags
+
 
 if __name__ == '__main__':
     unittest.main()

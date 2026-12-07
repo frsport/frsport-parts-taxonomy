@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 65,
+  "brand_count": 80,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -1073,6 +1073,237 @@
       ],
       "sub_brands": [],
       "notes": "Exhaust systems, catalytic converters, and mufflers."
+    },
+    {
+      "id": "FRS-B-0066",
+      "name": "Suzuki",
+      "official_name": "Suzuki Motor Corporation",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Suzuki OEM",
+        "Suzuki Genuine"
+      ],
+      "sub_brands": [
+        "Suzuki Sport"
+      ],
+      "notes": "Japanese automaker and kei/compact SUV maker; known for Swift, Jimny, Cappuccino, and Carry."
+    },
+    {
+      "id": "FRS-B-0067",
+      "name": "Daihatsu",
+      "official_name": "Daihatsu Motor Co., Ltd.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Daihatsu OEM",
+        "Daihatsu Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese kei and compact vehicle maker (Copen, Hijet) under Toyota Group."
+    },
+    {
+      "id": "FRS-B-0068",
+      "name": "Autozam",
+      "official_name": "Autozam (Mazda)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Mazda Autozam"
+      ],
+      "sub_brands": [],
+      "notes": "Mazda JDM badge used in the 1990s (Autozam AZ-1)."
+    },
+    {
+      "id": "FRS-B-0069",
+      "name": "Land Rover",
+      "official_name": "Jaguar Land Rover Limited",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Land Rover OEM",
+        "Land Rover Genuine",
+        "Range Rover"
+      ],
+      "sub_brands": [],
+      "notes": "British 4x4 automaker."
+    },
+    {
+      "id": "FRS-B-0070",
+      "name": "Lotus",
+      "official_name": "Group Lotus plc",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Lotus Cars",
+        "Lotus OEM"
+      ],
+      "sub_brands": [],
+      "notes": "British lightweight sports car and engineering brand."
+    },
+    {
+      "id": "FRS-B-0071",
+      "name": "Alfa Romeo",
+      "official_name": "Alfa Romeo S.p.A.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Alfa",
+        "Alfa Romeo OEM",
+        "Alfa OEM"
+      ],
+      "sub_brands": [
+        "Quadrifoglio"
+      ],
+      "notes": "Italian performance automaker."
+    },
+    {
+      "id": "FRS-B-0072",
+      "name": "Fiat",
+      "official_name": "FIAT S.p.A.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Fiat OEM",
+        "Fiat Chrysler"
+      ],
+      "sub_brands": [
+        "Abarth"
+      ],
+      "notes": "Italian compact automaker; includes Abarth performance trims."
+    },
+    {
+      "id": "FRS-B-0073",
+      "name": "Renault",
+      "official_name": "Renault S.A.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Renault OEM",
+        "Renault Sport"
+      ],
+      "sub_brands": [
+        "Renault Sport",
+        "Alpine"
+      ],
+      "notes": "French automaker known for Clio RS and Megane RS hot hatches."
+    },
+    {
+      "id": "FRS-B-0074",
+      "name": "Peugeot",
+      "official_name": "Automobiles Peugeot",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Peugeot OEM",
+        "Peugeot Sport"
+      ],
+      "sub_brands": [
+        "Peugeot Talbot Sport"
+      ],
+      "notes": "French automaker known for the 205 GTI."
+    },
+    {
+      "id": "FRS-B-0075",
+      "name": "SEAT",
+      "official_name": "SEAT, S.A.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "SEAT OEM"
+      ],
+      "sub_brands": [
+        "Cupra"
+      ],
+      "notes": "Spanish automaker under Volkswagen Group popular in Mexico and Europe."
+    },
+    {
+      "id": "FRS-B-0076",
+      "name": "Buick",
+      "official_name": "Buick Motor Division",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Buick OEM",
+        "GM Buick"
+      ],
+      "sub_brands": [],
+      "notes": "GM division sold in US and Canada."
+    },
+    {
+      "id": "FRS-B-0077",
+      "name": "Sparco",
+      "official_name": "Sparco S.p.A.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sparco Racing",
+        "Sparco Motorsport"
+      ],
+      "sub_brands": [],
+      "notes": "Italian motorsport safety gear, seats, harnesses, and steering wheels."
+    },
+    {
+      "id": "FRS-B-0078",
+      "name": "Recaro",
+      "official_name": "RECARO Automotive GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "RECARO Automotive",
+        "Recaro Seats"
+      ],
+      "sub_brands": [],
+      "notes": "German OEM and motorsport bucket seat maker."
+    },
+    {
+      "id": "FRS-B-0079",
+      "name": "Tilton",
+      "official_name": "Tilton Engineering, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Tilton Engineering"
+      ],
+      "sub_brands": [],
+      "notes": "US racing clutches, flywheels, pedal assemblies, and hydraulics."
+    },
+    {
+      "id": "FRS-B-0080",
+      "name": "OMP",
+      "official_name": "OMP Racing S.p.A.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "OMP Racing"
+      ],
+      "sub_brands": [],
+      "notes": "Italian motorsport roll cages, seats, harnesses, and race hardware."
     }
   ]
 }

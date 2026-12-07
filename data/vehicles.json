@@ -4,7 +4,7 @@
   "license": "MIT",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 159,
+  "vehicle_count": 224,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -123,6 +123,10 @@
             "rear_disc"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ],
       "notes": "Covers naturally aspirated Impreza models (Base, 2.5RS, 2.5i, Outback Sport). Turbo WRX and STI sit at Level 3 as WRX and STI."
     },
@@ -260,6 +264,13 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
       "notes": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here."
     },
     {
@@ -356,6 +367,13 @@
             "VAB"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ],
       "notes": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only."
     },
@@ -516,6 +534,13 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
       "notes": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata."
     },
     {
@@ -557,6 +582,10 @@
             "MSM"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ],
       "notes": "Promoted because factory IHI turbocharger, intercooler, 6-speed, and axle/suspension parts differ from naturally aspirated Miata."
     },
@@ -660,6 +689,13 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
       "notes": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not."
     },
     {
@@ -731,6 +767,10 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA"
+      ],
       "notes": "USDM S-chassis sold 1989-1998; S13/S14 chassis tags stay searchable inside generations."
     },
     {
@@ -772,7 +812,8 @@
         "automatic",
         "rear_disc",
         "hydraulic_ps",
-        "coil_spring"
+        "coil_spring",
+        "rhd"
       ],
       "generations": [
         {
@@ -821,7 +862,10 @@
           ]
         }
       ],
-      "notes": "Non-US JDM S-chassis platform documented via Wikipedia where NHTSA vPIC has no US entry."
+      "markets": [
+        "JP"
+      ],
+      "notes": "Non-US JDM S-chassis platform documented via Wikipedia where NHTSA vPIC has no US entry. 25-year US import eligible (S13 1989–1993, S14 1994–1998, S15 1999–2001)."
     },
     {
       "id": "FRS-V-0009",
@@ -900,6 +944,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ],
       "notes": "Anti-bloat model: XL, XLT, Lariat, King Ranch, and cab/bed combinations stay unified here; parts that depend on bed size (like Tonneau Cover) ask via fitment facets."
     },
@@ -1002,6 +1050,10 @@
         "bed_length",
         "cab_style"
       ],
+      "markets": [
+        "US",
+        "CA"
+      ],
       "notes": "Promoted because widebody fenders, long-travel suspension, and powertrain differ substantially from standard F-150."
     },
     {
@@ -1061,6 +1113,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ],
       "notes": "Uses canonical short make name Chevy (official name Chevrolet in brands.json) and avoids bed/cab explosion."
     },
@@ -1214,6 +1270,13 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
       "notes": "Colloquial name GTI under canonical make VW; unifies NHTSA's GTI and Golf GTI records."
     },
     {
@@ -1274,6 +1337,10 @@
             "Highland"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ],
       "notes": "Battery-electric vehicle; excludes combustion parts (Spark Plugs, Oil Filter, Turbocharger) and includes EV battery/cooling parts."
     },
@@ -1348,6 +1415,13 @@
             "Gen 2 BRZ"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -1390,6 +1464,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ],
       "notes": "Unifies NHTSA's XV CrossTrek and Crosstrek entries into one shop model."
     },
@@ -1447,6 +1525,10 @@
         "automatic",
         "cvt",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -1507,6 +1589,10 @@
         "cvt",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -1571,6 +1657,10 @@
         "cvt",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -1603,6 +1693,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -1628,6 +1722,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -1681,6 +1779,13 @@
             "Shinka"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -1731,6 +1836,10 @@
         "automatic",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -1792,6 +1901,10 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA"
+      ],
       "notes": "Promoted factory DISI 2.3L turbo hot hatch from Mazda3."
     },
     {
@@ -1834,6 +1947,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -1869,7 +1986,8 @@
         "automatic",
         "rear_disc",
         "hydraulic_ps",
-        "coil_spring"
+        "coil_spring",
+        "rhd"
       ],
       "generations": [
         {
@@ -1892,7 +2010,10 @@
           ]
         }
       ],
-      "notes": "JDM hatchback S13 fastback sourced from Wikipedia."
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM hatchback S13 fastback sourced from Wikipedia. 25-year US import eligible through 1998."
     },
     {
       "id": "FRS-V-0026",
@@ -1933,7 +2054,8 @@
         "manual",
         "rear_disc",
         "hydraulic_ps",
-        "coil_spring"
+        "coil_spring",
+        "rhd"
       ],
       "generations": [
         {
@@ -1979,7 +2101,11 @@
           ]
         }
       ],
-      "notes": "JDM RB26DETT ATTESA AWD GT-R generations sourced from Wikipedia."
+      "markets": [
+        "JP",
+        "UK"
+      ],
+      "notes": "JDM RB26DETT ATTESA AWD GT-R generations sourced from Wikipedia. 25-year US import eligible (R32/R33/R34)."
     },
     {
       "id": "FRS-V-0027",
@@ -2050,6 +2176,13 @@
             "Nismo GT-R"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -2124,6 +2257,10 @@
             "Twin Turbo"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2178,6 +2315,13 @@
             "Nismo 350Z"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -2240,6 +2384,13 @@
             "Nismo 370Z"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -2287,6 +2438,11 @@
             "Z Nismo"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP"
       ]
     },
     {
@@ -2360,6 +2516,10 @@
         "automatic",
         "cvt",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2421,6 +2581,10 @@
         "cvt",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2488,6 +2652,10 @@
         "cvt",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2547,6 +2715,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2599,6 +2771,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2636,6 +2812,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2668,6 +2848,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2703,6 +2887,10 @@
         "automatic",
         "rear_drum",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2827,6 +3015,14 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -2873,6 +3069,11 @@
             "Morizo"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP"
       ]
     },
     {
@@ -2921,6 +3122,10 @@
             "Hakone"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -2969,6 +3174,10 @@
             "Trueno Edition"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3104,6 +3313,13 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -3196,6 +3412,10 @@
             "MR2 Spyder"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3257,6 +3477,10 @@
         "automatic",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3294,7 +3518,8 @@
         "automatic",
         "rear_disc",
         "hydraulic_ps",
-        "coil_spring"
+        "coil_spring",
+        "rhd"
       ],
       "generations": [
         {
@@ -3327,7 +3552,10 @@
           ]
         }
       ],
-      "notes": "JDM 1JZ-GTE sport sedan sourced from Wikipedia."
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM 1JZ-GTE sport sedan sourced from Wikipedia. 25-year US import eligible (JZX90/JZX100)."
     },
     {
       "id": "FRS-V-0048",
@@ -3398,6 +3626,10 @@
         "automatic",
         "cvt",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3462,6 +3694,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3519,6 +3755,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3589,6 +3829,10 @@
         "manual",
         "automatic",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3647,6 +3891,10 @@
         "automatic",
         "cvt",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3697,6 +3945,10 @@
         "cvt",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3745,6 +3997,10 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA"
+      ],
       "notes": "Listed under Scion in shop taxonomy even though NHTSA places it under Toyota."
     },
     {
@@ -3781,6 +4037,10 @@
         "automatic",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3815,6 +4075,10 @@
         "manual",
         "automatic",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -3847,6 +4111,10 @@
         "rear_drum",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4037,6 +4305,14 @@
             "FL2"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -4204,6 +4480,10 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA"
+      ],
       "notes": "Promoted factory sport Civic; manual-only across every generation."
     },
     {
@@ -4297,6 +4577,13 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
       "notes": "Promoted Brembo/widebody/K20C1 track trim; includes JDM EK9 lineage via Wikipedia."
     },
     {
@@ -4358,6 +4645,10 @@
             "EF8"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4388,6 +4679,10 @@
         "manual",
         "automatic",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4455,6 +4750,13 @@
             "CR"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -4504,6 +4806,10 @@
         "automatic",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4583,6 +4889,10 @@
         "automatic",
         "cvt",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4626,6 +4936,10 @@
         "rear_drum",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4684,6 +4998,10 @@
         "automatic",
         "cvt",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4730,6 +5048,10 @@
       ],
       "fitment_facets": [
         "bed_length"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4838,6 +5160,10 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4886,6 +5212,10 @@
             "Phoenix Yellow"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ],
       "notes": "Promoted factory 5-lug B18C5 Type R model."
     },
@@ -4937,6 +5267,10 @@
             "K20Z1"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -4974,6 +5308,10 @@
         "automatic",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5021,6 +5359,10 @@
         "automatic",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5121,6 +5463,10 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5204,6 +5550,13 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
       "notes": "Colloquial name Evo; NHTSA calls it Lancer Evolution. Evo VIII/IX/X generations stay searchable without splitting the 3-level tree."
     },
     {
@@ -5248,6 +5601,10 @@
         "automatic",
         "cvt",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5331,6 +5688,10 @@
             "GS-T"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5370,6 +5731,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5406,6 +5771,10 @@
         "automatic",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5522,6 +5891,10 @@
             "XE30"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5580,6 +5953,10 @@
         "automatic",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5627,6 +6004,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5667,6 +6048,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5701,6 +6086,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5735,6 +6124,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5774,6 +6167,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5810,6 +6207,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5888,6 +6289,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -5966,6 +6371,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6152,6 +6561,10 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6184,6 +6597,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ],
       "notes": "Promoted Voodoo 5.2L flat-plane crank / Tremec 6-speed / MagneRide track trim."
     },
@@ -6221,6 +6638,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6250,6 +6671,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6295,6 +6720,10 @@
         "automatic",
         "dct",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6325,6 +6754,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6352,6 +6785,12 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -6387,6 +6826,10 @@
         "dct",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6417,6 +6860,13 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -6467,6 +6917,10 @@
         "manual",
         "automatic",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6534,6 +6988,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6570,6 +7028,10 @@
       ],
       "fitment_facets": [
         "bed_length"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6629,6 +7091,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6699,6 +7165,10 @@
         "manual",
         "automatic",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6737,6 +7207,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6897,6 +7371,10 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -6948,6 +7426,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7000,6 +7482,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7029,6 +7515,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7089,6 +7579,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7141,6 +7635,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7190,6 +7688,10 @@
         "automatic",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7234,6 +7736,10 @@
         "automatic",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7283,6 +7789,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7319,6 +7829,10 @@
         "automatic",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7347,6 +7861,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7397,6 +7915,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7445,6 +7967,10 @@
       "fitment_facets": [
         "bed_length",
         "cab_style"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7609,6 +8135,10 @@
             "rear_disc"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7646,6 +8176,10 @@
       ],
       "fitment_facets": [
         "bed_length"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7714,6 +8248,10 @@
         "awd",
         "automatic",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7753,6 +8291,12 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -7781,6 +8325,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7846,6 +8394,10 @@
         "automatic",
         "dct",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7920,6 +8472,10 @@
         "automatic",
         "dct",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -7980,6 +8536,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8202,6 +8762,13 @@
           ]
         }
       ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
       "notes": "Groups NHTSA's fragmented engine-code rows (325i, 328i, 335i, M340i) under 3 Series while keeping M3 promoted."
     },
     {
@@ -8382,6 +8949,12 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -8450,6 +9023,10 @@
             "G87"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8490,6 +9067,12 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -8547,6 +9130,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8591,6 +9178,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8625,6 +9216,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8677,6 +9272,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8739,6 +9338,10 @@
         "cvt",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8796,6 +9399,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8846,6 +9453,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8883,6 +9494,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8935,6 +9550,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -8977,6 +9596,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9160,6 +9783,13 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK",
+        "JP"
       ]
     },
     {
@@ -9221,6 +9851,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9272,6 +9906,10 @@
         "dct",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9301,6 +9939,10 @@
         "rear_disc",
         "eps",
         "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9370,6 +10012,10 @@
         "automatic",
         "rear_disc",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9439,6 +10085,10 @@
         "rear_disc",
         "coil_spring",
         "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9558,6 +10208,12 @@
             "eps"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -9593,6 +10249,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9623,6 +10283,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9652,6 +10316,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9679,6 +10347,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9711,6 +10383,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9738,6 +10414,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9772,6 +10452,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9802,6 +10486,10 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9841,6 +10529,10 @@
         "eps",
         "coil_spring",
         "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9874,6 +10566,10 @@
         "rear_disc",
         "eps",
         "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9902,6 +10598,10 @@
       ],
       "fitment_facets": [
         "bed_length"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9951,6 +10651,10 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -9981,7 +10685,4089 @@
         "hydraulic_ps",
         "coil_spring"
       ],
+      "markets": [
+        "US",
+        "CA"
+      ],
       "notes": "Saab-badged Subaru Impreza/WRX platform."
+    },
+    {
+      "id": "FRS-V-0160",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "GR Yaris",
+      "synonyms": [
+        "GXPA16",
+        "MXPA12",
+        "Yaris GR",
+        "RZ High Performance"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "GXPA16 Gen 1",
+          "years": [
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "aliases": [
+            "Gen 1"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "GXPA16 Evo II",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "DAT"
+          ],
+          "traits": [
+            "manual",
+            "automatic"
+          ]
+        }
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Homologation AWD 3-cylinder turbo hot hatch built in Japan (not sold in US/Canada)."
+    },
+    {
+      "id": "FRS-V-0161",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Starlet",
+      "synonyms": [
+        "Starlet GT Turbo",
+        "Glanza V",
+        "KP61",
+        "EP82",
+        "EP91"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "KP61",
+          "years": [
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1983,
+            1984
+          ],
+          "aliases": [
+            "RWD Starlet"
+          ],
+          "traits": [
+            "rwd",
+            "lhd",
+            "rhd"
+          ]
+        },
+        {
+          "code": "EP71",
+          "years": [
+            1985,
+            1986,
+            1987,
+            1988,
+            1989
+          ],
+          "aliases": [
+            "Turbo S"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "EP82",
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995
+          ],
+          "aliases": [
+            "GT Turbo"
+          ],
+          "traits": [
+            "fwd",
+            "turbocharged",
+            "rhd"
+          ]
+        },
+        {
+          "code": "EP91",
+          "years": [
+            1996,
+            1997,
+            1998,
+            1999
+          ],
+          "aliases": [
+            "Glanza V"
+          ],
+          "traits": [
+            "fwd",
+            "turbocharged",
+            "rhd"
+          ]
+        }
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Covers US KP61 and popular 25-year JDM turbo imports EP82 GT Turbo and EP91 Glanza V."
+    },
+    {
+      "id": "FRS-V-0162",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Caldina",
+      "synonyms": [
+        "Caldina GT-Four",
+        "Caldina GT-T",
+        "ST215W",
+        "ST246W"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "ST195",
+          "years": [
+            1992,
+            1993,
+            1994,
+            1995,
+            1996
+          ],
+          "aliases": [
+            "TZ"
+          ]
+        },
+        {
+          "code": "ST215W",
+          "years": [
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002
+          ],
+          "aliases": [
+            "GT-T",
+            "3S-GTE Wagon"
+          ],
+          "traits": [
+            "turbocharged",
+            "awd"
+          ]
+        },
+        {
+          "code": "ST246W",
+          "years": [
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ],
+          "aliases": [
+            "GT-Four"
+          ],
+          "traits": [
+            "turbocharged",
+            "awd"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM wagon sharing 3S-GTE AWD mechanicals with Celica GT-Four; ST215W is 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0163",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Sera",
+      "synonyms": [
+        "EXY10",
+        "Gullwing Sera"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM butterfly-door coupe sharing EP82/EL44 chassis and 5E-FHE powertrain; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0164",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "HiAce",
+      "synonyms": [
+        "Super Custom",
+        "H100 HiAce",
+        "H200 HiAce",
+        "LH107",
+        "KZH106"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Popular JDM 25-year import camper/utility van (H100 diesel 4WD) and H200/H300 series."
+    },
+    {
+      "id": "FRS-V-0165",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Hilux",
+      "synonyms": [
+        "Hilux Surf",
+        "LN106",
+        "LN130",
+        "KZN185",
+        "GUN125"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "fitment_facets": [
+        "bed_length",
+        "cab_style"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Non-US global pickup and JDM Hilux Surf (25-year US import eligible for LN106/LN130/KZN130)."
+    },
+    {
+      "id": "FRS-V-0166",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Land Cruiser",
+      "synonyms": [
+        "Land Cruiser 70",
+        "Land Cruiser 80",
+        "100 Series",
+        "Prado",
+        "FJ60",
+        "FJ80",
+        "FZJ80",
+        "HZJ77"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "4wd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Includes US models plus RHD 25-year JDM imports (HDJ81, HZJ77, KZJ78 Prado)."
+    },
+    {
+      "id": "FRS-V-0167",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Century",
+      "synonyms": [
+        "GZG50",
+        "VG40",
+        "UWG60",
+        "V12 Century"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "air_suspension",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese flagship limousine; 1GZ-FE V12 GZG50 (1997+) is a popular 25-year US import."
+    },
+    {
+      "id": "FRS-V-0168",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Stagea",
+      "synonyms": [
+        "WC34",
+        "M35",
+        "260RS",
+        "Autech 260RS",
+        "WGNC34"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "WC34",
+          "years": [
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001
+          ],
+          "aliases": [
+            "25t RS Four",
+            "260RS"
+          ],
+          "traits": [
+            "rhd"
+          ]
+        },
+        {
+          "code": "M35",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ],
+          "aliases": [
+            "250t RS",
+            "AR-X"
+          ],
+          "traits": [
+            "rhd"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "JDM wagon sharing Skyline R33/R34/V35 chassis and RB25DET/RB26DETT powertrains; WC34 is 25-year import eligible."
+    },
+    {
+      "id": "FRS-V-0169",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Pulsar GTI-R",
+      "synonyms": [
+        "RNN14",
+        "GTI-R",
+        "Sunny GTI-R",
+        "Baby Godzilla"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "manual",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "SR20DET ATTESA AWD WRC homologation hatchback; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0170",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Figaro",
+      "synonyms": [
+        "FK10",
+        "Pike Car"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Limited-edition 1991 Nissan retro convertible (MA10ET 1.0L turbo); 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0171",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Beat",
+      "synonyms": [
+        "PP1",
+        "Honda PP1"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "rear_disc",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Mid-engine E07A ITBs kei roadster; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0172",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "S660",
+      "synonyms": [
+        "JW5",
+        "S660 Modulo X"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "manual",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Modern mid-engine S07A turbo kei sports roadster sold in Japan."
+    },
+    {
+      "id": "FRS-V-0173",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Acty",
+      "synonyms": [
+        "HA3",
+        "HA4",
+        "HA6",
+        "HA7",
+        "HA8",
+        "HA9",
+        "HH3",
+        "HH4",
+        "Acty Truck",
+        "Acty Van"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "kei",
+        "rhd"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Popular mid-engine JDM kei mini truck and van imported into the US under the 25-year rule."
+    },
+    {
+      "id": "FRS-V-0174",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Cappuccino",
+      "synonyms": [
+        "EA11R",
+        "EA21R"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "EA11R",
+          "years": [
+            1991,
+            1992,
+            1993,
+            1994,
+            1995
+          ],
+          "aliases": [
+            "F6A DOHC"
+          ]
+        },
+        {
+          "code": "EA21R",
+          "years": [
+            1995,
+            1996,
+            1997,
+            1998
+          ],
+          "aliases": [
+            "K6A"
+          ]
+        }
+      ],
+      "markets": [
+        "JP",
+        "UK"
+      ],
+      "notes": "Front-mid engine RWD turbo kei sports car; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0175",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Jimny",
+      "synonyms": [
+        "JA11",
+        "JA12",
+        "JA22",
+        "JB23",
+        "JB64",
+        "JB74",
+        "Samurai",
+        "Jimny Sierra",
+        "Nomade"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "SJ/JA11",
+          "years": [
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
+          ],
+          "aliases": [
+            "Samurai",
+            "JA11",
+            "JA22"
+          ],
+          "traits": [
+            "leaf_spring"
+          ]
+        },
+        {
+          "code": "JB23/JB43",
+          "years": [
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [
+            "JB23",
+            "Jimny Sierra"
+          ],
+          "traits": [
+            "coil_spring"
+          ]
+        },
+        {
+          "code": "JB64/JB74",
+          "years": [
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "JB64",
+            "JB74"
+          ],
+          "traits": [
+            "coil_spring"
+          ]
+        }
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK",
+        "MX",
+        "US",
+        "CA"
+      ],
+      "notes": "Compact body-on-frame 4x4 known as Samurai in North America and Jimny worldwide (JA11/JA22/JB23 popular 25-year imports)."
+    },
+    {
+      "id": "FRS-V-0176",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Carry",
+      "synonyms": [
+        "DC51T",
+        "DD51T",
+        "DA52T",
+        "DB52T",
+        "DA63T",
+        "DA16T",
+        "Suzuki Every",
+        "Kei Truck"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "kei",
+        "rhd"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Iconic JDM kei truck (and Every microvan sibling) widely imported into the US after 25 years."
+    },
+    {
+      "id": "FRS-V-0177",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Alto Works",
+      "synonyms": [
+        "HA11S",
+        "HB21S",
+        "HA21S",
+        "HA36S",
+        "CR22S",
+        "Alto RS-R",
+        "Alto Turbo RS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "High-output turbocharged FWD/AWD kei hot hatch; pre-2001 generations are 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0178",
+      "make": {
+        "id": "FRS-B-0068",
+        "name": "Autozam"
+      },
+      "name": "AZ-1",
+      "synonyms": [
+        "PG6SA",
+        "Mazda AZ-1",
+        "Suzuki Cara",
+        "Gullwing AZ-1"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "manual",
+        "rear_disc",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Gullwing mid-engine F6A turbo kei sports car built by Suzuki for Mazda Autozam; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0179",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Sambar",
+      "synonyms": [
+        "KS3",
+        "KS4",
+        "KV3",
+        "KV4",
+        "TT1",
+        "TT2",
+        "TV1",
+        "Sambar Dias",
+        "Sambar Truck"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Rear-engine EN07 4-cylinder Subaru kei truck/van (including Clover4 supercharged AWD); top US 25-year import."
+    },
+    {
+      "id": "FRS-V-0180",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Vivio",
+      "synonyms": [
+        "KK3",
+        "KK4",
+        "KW3",
+        "Vivio RX-R",
+        "Vivio T-Top"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "coil_spring",
+        "kei",
+        "rhd"
+      ],
+      "markets": [
+        "JP",
+        "EU"
+      ],
+      "notes": "Supercharged 4-cylinder EN07X RX-R kei rally homologation hatchback; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0181",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Pajero Evolution",
+      "synonyms": [
+        "V55W",
+        "Pajero Evo",
+        "Montero Evo",
+        "Dakar Pajero"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Dakar Rally 6G74 MIVEC widebody homologation special; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0182",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Delica",
+      "synonyms": [
+        "Star Wagon",
+        "Space Gear",
+        "Delica D:5",
+        "L300",
+        "L400",
+        "P35W",
+        "PD6W"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "turbocharged",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "leaf_spring",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "L300 Star Wagon",
+          "years": [
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994
+          ],
+          "aliases": [
+            "P25W",
+            "P35W"
+          ],
+          "traits": [
+            "leaf_spring"
+          ]
+        },
+        {
+          "code": "L400 Space Gear",
+          "years": [
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ],
+          "aliases": [
+            "PD6W",
+            "PE8W"
+          ],
+          "traits": [
+            "coil_spring"
+          ]
+        },
+        {
+          "code": "Delica D:5",
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "CV5W",
+            "CV1W"
+          ],
+          "traits": [
+            "coil_spring"
+          ]
+        }
+      ],
+      "markets": [
+        "JP",
+        "CA"
+      ],
+      "notes": "Turbo-diesel 4x4 cab-over van hugely popular in North America via 25-year US & 15-year Canada import rules."
+    },
+    {
+      "id": "FRS-V-0183",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Copen",
+      "synonyms": [
+        "L880K",
+        "LA400K",
+        "Copen GR Sport",
+        "Robe"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "kei"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Retractable-hardtop turbo kei roadster; early L880K models entering 25-year US import window."
+    },
+    {
+      "id": "FRS-V-0184",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Hijet",
+      "synonyms": [
+        "S83P",
+        "S110P",
+        "S210P",
+        "S500P",
+        "S510P",
+        "Hijet Truck",
+        "Hijet Deck Van",
+        "Hijet Jumbo"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "leaf_spring",
+        "kei",
+        "rhd"
+      ],
+      "fitment_facets": [
+        "bed_length"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Daihatsu kei truck/cab-van exported globally and imported into the US after 25 years."
+    },
+    {
+      "id": "FRS-V-0185",
+      "make": {
+        "id": "FRS-B-0014",
+        "name": "Acura"
+      },
+      "name": "EL",
+      "synonyms": [
+        "1.6EL",
+        "1.7EL",
+        "Acura 1.6EL",
+        "Acura 1.7EL",
+        "MB4"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "lhd"
+      ],
+      "generations": [
+        {
+          "code": "1.6EL",
+          "years": [
+            1997,
+            1998,
+            1999,
+            2000
+          ],
+          "aliases": [
+            "EJ6/MB4"
+          ]
+        },
+        {
+          "code": "1.7EL",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005
+          ],
+          "aliases": [
+            "ES2"
+          ]
+        }
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canada-exclusive compact luxury sedan based on EK/ES Honda Civic platforms."
+    },
+    {
+      "id": "FRS-V-0186",
+      "make": {
+        "id": "FRS-B-0014",
+        "name": "Acura"
+      },
+      "name": "CSX",
+      "synonyms": [
+        "CSX Type-S",
+        "FD5 CSX"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "lhd"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canada-only FD Civic sibling (shared exterior body with JDM Civic FD1/FD2); K20Z3 Type-S shared Civic Si powertrain."
+    },
+    {
+      "id": "FRS-V-0187",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Micra",
+      "synonyms": [
+        "K13 Micra",
+        "Micra Cup",
+        "March"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact hatchback sold in Canada (home of Nissan Micra Cup spec racing), Mexico, and Europe, skipped in the US."
+    },
+    {
+      "id": "FRS-V-0188",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Qashqai",
+      "synonyms": [
+        "J11 Qashqai",
+        "Rogue Sport (US)",
+        "Dualis"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold in Canada, Europe, and UK as Qashqai (US equivalent was badged Rogue Sport)."
+    },
+    {
+      "id": "FRS-V-0189",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Orlando",
+      "synonyms": [
+        "Chevrolet Orlando"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "CA",
+        "EU"
+      ],
+      "notes": "3-row compact MPV sold by GM Canada and Europe on the Delta II Cruze platform."
+    },
+    {
+      "id": "FRS-V-0190",
+      "make": {
+        "id": "FRS-B-0076",
+        "name": "Buick"
+      },
+      "name": "Allure",
+      "synonyms": [
+        "LaCrosse (US)",
+        "Allure Super"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "lhd"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian-market name for the first-generation Buick LaCrosse."
+    },
+    {
+      "id": "FRS-V-0191",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "Firefly",
+      "synonyms": [
+        "Geo Metro",
+        "Suzuki Swift",
+        "Firefly Turbo"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring",
+        "lhd"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian GM-Suzuki M-body compact hatchback/convertible twin to Geo Metro and Suzuki Swift."
+    },
+    {
+      "id": "FRS-V-0192",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Swift",
+      "synonyms": [
+        "Swift GT",
+        "Swift Sport",
+        "Swift+",
+        "ZC31S",
+        "ZC32S",
+        "ZC33S",
+        "ZCEDS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "CA",
+        "US",
+        "JP",
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Covers US GTi/GT, Canadian Swift/Swift+, and global/JDM Swift Sport hot hatches."
+    },
+    {
+      "id": "FRS-V-0193",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "City Golf",
+      "synonyms": [
+        "Golf City",
+        "Mk4.5 Golf"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "lhd"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian-market Mk4 Golf extended entry model sold alongside the Mk5 Rabbit."
+    },
+    {
+      "id": "FRS-V-0194",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "City Jetta",
+      "synonyms": [
+        "Jetta City",
+        "Mk4.5 Jetta"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "lhd"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian-market Mk4 Jetta extended entry sedan sold alongside the Mk5 Jetta."
+    },
+    {
+      "id": "FRS-V-0195",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Vocho",
+      "synonyms": [
+        "Classic Beetle",
+        "VW Sedan",
+        "Type 1",
+        "Fusca",
+        "Escarabajo"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "US",
+        "EU"
+      ],
+      "notes": "Air-cooled classic VW Type 1 Sedan produced in Puebla, Mexico through 2003 (Ultima Edicion); searched as Vocho or Classic Beetle."
+    },
+    {
+      "id": "FRS-V-0196",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Tsuru",
+      "synonyms": [
+        "B13 Sentra",
+        "B13 Sunny",
+        "Tsuru V16",
+        "Tsuru GS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "hydraulic_ps",
+        "coil_spring",
+        "lhd"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexico-market B13 Nissan Sentra/Sunny platform built through 2017 (GA16DE/SR20DE family)."
+    },
+    {
+      "id": "FRS-V-0197",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Lobo",
+      "synonyms": [
+        "Ford F-150 (Mexico)",
+        "Lobo Raptor",
+        "Lobo Platinum"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "leaf_spring",
+        "lhd"
+      ],
+      "fitment_facets": [
+        "bed_length",
+        "cab_style"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexico-market badging for the Ford F-150 pickup series (F-150 shares US parts)."
+    },
+    {
+      "id": "FRS-V-0198",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Pointer",
+      "synonyms": [
+        "VW Gol",
+        "Pointer GTI"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "rear_drum",
+        "hydraulic_ps",
+        "coil_spring",
+        "lhd"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican-market name for the VW Gol compact hatchback and pickup."
+    },
+    {
+      "id": "FRS-V-0199",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Leon",
+      "synonyms": [
+        "Leon Cupra",
+        "Cupra Leon",
+        "SEAT León"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "dct",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "VW MQB/PQ35 hot hatch sibling to the GTI and Golf R sold in Mexico and Europe."
+    },
+    {
+      "id": "FRS-V-0200",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Ibiza",
+      "synonyms": [
+        "Ibiza FR",
+        "Ibiza Cupra"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "dct",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Subcompact Polo sibling sold widely in Mexico, Europe, and the UK."
+    },
+    {
+      "id": "FRS-V-0201",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Escort RS Cosworth",
+      "synonyms": [
+        "Escort Cosworth",
+        "Cossie",
+        "Big Turbo Cosworth"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "manual",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "WRC Group A homologation Cosworth YBT AWD hatchback; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0202",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Sierra RS Cosworth",
+      "synonyms": [
+        "Sierra Cosworth",
+        "Sapphire Cosworth",
+        "RS500"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Group A YB turbo RWD/AWD touring car legend; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0203",
+      "make": {
+        "id": "FRS-B-0069",
+        "name": "Land Rover"
+      },
+      "name": "Defender",
+      "synonyms": [
+        "Defender 90",
+        "Defender 110",
+        "Defender 130",
+        "NAS Defender",
+        "L663"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "4wd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US",
+        "CA"
+      ],
+      "notes": "Covers classic 25-year UK/EU Defender 90/110 Tdi/V8 imports, NAS 90/110, and modern L663."
+    },
+    {
+      "id": "FRS-V-0204",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Scirocco",
+      "synonyms": [
+        "Scirocco 16V",
+        "Scirocco R",
+        "Mk1 Scirocco",
+        "Mk2 Scirocco",
+        "Mk3 Scirocco"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "rear_drum",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "CA"
+      ],
+      "notes": "Includes Mk1/Mk2 US & European Sciroccos plus the 2008–2017 European Mk3 Scirocco R."
+    },
+    {
+      "id": "FRS-V-0205",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Corrado",
+      "synonyms": [
+        "Corrado G60",
+        "Corrado VR6",
+        "Corrado SLC"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "CA"
+      ],
+      "notes": "Includes US G60/VR6 plus European 16V and Storm editions."
+    },
+    {
+      "id": "FRS-V-0206",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "RS2 Avant",
+      "synonyms": [
+        "Audi RS 2 Avant",
+        "B4 RS2",
+        "Porsche-Audi RS2"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1994,
+        1995,
+        1996
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "manual",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "lhd"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "First Audi RS model co-developed with Porsche (ADU 2.2L I5 turbo); 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0207",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "RS4",
+      "synonyms": [
+        "RS 4",
+        "B5 RS4 Avant",
+        "B7 RS4",
+        "B8 RS4",
+        "B9 RS4 Avant"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "awd",
+        "manual",
+        "dct",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "CA"
+      ],
+      "notes": "Includes B5/B8/B9 European Avants alongside US 2007–2008 B7 V8 sedans."
+    },
+    {
+      "id": "FRS-V-0208",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "190E",
+      "synonyms": [
+        "W201",
+        "190E 2.3-16",
+        "190E 2.5-16",
+        "190E Evolution",
+        "Cosworth 190E"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "CA"
+      ],
+      "notes": "W201 compact executive sedan; European 2.5-16 Evo I/II homologation cars are 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0209",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "205 GTI",
+      "synonyms": [
+        "205",
+        "205 T16",
+        "205 Rallye",
+        "205 1.9 GTI"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "rear_disc",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Classic European/UK 1.6 & 1.9 GTI hot hatch and T16 Group B homologation icon; 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0210",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "Clio RS",
+      "synonyms": [
+        "Clio Sport",
+        "Clio 172",
+        "Clio 182",
+        "Clio 197",
+        "Clio 200",
+        "Clio V6"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "rwd",
+        "manual",
+        "dct",
+        "rear_disc",
+        "hydraulic_ps",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX",
+        "JP"
+      ],
+      "notes": "Renault Sport Clio hot hatches (Clio II RS 172/182 & V6 entering 25-year US import window)."
+    },
+    {
+      "id": "FRS-V-0211",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "Megane RS",
+      "synonyms": [
+        "Mégane RS",
+        "Megane RS Trophy",
+        "R26.R",
+        "RS 280",
+        "RS 300"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "dct",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "JP"
+      ],
+      "notes": "Nurburgring-record Renault Sport FWD turbo track hatch sold across Europe, UK, and Japan."
+    },
+    {
+      "id": "FRS-V-0212",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "850",
+      "synonyms": [
+        "850 T-5R",
+        "850 R",
+        "850 Turbo",
+        "850 Wagon"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "CA"
+      ],
+      "notes": "5-cylinder BTCC touring car platform (T-5R and 850 R)."
+    },
+    {
+      "id": "FRS-V-0213",
+      "make": {
+        "id": "FRS-B-0070",
+        "name": "Lotus"
+      },
+      "name": "Elise",
+      "synonyms": [
+        "S1 Elise",
+        "S2 Elise",
+        "S3 Elise",
+        "111R",
+        "Elise Sport"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "rwd",
+        "manual",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "S1",
+          "years": [
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001
+          ],
+          "aliases": [
+            "Rover K-Series"
+          ]
+        },
+        {
+          "code": "S2/S3",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021
+          ],
+          "aliases": [
+            "111R",
+            "Toyota 2ZZ/2ZR"
+          ]
+        }
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Mid-engine bonded aluminum track roadster; S1 Rover-powered models are 25-year US import eligible."
+    },
+    {
+      "id": "FRS-V-0214",
+      "make": {
+        "id": "FRS-B-0072",
+        "name": "Fiat"
+      },
+      "name": "500",
+      "synonyms": [
+        "Fiat 500 Abarth",
+        "Abarth 500",
+        "Abarth 595",
+        "Cinquecento"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "ev",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "rear_drum",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "CA",
+        "MX",
+        "JP"
+      ],
+      "notes": "Compact European city car and Abarth 1.4T hot hatch sold globally."
+    },
+    {
+      "id": "FRS-V-0215",
+      "make": {
+        "id": "FRS-B-0071",
+        "name": "Alfa Romeo"
+      },
+      "name": "Giulia",
+      "synonyms": [
+        "Giulia Quadrifoglio",
+        "Giulia QV",
+        "Tipo 952"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Giorgio-platform RWD/AWD sports sedan including twin-turbo V6 Quadrifoglio."
+    },
+    {
+      "id": "FRS-V-0216",
+      "make": {
+        "id": "FRS-B-0021",
+        "name": "Porsche"
+      },
+      "name": "911 GT3 Cup",
+      "synonyms": [
+        "996 GT3 Cup",
+        "997 GT3 Cup",
+        "991 GT3 Cup",
+        "992 GT3 Cup",
+        "GT3 Cup"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "boxer",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "sequential",
+        "rear_disc",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "generations": [
+        {
+          "code": "996 Cup",
+          "years": [
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "aliases": [
+            "996 GT3 Cup"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "997 Cup",
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013
+          ],
+          "aliases": [
+            "997 GT3 Cup"
+          ],
+          "traits": [
+            "sequential"
+          ]
+        },
+        {
+          "code": "991 Cup",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020
+          ],
+          "aliases": [
+            "991 GT3 Cup"
+          ],
+          "traits": [
+            "sequential"
+          ]
+        },
+        {
+          "code": "992 Cup",
+          "years": [
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "992 GT3 Cup"
+          ],
+          "traits": [
+            "sequential"
+          ]
+        }
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Factory Porsche Motorsport non-VIN customer GT3 Cup race car built in Weissach for Carrera Cup & IMSA."
+    },
+    {
+      "id": "FRS-V-0217",
+      "make": {
+        "id": "FRS-B-0021",
+        "name": "Porsche"
+      },
+      "name": "718 Cayman GT4 Clubsport",
+      "synonyms": [
+        "Cayman GT4 Clubsport",
+        "GT4 Clubsport",
+        "GT4 RS Clubsport"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "boxer",
+        "naturally_aspirated",
+        "rwd",
+        "dct",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Factory turnkey SRO GT4 / IMSA GS customer race car with FIA cage and air jacks."
+    },
+    {
+      "id": "FRS-V-0218",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "M4 GT4",
+      "synonyms": [
+        "F82 M4 GT4",
+        "G82 M4 GT4",
+        "BMW Motorsport GT4"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "dct",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "generations": [
+        {
+          "code": "F82 GT4",
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [
+            "S55 GT4"
+          ],
+          "traits": [
+            "dct"
+          ]
+        },
+        {
+          "code": "G82 GT4",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "S58 GT4 EVO"
+          ],
+          "traits": [
+            "automatic"
+          ]
+        }
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Factory BMW M Motorsport GT4 customer race car."
+    },
+    {
+      "id": "FRS-V-0219",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "Global MX-5 Cup",
+      "synonyms": [
+        "MX-5 Cup",
+        "ND MX-5 Cup",
+        "Miata Cup",
+        "Spec MX-5"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "sequential",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Factory turnkey ND Miata spec race car prepared for Mazda Motorsports IMSA MX-5 Cup."
+    },
+    {
+      "id": "FRS-V-0220",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Civic Type R TCR",
+      "synonyms": [
+        "FK8 TCR",
+        "FL5 TCR",
+        "JAS Civic TCR"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "sequential",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "generations": [
+        {
+          "code": "FK8 TCR",
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [
+            "K20C1 TCR"
+          ]
+        },
+        {
+          "code": "FL5 TCR",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "2023+ TCR"
+          ]
+        }
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Factory-supported JAS Motorsport / HPD Civic Type R TCR touring race car."
+    },
+    {
+      "id": "FRS-V-0221",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "GR Supra GT4",
+      "synonyms": [
+        "Supra GT4",
+        "A90 GT4",
+        "GR Supra GT4 EVO"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "automatic",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Toyota Gazoo Racing factory-built GT4 homologated customer race car."
+    },
+    {
+      "id": "FRS-V-0222",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Mustang GT4",
+      "synonyms": [
+        "S550 Mustang GT4",
+        "S650 Mustang GT4",
+        "Multimatic Mustang GT4"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "sequential",
+        "rear_disc",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Ford Performance / Multimatic factory turnkey Coyote-powered GT4 customer race car."
+    },
+    {
+      "id": "FRS-V-0223",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "COPO Camaro",
+      "synonyms": [
+        "Camaro COPO",
+        "NHRA COPO Camaro"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "rwd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Factory non-VIN Chevrolet Performance NHRA Stock/Super Stock turnkey drag race car."
+    },
+    {
+      "id": "FRS-V-0224",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Elantra N TCR",
+      "synonyms": [
+        "Avante N TCR",
+        "Hyundai N TCR"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "sequential",
+        "rear_disc",
+        "eps",
+        "coil_spring",
+        "factory_race_car"
+      ],
+      "markets": [
+        "TRACK"
+      ],
+      "notes": "Hyundai Motorsport factory TCR touring car competing globally and in IMSA Michelin Pilot Challenge."
     }
   ]
 }

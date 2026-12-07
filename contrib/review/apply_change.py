@@ -218,6 +218,8 @@ def apply_one(ch, state, refs):
             new['generations'] = ch['generations']
         if ch.get('fitment_facets'):
             new['fitment_facets'] = list(ch['fitment_facets'])
+        if ch.get('markets'):
+            new['markets'] = list(ch['markets'])
         if ch.get('notes'):
             new['notes'] = clean(ch['notes'])
         V['vehicles'].append(new)

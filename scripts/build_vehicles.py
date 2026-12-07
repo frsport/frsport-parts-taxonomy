@@ -11,6 +11,7 @@ from site_content import layout
 
 VEHICLE_JS = r"""(() => {
   'use strict';
+  const kSel = document.getElementById('ymm-market');
   const ySel = document.getElementById('ymm-year');
   const mSel = document.getElementById('ymm-make');
   const dSel = document.getElementById('ymm-model');
@@ -31,6 +32,7 @@ VEHICLE_JS = r"""(() => {
     }
     return null;
   };
+  const matchesMarket = (v, mkt) => !mkt || (v.markets || []).includes(mkt);
 
   function el(tag, cls, text) {
     const node = document.createElement(tag);
@@ -45,7 +47,8 @@ VEHICLE_JS = r"""(() => {
     const link = el('a', '', `${selectedYear ? selectedYear + ' ' : ''}${v.make} ${v.name}`);
     link.href = `/v/${v.id}/`;
     title.append(link);
-    const meta = el('p', 'mut', `${v.id} · ${v.vehicle_type_label} · Years ${v.years[0]}–${v.years[v.years.length - 1]}`);
+    const mkts = v.markets && v.markets.length ? ` · ${v.markets.join('/')}` : '';
+    const meta = el('p', 'mut', `${v.id} · ${v.vehicle_type_label} · Years ${v.years[0]}–${v.years[v.years.length - 1]}${mkts}`);
     card.append(title, meta);
     if (matchNote) card.append(el('p', 'mut', matchNote));
     if (selectedYear && v.generations) {
@@ -64,7 +67,7 @@ VEHICLE_JS = r"""(() => {
     for (const tr of v.traits.slice(0, 8)) pills.append(el('span', 'pill', tr));
     card.append(pills);
     const foot = el('p');
-    const more = el('a', 'text-link', 'View applicable parts & NHTSA/Wikipedia refs →');
+    const more = el('a', 'text-link', 'View applicable parts & official crosswalks →');
     more.href = `/v/${v.id}/`;
     foot.append(more);
     card.append(foot);
@@ -72,19 +75,25 @@ VEHICLE_JS = r"""(() => {
   }
 
   function populateYears() {
+    const mkt = kSel ? kSel.value : '';
+    const prev = ySel.value;
     const years = new Set();
-    for (const v of DATA.vehicles) for (const y of v.years) years.add(y);
+    for (const v of DATA.vehicles) {
+      if (matchesMarket(v, mkt)) for (const y of v.years) years.add(y);
+    }
     const sorted = [...years].sort((a, b) => b - a);
     ySel.replaceChildren(new Option('All years', ''));
     for (const y of sorted) ySel.add(new Option(String(y), String(y)));
+    if (prev && years.has(Number(prev))) ySel.value = prev;
   }
 
   function populateMakes() {
+    const mkt = kSel ? kSel.value : '';
     const yr = ySel.value ? Number(ySel.value) : null;
     const prev = mSel.value;
     const makes = new Set();
     for (const v of DATA.vehicles) {
-      if (!yr || v.years.includes(yr)) makes.add(v.make);
+      if (matchesMarket(v, mkt) && (!yr || v.years.includes(yr))) makes.add(v.make);
     }
     mSel.replaceChildren(new Option('All makes', ''));
     for (const mk of [...makes].sort((a, b) => a.localeCompare(b))) mSel.add(new Option(mk, mk));
@@ -92,17 +101,19 @@ VEHICLE_JS = r"""(() => {
   }
 
   function populateModels() {
+    const mkt = kSel ? kSel.value : '';
     const yr = ySel.value ? Number(ySel.value) : null;
     const mk = mSel.value;
     const prev = dSel.value;
     dSel.replaceChildren(new Option('Choose model…', ''));
-    const models = DATA.vehicles.filter(v => (!yr || v.years.includes(yr)) && (!mk || v.make === mk))
+    const models = DATA.vehicles.filter(v => matchesMarket(v, mkt) && (!yr || v.years.includes(yr)) && (!mk || v.make === mk))
       .sort((a, b) => a.name.localeCompare(b.name));
     for (const v of models) dSel.add(new Option(mk ? v.name : `${v.make} ${v.name}`, v.id));
     if (models.some(v => v.id === prev)) dSel.value = prev;
   }
 
   function renderDropdownSelection() {
+    const mkt = kSel ? kSel.value : '';
     const yr = ySel.value ? Number(ySel.value) : null;
     const mk = mSel.value;
     const id = dSel.value;
@@ -112,12 +123,13 @@ VEHICLE_JS = r"""(() => {
       out.replaceChildren(renderCard(v, yr));
       return;
     }
-    const list = DATA.vehicles.filter(v => (!yr || v.years.includes(yr)) && (!mk || v.make === mk));
+    const list = DATA.vehicles.filter(v => matchesMarket(v, mkt) && (!yr || v.years.includes(yr)) && (!mk || v.make === mk));
     status.textContent = `${list.length} matching vehicle model${list.length === 1 ? '' : 's'}`;
     out.replaceChildren(...list.slice(0, 24).map(v => renderCard(v, yr)));
   }
 
   function runSearch() {
+    const mkt = kSel ? kSel.value : '';
     const raw = qInp.value.trim();
     if (!raw) { renderDropdownSelection(); return; }
     const tokens = norm(raw).split(' ').filter(Boolean);
@@ -131,6 +143,7 @@ VEHICLE_JS = r"""(() => {
     const phrase = rem.join(' ');
     const scored = [];
     for (const v of DATA.vehicles) {
+      if (!matchesMarket(v, mkt)) continue;
       if (year !== null && !v.years.includes(year)) continue;
       const makeTerms = [norm(v.make), ...(v.make_synonyms || []).map(norm)];
       const modelName = norm(v.name);
@@ -160,12 +173,13 @@ VEHICLE_JS = r"""(() => {
     scored.sort((a, b) => b.score - a.score || a.v.name.localeCompare(b.v.name));
     status.textContent = `${scored.length} match${scored.length === 1 ? '' : 'es'} for “${raw}”`;
     if (!scored.length) {
-      out.replaceChildren(el('p', 'mut', 'No matching vehicle found. Try a model name, synonym (like MX-5 or WRX STI), or chassis code (like S14 or GDB).'));
+      out.replaceChildren(el('p', 'mut', 'No matching vehicle found. Try a model name, synonym (like MX-5, WRX STI, GT3 Cup), or chassis code (like S14, GDB, JA11).'));
       return;
     }
     out.replaceChildren(...scored.slice(0, 24).map(x => renderCard(x.v, year, x.note)));
   }
 
+  if (kSel) kSel.addEventListener('change', () => { populateYears(); populateMakes(); populateModels(); qInp.value ? runSearch() : renderDropdownSelection(); });
   ySel.addEventListener('change', () => { qInp.value = ''; populateMakes(); populateModels(); renderDropdownSelection(); });
   mSel.addEventListener('change', () => { qInp.value = ''; populateModels(); renderDropdownSelection(); });
   dSel.addEventListener('change', () => { qInp.value = ''; renderDropdownSelection(); });
@@ -176,11 +190,14 @@ VEHICLE_JS = r"""(() => {
     .then(data => {
       DATA = data;
       for (const v of DATA.vehicles) byId.set(v.id, v);
+      const params = new URLSearchParams(location.search);
+      const mkt = params.get('market');
+      if (kSel && mkt && [...kSel.options].some(o => o.value === mkt)) kSel.value = mkt;
       populateYears();
       populateMakes();
       populateModels();
-      const q = new URLSearchParams(location.search).get('q');
-      const mk = new URLSearchParams(location.search).get('make');
+      const q = params.get('q');
+      const mk = params.get('make');
       if (mk && [...mSel.options].some(o => o.value === mk)) { mSel.value = mk; populateModels(); }
       if (q) { qInp.value = q; runSearch(); } else renderDropdownSelection();
     })
@@ -222,6 +239,8 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
     rules = (_load_json(data_dir / 'part-applicability.json') or {}).get('rules', [])
     edges = (_load_json(data_dir / 'vehicle-part-edges.json') or {}).get('edges', [])
     nhtsa = {r['frs_id']: r['spans'] for r in (_load_json(data_dir / 'crosswalks/nhtsa-vehicles.json') or {}).get('mappings', [])}
+    mlit = {r['frs_id']: r['spans'] for r in (_load_json(data_dir / 'crosswalks/mlit-vehicles.json') or {}).get('mappings', [])}
+    nrcan = {r['frs_id']: r['spans'] for r in (_load_json(data_dir / 'crosswalks/canada-nrcan-vehicles.json') or {}).get('mappings', [])}
     wiki = {r['frs_id']: r for r in (_load_json(data_dir / 'crosswalks/wikipedia-vehicles.json') or {}).get('mappings', [])}
     src_doc = (_load_json(data_dir / 'synonym-sources.json') or {}).get('sources', {})
 
@@ -259,6 +278,8 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
             'years': v['years'],
             'traits': v['traits'],
         }
+        if v.get('markets'):
+            item['markets'] = v['markets']
         if v.get('generations'):
             item['generations'] = v['generations']
         if v.get('fitment_facets'):
@@ -278,14 +299,24 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
         f'{VEH_STYLE}'
         '<div class="crumb"><a href="/">Home</a> › Vehicles</div>'
         '<h1>Vehicles (3-Level Year / Make / Model)</h1>'
-        '<p class="mut">Shop-friendly vehicle naming from NHTSA vPIC and Wikipedia. Pick a Year, Make, and Model—or type queries like '
-        '<code>05 sti</code>, <code>2001 mx5</code>, <code>s14</code>, or <code>2020 f-150</code>.</p>'
+        '<p class="mut">Shop-friendly vehicle naming across US (NHTSA vPIC), Japan / 25-year JDM imports (MLIT), Canada (NRCan), Mexico, EU/UK, and factory race cars. '
+        'Pick a Year, Make, and Model—or type queries like <code>05 sti</code>, <code>2001 mx5</code>, <code>s14</code>, <code>acty</code>, or <code>gt3 cup</code>.</p>'
         '<section class="ymm-panel" aria-label="Year Make Model finder">'
         '<div class="ymm-grid">'
+        '<div class="ymm-field"><label for="ymm-market">Market / Region</label><select id="ymm-market">'
+        '<option value="">All markets</option>'
+        '<option value="US">US — United States</option>'
+        '<option value="CA">CA — Canada</option>'
+        '<option value="MX">MX — Mexico</option>'
+        '<option value="JP">JP — Japan &amp; 25-yr JDM</option>'
+        '<option value="EU">EU — Europe</option>'
+        '<option value="UK">UK — United Kingdom</option>'
+        '<option value="TRACK">TRACK — Factory Race Cars</option>'
+        '</select></div>'
         '<div class="ymm-field"><label for="ymm-year">1. Year</label><select id="ymm-year"><option value="">Loading…</option></select></div>'
         '<div class="ymm-field"><label for="ymm-make">2. Make</label><select id="ymm-make"><option value="">All makes</option></select></div>'
         '<div class="ymm-field"><label for="ymm-model">3. Model</label><select id="ymm-model"><option value="">Choose model…</option></select></div>'
-        '<div class="ymm-field"><label for="ymm-query">Quick search</label><input id="ymm-query" type="search" placeholder="e.g. 05 sti, mx5, s14"></div>'
+        '<div class="ymm-field"><label for="ymm-query">Quick search</label><input id="ymm-query" type="search" placeholder="e.g. 05 sti, mx5, acty, gt3 cup"></div>'
         '</div>'
         '<p id="ymm-status" class="mut" role="status" aria-live="polite">Loading vehicles…</p>'
         '<div id="ymm-results" class="ymm-cards"></div>'
@@ -297,7 +328,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
     write('vehicles/index.html', layout(
         'Vehicles | FR SPORT Parts Taxonomy',
         veh_home,
-        'Browse 3-level Year, Make, and Model vehicles with colloquial names, chassis codes, and NHTSA/Wikipedia crosswalks.',
+        'Browse 3-level Year, Make, and Model vehicles with colloquial names, chassis codes, and NHTSA/MLIT/NRCan/Wikipedia crosswalks.',
         version=version, active='vehicles', main_class='w record-page', browse_url='/explorer/',
     ))
 
@@ -329,6 +360,21 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
                 f'Model <code>{sp["nhtsa_model_id"]}</code> ({escape(sp["nhtsa_model_name"])})<br>'
                 f'<span class="mut">Trims: {escape(", ".join(sp["official_trims"]))}</span></td></tr>'
             )
+        for sp in mlit.get(vid, []):
+            yrs_label = f'{sp["years"][0]}–{sp["years"][1]}' if sp.get('years') else 'Official'
+            kata = ', '.join(f'<code>{escape(k)}</code>' for k in sp.get('kata_shiki', [])[:8])
+            engs = f' · Engines: {escape(", ".join(sp["engines"]))}' if sp.get('engines') else ''
+            prov_rows.append(
+                f'<tr><td>MLIT Japan (PDL 1.0)</td><td>{yrs_label}</td>'
+                f'<td><code>{escape(sp["mlit_make_name"])}</code> · <code>{escape(sp["mlit_model_name"])}</code>'
+                + (f'<br><span class="mut">Katashiki: {kata}{engs}</span>' if kata or engs else '')
+                + '</td></tr>'
+            )
+        for sp in nrcan.get(vid, []):
+            prov_rows.append(
+                f'<tr><td>Canada NRCan (OGL-CA)</td><td>{sp["years"][0]}–{sp["years"][1]}</td>'
+                f'<td>{escape(sp["nrcan_make"])} · Models: {escape(", ".join(sp["nrcan_models"]))}</td></tr>'
+            )
         if vid in wiki:
             w = wiki[vid]
             prov_rows.append(
@@ -359,8 +405,10 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
             ('Also searched as', ''.join(f'<span class="pill">{escape(s)}</span>' for s in v['synonyms']) or '<span class="mut">None</span>'),
             ('Vehicle type', escape(vt_labels.get(v['vehicle_type'], v['vehicle_type']))),
             ('Model years', f'{v["years"][0]}–{v["years"][-1]} ({len(v["years"])} model years)'),
-            ('Mechanical traits', ''.join(f'<span class="pill">{escape(t)}</span>' for t in eff_traits)),
         ]
+        if v.get('markets'):
+            rows.append(('Markets', ''.join(f'<span class="pill">{escape(m)}</span>' for m in v['markets'])))
+        rows.append(('Mechanical traits', ''.join(f'<span class="pill">{escape(t)}</span>' for t in eff_traits)))
         if v.get('fitment_facets'):
             rows.append(('Conditional facets', ''.join(f'<span class="pill">{escape(f)}</span>' for f in v['fitment_facets'])))
 

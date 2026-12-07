@@ -55,9 +55,12 @@ Year (e.g. 2005)  ──▶  Make (FRS-B-####, e.g. Subaru)  ──▶  Model (F
    - `F-150` and `Silverado` remain single Model entries per year (aside from distinct performance models like `F-150 Raptor`).
    - Optional `fitment_facets` on the model (`["bed_length", "cab_style"]`) tell storefront filters which clarifiers *can* matter when a selected part requires them.
 
-### Official Vehicle Crosswalks
-- **`data/crosswalks/nhtsa-vehicles.json`**: Maps each `FRS-V-####` by year span to NHTSA vPIC `make_id`, `make_name`, `model_id`, `model_name`, and `official_trims`. Handles upstream shifts automatically (for example, NHTSA places `WRX STI` under `Impreza` in 2004–2014 and under `WRX` in 2015–2021, while FR SPORT keeps `STI` continuous).
-- **`data/crosswalks/wikipedia-vehicles.json`**: Stores Wikipedia `title`, `url`, `pageid`, `revid`, and `CC BY-SA 4.0` attribution for non-US / JDM vehicles missing from NHTSA vPIC (such as `Nissan Silvia` S13/S14/S15), pre-1981 models, and enthusiast chassis codes.
+### Markets & Official Vehicle Crosswalks
+- **`markets` tag on `vehicles.json`**: Optional array of market/class codes (`US`, `CA`, `MX`, `JP`, `EU`, `UK`, `TRACK`) so 25-year JDM imports (`JP`), Canada/Mexico models (`CA`, `MX`), European/UK platforms (`EU`, `UK`), and factory race cars (`TRACK`) stay searchable cleanly without polluting everyday domestic YMM pickers.
+- **`data/crosswalks/nhtsa-vehicles.json`**: Maps each US `FRS-V-####` by year span to NHTSA vPIC `make_id`, `make_name`, `model_id`, `model_name`, and `official_trims`. Handles upstream shifts automatically (for example, NHTSA places `WRX STI` under `Impreza` in 2004–2014 and under `WRX` in 2015–2021, while FR SPORT keeps `STI` continuous).
+- **`data/crosswalks/mlit-vehicles.json`**: Maps Japanese-market and 25-year-importable models back to official **MLIT Japan (国土交通省)** type-designation sheets (`車名`, `通称名`, `型式` katashiki, and `原動機` engines under PDL 1.0).
+- **`data/crosswalks/canada-nrcan-vehicles.json`**: Maps Canada-market models back to **Natural Resources Canada (NRCan)** Fuel Consumption Ratings model records under the Open Government Licence - Canada.
+- **`data/crosswalks/wikipedia-vehicles.json`**: Stores Wikipedia `title`, `url`, `pageid`, `revid`, and `CC BY-SA 4.0` attribution for non-US / JDM / European / Mexican vehicles, factory race cars, pre-1981 classics, and enthusiast chassis codes.
 
 ---
 

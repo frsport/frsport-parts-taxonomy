@@ -39,8 +39,14 @@ def load_graph(data_dir=ROOT / 'data'):
     term_attrs = {r['term_id']: r['attribute_ids'] for r in json.loads((data_dir / 'term-attributes.json').read_text(encoding='utf-8'))['terms']}
     rules = json.loads((data_dir / 'part-applicability.json').read_text(encoding='utf-8'))['rules']
     edges = json.loads((data_dir / 'vehicle-part-edges.json').read_text(encoding='utf-8'))['edges']
-    nhtsa = {r['frs_id']: r['spans'] for r in json.loads((data_dir / 'crosswalks/nhtsa-vehicles.json').read_text(encoding='utf-8'))['mappings']}
-    wiki = {r['frs_id']: r for r in json.loads((data_dir / 'crosswalks/wikipedia-vehicles.json').read_text(encoding='utf-8'))['mappings']}
+    nhtsa_p = data_dir / 'crosswalks/nhtsa-vehicles.json'
+    nhtsa = {r['frs_id']: r['spans'] for r in json.loads(nhtsa_p.read_text(encoding='utf-8'))['mappings']} if nhtsa_p.is_file() else {}
+    wiki_p = data_dir / 'crosswalks/wikipedia-vehicles.json'
+    wiki = {r['frs_id']: r for r in json.loads(wiki_p.read_text(encoding='utf-8'))['mappings']} if wiki_p.is_file() else {}
+    mlit_p = data_dir / 'crosswalks/mlit-vehicles.json'
+    mlit = {r['frs_id']: r['spans'] for r in json.loads(mlit_p.read_text(encoding='utf-8'))['mappings']} if mlit_p.is_file() else {}
+    nrcan_p = data_dir / 'crosswalks/canada-nrcan-vehicles.json'
+    nrcan = {r['frs_id']: r['spans'] for r in json.loads(nrcan_p.read_text(encoding='utf-8'))['mappings']} if nrcan_p.is_file() else {}
     return {
         'terms': terms,
         'brands': brands,
@@ -53,6 +59,8 @@ def load_graph(data_dir=ROOT / 'data'):
         'edges': edges,
         'nhtsa': nhtsa,
         'wiki': wiki,
+        'mlit': mlit,
+        'nrcan': nrcan,
     }
 
 
@@ -138,7 +146,7 @@ def evaluate_parts(graph, vehicle, year):
     return included, excluded, sorted(traits), gen_codes
 
 
-def resolve_ymm(graph, query):
+def resolve_ymm(graph, query, market=None):
     tokens = _norm(query).split()
     year = None
     rem_tokens = []
@@ -157,6 +165,8 @@ def resolve_ymm(graph, query):
     phrase = ' '.join(rem_tokens)
     results = []
     for v in graph['vehicles']:
+        if market and market not in (v.get('markets') or []):
+            continue
         if year is not None and year not in v['years']:
             continue
         make = graph['brands_by_id'][v['make']['id']]
@@ -205,6 +215,7 @@ def main():
     sub = p.add_subparsers(dest='cmd', required=True)
     p_ymm = sub.add_parser('ymm', help='Resolve a Year/Make/Model query and inspect applicable parts.')
     p_ymm.add_argument('query')
+    p_ymm.add_argument('--market', help='Optional market filter (US, CA, MX, JP, EU, UK, TRACK)')
     p_brand = sub.add_parser('brand', help='Resolve a canonical brand.')
     p_brand.add_argument('query')
     p_part = sub.add_parser('part', help='Inspect a part term, its metafields, and applicability rules.')
@@ -213,13 +224,15 @@ def main():
 
     graph = load_graph()
     if args.cmd == 'ymm':
-        year, hits = resolve_ymm(graph, args.query)
+        year, hits = resolve_ymm(graph, args.query, market=args.market)
         if not hits:
             print(f'No vehicle match for {args.query!r}')
             return
         top = hits[0]
         inc, exc, traits, gens = evaluate_parts(graph, top, year)
         print(f'Match: {year or "All years"} {top["make"]["name"]} {top["name"]} ({top["id"]})')
+        if top.get('markets'):
+            print('Markets:', ', '.join(top['markets']))
         if gens:
             print('Generation:', ', '.join(gens))
         print('Synonyms:', ', '.join(top['synonyms']))
@@ -230,6 +243,13 @@ def main():
             spans = [s for s in graph['nhtsa'][top['id']] if year is None or s['years'][0] <= year <= s['years'][1]]
             for s in spans:
                 print(f'NHTSA ref: Make {s["nhtsa_make_id"]} ({s["nhtsa_make_name"]}) / Model {s["nhtsa_model_id"]} ({s["nhtsa_model_name"]}) trims={s["official_trims"]}')
+        if top['id'] in graph['mlit']:
+            for s in graph['mlit'][top['id']]:
+                print(f'MLIT Japan ref: {s["mlit_make_name"]} {s["mlit_model_name"]} katashiki={s["kata_shiki"][:6]}')
+        if top['id'] in graph['nrcan']:
+            spans = [s for s in graph['nrcan'][top['id']] if year is None or s['years'][0] <= year <= s['years'][1]]
+            for s in spans:
+                print(f'Canada NRCan ref: {s["nrcan_make"]} {s["nrcan_models"]} ({s["years"][0]}-{s["years"][1]})')
         if top['id'] in graph['wiki']:
             w = graph['wiki'][top['id']]
             print(f'Wikipedia ref: {w["url"]} (revid {w["revid"]})')

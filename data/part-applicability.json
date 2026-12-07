@@ -292,6 +292,37 @@
       "term_id": "FRS-T-4334",
       "term_name": "Trailer Hitch",
       "requires_any": ["light_truck", "hd_truck"]
+    },
+    {
+      "term_id": "FRS-T-0147",
+      "term_name": "Roll Cage",
+      "requires_all": ["factory_race_car"]
+    },
+    {
+      "term_id": "FRS-T-0148",
+      "term_name": "Racing Harness",
+      "requires_all": ["factory_race_car"]
+    },
+    {
+      "term_id": "FRS-T-0145",
+      "term_name": "Racing Bucket Seat",
+      "requires_all": ["factory_race_car"]
+    },
+    {
+      "term_id": "FRS-T-5729",
+      "term_name": "Engine Kill Switch",
+      "requires_all": ["factory_race_car"]
+    },
+    {
+      "term_id": "FRS-T-2409",
+      "term_name": "Tow Straps",
+      "requires_all": ["factory_race_car"]
+    },
+    {
+      "term_id": "FRS-T-10998",
+      "term_name": "Passenger Dash Airbags",
+      "requires_any": ["car", "light_truck"],
+      "excludes": ["factory_race_car"]
     }
   ]
 }

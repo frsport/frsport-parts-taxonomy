@@ -1,0 +1,1011 @@
+{
+  "name": "MLIT Japan Vehicle Crosswalk",
+  "version": "2026.12.07-proto",
+  "source": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT Japan)",
+  "source_url": "https://www.mlit.go.jp/jidosha/jidosha_fr10_000013.html",
+  "license": "Public Data License 1.0 (PDL 1.0)",
+  "mappings": [
+    {
+      "frs_id": "FRS-V-0001",
+      "spans": [
+        {
+          "mlit_make_name": "スバル",
+          "mlit_model_name": "インプレッサ",
+          "kata_shiki": [
+            "5AA-GUD",
+            "5AA-GUE",
+            "3BA-GU6",
+            "3BA-GU7",
+            "5AA-GTE",
+            "3BA-GK2",
+            "3BA-GT2",
+            "3BA-GK3",
+            "3BA-GT3",
+            "3BA-GK6",
+            "3BA-GT6",
+            "3BA-GK7",
+            "3BA-GT7"
+          ],
+          "years": [
+            2017,
+            2026
+          ],
+          "engines": [
+            "FB20(内燃機関) MA1(電動機)",
+            "FB20",
+            "FB16"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0002",
+      "spans": [
+        {
+          "mlit_make_name": "スバル",
+          "mlit_model_name": "WRX",
+          "kata_shiki": [
+            "5BA-VBH",
+            "3BA-VAG"
+          ],
+          "years": [
+            2014,
+            2026
+          ],
+          "engines": [
+            "FA24",
+            "FA20"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0004",
+      "spans": [
+        {
+          "mlit_make_name": "マツダ",
+          "mlit_model_name": "ロードスター",
+          "kata_shiki": [
+            "5BA-ND5RC",
+            "5BA-NDERC"
+          ],
+          "years": [
+            2016,
+            2026
+          ],
+          "engines": [
+            "P5",
+            "PE"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0012",
+      "spans": [
+        {
+          "mlit_make_name": "フォルクスワーゲン",
+          "mlit_model_name": "Golf GTI 2.0 / 180kW (DSG)",
+          "kata_shiki": [
+            "3BA-CDDNP"
+          ],
+          "years": [
+            2022,
+            2026
+          ],
+          "engines": [
+            "DNP"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0014",
+      "spans": [
+        {
+          "mlit_make_name": "スバル",
+          "mlit_model_name": "BRZ",
+          "kata_shiki": [
+            "3BA-ZD8",
+            "4BA-ZC6"
+          ],
+          "years": [
+            2013,
+            2026
+          ],
+          "engines": [
+            "FA24",
+            "FA20"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0015",
+      "spans": [
+        {
+          "mlit_make_name": "スバル",
+          "mlit_model_name": "クロストレック",
+          "kata_shiki": [
+            "5AA-GUD",
+            "5AA-GUE",
+            "5AA-GUF"
+          ],
+          "years": [
+            2018,
+            2026
+          ],
+          "engines": [
+            "FB20(内燃機関) MA1(電動機)",
+            "FB25(内燃機関) MC2(電動機)"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0016",
+      "spans": [
+        {
+          "mlit_make_name": "スバル",
+          "mlit_model_name": "フォレスター",
+          "kata_shiki": [
+            "5AA-SKE",
+            "4BA-SK5",
+            "3BA-SL5",
+            "5AA-SLG",
+            "5BA-SK9"
+          ],
+          "years": [
+            2019,
+            2026
+          ],
+          "engines": [
+            "FB20(内燃機関) MA1(電動機)",
+            "CB18",
+            "FB25(内燃機関) MC2(電動機)",
+            "FB25"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0018",
+      "spans": [
+        {
+          "mlit_make_name": "スバル",
+          "mlit_model_name": "レガシィ",
+          "kata_shiki": [
+            "4BA-BT5",
+            "5BA-M900F",
+            "5BA-M910F",
+            "5BA-A201F",
+            "4BA-BS9"
+          ],
+          "years": [
+            2020,
+            2025
+          ],
+          "engines": [
+            "CB18",
+            "1KR",
+            "WA",
+            "FB25"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0022",
+      "spans": [
+        {
+          "mlit_make_name": "マツダ",
+          "mlit_model_name": "MAZDA 3",
+          "kata_shiki": [
+            "5AA-BPEK3R",
+            "5AA-BPFJ3R",
+            "5AA-BPLK3R",
+            "6BA-BP5R",
+            "3DA-BP8R"
+          ],
+          "years": [
+            2019,
+            2026
+          ],
+          "engines": [
+            "HF-MK",
+            "PE-MJ",
+            "PY-MK",
+            "P5",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0024",
+      "spans": [
+        {
+          "mlit_make_name": "マツダ",
+          "mlit_model_name": "MAZDA CX-5",
+          "kata_shiki": [
+            "5AA-KMYSDP",
+            "3DA-KF2P",
+            "6BA-KFEP",
+            "6BA-KF5P"
+          ],
+          "years": [
+            2017,
+            2026
+          ],
+          "engines": [
+            "PY-MK",
+            "SH",
+            "PE",
+            "PY"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0027",
+      "spans": [
+        {
+          "mlit_make_name": "ニッサン",
+          "mlit_model_name": "GT-R",
+          "kata_shiki": [
+            "4BA-R35"
+          ],
+          "years": [
+            2009,
+            2024
+          ],
+          "engines": [
+            "VR38"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0031",
+      "spans": [
+        {
+          "mlit_make_name": "ニッサン",
+          "mlit_model_name": "フェアレディZ",
+          "kata_shiki": [
+            "5BA-RZ34",
+            "3BA-RZ34"
+          ],
+          "years": [
+            2023,
+            2026
+          ],
+          "engines": [
+            "VR30"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0040",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "カローラ",
+          "kata_shiki": [
+            "6AA-ZWE219",
+            "6AA-ZWE215",
+            "5BA-MZEA17"
+          ],
+          "years": [
+            2020,
+            2026
+          ],
+          "engines": [
+            "2ZR (内燃機関) 1VM (電動機)",
+            "2ZR (内燃機関) 1VM (電動機) 1WM (電動機)",
+            "M15A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0041",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "GRカローラ",
+          "kata_shiki": [
+            "4BA-GZEA14H",
+            "3BA-ZN8"
+          ],
+          "years": [
+            2023,
+            2026
+          ],
+          "engines": [
+            "G16E",
+            "FA24"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0048",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "カムリ",
+          "kata_shiki": [
+            "6AA-AXVH70",
+            "6AA-AXVH75"
+          ],
+          "years": [
+            2018,
+            2024
+          ],
+          "engines": [
+            "A25A (内燃機関) 3NM (電動機)",
+            "A25A (内燃機関) 3NM (電動機) 1MM (電動機)"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0052",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "RAV4",
+          "kata_shiki": [
+            "6AA-AXAN62",
+            "6AA-AXAN64",
+            "6AA-AXAH54",
+            "6BA-MXAA54",
+            "6AA-AXAH52",
+            "6BA-MXAA52"
+          ],
+          "years": [
+            2019,
+            2026
+          ],
+          "engines": [
+            "A25A (内燃機関) 1VM (電動機)",
+            "A25A (内燃機関) 1VM (電動機) 4NM (電動機)",
+            "A25A (内燃機関) 3NM (電動機) 4NM (電動機)",
+            "M20A",
+            "A25A (内燃機関) 3NM (電動機)"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0053",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "プリウス",
+          "kata_shiki": [
+            "6AA-ZVW60",
+            "6AA-MXWH60",
+            "6AA-ZVW65",
+            "6AA-MXWH65"
+          ],
+          "years": [
+            2023,
+            2026
+          ],
+          "engines": [
+            "2ZR (内燃機関) 1VM (電動機)",
+            "M20A (内燃機関) 1VM (電動機)",
+            "2ZR (内燃機関) 1VM (電動機) 1WM (電動機)",
+            "M20A (内燃機関) 1VM (電動機) 1WM (電動機)"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0058",
+      "spans": [
+        {
+          "mlit_make_name": "ホンダ",
+          "mlit_model_name": "シビック",
+          "kata_shiki": [
+            "5BA-FL1",
+            "6AA-FL4",
+            "6BA-FL5",
+            "6BA-FL1"
+          ],
+          "years": [
+            2022,
+            2026
+          ],
+          "engines": [
+            "L15C",
+            "LFC(内燃機関) -H4(電動機)",
+            "K20C"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0060",
+      "spans": [
+        {
+          "mlit_make_name": "ホンダ",
+          "mlit_model_name": "シビック",
+          "kata_shiki": [
+            "5BA-FL1",
+            "6AA-FL4",
+            "6BA-FL5",
+            "6BA-FL1"
+          ],
+          "years": [
+            2023,
+            2026
+          ],
+          "engines": [
+            "L15C",
+            "LFC(内燃機関) -H4(電動機)",
+            "K20C"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0065",
+      "spans": [
+        {
+          "mlit_make_name": "ホンダ",
+          "mlit_model_name": "ACCORD",
+          "kata_shiki": [
+            "6AA-CY2"
+          ],
+          "years": [
+            2023,
+            2026
+          ],
+          "engines": [
+            "LFD(内燃機関) -H6(電動機)"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0066",
+      "spans": [
+        {
+          "mlit_make_name": "ホンダ",
+          "mlit_model_name": "フィット",
+          "kata_shiki": [
+            "6AA-GR3",
+            "6AA-GR6",
+            "6AA-GR4",
+            "6AA-GR8",
+            "5BA-GS4",
+            "5BA-GS6",
+            "5BA-GS5",
+            "5BA-GS7"
+          ],
+          "years": [
+            2015,
+            2020
+          ],
+          "engines": [
+            "LEB(内燃機関) -H5(電動機)",
+            "L15Z"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0080",
+      "spans": [
+        {
+          "mlit_make_name": "レクサス",
+          "mlit_model_name": "IS350",
+          "kata_shiki": [
+            "3BA-GSE31"
+          ],
+          "years": [
+            2014,
+            2026
+          ],
+          "engines": [
+            "2GR"
+          ]
+        },
+        {
+          "mlit_make_name": "レクサス",
+          "mlit_model_name": "IS500",
+          "kata_shiki": [
+            "5BA-USE30"
+          ],
+          "years": [
+            2022,
+            2026
+          ],
+          "engines": [
+            "2UR"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0083",
+      "spans": [
+        {
+          "mlit_make_name": "レクサス",
+          "mlit_model_name": "RC350",
+          "kata_shiki": [
+            "3BA-GSC10"
+          ],
+          "years": [
+            2015,
+            2026
+          ],
+          "engines": [
+            "2GR"
+          ]
+        },
+        {
+          "mlit_make_name": "レクサス",
+          "mlit_model_name": "RC F",
+          "kata_shiki": [
+            "5BA-USC10"
+          ],
+          "years": [
+            2015,
+            2026
+          ],
+          "engines": [
+            "2UR"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0086",
+      "spans": [
+        {
+          "mlit_make_name": "ニッサン",
+          "mlit_model_name": "スカイライン",
+          "kata_shiki": [
+            "5BA-RV37",
+            "5AA-HV37",
+            "5AA-HNV37"
+          ],
+          "years": [
+            2014,
+            2024
+          ],
+          "engines": [
+            "VR30",
+            "VQ35-HM34"
+          ],
+          "notes": "Sold in Japan as Nissan Skyline (V37)."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0127",
+      "spans": [
+        {
+          "mlit_make_name": "BMW",
+          "mlit_model_name": "BMW M3",
+          "kata_shiki": [
+            "3BA-32AY30"
+          ],
+          "years": [
+            2021,
+            2026
+          ],
+          "engines": [
+            "S58B30A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0128",
+      "spans": [
+        {
+          "mlit_make_name": "BMW",
+          "mlit_model_name": "BMW M2",
+          "kata_shiki": [
+            "3BA-12DM30"
+          ],
+          "years": [
+            2019,
+            2026
+          ],
+          "engines": [
+            "S58B30A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0129",
+      "spans": [
+        {
+          "mlit_make_name": "BMW",
+          "mlit_model_name": "BMW M4 クーペ",
+          "kata_shiki": [
+            "3BA-52AZ30"
+          ],
+          "years": [
+            2021,
+            2026
+          ],
+          "engines": [
+            "S58B30A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0133",
+      "spans": [
+        {
+          "mlit_make_name": "BMW",
+          "mlit_model_name": "BMW Z4 M40i",
+          "kata_shiki": [
+            "3BA-HF30",
+            "3BA-HF30T"
+          ],
+          "years": [
+            2019,
+            2026
+          ],
+          "engines": [
+            "B58B30C",
+            "B58B30B"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0146",
+      "spans": [
+        {
+          "mlit_make_name": "MINI",
+          "mlit_model_name": "MINI Cooper",
+          "kata_shiki": [
+            "3BA-XR15MW"
+          ],
+          "years": [
+            2020,
+            2026
+          ],
+          "engines": [
+            "B38A15A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0160",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "GR ヤリス",
+          "kata_shiki": [
+            "4BA-GXPA16",
+            "5BA-MXPA12",
+            "4BA-ZN6"
+          ],
+          "years": [
+            2020,
+            2026
+          ],
+          "engines": [
+            "G16E",
+            "M15A",
+            "FA20"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0164",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "ハイエース",
+          "kata_shiki": [
+            "3BA-TRH214W",
+            "3BA-TRH224W",
+            "3BA-TRH219W",
+            "3BA-TRH229W",
+            "3BF-TRH223B",
+            "3BF-TRH228B",
+            "3DF-GDH223B",
+            "3BF-TRH200V",
+            "3BF-TRH200K",
+            "3BF-TRH211K",
+            "3BF-TRH221K",
+            "3BF-TRH216K",
+            "3BF-TRH226K",
+            "3BF-TRY230",
+            "3DF-GDH201V",
+            "3DF-GDH201K"
+          ],
+          "years": [
+            2004,
+            2026
+          ],
+          "engines": [
+            "2TR",
+            "1GD",
+            "1TR"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0166",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "ランドクルーザー",
+          "kata_shiki": [
+            "5AA-VJH300W",
+            "3BA-VJA300W",
+            "3BA-TRJ250W",
+            "3DA-GDJ250W",
+            "3DA-GDJ76W",
+            "3DA-FJA300W"
+          ],
+          "years": [
+            2021,
+            2026
+          ],
+          "engines": [
+            "V35A (内燃機関) 1TM (電動機)",
+            "V35A",
+            "2TR",
+            "1GD",
+            "F33A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0167",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "センチュリー",
+          "kata_shiki": [
+            "6AA-UWG60"
+          ],
+          "years": [
+            2018,
+            2026
+          ],
+          "engines": [
+            "2UR (内燃機関) 1KM (電動機)"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0175",
+      "spans": [
+        {
+          "mlit_make_name": "スズキ",
+          "mlit_model_name": "ジムニー",
+          "kata_shiki": [
+            "3BA-JB74W",
+            "3BA-JC74W",
+            "6AA-ZWR90C",
+            "6AA-ZWR95C",
+            "3BA-JB64W",
+            "6BA-MZRA90C",
+            "6BA-MZRA95C"
+          ],
+          "years": [
+            1998,
+            2026
+          ],
+          "engines": [
+            "K15B",
+            "2ZR -1VM",
+            "2ZR -1VM-1WM",
+            "R06A",
+            "M20A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0176",
+      "spans": [
+        {
+          "mlit_make_name": "スズキ",
+          "mlit_model_name": "キャリイ",
+          "kata_shiki": [
+            "3BD-DA16T"
+          ],
+          "years": [
+            2013,
+            2026
+          ],
+          "engines": [
+            "R06A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0177",
+      "spans": [
+        {
+          "mlit_make_name": "スズキ",
+          "mlit_model_name": "アルト",
+          "kata_shiki": [
+            "5AA-HA97S",
+            "3BA-HA37S"
+          ],
+          "years": [
+            2014,
+            2021
+          ],
+          "engines": [
+            "R06D -WA04C",
+            "R06A"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0182",
+      "spans": [
+        {
+          "mlit_make_name": "三菱",
+          "mlit_model_name": "デリカ",
+          "kata_shiki": [
+            "3DA-CV1W"
+          ],
+          "years": [
+            2019,
+            2026
+          ],
+          "engines": [
+            "4N14"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0183",
+      "spans": [
+        {
+          "mlit_make_name": "ダイハツ",
+          "mlit_model_name": "コペン",
+          "kata_shiki": [
+            "3BA-LA400K"
+          ],
+          "years": [
+            2014,
+            2026
+          ],
+          "engines": [
+            "KF"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0184",
+      "spans": [
+        {
+          "mlit_make_name": "ダイハツ",
+          "mlit_model_name": "ハイゼット トラック",
+          "kata_shiki": [
+            "3BD-S500P",
+            "3BD-S510P"
+          ],
+          "years": [
+            2014,
+            2026
+          ],
+          "engines": [
+            "KF"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0192",
+      "spans": [
+        {
+          "mlit_make_name": "スズキ",
+          "mlit_model_name": "スイフト",
+          "kata_shiki": [
+            "5AA-ZCEDS",
+            "5AA-ZDEDS",
+            "5BA-ZCDDS",
+            "5BA-ZDDDS",
+            "4BA-ZC33S",
+            "5AA-ZC43S",
+            "5AA-ZC53S",
+            "5AA-ZD53S",
+            "5BA-ZC83S",
+            "5BA-ZD83S",
+            "4BA-ZC83S"
+          ],
+          "years": [
+            2004,
+            2026
+          ],
+          "engines": [
+            "Z12E -WA06D",
+            "Z12E",
+            "K14C",
+            "K12C -PB05A",
+            "K12C -WA05A",
+            "K12C"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0203",
+      "spans": [
+        {
+          "mlit_make_name": "ランドローバー",
+          "mlit_model_name": "ディフェンダー110 (エアサスペンション)",
+          "kata_shiki": [
+            "3BA-LE72XAA",
+            "3CA-LE72WAB"
+          ],
+          "years": [
+            2020,
+            2026
+          ],
+          "engines": [
+            "PT204",
+            "DT306 (内燃機関) 29684 (電動機)"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0214",
+      "spans": [
+        {
+          "mlit_make_name": "フィアット",
+          "mlit_model_name": "500, 500C",
+          "kata_shiki": [
+            "3BA-31209"
+          ],
+          "years": [
+            2016,
+            2024
+          ],
+          "engines": [
+            "312A2"
+          ]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0215",
+      "spans": [
+        {
+          "mlit_make_name": "アルファロメオ",
+          "mlit_model_name": "ジュリア",
+          "kata_shiki": [
+            "3BA-95220",
+            "3DA-95222"
+          ],
+          "years": [
+            2017,
+            2026
+          ]
+        }
+      ]
+    }
+  ]
+}
