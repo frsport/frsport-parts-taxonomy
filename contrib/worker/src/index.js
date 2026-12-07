@@ -180,8 +180,8 @@ async function handle(request, env) {
     const type = String(body.type || '');
     if (!TYPES.includes(type)) return json({ error: 'Pick a type.' }, 400);
     const termId = cleanText(body.term_id, 20).toUpperCase();
-    if (termId && !/^FRS-[TCVBA]-\d{4,}$/.test(termId)) return json({ error: 'Target id looks like FRS-T-0001, FRS-V-0001, or FRS-B-0001 (or leave empty for new).' }, 400);
-    if (!['new_term', 'vehicle', 'brand', 'combined', 'other'].includes(type) && !termId) return json({ error: 'This type needs an existing target id.' }, 400);
+    if (termId && !/^FRS-[TCVBA]-\d{4,}$/.test(termId)) return json({ error: 'Target id looks like FRS-T-0001, FRS-V-0001, FRS-B-0001, or FRS-A-0001 (or leave empty for new).' }, 400);
+    if (!['new_term', 'vehicle', 'brand', 'attribute', 'combined', 'other'].includes(type) && !termId) return json({ error: 'This type needs an existing target id.' }, 400);
     if (type === 'missing_term' && !termId) return json({ error: 'Pick the closest existing term, then send the name you need.' }, 400);
     let proposal = cleanText(body.proposal, 2000);
     if (type === 'missing_term') {

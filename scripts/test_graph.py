@@ -347,6 +347,31 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertIn('href="/vehicles/"', home_html)
         self.assertIn('href="/brands/"', home_html)
 
+        # Multi-powertrain trucks/cars (F-150 gas+diesel, Charger gas+ev, Cooper gas+ev) keep ICE parts;
+        # pure EVs (Model 3) and pure rotaries (RX-7) exclude them cleanly.
+        for vid, yr in (('FRS-V-0009', 2020), ('FRS-V-0111', 2018), ('FRS-V-0146', 2006)):
+            inc, _, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id'][vid], year=yr)
+            inc_ids = {p['term_id'] for p in inc}
+            self.assertIn('FRS-T-0066', inc_ids, f'{vid} should include Pistons')
+            self.assertIn('FRS-T-0157', inc_ids, f'{vid} should include Spark Plug Wires')
+        m3_inc, _, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id']['FRS-V-0013'], year=2022)
+        m3_ids = {p['term_id'] for p in m3_inc}
+        self.assertNotIn('FRS-T-0066', m3_ids)
+        self.assertNotIn('FRS-T-0157', m3_ids)
+        rx7_inc, _, _, _ = evaluate_parts(self.graph, self.graph['vehicles_by_id']['FRS-V-0006'], year=1993)
+        rx7_ids = {p['term_id'] for p in rx7_inc}
+        self.assertNotIn('FRS-T-0066', rx7_ids)
+        self.assertNotIn('FRS-T-0068', rx7_ids)
+
+        # /releases/ exposes download links for every graph JSON artifact
+        from content_pages import release_downloads
+        graph_files = ('terms.json', 'categories.json', 'vehicles.json', 'brands.json', 'attributes.json',
+                       'term-attributes.json', 'part-applicability.json', 'vehicle-part-edges.json')
+        ctx['download_bytes'] = {name: (data_dir / name).stat().st_size for name in graph_files}
+        dl_html = release_downloads(ctx)
+        for name in graph_files:
+            self.assertIn(f'/data/{name}', dl_html)
+
 
 if __name__ == '__main__':
     unittest.main()

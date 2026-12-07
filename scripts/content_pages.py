@@ -62,6 +62,9 @@ def release_downloads(context):
         ("vehicles.json", "3-level vehicles"),
         ("brands.json", "Canonical brands"),
         ("attributes.json", "Product attributes"),
+        ("term-attributes.json", "Term attribute bindings"),
+        ("part-applicability.json", "Part applicability rules"),
+        ("vehicle-part-edges.json", "Vehicle-part overrides"),
     )
     for filename, label in files:
         if filename not in context["download_bytes"]:
@@ -230,7 +233,7 @@ def content_pages(context):
             <h2>Data release {release}</h2>
             <p>This build contains <strong>{terms:,} part terms</strong> in
             {context['categories']:,} categories and {context['subcategories']:,} subcategories,
-            with {context['synonyms']:,} synonyms across the terms.</p>
+            with {context['synonyms']:,} synonyms across the terms{f", plus <strong>{context['vehicles']:,} vehicles</strong>, <strong>{context['brands']:,} canonical brands</strong>, and <strong>{context['attributes']:,} product metafields</strong>" if context.get('vehicles') else ""}.</p>
             <ul>
               <li><strong>Shopify</strong> has a category mapping for {context['shopify']:,} of {terms:,} terms.</li>
               <li><strong>Google Shopping</strong> has a category mapping for {context['google']:,} of {terms:,} terms.</li>
@@ -239,8 +242,7 @@ def content_pages(context):
             and Google taxonomy version {escape(context["google_version"])}.
             <a href="https://github.com/Shopify/product-taxonomy">Browse Shopify’s taxonomy and crosswalks</a>.</p>
             <h2 id="downloads">Download the data</h2>
-            <p>Save both files from release {release}. The term records hold part names,
-            synonyms and channel mappings. The category tree lists each subcategory and its parent.</p>
+            <p>Save the release files below. Term records hold part names, synonyms and channel mappings; the category tree lists browse levels; vehicle, brand, attribute and rule files connect the rest of the commerce graph.</p>
             {release_downloads(context)}
             <p>Keep the <a href="/data/LICENSE.txt">FR SPORT {escape(context["data_license"])} data license</a>,
             <a href="/data/CODE-LICENSE.txt">MIT code license</a> and

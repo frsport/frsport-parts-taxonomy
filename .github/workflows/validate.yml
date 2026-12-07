@@ -14,4 +14,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 scripts/validate.py
+      - run: python3 scripts/test_explorer.py
+      - run: python3 scripts/test_graph.py
       - run: python3 scripts/build_site.py

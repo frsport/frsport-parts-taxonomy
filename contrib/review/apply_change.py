@@ -14,6 +14,7 @@ Supported ops (all validated afterwards by scripts/validate.py):
   add_vehicle          {make_id, name, synonyms?[], vehicle_type, years[], traits[], generations?[], fitment_facets?[], notes?}
   add_vehicle_synonym  {vehicle_id, synonym}
   set_vehicle_traits   {vehicle_id, add_traits?[], remove_traits?[]}
+  add_attribute        {handle, name, value_type, scope?: 'product_spec'|'fitment_facet', multi?: false, unit?, values?[], description}
   attach_term_attributes {term_id, attribute_ids[]}
   link_part_vehicle    {vehicle_id, term_id, relation: 'include'|'exclude', years?: [start, end], note?}
 """
@@ -55,6 +56,8 @@ def apply_one(ch, state, refs):
             return refs['brand']
         if kind == 'vehicle' and val == '$last_vehicle' and 'vehicle' in refs:
             return refs['vehicle']
+        if kind == 'attr' and val == '$last_attr' and 'attr' in refs:
+            return refs['attr']
         return val
 
     if op == 'add_synonym':
@@ -251,11 +254,54 @@ def apply_one(ch, state, refs):
         v['traits'] = [tr for tr in traits if tr not in rem]
         state['dirty'].add('vehicles')
 
+    elif op == 'add_attribute':
+        A = state['attributes'][0]
+        attrs = A['attributes']
+        handle = clean(ch.get('handle', '')).lower()
+        name = clean(ch.get('name', ''))
+        vtype = ch.get('value_type')
+        scope = ch.get('scope') or 'product_spec'
+        desc = clean(ch.get('description', ''))
+        if not re.fullmatch(r'[a-z][a-z0-9_]*', handle):
+            fail('bad attribute handle')
+        if not name or len(name) > 80 or not desc:
+            fail('bad attribute name or description')
+        if vtype not in ('enum', 'boolean', 'number', 'text'):
+            fail('bad attribute value_type')
+        if scope not in ('product_spec', 'fitment_facet'):
+            fail('bad attribute scope')
+        if any(a['handle'] == handle and 'merged_into' not in a for a in attrs):
+            fail('attribute handle already exists')
+        nxt = max((int(a['id'].split('-')[-1]) for a in attrs), default=0) + 1
+        aid = f'FRS-A-{nxt:04d}'
+        new = {
+            'id': aid,
+            'handle': handle,
+            'name': name,
+            'value_type': vtype,
+            'multi': bool(ch.get('multi', False)),
+            'scope': scope,
+            'description': desc,
+        }
+        if ch.get('unit'):
+            new['unit'] = clean(ch['unit'])
+        if vtype == 'enum':
+            vals = [clean(v) for v in (ch.get('values') or []) if clean(v)]
+            if not vals:
+                fail('enum attribute requires values')
+            new['values'] = vals
+        attrs.append(new)
+        A['attribute_count'] = len(attrs)
+        refs['attr'] = aid
+        if ch.get('as'):
+            refs[ch['as']] = aid
+        state['dirty'].add('attributes')
+
     elif op == 'attach_term_attributes':
         TA = state['term_attrs'][0]
         tid = res(ch.get('term_id'), 'term')
         t = byid.get(tid) or fail('unknown term_id')
-        aids = list(ch.get('attribute_ids') or [])
+        aids = [res(a, 'attr') for a in (ch.get('attribute_ids') or [])]
         if not aids:
             fail('attribute_ids required')
         row = next((r for r in TA['terms'] if r['term_id'] == tid), None)
@@ -299,6 +345,7 @@ def main(repo, change_path):
         'cats': repo / 'data/categories.json',
         'brands': repo / 'data/brands.json',
         'vehicles': repo / 'data/vehicles.json',
+        'attributes': repo / 'data/attributes.json',
         'term_attrs': repo / 'data/term-attributes.json',
         'edges': repo / 'data/vehicle-part-edges.json',
     }

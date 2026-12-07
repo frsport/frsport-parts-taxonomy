@@ -8,9 +8,10 @@ Please read this guide and the [NOTICE](NOTICE) before you open a pull request.
 
 ## What belongs here
 
-- New or clarified **part terms** (the name a shopper or mechanic would search for)
+- New or clarified **part terms** (`FRS-T-####`, the name a shopper or mechanic would search for)
 - **Synonyms** and alternate wordings for an existing term
 - Fixes to **family or group placement**, **vehicle-type tags**, or **Shopify / Google mappings**
+- **Vehicles (`FRS-V-####`), canonical brands (`FRS-B-####`), product metafields (`FRS-A-####`), and car ↔ part rules** following [docs/unified-graph-spec.md](docs/unified-graph-spec.md)
 - Documentation and site improvements that do not add licensed third-party data
 
 ## What must never be contributed
@@ -29,7 +30,7 @@ If a suggestion depends on licensed data, describe the shopper-facing wording on
 2. Prefer **improving an existing term** over adding a near-duplicate. Add a synonym when people use another common name for the same part.
 3. Use the words people actually search for (`Brake Pads`, `Cold Air Intake`), not supplier jargon, when a clearer name exists.
 4. The tree is **part type first**, then tagged by vehicle type. Do not invent a parallel tree that starts with vehicle type.
-5. Open an issue with the **New term** or **Synonym or rename** template, or send a pull request that edits only the public taxonomy files.
+5. Open an issue with the **New term** or **Synonym or rename** template, or send a pull request that edits only the public taxonomy files (see [docs/unified-graph-spec.md](docs/unified-graph-spec.md) for joint vehicle/brand/attribute/graph changes).
 6. Every change goes through a **pull request**. FR SPORT reviews it, and **Dung Nguyen merges** approved PRs. Do not merge your own work.
 
 ### Fields we expect for a new term
@@ -43,16 +44,17 @@ If a suggestion depends on licensed data, describe the shopper-facing wording on
 
 ## ID policy
 
-- Category (tree) IDs look like `FRS-C-0001`. Term IDs look like `FRS-T-0001`.
+- Permanent IDs share one sequential format per entity type: `FRS-C-0001` (categories/subcategories), `FRS-T-0001` (part terms), `FRS-V-0001` (3-level vehicles), `FRS-B-0001` (canonical brands), and `FRS-A-0001` (product attributes/metafields).
 - IDs are assigned by maintainers at merge time so they stay unique, dense, and gap-free.
-- In a pull request, you may leave new IDs as `FRS-T-TBD` (or omit them if the file format allows) and reference the common name in the PR description.
-- Do not reuse a retired ID for a different part idea. Do not renumber existing IDs in a contribution.
+- In a pull request, you may leave new IDs as `-TBD` (such as `FRS-T-TBD` or `FRS-V-TBD`) and reference the common name in the PR description.
+- Do not reuse a retired ID for a different entry. Do not renumber existing IDs in a contribution.
 - Do not copy ID schemes from PIES, Shopify, Google, or any other catalog into the `FRS-` namespace.
 
 ## Pull requests
 
-- One idea per PR, with a short description of the shopper wording and why it belongs in the chosen family and group.
+- One logical idea (or coherent graph batch) per PR, with a short description of the shopper wording and why it fits.
 - Fill out the pull request template, including the licensed-data checklist.
+- Run `python3 scripts/validate.py`, `python3 scripts/test_graph.py`, and `python3 scripts/build_site.py`.
 - Keep diffs small and do not reformat unrelated files.
 - A FR SPORT reviewer must approve the PR. **Only Dung merges.**
 
@@ -68,7 +70,7 @@ Do not stop a catalog job because the exact part is not in the list yet.
 2. On that term's page, click **Missing term**. After email verification, send the shopper-facing name you need plus the product title or SKU.
 3. The existing research agent and review panel treat this like a new-term suggestion. When the term is added, the product is listed in `data/reassign-queue.jsonl` so catalog bots can move it off the placeholder. That list does not write to Shopify or any store by itself.
 
-The same [suggest form](https://taxonomy.frsport.com/suggest/) is used for other changes (rename, synonym, mapping fix, move).
+The same [suggest form](https://taxonomy.frsport.com/suggest/) also handles renames, synonyms, mapping fixes, vehicles, canonical brands, attributes, and car ↔ part applicability links.
 
 ## Questions
 

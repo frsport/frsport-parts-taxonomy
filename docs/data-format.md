@@ -47,4 +47,8 @@ For a split, retain the existing ID for the part it still describes and allocate
 
 Part IDs start at `FRS-T-0001`. Category and subcategory IDs share a sequence starting at `FRS-C-0001`. Each number uses at least four decimal digits with leading zeroes as needed. Maintainers assign the next free number in sequence at merge time. A proposal can use `FRS-T-TBD` until its ID is assigned.
 
-Every issued ID occupies one record permanently, including after a merge. Review new IDs against the highest assigned ID in the relevant file, counting redirects. Validate both files together with `python3 scripts/validate.py`.
+Every issued ID occupies one record permanently, including after a merge. Review new IDs against the highest assigned ID in the relevant file, counting redirects. Validate all data files together with `python3 scripts/validate.py`.
+
+## Unified graph extensions (`FRS-V`, `FRS-B`, `FRS-A`)
+
+See [docs/unified-graph-spec.md](unified-graph-spec.md) for the schema and ID rules of `data/vehicles.json` (`FRS-V-####`), `data/brands.json` (`FRS-B-####`), `data/attributes.json` (`FRS-A-####`), `data/term-attributes.json`, `data/part-applicability.json`, and `data/vehicle-part-edges.json`.

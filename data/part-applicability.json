@@ -283,7 +283,6 @@
         "piston"
       ],
       "excludes": [
-        "ev",
         "rotary"
       ]
     },
@@ -761,9 +760,6 @@
         "gasoline",
         "diesel"
       ],
-      "excludes": [
-        "ev"
-      ],
       "notes": "Complete aftermarket turbocharger conversion kit for ICE vehicles."
     },
     {
@@ -772,9 +768,6 @@
       "requires_all": [
         "gasoline",
         "piston"
-      ],
-      "excludes": [
-        "ev"
       ],
       "notes": "Complete bolt-on supercharger kit for gasoline piston engines."
     },
@@ -1073,8 +1066,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Reciprocating pistons apply only to piston engines."
     },
@@ -1085,8 +1077,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Camshafts apply to poppet-valve piston engines; rotary Wankels use ports."
     },
@@ -1097,8 +1088,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Poppet valve springs apply to piston cylinder heads only."
     },
@@ -1109,8 +1099,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Valve cover sealing gasket for piston cylinder heads."
     },
@@ -1121,8 +1110,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Head gasket sealing piston block to cylinder head; rotaries use rotor/coolant o-rings."
     },
@@ -1133,8 +1121,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Cam-to-crank timing chain for piston engines."
     },
@@ -1145,8 +1132,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Cam-to-crank timing belt for piston engines."
     },
@@ -1157,8 +1143,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Camshaft position sensor for piston valvetrain synchronization."
     },
@@ -1169,8 +1154,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Rocker arm pivot shaft in piston valvetrains."
     },
@@ -1181,8 +1165,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Oil seal riding on a piston engine camshaft nose."
     },
@@ -1193,8 +1176,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Valvetrain retainers capturing valve springs on poppet valves."
     },
@@ -1205,8 +1187,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Intake and exhaust poppet valves in piston cylinder heads."
     },
@@ -1217,8 +1198,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Valvetrain rocker arms actuating poppet valves."
     },
@@ -1229,8 +1209,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Piston engine cylinder head assembly."
     },
@@ -1241,8 +1220,7 @@
         "piston"
       ],
       "excludes": [
-        "rotary",
-        "ev"
+        "rotary"
       ],
       "notes": "Compression and oil-control rings installed on reciprocating pistons."
     },
@@ -1253,10 +1231,6 @@
         "gasoline",
         "hybrid"
       ],
-      "excludes": [
-        "diesel",
-        "ev"
-      ],
       "notes": "High-tension ignition wires delivering spark in spark-ignited engines."
     },
     {
@@ -1264,10 +1238,6 @@
       "term_name": "Distributor Cap",
       "requires_all": [
         "gasoline"
-      ],
-      "excludes": [
-        "diesel",
-        "ev"
       ],
       "notes": "Mechanical distributor cap for older spark-ignition vehicles."
     },
@@ -1278,10 +1248,6 @@
         "gasoline",
         "hybrid"
       ],
-      "excludes": [
-        "diesel",
-        "ev"
-      ],
       "notes": "Insulating boots shielding ignition coil secondary towers."
     },
     {
@@ -1290,10 +1256,6 @@
       "requires_any": [
         "gasoline",
         "hybrid"
-      ],
-      "excludes": [
-        "diesel",
-        "ev"
       ],
       "notes": "Wiring sub-harness powering ignition coils."
     },
@@ -1304,10 +1266,6 @@
         "gasoline",
         "hybrid"
       ],
-      "excludes": [
-        "diesel",
-        "ev"
-      ],
       "notes": "Valve cover spark plug well tube seals."
     },
     {
@@ -1315,10 +1273,6 @@
       "term_name": "Carburetor Rebuild Kit",
       "requires_all": [
         "gasoline"
-      ],
-      "excludes": [
-        "diesel",
-        "ev"
       ],
       "notes": "Rebuild kit for classic carbureted gasoline engines."
     },

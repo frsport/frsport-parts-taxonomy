@@ -97,7 +97,15 @@ def norm(s): return re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()
 def neighbors(repo, text, term_id):
     T = json.load(open(repo / CFG['data_files']['terms'])); C = json.load(open(repo / CFG['data_files']['categories']))
     terms = T['terms']; byid = {t['id']: t for t in terms}
-    out = {'target': byid.get(term_id)}
+    target = byid.get(term_id)
+    if not target and isinstance(term_id, str):
+        for cfg_key, arr_key in (('vehicles', 'vehicles'), ('brands', 'brands'), ('attributes', 'attributes')):
+            p = repo / CFG['data_files'].get(cfg_key, '')
+            if p.is_file():
+                target = next((r for r in json.load(open(p)).get(arr_key, []) if r['id'] == term_id), None)
+                if target:
+                    break
+    out = {'target': target}
     words = set(norm(text).split()) - {'a', 'the', 'for', 'and', 'of', 'to', 'in', 'add', 'new', 'term', 'synonym', 'rename', 'as', 'is', 'it', 'should', 'be', 'this'}
     scored = []
     for t in terms:
@@ -107,7 +115,7 @@ def neighbors(repo, text, term_id):
         scored.append((max(best, overlap), t['id']))
     scored.sort(reverse=True)
     out['similar'] = [byid[i] for s, i in scored[:12] if s > 0.5]
-    if out['target']:
+    if out['target'] and out['target'].get('id', '').startswith('FRS-T-'):
         tid = (out['target'].get('subcategory') or out['target'].get('group') or {}).get('id')
         out['same_group'] = [t['name'] for t in terms if (t.get('subcategory') or t.get('group') or {}).get('id') == tid and 'merged_into' not in t][:60]
     out['groups'] = [{'id': c['id'], 'name': c['name'], 'family': next((f['name'] for f in C['categories'] if f['id'] == c['parent_id']), None)} for c in C['categories'] if c['level'] == 2]
@@ -201,13 +209,13 @@ Existing terms most similar to the proposal: {json.dumps(ctx['similar'], ensure_
 All groups (id, name, family): {json.dumps(ctx['groups'], ensure_ascii=False)}
 Term count: {ctx['term_count']}
 
-You may search the public web to check how mechanics and shoppers name the part (for example car-part.com's part list). Be brief.
+You may search the public web to check how mechanics and shoppers name the item or confirm model/brand details. Be brief.
 Reply with ONE JSON object:
 {{"summary": "<=60 words",
- "checks": {{"plain_name": "pass|fail|na", "car_part_basis": "...", "position_attribute": "...", "similar_items": "...", "two_level_nav": "...", "mappings": "...", "no_licensed_data": "...", "safe": "..."}},
+ "checks": {{"plain_name": "pass|fail|na", "car_part_basis": "...", "position_attribute": "...", "similar_items": "...", "two_level_nav": "...", "mappings": "...", "no_licensed_data": "...", "safe": "...", "shop_first_vehicle": "...", "canonical_brand": "...", "attributes_and_graph": "..."}},
  "findings": ["short evidence-based bullets"],
  "recommendation": "approve|reject|needs_info",
- "change": null or {{"op": "add_synonym|rename|add_term|move|mapping_fix", ...fields from contrib/review/apply_change.py...}}}}"""
+ "change": null or {{"op": "add_synonym|rename|add_term|move|mapping_fix|add_brand|add_brand_synonym|add_vehicle|add_vehicle_synonym|set_vehicle_traits|add_attribute|attach_term_attributes|link_part_vehicle|batch", ...fields from contrib/review/apply_change.py...}}}}"""
 
 def panel_prompt(item, ctx, rules, dossier):
     return f"""You are one of three independent reviewers on the {CFG['project']} contribution panel. Vote on the item. Do your own check; the research notes may be wrong.
