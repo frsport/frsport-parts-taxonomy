@@ -1,0 +1,121 @@
+{
+  "name": "FR SPORT Part Applicability Rules",
+  "version": "2026.12.07-proto",
+  "license": "MIT",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "rules": [
+    {
+      "term_id": "FRS-T-0156",
+      "term_name": "Spark Plugs",
+      "requires_any": ["gasoline", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0169",
+      "term_name": "Oil Filter",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0001",
+      "term_name": "Cold Air Intake",
+      "requires_any": ["gasoline", "diesel", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0019",
+      "term_name": "Turbocharger",
+      "requires_all": ["turbocharged"]
+    },
+    {
+      "term_id": "FRS-T-0021",
+      "term_name": "Intercooler",
+      "requires_any": ["turbocharged", "supercharged"]
+    },
+    {
+      "term_id": "FRS-T-0028",
+      "term_name": "Blow Off Valve",
+      "requires_all": ["turbocharged"]
+    },
+    {
+      "term_id": "FRS-T-0089",
+      "term_name": "Clutch Kit",
+      "requires_all": ["manual"]
+    },
+    {
+      "term_id": "FRS-T-0091",
+      "term_name": "Flywheel",
+      "requires_all": ["manual"]
+    },
+    {
+      "term_id": "FRS-T-1073",
+      "term_name": "Torque Converter",
+      "requires_all": ["automatic"]
+    },
+    {
+      "term_id": "FRS-T-2761",
+      "term_name": "Automatic Transmissions",
+      "requires_all": ["automatic"]
+    },
+    {
+      "term_id": "FRS-T-3762",
+      "term_name": "Rotary Engine Front Cover Gaskets",
+      "requires_all": ["rotary"]
+    },
+    {
+      "term_id": "FRS-T-5696",
+      "term_name": "Rotary Engine Rotor",
+      "requires_all": ["rotary"]
+    },
+    {
+      "term_id": "FRS-T-5697",
+      "term_name": "Rotary Engine Rotor Housing",
+      "requires_all": ["rotary"]
+    },
+    {
+      "term_id": "FRS-T-7398",
+      "term_name": "Timing Belt Kit with Water Pump",
+      "requires_all": ["piston"],
+      "excludes": ["ev", "rotary"]
+    },
+    {
+      "term_id": "FRS-T-4485",
+      "term_name": "High Voltage Battery Pack",
+      "requires_any": ["ev", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-8328",
+      "term_name": "Hybrid & EV Battery Cooling Radiators",
+      "requires_any": ["ev", "hybrid"]
+    },
+    {
+      "term_id": "FRS-T-0116",
+      "term_name": "Brake Pads",
+      "requires_any": ["car", "light_truck"]
+    },
+    {
+      "term_id": "FRS-T-4481",
+      "term_name": "Wheel Stud",
+      "requires_any": ["car", "light_truck"]
+    },
+    {
+      "term_id": "FRS-T-0101",
+      "term_name": "Sway Bar",
+      "requires_any": ["car", "light_truck"]
+    },
+    {
+      "term_id": "FRS-T-0099",
+      "term_name": "Coilovers",
+      "requires_any": ["car", "light_truck"]
+    },
+    {
+      "term_id": "FRS-T-0155",
+      "term_name": "Floor Mats",
+      "requires_any": ["car", "light_truck"]
+    },
+    {
+      "term_id": "FRS-T-0185",
+      "term_name": "Tonneau Cover",
+      "requires_any": ["light_truck"],
+      "fitment_facets": ["bed_length"]
+    }
+  ]
+}

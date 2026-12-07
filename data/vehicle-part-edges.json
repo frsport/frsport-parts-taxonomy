@@ -1,0 +1,44 @@
+{
+  "name": "FR SPORT Vehicle-Part Graph Overrides",
+  "version": "2026.12.07-proto",
+  "license": "MIT",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "edges": [
+    {
+      "vehicle_id": "FRS-V-0003",
+      "term_id": "FRS-T-2674",
+      "relation": "include",
+      "years": [2004, 2007],
+      "note": "GD/GDB STI models came with a factory intercooler water spray system."
+    },
+    {
+      "vehicle_id": "FRS-V-0002",
+      "term_id": "FRS-T-2674",
+      "relation": "exclude",
+      "years": [2002, 2026],
+      "note": "Standard WRX models did not include the factory STI intercooler sprayer tank and nozzles."
+    },
+    {
+      "vehicle_id": "FRS-V-0003",
+      "term_id": "FRS-T-1073",
+      "relation": "exclude",
+      "years": [2004, 2021],
+      "note": "STI was manual-only in the US market."
+    },
+    {
+      "vehicle_id": "FRS-V-0003",
+      "term_id": "FRS-T-2761",
+      "relation": "exclude",
+      "years": [2004, 2021],
+      "note": "STI was manual-only in the US market."
+    },
+    {
+      "vehicle_id": "FRS-V-0002",
+      "term_id": "FRS-T-7398",
+      "relation": "exclude",
+      "years": [2015, 2026],
+      "note": "VA and VB WRX engines (FA20/FA24) use timing chains rather than a timing belt."
+    }
+  ]
+}

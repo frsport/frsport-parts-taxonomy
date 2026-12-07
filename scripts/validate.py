@@ -308,12 +308,23 @@ def validate(terms_root, cats_root):
 
 
 if __name__ == '__main__':
+    from validate_graph import validate_graph
+
     terms_root = json.loads((ROOT / 'data/terms.json').read_text(encoding='utf-8'))
     cats_root = json.loads((ROOT / 'data/categories.json').read_text(encoding='utf-8'))
     errors = validate(terms_root, cats_root)
+    terms_by_id = {
+        row['id']: row for row in (terms_root.get('terms') or [])
+        if isinstance(row, dict) and isinstance(row.get('id'), str)
+    }
+    graph_counts = validate_graph(ROOT / 'data', terms_by_id, VT, walk_keys, errors)
     for error in errors[:200]:
         print('ERROR', error)
     term_count = len(terms_root['terms']) if isinstance(terms_root, dict) and isinstance(terms_root.get('terms'), list) else 0
     category_count = len(cats_root['categories']) if isinstance(cats_root, dict) and isinstance(cats_root.get('categories'), list) else 0
-    print(f'{term_count} terms, {category_count} categories, {len(errors)} errors')
+    print(
+        f'{term_count} terms, {category_count} categories, '
+        f'{graph_counts["brands"]} brands, {graph_counts["vehicles"]} vehicles, '
+        f'{graph_counts["attributes"]} attributes, {len(errors)} errors'
+    )
     sys.exit(1 if errors else 0)

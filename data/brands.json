@@ -1,0 +1,116 @@
+{
+  "name": "FR SPORT Canonical Brands",
+  "version": "2026.12.07-proto",
+  "license": "MIT",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "brand_count": 11,
+  "brands": [
+    {
+      "id": "FRS-B-0001",
+      "name": "Subaru",
+      "official_name": "Subaru Corporation",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Subaru OEM", "Subaru Genuine"],
+      "sub_brands": ["STi", "Subaru Tecnica International"],
+      "notes": "Japanese automaker and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-0002",
+      "name": "Mazda",
+      "official_name": "Mazda Motor Corporation",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Mazda OEM", "Mazda Genuine", "Eunos"],
+      "sub_brands": ["Mazdaspeed"],
+      "notes": "Japanese automaker and OEM parts brand; Eunos was used for early JDM Miata/Roadster models."
+    },
+    {
+      "id": "FRS-B-0003",
+      "name": "Nissan",
+      "official_name": "Nissan Motor Co., Ltd.",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Nissan OEM", "Nissan Genuine", "Datsun"],
+      "sub_brands": ["NISMO"],
+      "notes": "Japanese automaker and OEM parts brand; marketed under Datsun in the US prior to the mid-1980s transition."
+    },
+    {
+      "id": "FRS-B-0004",
+      "name": "Ford",
+      "official_name": "Ford Motor Company",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Ford OEM", "Ford Racing"],
+      "sub_brands": ["Ford Performance", "Motorcraft"],
+      "notes": "US automaker and OEM parts maker; Motorcraft and Ford Performance parts may appear under Ford."
+    },
+    {
+      "id": "FRS-B-0005",
+      "name": "Chevy",
+      "official_name": "Chevrolet",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Chevrolet", "GM Chevrolet", "Chevy OEM", "Chevrolet Performance"],
+      "sub_brands": ["Chevrolet Performance"],
+      "notes": "Short name people type and say at the counter; official GM division name is Chevrolet."
+    },
+    {
+      "id": "FRS-B-0006",
+      "name": "VW",
+      "official_name": "Volkswagen",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Volkswagen", "VW OEM", "Volkswagen Genuine"],
+      "sub_brands": [],
+      "notes": "Short name customers search and say; official manufacturer name is Volkswagen."
+    },
+    {
+      "id": "FRS-B-0007",
+      "name": "Honda",
+      "official_name": "Honda Motor Co., Ltd.",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Honda OEM", "Honda Genuine"],
+      "sub_brands": ["HFP", "Honda Racing"],
+      "notes": "Japanese automaker and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-0008",
+      "name": "Tesla",
+      "official_name": "Tesla, Inc.",
+      "roles": ["vehicle_make", "part_brand"],
+      "synonyms": ["Tesla Motors", "Tesla OEM"],
+      "sub_brands": [],
+      "notes": "Electric vehicle manufacturer and OEM parts maker."
+    },
+    {
+      "id": "FRS-B-0009",
+      "name": "Dorman",
+      "official_name": "Dorman Products, Inc.",
+      "roles": ["part_brand"],
+      "synonyms": [
+        "Dorman Products",
+        "Dorman - HELP!",
+        "Dorman HELP",
+        "Dorman OE Solutions",
+        "Dorman - First Stop",
+        "Dorman HD Solutions"
+      ],
+      "sub_brands": ["HELP!", "OE Solutions", "First Stop", "HD Solutions"],
+      "notes": "Shoppers and mechanics ask simply for 'Dorman' (for example, 'that Dorman wheel stud') rather than its sub-line packaging labels."
+    },
+    {
+      "id": "FRS-B-0010",
+      "name": "Whiteline",
+      "official_name": "Whiteline",
+      "roles": ["part_brand"],
+      "synonyms": ["Whiteline Performance", "Whiteline Suspension"],
+      "sub_brands": [],
+      "notes": "Aftermarket suspension bushings, sway bars, and chassis hardware; known simply as Whiteline."
+    },
+    {
+      "id": "FRS-B-0011",
+      "name": "HPS",
+      "official_name": "HPS Performance Products",
+      "roles": ["part_brand"],
+      "synonyms": ["HPS Performance", "HPS Silicone Hoses"],
+      "sub_brands": [],
+      "notes": "Aftermarket intake kits and silicone hoses; aligns with brand:HPS tags in data/synonym-sources.json."
+    }
+  ]
+}

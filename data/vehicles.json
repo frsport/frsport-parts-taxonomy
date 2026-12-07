@@ -1,0 +1,231 @@
+{
+  "name": "FR SPORT Vehicle Taxonomy",
+  "version": "2026.12.07-proto",
+  "license": "MIT",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "vehicle_count": 13,
+  "vehicles": [
+    {
+      "id": "FRS-V-0001",
+      "make": { "id": "FRS-B-0001", "name": "Subaru" },
+      "name": "Impreza",
+      "synonyms": ["Subaru Impreza", "Impreza 2.5RS", "Impreza 2.5i", "Outback Sport"],
+      "vehicle_type": "car",
+      "years": [
+        1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002,
+        2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012,
+        2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022,
+        2023, 2024, 2025, 2026
+      ],
+      "traits": ["gasoline", "piston", "boxer", "naturally_aspirated", "awd", "manual", "automatic", "cvt", "coil_spring"],
+      "generations": [
+        { "code": "GC/GF/GM", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001], "aliases": ["GC8", "GM6", "2.5RS"], "traits": ["hydraulic_ps"] },
+        { "code": "GD/GG", "years": [2002, 2003, 2004, 2005, 2006, 2007], "aliases": ["Bugeye", "Blobeye", "Hawkeye"], "traits": ["hydraulic_ps"] },
+        { "code": "GE/GH", "years": [2008, 2009, 2010, 2011], "aliases": [], "traits": ["hydraulic_ps", "rear_disc"] }
+      ],
+      "notes": "Covers naturally aspirated Impreza models (Base, 2.5RS, 2.5i, Outback Sport). Turbo WRX and STI sit at Level 3 as WRX and STI."
+    },
+    {
+      "id": "FRS-V-0002",
+      "make": { "id": "FRS-B-0001", "name": "Subaru" },
+      "name": "WRX",
+      "synonyms": ["Impreza WRX", "Subaru WRX", "WRX TR", "WRX Limited", "WRX Premium"],
+      "vehicle_type": "car",
+      "years": [
+        2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011,
+        2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021,
+        2022, 2023, 2024, 2025, 2026
+      ],
+      "traits": ["gasoline", "piston", "boxer", "turbocharged", "awd", "manual", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "GDA/GGA", "years": [2002, 2003, 2004, 2005, 2006, 2007], "aliases": ["GD", "GDA", "Bugeye", "Blobeye", "Hawkeye"], "traits": ["automatic", "hydraulic_ps"] },
+        { "code": "GR/GH", "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014], "aliases": ["GR", "GV", "GH"], "traits": ["hydraulic_ps"] },
+        { "code": "VA", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021], "aliases": ["VAG", "FA20 WRX"], "traits": ["cvt", "eps"] },
+        { "code": "VB", "years": [2022, 2023, 2024, 2025, 2026], "aliases": ["VB", "FA24 WRX"], "traits": ["cvt", "eps"] }
+      ],
+      "notes": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here."
+    },
+    {
+      "id": "FRS-V-0003",
+      "make": { "id": "FRS-B-0001", "name": "Subaru" },
+      "name": "STI",
+      "synonyms": ["WRX STI", "Impreza WRX STI", "Subaru STI"],
+      "vehicle_type": "car",
+      "years": [
+        2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013,
+        2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021
+      ],
+      "traits": ["gasoline", "piston", "boxer", "turbocharged", "awd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "GDB", "years": [2004, 2005, 2006, 2007], "aliases": ["GD", "GDB", "Blobeye", "Hawkeye"] },
+        { "code": "GRB/GVB", "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014], "aliases": ["GR", "GV", "GRB", "GVB"] },
+        { "code": "VAB", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021], "aliases": ["VA", "VAB"] }
+      ],
+      "notes": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only."
+    },
+    {
+      "id": "FRS-V-0004",
+      "make": { "id": "FRS-B-0002", "name": "Mazda" },
+      "name": "Miata",
+      "synonyms": ["MX-5", "MX-5 Miata", "MX5", "Roadster", "Eunos Roadster"],
+      "vehicle_type": "car",
+      "years": [
+        1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997,
+        1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008,
+        2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018,
+        2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026
+      ],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "NA", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997], "aliases": ["NA6", "NA8", "NA6CE", "NA8C"], "traits": ["hydraulic_ps"] },
+        { "code": "NB", "years": [1999, 2000, 2001, 2002, 2003, 2004, 2005], "aliases": ["NB1", "NB2", "NB8C"], "traits": ["hydraulic_ps"] },
+        { "code": "NC", "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015], "aliases": ["NC1", "NC2", "NC3", "NCEC"], "traits": ["hydraulic_ps"] },
+        { "code": "ND", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], "aliases": ["ND1", "ND2", "ND3", "ND5RC", "RF"], "traits": ["eps"] }
+      ],
+      "notes": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata."
+    },
+    {
+      "id": "FRS-V-0005",
+      "make": { "id": "FRS-B-0002", "name": "Mazda" },
+      "name": "Mazdaspeed Miata",
+      "synonyms": ["Mazdaspeed MX-5", "MSM", "NB Mazdaspeed"],
+      "vehicle_type": "car",
+      "years": [2004, 2005],
+      "traits": ["gasoline", "piston", "turbocharged", "rwd", "manual", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "NB", "years": [2004, 2005], "aliases": ["NB2", "MSM"] }
+      ],
+      "notes": "Promoted because factory IHI turbocharger, intercooler, 6-speed, and axle/suspension parts differ from naturally aspirated Miata."
+    },
+    {
+      "id": "FRS-V-0006",
+      "make": { "id": "FRS-B-0002", "name": "Mazda" },
+      "name": "RX-7",
+      "synonyms": ["RX7", "Savanna RX-7"],
+      "vehicle_type": "car",
+      "years": [
+        1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988,
+        1989, 1990, 1991, 1993, 1994, 1995
+      ],
+      "traits": ["gasoline", "rotary", "rwd", "manual", "coil_spring"],
+      "generations": [
+        { "code": "FB", "years": [1979, 1980, 1981, 1982, 1983, 1984, 1985], "aliases": ["SA22C", "FB", "GSL-SE"], "traits": ["naturally_aspirated", "automatic"] },
+        { "code": "FC", "years": [1986, 1987, 1988, 1989, 1990, 1991], "aliases": ["FC3S", "FC3C", "Turbo II"], "traits": ["naturally_aspirated", "turbocharged", "automatic", "rear_disc", "hydraulic_ps"] },
+        { "code": "FD", "years": [1993, 1994, 1995], "aliases": ["FD3S"], "traits": ["turbocharged", "automatic", "rear_disc", "hydraulic_ps"] }
+      ],
+      "notes": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not."
+    },
+    {
+      "id": "FRS-V-0007",
+      "make": { "id": "FRS-B-0003", "name": "Nissan" },
+      "name": "240SX",
+      "synonyms": ["240 SX", "S-Chassis", "Nissan 240SX"],
+      "vehicle_type": "car",
+      "years": [1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "S13", "years": [1989, 1990, 1991, 1992, 1993, 1994], "aliases": ["S13", "Pignose", "Chuki", "Zenki S13"] },
+        { "code": "S14", "years": [1995, 1996, 1997, 1998], "aliases": ["S14", "Zenki", "Kouki"] }
+      ],
+      "notes": "USDM S-chassis sold 1989-1998; S13/S14 chassis tags stay searchable inside generations."
+    },
+    {
+      "id": "FRS-V-0008",
+      "make": { "id": "FRS-B-0003", "name": "Nissan" },
+      "name": "Silvia",
+      "synonyms": ["Nissan Silvia", "180SX", "200SX"],
+      "vehicle_type": "car",
+      "years": [1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002],
+      "traits": ["gasoline", "piston", "naturally_aspirated", "turbocharged", "rwd", "manual", "automatic", "rear_disc", "hydraulic_ps", "coil_spring"],
+      "generations": [
+        { "code": "S13", "years": [1989, 1990, 1991, 1992, 1993], "aliases": ["PS13", "RPS13", "K's", "Q's"] },
+        { "code": "S14", "years": [1994, 1995, 1996, 1997, 1998], "aliases": ["CS14", "S14", "Zenki", "Kouki"] },
+        { "code": "S15", "years": [1999, 2000, 2001, 2002], "aliases": ["S15", "Spec-R", "Spec-S"] }
+      ],
+      "notes": "Non-US JDM S-chassis platform documented via Wikipedia where NHTSA vPIC has no US entry."
+    },
+    {
+      "id": "FRS-V-0009",
+      "make": { "id": "FRS-B-0004", "name": "Ford" },
+      "name": "F-150",
+      "synonyms": ["F150", "Ford F150"],
+      "vehicle_type": "light_truck",
+      "years": [
+        1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989,
+        1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999,
+        2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009,
+        2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019,
+        2020, 2021, 2022, 2023, 2024, 2025, 2026
+      ],
+      "traits": ["gasoline", "diesel", "hybrid", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "automatic", "manual", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "notes": "Anti-bloat model: XL, XLT, Lariat, King Ranch, and cab/bed combinations stay unified here; parts that depend on bed size (like Tonneau Cover) ask via fitment facets."
+    },
+    {
+      "id": "FRS-V-0010",
+      "make": { "id": "FRS-B-0004", "name": "Ford" },
+      "name": "F-150 Raptor",
+      "synonyms": ["Raptor", "SVT Raptor", "Ford Raptor"],
+      "vehicle_type": "light_truck",
+      "years": [2010, 2011, 2012, 2013, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+      "traits": ["gasoline", "piston", "4wd", "automatic", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "Gen 1 SVT", "years": [2010, 2011, 2012, 2013, 2014], "aliases": ["SVT Raptor"], "traits": ["naturally_aspirated", "hydraulic_ps", "leaf_spring"] },
+        { "code": "Gen 2", "years": [2017, 2018, 2019, 2020], "aliases": ["EcoBoost Raptor"], "traits": ["turbocharged", "eps", "leaf_spring"] },
+        { "code": "Gen 3", "years": [2021, 2022, 2023, 2024, 2025, 2026], "aliases": ["Raptor R"], "traits": ["turbocharged", "supercharged", "eps", "coil_spring"] }
+      ],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "notes": "Promoted because widebody fenders, long-travel suspension, and powertrain differ substantially from standard F-150."
+    },
+    {
+      "id": "FRS-V-0011",
+      "make": { "id": "FRS-B-0005", "name": "Chevy" },
+      "name": "Silverado",
+      "synonyms": ["Silverado 1500", "Chevrolet Silverado"],
+      "vehicle_type": "light_truck",
+      "years": [
+        1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008,
+        2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018,
+        2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026
+      ],
+      "traits": ["gasoline", "diesel", "piston", "naturally_aspirated", "turbocharged", "rwd", "4wd", "automatic", "manual", "leaf_spring"],
+      "fitment_facets": ["bed_length", "cab_style"],
+      "notes": "Uses canonical short make name Chevy (official name Chevrolet in brands.json) and avoids bed/cab explosion."
+    },
+    {
+      "id": "FRS-V-0012",
+      "make": { "id": "FRS-B-0006", "name": "VW" },
+      "name": "GTI",
+      "synonyms": ["Golf GTI", "VW GTI", "Volkswagen Golf GTI", "Rabbit GTI"],
+      "vehicle_type": "car",
+      "years": [
+        1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992,
+        1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002,
+        2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012,
+        2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022,
+        2023, 2024, 2025, 2026
+      ],
+      "traits": ["gasoline", "piston", "fwd", "manual", "rear_disc", "coil_spring"],
+      "generations": [
+        { "code": "Mk1-Mk4", "years": [1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005], "aliases": ["Mk1", "Mk2", "Mk3", "Mk4", "VR6", "1.8T"], "traits": ["naturally_aspirated", "turbocharged", "automatic", "hydraulic_ps"] },
+        { "code": "Mk5-Mk8", "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], "aliases": ["Mk5", "Mk6", "Mk7", "Mk7.5", "Mk8"], "traits": ["turbocharged", "dct", "eps"] }
+      ],
+      "notes": "Colloquial name GTI under canonical make VW; NHTSA uses Golf GTI."
+    },
+    {
+      "id": "FRS-V-0013",
+      "make": { "id": "FRS-B-0008", "name": "Tesla" },
+      "name": "Model 3",
+      "synonyms": ["Tesla Model 3", "Model 3 Performance", "Model 3 Long Range"],
+      "vehicle_type": "car",
+      "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+      "traits": ["ev", "rwd", "awd", "rear_disc", "eps", "coil_spring"],
+      "generations": [
+        { "code": "Pre-Highland", "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023], "aliases": [] },
+        { "code": "Highland", "years": [2024, 2025, 2026], "aliases": ["Highland"] }
+      ],
+      "notes": "Battery-electric vehicle; excludes combustion parts (Spark Plugs, Oil Filter, Turbocharger) and includes EV battery/cooling parts."
+    }
+  ]
+}

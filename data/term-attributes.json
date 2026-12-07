@@ -1,0 +1,34 @@
+{
+  "name": "FR SPORT Term Attribute Bindings",
+  "version": "2026.12.07-proto",
+  "license": "MIT",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "terms": [
+    {
+      "term_id": "FRS-T-0001",
+      "term_name": "Cold Air Intake",
+      "attribute_ids": ["FRS-A-0002", "FRS-A-0003", "FRS-A-0004", "FRS-A-0010", "FRS-A-0011"]
+    },
+    {
+      "term_id": "FRS-T-0101",
+      "term_name": "Sway Bar",
+      "attribute_ids": ["FRS-A-0001", "FRS-A-0002", "FRS-A-0004"]
+    },
+    {
+      "term_id": "FRS-T-0116",
+      "term_name": "Brake Pads",
+      "attribute_ids": ["FRS-A-0001", "FRS-A-0008", "FRS-A-0009"]
+    },
+    {
+      "term_id": "FRS-T-0185",
+      "term_name": "Tonneau Cover",
+      "attribute_ids": ["FRS-A-0002", "FRS-A-0004", "FRS-A-0012"]
+    },
+    {
+      "term_id": "FRS-T-4481",
+      "term_name": "Wheel Stud",
+      "attribute_ids": ["FRS-A-0001", "FRS-A-0002", "FRS-A-0003", "FRS-A-0005", "FRS-A-0006", "FRS-A-0007"]
+    }
+  ]
+}

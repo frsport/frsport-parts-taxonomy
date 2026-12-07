@@ -1,0 +1,192 @@
+{
+  "name": "NHTSA vPIC Vehicle Crosswalk",
+  "version": "2026.12.07-proto",
+  "source": "NHTSA vPIC API (https://vpic.nhtsa.dot.gov/api/)",
+  "license": "Public Domain (U.S. Government Work)",
+  "mappings": [
+    {
+      "frs_id": "FRS-V-0001",
+      "spans": [
+        {
+          "years": [1993, 2026],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "SUBARU",
+          "nhtsa_model_id": 2235,
+          "nhtsa_model_name": "Impreza",
+          "official_trims": ["Base", "2.5RS", "2.5i", "Outback Sport", "Premium", "Sport", "Limited"],
+          "notes": "Non-turbo Impreza trims remain under Impreza; WRX and STI are promoted to FRS-V-0002 and FRS-V-0003."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0002",
+      "spans": [
+        {
+          "years": [2002, 2014],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "SUBARU",
+          "nhtsa_model_id": 2235,
+          "nhtsa_model_name": "Impreza",
+          "official_trims": ["WRX", "WRX TR", "WRX Premium", "WRX Limited"],
+          "notes": "NHTSA groups 2002-2014 WRX under Impreza; FR SPORT promotes WRX to Level 3."
+        },
+        {
+          "years": [2015, 2026],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "SUBARU",
+          "nhtsa_model_id": 2237,
+          "nhtsa_model_name": "WRX",
+          "official_trims": ["Base", "Premium", "Limited", "TR", "GT"],
+          "notes": "NHTSA added WRX as its own Model_ID starting in 2015."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0003",
+      "spans": [
+        {
+          "years": [2004, 2014],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "SUBARU",
+          "nhtsa_model_id": 2235,
+          "nhtsa_model_name": "Impreza",
+          "official_trims": ["WRX STI", "WRX STI Limited"],
+          "notes": "NHTSA lists 2004-2014 WRX STI under Impreza; FR SPORT promotes STI to Level 3."
+        },
+        {
+          "years": [2015, 2021],
+          "nhtsa_make_id": 523,
+          "nhtsa_make_name": "SUBARU",
+          "nhtsa_model_id": 2237,
+          "nhtsa_model_name": "WRX",
+          "official_trims": ["STI", "STI Limited", "Type RA", "S209"],
+          "notes": "NHTSA groups 2015-2021 STI under WRX; FR SPORT keeps STI continuous across 2004-2021."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0004",
+      "spans": [
+        {
+          "years": [1990, 2026],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "MAZDA",
+          "nhtsa_model_id": 2072,
+          "nhtsa_model_name": "MX-5",
+          "official_trims": ["Base", "Sport", "Club", "Touring", "Grand Touring", "LS", "Shinsen", "RF"],
+          "notes": "FR SPORT uses colloquial Miata; 2004-2005 Mazdaspeed turbo is promoted to FRS-V-0005."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0005",
+      "spans": [
+        {
+          "years": [2004, 2005],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "MAZDA",
+          "nhtsa_model_id": 2072,
+          "nhtsa_model_name": "MX-5",
+          "official_trims": ["Mazdaspeed"],
+          "notes": "Promoted factory turbo trim from NHTSA MX-5."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0006",
+      "spans": [
+        {
+          "years": [1981, 1995],
+          "nhtsa_make_id": 473,
+          "nhtsa_make_name": "MAZDA",
+          "nhtsa_model_id": 5497,
+          "nhtsa_model_name": "RX-7",
+          "official_trims": ["S", "GS", "GSL", "GSL-SE", "GTU", "Turbo II", "Touring", "R1", "R2"],
+          "notes": "1979-1980 pre-17-digit VIN years referenced via Wikipedia."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0007",
+      "spans": [
+        {
+          "years": [1989, 1998],
+          "nhtsa_make_id": 478,
+          "nhtsa_make_name": "NISSAN",
+          "nhtsa_model_id": 5565,
+          "nhtsa_model_name": "240SX",
+          "official_trims": ["Base", "SE", "LE"]
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0009",
+      "spans": [
+        {
+          "years": [1981, 2026],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "FORD",
+          "nhtsa_model_id": 1801,
+          "nhtsa_model_name": "F-150",
+          "official_trims": ["XL", "XLT", "Lariat", "King Ranch", "Platinum", "Limited", "Tremor"],
+          "notes": "Standard trims and cab/bed combinations stay collapsed under F-150; Raptor is promoted to FRS-V-0010."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0010",
+      "spans": [
+        {
+          "years": [2010, 2026],
+          "nhtsa_make_id": 460,
+          "nhtsa_make_name": "FORD",
+          "nhtsa_model_id": 1801,
+          "nhtsa_model_name": "F-150",
+          "official_trims": ["SVT Raptor", "Raptor", "Raptor R"],
+          "notes": "Promoted off-road performance trim from NHTSA F-150."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0011",
+      "spans": [
+        {
+          "years": [1999, 2026],
+          "nhtsa_make_id": 467,
+          "nhtsa_make_name": "CHEVROLET",
+          "nhtsa_model_id": 1850,
+          "nhtsa_model_name": "Silverado",
+          "official_trims": ["WT", "Custom", "LT", "RST", "LTZ", "High Country"],
+          "notes": "Maps NHTSA Make_Name CHEVROLET to canonical short brand Chevy (FRS-B-0005)."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0012",
+      "spans": [
+        {
+          "years": [2006, 2026],
+          "nhtsa_make_id": 482,
+          "nhtsa_make_name": "VOLKSWAGEN",
+          "nhtsa_model_id": 13670,
+          "nhtsa_model_name": "Golf GTI",
+          "official_trims": ["S", "SE", "Autobahn"],
+          "notes": "Maps NHTSA VOLKSWAGEN / Golf GTI to canonical VW / GTI."
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0013",
+      "spans": [
+        {
+          "years": [2017, 2026],
+          "nhtsa_make_id": 441,
+          "nhtsa_make_name": "TESLA",
+          "nhtsa_model_id": 17834,
+          "nhtsa_model_name": "Model 3",
+          "official_trims": ["Standard Range", "Long Range", "Performance"]
+        }
+      ]
+    }
+  ]
+}

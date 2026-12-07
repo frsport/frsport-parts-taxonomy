@@ -1,0 +1,137 @@
+{
+  "name": "FR SPORT Product Attributes",
+  "version": "2026.12.07-proto",
+  "license": "MIT",
+  "homepage": "https://taxonomy.frsport.com",
+  "repository": "https://github.com/frsport/frsport-parts-taxonomy",
+  "attribute_count": 13,
+  "attributes": [
+    {
+      "id": "FRS-A-0001",
+      "handle": "position",
+      "name": "Position",
+      "value_type": "enum",
+      "multi": true,
+      "scope": "product_spec",
+      "values": ["Front", "Rear", "Left", "Right", "Upper", "Lower", "Inner", "Outer"],
+      "description": "Where the part mounts on the vehicle."
+    },
+    {
+      "id": "FRS-A-0002",
+      "handle": "material",
+      "name": "Material",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Aluminum", "Carbon Fiber", "Chromoly Steel", "Stainless Steel", "Steel", "Polyurethane", "Rubber", "Silicone", "ABS Plastic", "Vinyl"],
+      "description": "Primary construction material of the part."
+    },
+    {
+      "id": "FRS-A-0003",
+      "handle": "finish",
+      "name": "Finish",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Anodized", "Powder Coated", "Polished", "Zinc Plated", "Black Oxide", "Raw", "Matte", "Gloss"],
+      "description": "Surface coating or finish."
+    },
+    {
+      "id": "FRS-A-0004",
+      "handle": "color",
+      "name": "Color",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Black", "Red", "Blue", "Silver", "Gold", "Gray", "White", "Wrinkle Red", "Wrinkle Black"],
+      "description": "Primary visible color."
+    },
+    {
+      "id": "FRS-A-0005",
+      "handle": "thread_size",
+      "name": "Thread Size",
+      "value_type": "text",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Fastener or fitting thread pitch specification (for example M12x1.25 or M12x1.5)."
+    },
+    {
+      "id": "FRS-A-0006",
+      "handle": "knurl_diameter_mm",
+      "name": "Knurl Diameter",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Press-in stud knurl diameter in millimeters."
+    },
+    {
+      "id": "FRS-A-0007",
+      "handle": "under_head_length_mm",
+      "name": "Under-Head Length",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Stud or bolt usable length measured below the head in millimeters."
+    },
+    {
+      "id": "FRS-A-0008",
+      "handle": "brake_pad_compound",
+      "name": "Pad Compound",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Ceramic", "Semi-Metallic", "Organic", "Street / Autocross", "Track / Race"],
+      "description": "Friction formulation matched to street or track driving."
+    },
+    {
+      "id": "FRS-A-0009",
+      "handle": "wear_sensor_included",
+      "name": "Wear Sensor Included",
+      "value_type": "boolean",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Whether an electronic pad wear sensor is included in the box."
+    },
+    {
+      "id": "FRS-A-0010",
+      "handle": "carb_exempt",
+      "name": "CARB Exempt",
+      "value_type": "boolean",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Whether the part holds a California Air Resources Board Executive Order exemption."
+    },
+    {
+      "id": "FRS-A-0011",
+      "handle": "filter_type",
+      "name": "Air Filter Media",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Oiled Cotton", "Dry Synthetic", "Foam"],
+      "description": "Air filter element media type."
+    },
+    {
+      "id": "FRS-A-0012",
+      "handle": "bed_length",
+      "name": "Truck Bed Length",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "fitment_facet",
+      "values": ["5.5 ft", "5.8 ft", "6.5 ft", "6.6 ft", "8.0 ft"],
+      "description": "Clarifying truck bed length asked only for parts that depend on bed size, such as Tonneau Covers."
+    },
+    {
+      "id": "FRS-A-0013",
+      "handle": "cab_style",
+      "name": "Truck Cab Style",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "fitment_facet",
+      "values": ["Regular Cab", "Extended / SuperCab", "Crew / SuperCrew"],
+      "description": "Clarifying truck cab configuration asked only when a part depends on cab length."
+    }
+  ]
+}

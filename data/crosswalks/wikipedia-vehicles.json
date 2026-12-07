@@ -1,0 +1,63 @@
+{
+  "name": "Wikipedia Vehicle Crosswalk",
+  "version": "2026.12.07-proto",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Model lineages, chassis codes, and non-US vehicle records were checked against the Wikipedia articles listed below under CC BY-SA 4.0.",
+  "mappings": [
+    {
+      "frs_id": "FRS-V-0001",
+      "title": "Subaru Impreza",
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza",
+      "pageid": 527976,
+      "revid": 1386978203,
+      "revision_timestamp": "2026-11-21T20:31:58Z",
+      "note": "Generation spans and chassis codes (GC, GD, GE)."
+    },
+    {
+      "frs_id": "FRS-V-0002",
+      "title": "Subaru WRX",
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+      "pageid": 62829144,
+      "revid": 1385760327,
+      "revision_timestamp": "2026-11-15T02:40:30Z",
+      "note": "WRX lineage across GD, GR/GV, VA, and VB generations."
+    },
+    {
+      "frs_id": "FRS-V-0003",
+      "title": "Subaru WRX",
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+      "pageid": 62829144,
+      "revid": 1385760327,
+      "revision_timestamp": "2026-11-15T02:40:30Z",
+      "note": "STI production span (2004-2021 USDM) and GDB/GRB/VAB chassis designations."
+    },
+    {
+      "frs_id": "FRS-V-0004",
+      "title": "Mazda MX-5",
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5",
+      "pageid": 20320,
+      "revid": 1386809440,
+      "revision_timestamp": "2026-11-20T19:06:56Z",
+      "note": "NA/NB/NC/ND generations, Eunos Roadster synonym, and omitted 1998 US model year."
+    },
+    {
+      "frs_id": "FRS-V-0007",
+      "title": "Nissan 240SX",
+      "url": "https://en.wikipedia.org/wiki/Nissan_240SX",
+      "pageid": 695762,
+      "revid": 1389645035,
+      "revision_timestamp": "2026-12-04T22:19:09Z",
+      "note": "S13 (1989-1994) and S14 (1995-1998) chassis year spans."
+    },
+    {
+      "frs_id": "FRS-V-0008",
+      "title": "Nissan Silvia",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "pageid": 30875121,
+      "revid": 1386837880,
+      "revision_timestamp": "2026-11-20T22:52:11Z",
+      "note": "Non-US JDM S13/S14/S15 source where NHTSA vPIC has no US entry."
+    }
+  ]
+}
