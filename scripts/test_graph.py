@@ -372,6 +372,109 @@ class UnifiedGraphTest(unittest.TestCase):
         for name in graph_files:
             self.assertIn(f'/data/{name}', dl_html)
 
+    def test_imc_canonical_brands(self):
+        import json
+        from pathlib import Path
+        from query_graph import resolve_brand
+
+        self.assertGreaterEqual(len(self.graph['brands']), 300)
+
+        rules_path = Path(__file__).resolve().parent.parent / 'references' / 'vehicle-curation-rules.json'
+        locked = json.loads(rules_path.read_text(encoding='utf-8'))['locked_brand_ids']
+        self.assertGreaterEqual(len(locked), 316)
+        self.assertEqual(self.graph['brands_by_id']['FRS-B-0001']['name'], 'Subaru')
+        self.assertEqual(self.graph['brands_by_id']['FRS-B-0044']['name'], 'Koyorad')
+        self.assertEqual(self.graph['brands_by_id']['FRS-B-0048']['name'], 'BorgWarner')
+        self.assertEqual(self.graph['brands_by_id']['FRS-B-0049']['name'], 'Exedy')
+        self.assertEqual(self.graph['brands_by_id']['FRS-B-0065']['name'], 'MagnaFlow')
+        self.assertEqual(self.graph['brands_by_id']['FRS-B-0081']['name'], 'Isuzu')
+        for bname, bid in locked.items():
+            self.assertIn(bid, self.graph['brands_by_id'])
+            self.assertEqual(self.graph['brands_by_id'][bid]['name'], bname)
+
+        checks = [
+            ('Mann-Filter', 'Mann'),
+            ('Löbro/GKN', 'GKN'),
+            ('Cohnen', 'Cohline'),
+            ('Car Sound', 'MagnaFlow'),
+            ('Daikin/Exedy', 'Exedy'),
+            ('Osram/Sylvania', 'Osram'),
+            ('Siemens/VDO', 'VDO'),
+            ('Pyung Hwa Oil Seal(POS)', 'POS'),
+            ('BorgWarner (KKK)', 'BorgWarner'),
+            ('Koyo', 'Koyo'),
+            ('Koyo Radiator', 'Koyorad'),
+            ('Lemförder', 'Lemforder'),
+            ('Lesjöfors', 'Lesjofors'),
+            ('Flösser', 'Flosser'),
+            ('Eberspächer', 'Eberspacher'),
+        ]
+        for query, expected in checks:
+            hits = resolve_brand(self.graph, query)
+            self.assertTrue(hits, f'Expected brand match for {query!r}')
+            self.assertEqual(hits[0]['name'], expected, f'{query!r} resolved to {hits[0]["name"]!r}')
+
+        behr_hella = {b['name'] for b in resolve_brand(self.graph, 'Behr/Hella')}
+        self.assertTrue({'Behr', 'Hella'}.issubset(behr_hella))
+        trw_hits = {b['name'] for b in resolve_brand(self.graph, 'TRW/Lucas/Girling')}
+        self.assertIn('TRW', trw_hits)
+        self.assertIn('Lucas', {b['name'] for b in resolve_brand(self.graph, 'Lucas')})
+
+    def test_summit_canonical_brands(self):
+        import re
+        from query_graph import resolve_brand
+
+        self.assertGreaterEqual(len(self.graph['brands']), 1800)
+
+        compact_seen = {}
+        for b in self.graph['brands']:
+            key = re.sub(r'[^a-z0-9]', '', b['name'].casefold())
+            self.assertNotIn(key, compact_seen, f'Canonical brand collision: {b["name"]!r} vs {compact_seen.get(key)!r}')
+            compact_seen[key] = b['name']
+
+        checks = [
+            ('Airflow Research (AFR)', 'AFR'),
+            ('Design Engineering DEI', 'DEI'),
+            ('Nitrous Oxide Systems (NOS)', 'NOS'),
+            ('Nitrous Express (NX)', 'NX'),
+            ('kano Labs/Kroil', 'Kroil'),
+            ('MAX PAPIS INNOVATIONS', 'MPI'),
+            ('Dana Spicer Drivetrain Products', 'Spicer'),
+            ('Spicer Select', 'Spicer'),
+            ('Clay Smith Engineering', 'Clay Smith'),
+            ('Mr. Horsepower', 'Clay Smith'),
+            ('Nic Woods Racing', 'Clay Smith'),
+            ('Borne Off-Road by Mishimoto', 'Mishimoto'),
+            ('Goodyear Racing Tires', 'Goodyear'),
+            ('Goodyear Street Tires', 'Goodyear'),
+            ('Auto gage', 'AutoMeter'),
+            ('Auto Meter Marine', 'AutoMeter'),
+            ('AEM Electronics', 'AEM'),
+            ('AEM Induction', 'AEM'),
+            ('Standard Motor Products', 'Standard'),
+            ('Blue Streak', 'Standard'),
+            ('Disc Brakes Australia USA LLC', 'DBA'),
+            ('The Driveshaft Shop', 'Driveshaft Shop'),
+            ('DSS Racing', 'DSS Racing'),
+            ('ICON', 'ICON Pistons'),
+            ('ICON Alloys', 'ICON Vehicle Dynamics'),
+            ('Wagner Lighting', 'Wagner'),
+            ('Wagner Tuning USA', 'Wagner Tuning'),
+            ('Walker Exhaust', 'Walker'),
+            ('Walker Radiator Works, Inc.', 'Walker Radiator'),
+            ('Mopar Performance', 'Mopar'),
+            ('KB', 'Keith Black'),
+            ('KB V-Twin', 'Keith Black'),
+            ('ACL Race Series Performance Engine Bearings', 'ACL'),
+            ('NTK Oxygen Sensors', 'NGK'),
+            ('Silverline Exhaust', 'Ansa'),
+            ('Zerex', 'Valvoline'),
+        ]
+        for query, expected in checks:
+            hits = resolve_brand(self.graph, query)
+            self.assertTrue(hits, f'Expected brand match for {query!r}')
+            self.assertEqual(hits[0]['name'], expected, f'{query!r} resolved to {hits[0]["name"]!r}')
+
 
 if __name__ == '__main__':
     unittest.main()
