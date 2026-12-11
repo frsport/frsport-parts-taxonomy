@@ -29,7 +29,7 @@ These public references identify the brands and their products. Each brand recor
 - Motorcraft — [Reference 1](https://www.motorcraft.com/)
 - Motul — [Reference 1](https://www.motul.com/)
 - Ohlins — [Reference 1](https://www.ohlins.com/en-us)
-- Royal Purple — [Reference 1](https://www.royalpurple.com/)
+- Royal Purple — [Reference 1](https://www.royalpurple.com/), [Royal Purple finish](https://www.prismaticpowders.com/shop/powder-coating-colors/PMB-1130/royal-purple)
 - Seibon Carbon — [Reference 1](https://seiboncarbon.com/about-seibon-carbon/)
 - Sparco — [Reference 1](https://racing.porsche.com/en-US/motorsport-partners/sparco)
 - Toyo — [Reference 1](https://www.toyotires.com/about-us)
