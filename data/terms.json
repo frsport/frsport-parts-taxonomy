@@ -18693,13 +18693,16 @@
     {
       "id": "FRS-T-0538",
       "name": "Sound Deadening Mats",
-      "definition": "This term covers material applied to a body panel to damp vibration or road noise, excluding removable footwell mats and heat-only barriers.",
+      "definition": "Mats and sheets applied to vehicle body panels to reduce vibration and road noise.",
       "synonyms": [
         "Sound Deadening Mats & Sprays",
         "Sound Deadening Mat",
         "Butyl Sound Dampening Sheet",
-        "Acoustic Sound Deadening Spray",
-        "Cabin Noise Insulation Mat"
+        "Cabin Noise Insulation Mat",
+        "Sound Deadening Sheet",
+        "Sound Deadening Sheets",
+        "Sound Damping Sheet",
+        "Sound Dampening Sheet"
       ],
       "category": {
         "id": "FRS-C-0095",
@@ -18724,6 +18727,16 @@
       "google": {
         "id": "8232",
         "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Carpet & Upholstery"
+      },
+      "shopper_search": {
+        "names": [
+          "Sound Deadening Mat",
+          "Sound Deadening Mats",
+          "Sound Deadening Sheet",
+          "Sound Deadening Sheets",
+          "Sound Damping Sheet",
+          "Sound Dampening Sheet"
+        ]
       }
     },
     {
@@ -222325,8 +222338,14 @@
     {
       "id": "FRS-T-6985",
       "name": "Spray-On Thermal / Acoustic Barriers",
-      "definition": "Spray-on thermal and acoustic barrier coatings applied to panels, floorboards, and firewalls to reduce heat transfer and cabin noise. Filed under Tools & Garage > Painting, Welding & Fabrication.",
+      "definition": "Spray-applied coatings that reduce noise, heat transfer, or both on vehicle panels, floors, and firewalls.",
       "synonyms": [
+        "Sound Deadening Spray",
+        "Sound Damping Spray",
+        "Sound Dampening Spray",
+        "Sound Deadener Spray",
+        "Spray-On Sound Deadener",
+        "Acoustic Sound Deadening Spray",
         "Spray on Thermal/Accoustic Barriers"
       ],
       "category": {
@@ -222340,7 +222359,17 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopper_search": {
+        "names": [
+          "Sound Deadening Spray",
+          "Sound Damping Spray",
+          "Sound Dampening Spray",
+          "Sound Deadener Spray",
+          "Spray-On Sound Deadener",
+          "Acoustic Sound Deadening Spray"
+        ]
+      }
     },
     {
       "id": "FRS-T-6986",
@@ -228527,7 +228556,9 @@
       "id": "FRS-T-7326",
       "name": "Sound Deadeners",
       "definition": "Acoustic damping mats, sheets, or coatings applied to body panels and floors to reduce cabin noise and vibration.",
-      "synonyms": [],
+      "synonyms": [
+        "Sound Damping"
+      ],
       "category": {
         "id": "FRS-C-0095",
         "name": "Interior"
@@ -228539,7 +228570,12 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopper_search": {
+        "names": [
+          "Sound Damping"
+        ]
+      }
     },
     {
       "id": "FRS-T-7327",

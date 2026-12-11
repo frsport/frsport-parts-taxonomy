@@ -55,6 +55,22 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertTrue(any('overlaps' in error for error in errors))
         self.assertTrue(any('exclusion needs a reviewed name' in error for error in errors))
 
+    def test_sound_damping_search_names_distinguish_product_formats(self):
+        from validate_graph import check_shopper_names
+
+        terms = self.graph['terms']
+        names = {name: term['id'] for term in terms.values()
+                 for name in term.get('shopper_search', {}).get('names', [])}
+        self.assertEqual(names['Sound Damping'], 'FRS-T-7326')
+        self.assertEqual(names['Sound Deadening Spray'], 'FRS-T-6985')
+        self.assertEqual(names['Sound Deadening Mat'], 'FRS-T-0538')
+        self.assertNotIn('Acoustic Sound Deadening Spray', terms['FRS-T-0538']['synonyms'])
+
+        owners, errors = {}, []
+        for name in ('Spray-On Sound Deadener', 'Spray On Sound Deadener'):
+            check_shopper_names({'names': [name]}, name, [name], owners, errors)
+        self.assertTrue(any('overlaps' in error for error in errors))
+
     def test_car_part_applicability_and_overrides(self):
         sti = self.graph['vehicles_by_id']['FRS-V-0003']
         inc, exc, _, _ = evaluate_parts(self.graph, sti, 2005)

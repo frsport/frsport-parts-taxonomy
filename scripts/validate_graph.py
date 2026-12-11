@@ -115,24 +115,31 @@ def _shopper_words(name):
     return tuple(re.findall(r'[^\W_]+', unicodedata.normalize('NFKC', name).lower()))
 
 
-def _check_shopper_search(row, synonyms, roles, owners, errors):
-    bid = row['id']
-    search = row['shopper_search']
+def check_shopper_names(search, record_id, known, owners, errors, optional=()):
     if not isinstance(search, dict):
-        errors.append(f'{bid}: shopper_search must be an object')
-        return
-    _check_fields(search, {'names'}, bid, errors, optional={'exclude_with'})
-    if 'part_brand' not in roles:
-        errors.append(f'{bid}: shopper_search requires a part brand')
-    known = {row.get('name'), row.get('official_name'), *synonyms}
-    names = _text_list(search, 'names', bid, errors, allow_empty=False)
+        errors.append(f'{record_id}: shopper_search must be an object')
+        return None
+    _check_fields(search, {'names'}, record_id, errors, optional=optional)
+    names = _text_list(search, 'names', record_id, errors, allow_empty=False)
     for name in names:
         words = _shopper_words(name)
         if not words or name not in known:
-            errors.append(f'{bid}: unrecognized shopper name {name!r}')
+            errors.append(f'{record_id}: unrecognized shopper name {name!r}')
         if words in owners:
-            errors.append(f'{bid}: shopper name {name!r} overlaps {owners[words]}')
-        owners[words] = bid
+            errors.append(f'{record_id}: shopper name {name!r} overlaps {owners[words]}')
+        owners[words] = record_id
+    return names
+
+
+def _check_shopper_search(row, synonyms, roles, owners, errors):
+    bid = row['id']
+    search = row['shopper_search']
+    if 'part_brand' not in roles:
+        errors.append(f'{bid}: shopper_search requires a part brand')
+    known = {row.get('name'), row.get('official_name'), *synonyms}
+    names = check_shopper_names(search, bid, known, owners, errors, optional={'exclude_with'})
+    if names is None:
+        return
     exclusions = search.get('exclude_with', {})
     if not isinstance(exclusions, dict):
         errors.append(f'{bid}: exclude_with must be an object')

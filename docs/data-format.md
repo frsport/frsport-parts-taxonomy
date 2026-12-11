@@ -22,6 +22,7 @@ Names are unique among the children of one parent. A subcategory such as Accesso
 | `name` | The plain name a shopper or mechanic uses. Active terms have unique names across the entire taxonomy, ignoring case. |
 | `definition` | A short description of the kind of product that belongs here. Describe what the item is and what distinguishes it from similar products. |
 | `synonyms` | An array of alternate names, including former primary names. Each synonym appears once, ignoring case. Use an empty array if there are none. A maker's own wording (for example "HPS Cold Air Intake") stays in this array so it remains searchable, and is tagged `brand:<name>` in `data/synonym-sources.json` so the site can list it as a brand name rather than a general synonym. The array order is the published rank: common mechanic names first, brand or rare variants last. |
+| `shopper_search` | Optional. Its `names` array contains reviewed complete queries. Each entry must appear in the term name or synonyms. Match the entire query after normalizing case and punctuation. A store can bind an approved query to a specific local product type. |
 | `category` | An object with the exact `id` and `name` of the active top category. |
 | `subcategory` | An object with the exact `id` and `name` of an active subcategory whose `parent_id` is the term's category ID. |
 | `vehicle_types` | An array of applicable types from the list below. Use `["non_vehicle"]` for products that are not vehicle parts, such as apparel, shop merchandise, gift cards and collectables. Do not mix `non_vehicle` with any vehicle type. An empty array is treated the same as `non_vehicle` for older records. |
@@ -34,6 +35,12 @@ Supported vehicle types are `car`, `light_truck`, `hd_truck`, `motorcycle`, `sco
 For parts such as Brake Pads that come in front and rear variants, store `"attributes": {"position": ["Front", "Rear"]}`. Each value describes a possible position for products under the term. A single product can fit a subset. Supported values are `Front`, `Rear`, `Left`, `Right`, `Upper`, `Lower`, `Inner` and `Outer`. Omit `attributes` when there are no known position values. Consult the [naming rules](naming-rules.md) for established part names that contain a position word.
 
 Mapping versions apply at the file level. See the [crosswalk documentation](crosswalks.md).
+
+### Sound damping
+
+Sound damping covers mats, sheets and coatings. The general term is Sound Deadeners (`FRS-T-7326`). A store can prioritize spray for the exact query `sound damping` while also offering sheets. Sheet and mat queries belong to Sound Deadening Mats (`FRS-T-0538`). [Design Engineering damping sheets](https://www.designengineering.com/boom-mat-vibration-damping-material-12-5-x-12-2-sheets/).
+
+Spray-specific names belong to Spray-On Thermal / Acoustic Barriers (`FRS-T-6985`). Design Engineering sells an aerosol for this use. Second Skin sells a sprayable liquid and distinguishes it from a mat. [Design Engineering damping spray](https://www.designengineering.com/spray-on-vibration-damping/) · [Second Skin spray-on sound deadener](https://www.secondskinaudio.com/products/spectrum-liquid)
 
 ## Renames, merges and splits
 
