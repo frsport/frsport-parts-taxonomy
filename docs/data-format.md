@@ -36,6 +36,10 @@ For parts such as Brake Pads that come in front and rear variants, store `"attri
 
 Mapping versions apply at the file level. See the [crosswalk documentation](crosswalks.md).
 
+### Spanish headlight terminology
+
+HELLA uses *faros* for vehicle headlamps in its Spanish technical guide. The complete shopper phrase `faros` selects Headlights (`FRS-T-0140`). Modifiers can identify other parts, such as *faros antiniebla* for fog lights. [HELLA headlamp guide](https://www.hella.com/techworld/mx/informacion-tecnica/iluminacion/faros/) · [HELLA lighting terminology](https://www.hella.com/techworld/mx/lineas-de-producto/iluminacion/faros-principales/)
+
 ### Sound damping
 
 Sound damping covers mats, sheets and coatings. The general term is Sound Deadeners (`FRS-T-7326`). A store can prioritize spray for the exact query `sound damping` while also offering sheets. Sheet and mat queries belong to Sound Deadening Mats (`FRS-T-0538`). [Design Engineering damping sheets](https://www.designengineering.com/boom-mat-vibration-damping-material-12-5-x-12-2-sheets/).
