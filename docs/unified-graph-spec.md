@@ -31,6 +31,19 @@ A single brand registry serves **both** vehicle makes (`vehicle_make`) and after
 - **Permanent IDs:** Sequential `FRS-B-0001`, `FRS-B-0002`, ... with `merged_into` redirects if two brand records ever merge.
 - **Bidirectional site links:** Existing `brand:<name>` tags on part synonyms (`brand:HPS`) link directly from `/t/<id>/` to `/b/<FRS-B>/`, and each `/b/<FRS-B>/` brand page links back to all referencing parts and vehicles.
 
+### Shopper brand selection
+
+An active parts brand can opt in to automatic selection through `shopper_search.names`.
+Each spelling must appear in its canonical name, official name, or synonyms.
+Match complete words and ignore case. Punctuation separates words.
+Use a name only when the store can bind its ID to one current brand.
+A query naming several brands stays open. Keep remaining words as the product search.
+
+An optional `exclude_with` object maps a reviewed spelling to conflicting words or phrases.
+For example, `HPS` selects HPS Performance in `hps intake`. The word `pads` suppresses that shortcut in `hps pads`.
+A product class can also follow a brand, as in `eibach springs`. Here the reviewed spelling is `Eibach`, leaving `springs` for product search.
+The seed reads these fields from `references/vehicle-curation-rules.json`. [Public brand references](../references/shopper-brand-names.md)
+
 ---
 
 ## 3. Vehicles: 3-Level YMM (`data/vehicles.json`, `FRS-V-####`)

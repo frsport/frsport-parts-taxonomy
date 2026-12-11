@@ -2,6 +2,7 @@
 """Validate optional unified graph files (brands, vehicles, attributes, crosswalks, applicability)."""
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 GRAPH_META_KEYS = {'name', 'version', 'license', 'homepage', 'repository'}
@@ -110,19 +111,56 @@ def _check_redirect(row, records, errors):
     return target
 
 
+def _shopper_words(name):
+    return tuple(re.findall(r'[^\W_]+', unicodedata.normalize('NFKC', name).lower()))
+
+
+def _check_shopper_search(row, synonyms, roles, owners, errors):
+    bid = row['id']
+    search = row['shopper_search']
+    if not isinstance(search, dict):
+        errors.append(f'{bid}: shopper_search must be an object')
+        return
+    _check_fields(search, {'names'}, bid, errors, optional={'exclude_with'})
+    if 'part_brand' not in roles:
+        errors.append(f'{bid}: shopper_search requires a part brand')
+    known = {row.get('name'), row.get('official_name'), *synonyms}
+    names = _text_list(search, 'names', bid, errors, allow_empty=False)
+    for name in names:
+        words = _shopper_words(name)
+        if not words or name not in known:
+            errors.append(f'{bid}: unrecognized shopper name {name!r}')
+        if words in owners:
+            errors.append(f'{bid}: shopper name {name!r} overlaps {owners[words]}')
+        owners[words] = bid
+    exclusions = search.get('exclude_with', {})
+    if not isinstance(exclusions, dict):
+        errors.append(f'{bid}: exclude_with must be an object')
+        return
+    for name in exclusions:
+        if name not in names:
+            errors.append(f'{bid}: exclusion needs a reviewed name {name!r}')
+        phrases = _text_list(exclusions, name, bid, errors, allow_empty=False)
+        words = [_shopper_words(phrase) for phrase in phrases]
+        if not all(words) or len(set(words)) != len(words):
+            errors.append(f'{bid}: invalid or repeated exclusion for {name!r}')
+
+
 def _check_brands(brands, errors):
-    names = {}
+    names, shopper_owners = {}, {}
     for bid, row in brands.items():
         syns = _text_list(row, 'synonyms', bid, errors)
         if 'merged_into' in row:
             _check_redirect(row, brands, errors)
             continue
-        _check_fields(row, {'id', 'name', 'official_name', 'roles', 'synonyms', 'sub_brands', 'notes'}, bid, errors)
+        _check_fields(row, {'id', 'name', 'official_name', 'roles', 'synonyms', 'sub_brands', 'notes'}, bid, errors, optional={'shopper_search'})
         if not _has_text(row.get('official_name')):
             errors.append(f'{bid}: official_name must be a nonempty string')
         if not _has_text(row.get('notes')):
             errors.append(f'{bid}: notes must be a nonempty string')
         roles = _text_list(row, 'roles', bid, errors, allow_empty=False)
+        if 'shopper_search' in row:
+            _check_shopper_search(row, syns, roles, shopper_owners, errors)
         if set(roles) - BRAND_ROLES:
             errors.append(f'{bid}: unsupported brand roles {sorted(set(roles) - BRAND_ROLES)}')
         _text_list(row, 'sub_brands', bid, errors)

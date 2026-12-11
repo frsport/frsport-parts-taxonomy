@@ -1809,7 +1809,16 @@
     "3D MAXpider": "FRS-B-1806",
     "3M": "FRS-B-1807",
     "41.22": "FRS-B-1808",
-    "4x4 Posi-Lok": "FRS-B-1809"
+    "4x4 Posi-Lok": "FRS-B-1809",
+    "Berk Technology": "FRS-B-1810",
+    "Motorcraft": "FRS-B-1811",
+    "Ford Performance Parts": "FRS-B-1812",
+    "BBS": "FRS-B-1813",
+    "ISR Performance": "FRS-B-1814",
+    "Seibon Carbon": "FRS-B-1815",
+    "Truck-Lite": "FRS-B-1816",
+    "Kelford Cams": "FRS-B-1817",
+    "ADVAN Racing": "FRS-B-1818"
   },
   "locked_vehicle_ids": {
     "Subaru|Impreza": "FRS-V-0001",
@@ -2225,10 +2234,7 @@
       ],
       "synonyms": [
         "Ford OEM",
-        "Ford Racing",
-        "Ford Genuine Parts",
-        "Ford Performance Parts",
-        "Motorcraft"
+        "Ford Genuine Parts"
       ],
       "sub_brands": [
         "Ford Performance",
@@ -2349,7 +2355,31 @@
         "HPS Silicone Hoses"
       ],
       "sub_brands": [],
-      "notes": "Aftermarket intake kits and silicone hoses; aligns with brand:HPS tags in data/synonym-sources.json."
+      "notes": "Aftermarket intake kits and silicone hoses; aligns with brand:HPS tags in data/synonym-sources.json.",
+      "shopper_search": {
+        "names": [
+          "HPS Performance",
+          "HPS"
+        ],
+        "exclude_with": {
+          "HPS": [
+            "hawk",
+            "brake",
+            "brakes",
+            "braking",
+            "pad",
+            "pads",
+            "compound",
+            "compounds",
+            "rotor",
+            "rotors",
+            "caliper",
+            "calipers",
+            "5.0",
+            "plus"
+          ]
+        }
+      }
     },
     {
       "name": "Toyota",
@@ -2801,7 +2831,13 @@
       "sub_brands": [
         "Road & Track"
       ],
-      "notes": "High-performance dampers and coilover systems."
+      "notes": "High-performance dampers and coilover systems.",
+      "shopper_search": {
+        "names": [
+          "Ohlins",
+          "Öhlins"
+        ]
+      }
     },
     {
       "name": "Cusco",
@@ -2814,7 +2850,12 @@
         "Carrosser"
       ],
       "sub_brands": [],
-      "notes": "Japanese chassis bracing, LSDs, sway bars, and coilovers."
+      "notes": "Japanese chassis bracing, LSDs, sway bars, and coilovers.",
+      "shopper_search": {
+        "names": [
+          "Cusco"
+        ]
+      }
     },
     {
       "name": "K&N",
@@ -2831,7 +2872,12 @@
         "Typhoon",
         "57 Series FIPK"
       ],
-      "notes": "Reusable air filters, cold air intakes, and oil filters."
+      "notes": "Reusable air filters, cold air intakes, and oil filters.",
+      "shopper_search": {
+        "names": [
+          "K&N"
+        ]
+      }
     },
     {
       "name": "Mishimoto",
@@ -2847,7 +2893,13 @@
       "sub_brands": [
         "Borne Off-Road"
       ],
-      "notes": "Aluminum radiators, intercoolers, oil coolers, and silicone hoses."
+      "notes": "Aluminum radiators, intercoolers, oil coolers, and silicone hoses.",
+      "shopper_search": {
+        "names": [
+          "Mishimoto Automotive",
+          "Mishimoto"
+        ]
+      }
     },
     {
       "name": "Koyorad",
@@ -2889,7 +2941,13 @@
         "Cobb Tuning Products"
       ],
       "sub_brands": [],
-      "notes": "ECU tuning (Accessport), intakes, and turbo bolt-ons for Subaru, Ford, Porsche, and VW."
+      "notes": "ECU tuning (Accessport), intakes, and turbo bolt-ons for Subaru, Ford, Porsche, and VW.",
+      "shopper_search": {
+        "names": [
+          "COBB Tuning",
+          "Cobb"
+        ]
+      }
     },
     {
       "name": "Garrett",
@@ -3106,7 +3164,12 @@
         "RPF1",
         "NT03"
       ],
-      "notes": "OEM and aftermarket cast and flow-formed wheels."
+      "notes": "OEM and aftermarket cast and flow-formed wheels.",
+      "shopper_search": {
+        "names": [
+          "Enkei"
+        ]
+      }
     },
     {
       "name": "Volk Racing",
@@ -3140,7 +3203,12 @@
         "Hi-Power",
         "Super SQV"
       ],
-      "notes": "Japanese exhausts, blow off valves, turbo kits, and coilovers."
+      "notes": "Japanese exhausts, blow off valves, turbo kits, and coilovers.",
+      "shopper_search": {
+        "names": [
+          "HKS"
+        ]
+      }
     },
     {
       "name": "GReddy",
@@ -3153,7 +3221,12 @@
         "GReddy Performance"
       ],
       "sub_brands": [],
-      "notes": "Japanese exhausts, intercoolers, turbo hardware, and electronics."
+      "notes": "Japanese exhausts, intercoolers, turbo hardware, and electronics.",
+      "shopper_search": {
+        "names": [
+          "GReddy"
+        ]
+      }
     },
     {
       "name": "Invidia",
@@ -3196,10 +3269,17 @@
       "synonyms": [
         "Magnaflow Exhaust",
         "Car Sound",
-        "Car Sound Exhaust"
+        "Car Sound Exhaust",
+        "MagnaFlow Exhaust Products"
       ],
       "sub_brands": [],
-      "notes": "Exhaust systems, catalytic converters, and mufflers. Parent and OE catalyst line is Car Sound Exhaust Systems."
+      "notes": "Exhaust systems, catalytic converters, and mufflers. Parent and OE catalyst line is Car Sound Exhaust Systems.",
+      "shopper_search": {
+        "names": [
+          "MagnaFlow Exhaust Products",
+          "MagnaFlow"
+        ]
+      }
     },
     {
       "name": "Suzuki",
@@ -3375,10 +3455,19 @@
       ],
       "synonyms": [
         "Sparco Racing",
-        "Sparco Motorsport"
+        "Sparco Motorsport",
+        "Sparco Motor Sports",
+        "Sparco Motorsports"
       ],
       "sub_brands": [],
-      "notes": "Italian motorsport safety gear, seats, harnesses, and steering wheels."
+      "notes": "Italian motorsport safety gear, seats, harnesses, and steering wheels.",
+      "shopper_search": {
+        "names": [
+          "Sparco Motor Sports",
+          "Sparco",
+          "Sparco Motorsports"
+        ]
+      }
     },
     {
       "name": "Recaro",
@@ -6943,7 +7032,12 @@
         "Pilot Sport",
         "Pilot Cup"
       ],
-      "notes": "Merged Michelin automotive and motorcycle tire lines."
+      "notes": "Merged Michelin automotive and motorcycle tire lines.",
+      "shopper_search": {
+        "names": [
+          "Michelin"
+        ]
+      }
     },
     {
       "name": "Mittler Bros",
@@ -7103,7 +7197,13 @@
         "Apexi USA"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "APEXi",
+          "A'PEXi"
+        ]
+      }
     },
     {
       "name": "A-iPower",
@@ -7343,7 +7443,13 @@
         "aFe"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "aFe POWER",
+          "aFe"
+        ]
+      }
     },
     {
       "name": "AFIS Power",
@@ -8352,7 +8458,13 @@
         "AWE Exhaust"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "AWE Tuning",
+          "AWE"
+        ]
+      }
     },
     {
       "name": "Axial Adventure",
@@ -8414,10 +8526,17 @@
         "part_brand"
       ],
       "synonyms": [
-        "Baja Designs LED"
+        "Baja Designs LED",
+        "Baja Design"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Baja Designs",
+          "Baja Design"
+        ]
+      }
     },
     {
       "name": "BAK",
@@ -8680,10 +8799,17 @@
       ],
       "synonyms": [
         "BFGoodrich Tires",
-        "BFG"
+        "BFG",
+        "BF Goodrich"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "BF Goodrich",
+          "BFGoodrich"
+        ]
+      }
     },
     {
       "name": "BG Racing",
@@ -11157,9 +11283,16 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Eibach Springs"
+      ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Eibach"
+        ]
+      }
     },
     {
       "name": "Electric-Life",
@@ -12813,7 +12946,12 @@
       ],
       "synonyms": [],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Haltech"
+        ]
+      }
     },
     {
       "name": "Hamaton",
@@ -12915,7 +13053,12 @@
       ],
       "synonyms": [],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Harland Sharp"
+        ]
+      }
     },
     {
       "name": "Harwood",
@@ -13350,7 +13493,12 @@
       ],
       "synonyms": [],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "HP Tuners"
+        ]
+      }
     },
     {
       "name": "Hughes",
@@ -16091,7 +16239,12 @@
       ],
       "synonyms": [],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Motul"
+        ]
+      }
     },
     {
       "name": "Mouse Blocker",
@@ -19144,7 +19297,28 @@
       ],
       "synonyms": [],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Royal Purple"
+        ],
+        "exclude_with": {
+          "Royal Purple": [
+            "paint",
+            "wrap",
+            "vinyl",
+            "color",
+            "colour",
+            "powder coat",
+            "seat cover",
+            "seat covers",
+            "upholstery",
+            "anodized",
+            "anodised",
+            "touch up"
+          ]
+        }
+      }
     },
     {
       "name": "RSO Suspension",
@@ -21122,10 +21296,16 @@
       ],
       "synonyms": [
         "Toyo Tires",
-        "Proxes"
+        "Proxes",
+        "Toyo Tire"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Toyo"
+        ]
+      }
     },
     {
       "name": "TPR2",
@@ -21818,9 +21998,18 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Vance and Hines",
+        "Vance Hines"
+      ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Vance & Hines",
+          "Vance and Hines"
+        ]
+      }
     },
     {
       "name": "Vararam",
@@ -22260,7 +22449,12 @@
         "Westin Automotive"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Westin"
+        ]
+      }
     },
     {
       "name": "Wheel Bearings",
@@ -22349,7 +22543,12 @@
         "Wilwood Brakes"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Wilwood"
+        ]
+      }
     },
     {
       "name": "Winters",
@@ -22371,7 +22570,12 @@
       ],
       "synonyms": [],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Wiring Specialties"
+        ]
+      }
     },
     {
       "name": "Wiseco",
@@ -22808,6 +23012,160 @@
       "synonyms": [],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
+    },
+    {
+      "name": "Berk Technology",
+      "official_name": "Berk Technology",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Berk"
+      ],
+      "sub_brands": [],
+      "notes": "Makes performance exhaust components.",
+      "shopper_search": {
+        "names": [
+          "Berk Technology",
+          "Berk"
+        ]
+      }
+    },
+    {
+      "name": "Motorcraft",
+      "official_name": "Motorcraft",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Ford service parts brand.",
+      "shopper_search": {
+        "names": [
+          "Motorcraft"
+        ]
+      }
+    },
+    {
+      "name": "Ford Performance Parts",
+      "official_name": "Ford Performance Parts",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ford Performance",
+        "Ford Racing"
+      ],
+      "sub_brands": [],
+      "notes": "Ford performance parts sold under the Ford Racing and Ford Performance names.",
+      "shopper_search": {
+        "names": [
+          "Ford Performance Parts",
+          "Ford Performance",
+          "Ford Racing"
+        ]
+      }
+    },
+    {
+      "name": "BBS",
+      "official_name": "BBS",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Makes automotive wheels.",
+      "shopper_search": {
+        "names": [
+          "BBS"
+        ]
+      }
+    },
+    {
+      "name": "ISR Performance",
+      "official_name": "ISR Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Makes aftermarket performance parts.",
+      "shopper_search": {
+        "names": [
+          "ISR Performance"
+        ]
+      }
+    },
+    {
+      "name": "Seibon Carbon",
+      "official_name": "Seibon Carbon",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Seibon"
+      ],
+      "sub_brands": [],
+      "notes": "Makes carbon fiber body panels.",
+      "shopper_search": {
+        "names": [
+          "Seibon Carbon",
+          "Seibon"
+        ]
+      }
+    },
+    {
+      "name": "Truck-Lite",
+      "official_name": "Truck-Lite",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "TRK-Lite",
+        "Truck Lite",
+        "Truck Lite Co"
+      ],
+      "sub_brands": [],
+      "notes": "Makes commercial vehicle lighting.",
+      "shopper_search": {
+        "names": [
+          "TRK-Lite",
+          "Truck-Lite",
+          "Truck Lite Co"
+        ]
+      }
+    },
+    {
+      "name": "Kelford Cams",
+      "official_name": "Kelford Cams",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Kelford"
+      ],
+      "sub_brands": [],
+      "notes": "Makes performance camshafts and valvetrain parts.",
+      "shopper_search": {
+        "names": [
+          "Kelford"
+        ]
+      }
+    },
+    {
+      "name": "ADVAN Racing",
+      "official_name": "ADVAN Racing",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Yokohama Wheel brand for performance wheels.",
+      "shopper_search": {
+        "names": [
+          "ADVAN Racing"
+        ]
+      }
     }
   ],
   "vehicles": [
