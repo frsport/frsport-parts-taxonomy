@@ -39,6 +39,38 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertEqual(resolve_brand(self.graph, 'volkswagen')[0]['name'], 'VW')
         self.assertEqual(resolve_brand(self.graph, 'whiteline performance')[0]['name'], 'Whiteline')
 
+    def test_shopper_brand_validation(self):
+        from validate_graph import _check_brands
+        from copy import deepcopy
+        rows = {b['id']: deepcopy(b) for b in self.graph['brands']}
+        hps = next(b for b in rows.values() if b['name'] == 'HPS')
+        self.assertIn('pads', hps['shopper_search']['exclude_with']['HPS'])
+        self.assertEqual(resolve_brand(self.graph, 'Ford Racing')[0]['name'], 'Ford Performance Parts')
+        other = next(b for b in rows.values() if b['name'] == 'Berk Technology')
+        other['synonyms'].append('HPS')
+        other['shopper_search']['names'].append('HPS')
+        other['shopper_search']['exclude_with'] = {'unreviewed': ['brakes']}
+        errors = []
+        _check_brands(rows, errors)
+        self.assertTrue(any('overlaps' in error for error in errors))
+        self.assertTrue(any('exclusion needs a reviewed name' in error for error in errors))
+
+    def test_sound_damping_search_names_distinguish_product_formats(self):
+        from validate_graph import check_shopper_names
+
+        terms = self.graph['terms']
+        names = {name: term['id'] for term in terms.values()
+                 for name in term.get('shopper_search', {}).get('names', [])}
+        self.assertEqual(names['Sound Damping'], 'FRS-T-7326')
+        self.assertEqual(names['Sound Deadening Spray'], 'FRS-T-6985')
+        self.assertEqual(names['Sound Deadening Mat'], 'FRS-T-0538')
+        self.assertNotIn('Acoustic Sound Deadening Spray', terms['FRS-T-0538']['synonyms'])
+
+        owners, errors = {}, []
+        for name in ('Spray-On Sound Deadener', 'Spray On Sound Deadener'):
+            check_shopper_names({'names': [name]}, name, [name], owners, errors)
+        self.assertTrue(any('overlaps' in error for error in errors))
+
     def test_car_part_applicability_and_overrides(self):
         sti = self.graph['vehicles_by_id']['FRS-V-0003']
         inc, exc, _, _ = evaluate_parts(self.graph, sti, 2005)
