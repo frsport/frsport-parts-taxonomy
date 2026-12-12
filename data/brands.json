@@ -10575,10 +10575,48 @@
       ],
       "synonyms": [
         "Fleece Performance",
-        "Fleece Cheetah"
+        "Fleece Cheetah",
+        "Fleece Products",
+        "Fleece Parts"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Fleece Performance Engineering",
+          "Fleece Performance",
+          "Fleece Products",
+          "Fleece Parts"
+        ],
+        "exclude_with": {
+          "Fleece Products": [
+            "bag",
+            "bags",
+            "blanket",
+            "balaclava",
+            "lining",
+            "lined",
+            "liner",
+            "hoodie",
+            "jacket",
+            "apparel",
+            "helmet"
+          ],
+          "Fleece Parts": [
+            "bag",
+            "bags",
+            "blanket",
+            "balaclava",
+            "lining",
+            "lined",
+            "liner",
+            "hoodie",
+            "jacket",
+            "apparel",
+            "helmet"
+          ]
+        }
+      }
     },
     {
       "id": "FRS-B-0790",
