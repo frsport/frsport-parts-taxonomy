@@ -5,6 +5,8 @@ import re
 import sys
 from pathlib import Path
 
+from validate_graph import check_shopper_names
+
 ROOT = Path(__file__).resolve().parent.parent
 VT = {'car', 'light_truck', 'hd_truck', 'motorcycle', 'scooter', 'atv_utv',
       'snowmobile', 'pwc', 'marine', 'rv', 'bicycle_ebike', 'non_vehicle'}
@@ -260,6 +262,7 @@ def check_name_collisions(terms, errors):
 
 def check_terms(terms, cats, errors):
     names = {}
+    shopper_owners = {}
     for tid, row in terms.items():
         synonyms = text_list(row, 'synonyms', tid, errors)
         name = normalized(row['name']) if has_text(row.get('name')) else ''
@@ -274,7 +277,10 @@ def check_terms(terms, cats, errors):
                     if name not in {normalized(label) for label in labels if has_text(label)}:
                         errors.append(f'{tid}: canonical term must preserve the old name')
             continue
-        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes'})
+        check_fields(row, TERM_KEYS, tid, errors, optional={'shopify', 'google', 'attributes', 'shopper_search'})
+        if 'shopper_search' in row:
+            known = [row.get('name'), *synonyms]
+            check_shopper_names(row['shopper_search'], tid, known, shopper_owners, errors)
         if name in names:
             errors.append(f'{tid}: duplicate canonical name with {names[name]}')
         names[name] = tid

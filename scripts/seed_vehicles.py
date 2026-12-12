@@ -98,6 +98,8 @@ def main():
             'sub_brands': list(b['sub_brands']),
             'notes': b['notes'],
         }
+        if 'shopper_search' in b:
+            rec['shopper_search'] = b['shopper_search']
         brands_out.append(rec)
         brands_by_name[b['name']] = rec
     brands_out.sort(key=lambda r: int(r['id'].split('-')[-1]))
