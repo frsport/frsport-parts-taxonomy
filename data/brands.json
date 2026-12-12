@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 1819,
+  "brand_count": 1820,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -12290,12 +12290,17 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "HPTuners",
+        "HPTuner"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card.",
       "shopper_search": {
         "names": [
-          "HP Tuners"
+          "HP Tuners",
+          "HPTuners",
+          "HPTuner"
         ]
       }
     },
@@ -22875,6 +22880,27 @@
         "names": [
           "Exergy Performance",
           "Exergy"
+        ]
+      }
+    },
+    {
+      "id": "FRS-B-1820",
+      "name": "AlphaRex",
+      "official_name": "AlphaRex",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "AlphaRex USA",
+        "AlphaRexUSA"
+      ],
+      "sub_brands": [],
+      "notes": "Vehicle lighting. Manufacturer site at https://alpharexusa.com/.",
+      "shopper_search": {
+        "names": [
+          "AlphaRex",
+          "AlphaRex USA",
+          "AlphaRexUSA"
         ]
       }
     }
