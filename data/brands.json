@@ -12322,7 +12322,21 @@
           "HP Tuners",
           "HPTuners",
           "HPTuner"
-        ]
+        ],
+        "exclude_with": {
+          "HP Tuners": [
+            "RTD",
+            "RTD3"
+          ],
+          "HPTuners": [
+            "RTD",
+            "RTD3"
+          ],
+          "HPTuner": [
+            "RTD",
+            "RTD3"
+          ]
+        }
       }
     },
     {
