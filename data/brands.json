@@ -20996,10 +20996,59 @@
       ],
       "synonyms": [
         "Trick Flow Specialties",
-        "TFS"
+        "TFS",
+        "Trickflow"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Trick Flow Specialties",
+          "Trick Flow",
+          "Trickflow"
+        ],
+        "exclude_with": {
+          "Trick Flow Specialties": [
+            "BBK",
+            "Wiseco",
+            "Cometic",
+            "Kooks",
+            "PRW",
+            "Stainless Works",
+            "T&D",
+            "rocker",
+            "rockers",
+            "flange",
+            "flanges"
+          ],
+          "Trick Flow": [
+            "BBK",
+            "Wiseco",
+            "Cometic",
+            "Kooks",
+            "PRW",
+            "Stainless Works",
+            "T&D",
+            "rocker",
+            "rockers",
+            "flange",
+            "flanges"
+          ],
+          "Trickflow": [
+            "BBK",
+            "Wiseco",
+            "Cometic",
+            "Kooks",
+            "PRW",
+            "Stainless Works",
+            "T&D",
+            "rocker",
+            "rockers",
+            "flange",
+            "flanges"
+          ]
+        }
+      }
     },
     {
       "id": "FRS-B-1669",

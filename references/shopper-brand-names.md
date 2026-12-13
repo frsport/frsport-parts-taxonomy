@@ -33,6 +33,7 @@ These public references identify the brands and their products. Each brand recor
 - Seibon Carbon — [Reference 1](https://seiboncarbon.com/about-seibon-carbon/)
 - Sparco — [Reference 1](https://racing.porsche.com/en-US/motorsport-partners/sparco)
 - Toyo — [Reference 1](https://www.toyotires.com/about-us)
+- Trick Flow Specialties — [Cylinder heads](https://www.trickflow.com/search/brand/trick-flow-specialties/department/cylinder-heads). Use the full brand or its joined spelling. Keep TFS available for part numbers.
 - Truck-Lite — [Reference 1](https://vpic.nhtsa.dot.gov/mid/manufacturer/details/4203)
 - Vance & Hines — [Reference 1](https://www.vanceandhines.com/)
 - Westin — [Reference 1](https://www.westinautomotive.com/)
