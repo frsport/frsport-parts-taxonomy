@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "term_count": 12578,
+  "term_count": 12597,
   "category_count": 159,
   "shopify_taxonomy_version": "2026-08",
   "google_taxonomy_version": "2021-09-21",
@@ -1554,7 +1554,10 @@
       "synonyms": [
         "Inline Tuning Module",
         "Piggyback ECU",
-        "JB4 Tuner"
+        "JB4 Tuner",
+        "Piggyback Tuners",
+        "Inline Boost & Throttle Module",
+        "Plug-In Tuning Module"
       ],
       "category": {
         "id": "FRS-C-0102",
@@ -1566,7 +1569,10 @@
       },
       "vehicle_types": [
         "car",
-        "light_truck"
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "motorcycle"
       ],
       "shopify": {
         "id": "vp-1-3",
@@ -4333,7 +4339,11 @@
         "Drag Radials",
         "All-Terrain Tires",
         "Tire",
-        "Tire/Tyre"
+        "Tire/Tyre",
+        "Motorcycle Tire",
+        "Motorcycle Tires",
+        "Scooter Tire",
+        "Scooter Tires"
       ],
       "category": {
         "id": "FRS-C-0074",
@@ -4348,7 +4358,8 @@
         "light_truck",
         "hd_truck",
         "atv_utv",
-        "motorcycle"
+        "motorcycle",
+        "scooter"
       ],
       "attributes": {
         "position": [
@@ -56745,7 +56756,10 @@
         "Drive Socket",
         "Impact Socket",
         "Automotive Hand Socket",
-        "Bit Sockets"
+        "Bit Sockets",
+        "Impact Sockets",
+        "Torx Bit Socket",
+        "Hex Bit Socket"
       ],
       "category": {
         "id": "FRS-C-0140",
@@ -57169,7 +57183,10 @@
         "Engine Bushing Drivers",
         "Cam & Engine Bushing Driver",
         "Wrist Pin Bushing Installer",
-        "Engine Bushing Press Tool"
+        "Engine Bushing Press Tool",
+        "Bushing Extractor Tool",
+        "Shim Driver",
+        "Bearing & Seal Driver"
       ],
       "category": {
         "id": "FRS-C-0140",
@@ -60966,7 +60983,10 @@
       "synonyms": [
         "Axle & Spindle Nut Sockets",
         "CV Axle Hub Nut Socket",
-        "4WD Spindle Nut Socket"
+        "4WD Spindle Nut Socket",
+        "Wheel Bearing Locknut Socket",
+        "Wheel Bearing Locknut Sockets",
+        "Spindle Nut Socket"
       ],
       "category": {
         "id": "FRS-C-0140",
@@ -70208,7 +70228,8 @@
       "synonyms": [
         "AC Condenser Brackets & Mounts",
         "Condenser Support Bracket",
-        "AC Condenser Mount"
+        "AC Condenser Mount",
+        "A/C Condenser Mount Kit"
       ],
       "category": {
         "id": "FRS-C-0043",
@@ -115684,7 +115705,10 @@
         "Diecast & Scale Model Vehicles",
         "Diecast Model Car",
         "Scale Model Vehicle Kit",
-        "Collector Toy Car"
+        "Collector Toy Car",
+        "Model Vehicle",
+        "Model Vehicles",
+        "Die-Cast Model"
       ],
       "category": {
         "id": "FRS-C-0141",
@@ -150624,7 +150648,9 @@
       "vehicle_types": [
         "car",
         "light_truck",
-        "hd_truck"
+        "hd_truck",
+        "motorcycle",
+        "atv_utv"
       ],
       "shopify": {
         "id": "vp-1-4-22-2",
@@ -175237,7 +175263,9 @@
       "synonyms": [
         "carrier bearing cap",
         "differential side bearing cap",
-        "diff bearing retainer"
+        "diff bearing retainer",
+        "Differential Bearing Cap Kit",
+        "Differential Flange Cap Kit"
       ],
       "category": {
         "id": "FRS-C-0050",
@@ -201087,7 +201115,10 @@
       "synonyms": [
         "broken screw remover",
         "easy-out extractor",
-        "screw extractor kit"
+        "screw extractor kit",
+        "Screw Extractor",
+        "Spiral Flute Screw Extractor",
+        "Impact Screw Extractor Set"
       ],
       "category": {
         "id": "FRS-C-0140",
@@ -201109,7 +201140,16 @@
         "marine",
         "rv",
         "bicycle_ebike"
-      ]
+      ],
+      "shopify": {
+        "id": "ha-14-4-1",
+        "gid": "gid://shopify/TaxonomyCategory/ha-14-4-1",
+        "path": "Hardware > Tool Accessories > Drill & Screwdriver Accessories > Drill & Screwdriver Bits"
+      },
+      "google": {
+        "id": "1540",
+        "path": "Hardware > Tool Accessories > Drill & Screwdriver Accessories > Drill & Screwdriver Bits"
+      }
     },
     {
       "id": "FRS-T-6131",
@@ -201372,7 +201412,16 @@
         "pwc",
         "marine",
         "rv"
-      ]
+      ],
+      "shopify": {
+        "id": "ha-15",
+        "gid": "gid://shopify/TaxonomyCategory/ha-15",
+        "path": "Hardware > Tools"
+      },
+      "google": {
+        "id": "1167",
+        "path": "Hardware > Tools"
+      }
     },
     {
       "id": "FRS-T-6139",
@@ -215082,7 +215131,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-1",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-1",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Braking"
+      },
+      "google": {
+        "id": "2977",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Braking"
+      }
     },
     {
       "id": "FRS-T-6587",
@@ -217135,7 +217193,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-6",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      },
+      "google": {
+        "id": "2820",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      }
     },
     {
       "id": "FRS-T-6687",
@@ -218027,7 +218094,10 @@
       "name": "Wear Strip",
       "definition": "A sacrificial protective strip, typically made of UHMW plastic or metal, mounted along the lower edge of a body panel, nose, or rocker to prevent scraping and abrasion.",
       "synonyms": [
-        "Wear Strips"
+        "Wear Strips",
+        "Nose Wear Strips",
+        "Body Wear Strips",
+        "Splitter Wear Strips"
       ],
       "category": {
         "id": "FRS-C-0080",
@@ -218040,7 +218110,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-9",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-9",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      },
+      "google": {
+        "id": "8227",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      }
     },
     {
       "id": "FRS-T-6732",
@@ -218060,7 +218139,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-9",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-9",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      },
+      "google": {
+        "id": "8227",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      }
     },
     {
       "id": "FRS-T-6733",
@@ -219247,7 +219335,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-14",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-14",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Power & Electrical Systems"
+      },
+      "google": {
+        "id": "8231",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Power & Electrical Systems"
+      }
     },
     {
       "id": "FRS-T-6793",
@@ -220406,7 +220503,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-17",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      },
+      "google": {
+        "id": "2935",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      }
     },
     {
       "id": "FRS-T-6853",
@@ -221055,7 +221161,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Storage & Cargo"
+      },
+      "google": {
+        "id": "8237",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Storage & Cargo"
+      }
     },
     {
       "id": "FRS-T-6882",
@@ -223952,7 +224067,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7031",
@@ -224359,7 +224483,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7050",
@@ -224828,7 +224961,10 @@
       "id": "FRS-T-7073",
       "name": "Funnels",
       "definition": "A Funnels is the shop item or part type mechanics know by that name, used in vehicle service tools. Filed under Tools & Garage > Vehicle Service Tools.",
-      "synonyms": [],
+      "synonyms": [
+        "Oil Funnel",
+        "Coolant Funnel"
+      ],
       "category": {
         "id": "FRS-C-0140",
         "name": "Tools & Garage"
@@ -224840,7 +224976,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7074",
@@ -225301,7 +225446,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7099",
@@ -225544,7 +225698,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "ha-15-36",
+        "gid": "gid://shopify/TaxonomyCategory/ha-15-36",
+        "path": "Hardware > Tools > Measuring Tools & Sensors"
+      },
+      "google": {
+        "id": "1305",
+        "path": "Hardware > Tools > Measuring Tools & Sensors"
+      }
     },
     {
       "id": "FRS-T-7110",
@@ -226348,7 +226511,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7147",
@@ -226456,7 +226628,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-2",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-2",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Cleaning"
+      },
+      "google": {
+        "id": "2895",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Cleaning"
+      }
     },
     {
       "id": "FRS-T-7152",
@@ -226779,7 +226960,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7167",
@@ -227080,7 +227270,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "ha-15-36-18",
+        "gid": "gid://shopify/TaxonomyCategory/ha-15-36-18",
+        "path": "Hardware > Tools > Measuring Tools & Sensors > Measuring Scales"
+      },
+      "google": {
+        "id": "1698",
+        "path": "Hardware > Tools > Measuring Tools & Sensors > Measuring Scales"
+      }
     },
     {
       "id": "FRS-T-7181",
@@ -230371,7 +230570,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-17",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      },
+      "google": {
+        "id": "2935",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      }
     },
     {
       "id": "FRS-T-7347",
@@ -230407,7 +230615,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7349",
@@ -230508,7 +230725,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7354",
@@ -230706,7 +230932,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-5-7",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-5-7",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      },
+      "google": {
+        "id": "8236",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Maintenance, Care & Decor > Vehicle Repair & Specialty Tools"
+      }
     },
     {
       "id": "FRS-T-7364",
@@ -232125,7 +232360,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-10-10",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-10-10",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Fuel Systems > Fuel System Kits"
+      },
+      "google": {
+        "id": "2727",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Fuel Systems"
+      }
     },
     {
       "id": "FRS-T-7434",
@@ -234067,7 +234311,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-9",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-9",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      },
+      "google": {
+        "id": "8227",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      }
     },
     {
       "id": "FRS-T-7535",
@@ -234773,7 +235026,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-6",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      },
+      "google": {
+        "id": "2820",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      }
     },
     {
       "id": "FRS-T-7573",
@@ -235443,7 +235705,10 @@
       "id": "FRS-T-7608",
       "name": "Screwdriver Bit Socket",
       "definition": "Square-drive socket fitted with a male screwdriver tip for turning slotted or Phillips fasteners with a ratchet.",
-      "synonyms": [],
+      "synonyms": [
+        "Socket Bit",
+        "Driver Bit Socket"
+      ],
       "category": {
         "id": "FRS-C-0140",
         "name": "Tools & Garage"
@@ -235455,7 +235720,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "ha-14-26",
+        "gid": "gid://shopify/TaxonomyCategory/ha-14-26",
+        "path": "Hardware > Tool Accessories > Tool Sockets"
+      },
+      "google": {
+        "id": "5571",
+        "path": "Hardware > Tool Accessories > Tool Sockets"
+      }
     },
     {
       "id": "FRS-T-7609",
@@ -236009,7 +236283,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-6",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      },
+      "google": {
+        "id": "2820",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      }
     },
     {
       "id": "FRS-T-7639",
@@ -236424,7 +236707,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-23",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-23",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Air Intake"
+      },
+      "google": {
+        "id": "899",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts"
+      }
     },
     {
       "id": "FRS-T-7661",
@@ -241478,7 +241770,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-4",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      },
+      "google": {
+        "id": "8235",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      }
     },
     {
       "id": "FRS-T-7929",
@@ -241718,7 +242019,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-3-9",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-3-9",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Electronics > Motor Vehicle Subwoofers"
+      },
+      "google": {
+        "id": "2833",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Electronics > Motor Vehicle Subwoofers"
+      }
     },
     {
       "id": "FRS-T-7942",
@@ -242699,7 +243009,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-4",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      },
+      "google": {
+        "id": "8235",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      }
     },
     {
       "id": "FRS-T-7994",
@@ -244497,7 +244816,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-18-5",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-18-5",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Towing > Trailer Brakes"
+      },
+      "google": {
+        "id": "8228",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Towing"
+      }
     },
     {
       "id": "FRS-T-8091",
@@ -258509,7 +258837,16 @@
         "car",
         "light_truck",
         "hd_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-9-4",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-9-4",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts > Grilles"
+      },
+      "google": {
+        "id": "8227",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      }
     },
     {
       "id": "FRS-T-8806",
@@ -260602,7 +260939,10 @@
       "id": "FRS-T-8915",
       "name": "Air Locker Seal Housing",
       "definition": "Machined collar that holds the seals transferring compressed air from the supply line into a rotating air-actuated locking differential carrier.",
-      "synonyms": [],
+      "synonyms": [
+        "Differential Seal Housing Kit",
+        "Locker Seal Housing Kit"
+      ],
       "category": {
         "id": "FRS-C-0050",
         "name": "Drivetrain"
@@ -260615,7 +260955,16 @@
         "car",
         "light_truck",
         "hd_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-19",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Transmission & Drivetrain Parts"
+      },
+      "google": {
+        "id": "2641",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Transmission & Drivetrain Parts"
+      }
     },
     {
       "id": "FRS-T-8916",
@@ -297360,7 +297709,16 @@
         "motorcycle",
         "atv_utv",
         "snowmobile"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-8-5",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-8-5",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Exhaust > Motor Vehicle Mufflers"
+      },
+      "google": {
+        "id": "908",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Exhaust"
+      }
     },
     {
       "id": "FRS-T-10836",
@@ -331245,6 +331603,610 @@
       "google": {
         "id": "6493",
         "path": "Vehicles & Parts > Vehicle Parts & Accessories > Vehicle Safety & Security > Motorcycle Protective Gear > Motorcycle Helmet Parts & Accessories"
+      }
+    },
+    {
+      "id": "FRS-T-12579",
+      "name": "A/C System Seal & Orifice Repair Kits",
+      "definition": "Multi-piece air-conditioning overhaul kits combining refrigerant-rated O-rings, gaskets, seals, and an orifice tube or expansion fitting for servicing an A/C system.",
+      "synonyms": [
+        "A/C System Repair Kit",
+        "A/C Orifice & Seal Kit",
+        "Air Conditioning Seal & Orifice Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-3",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control"
+      },
+      "google": {
+        "id": "2805",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control"
+      }
+    },
+    {
+      "id": "FRS-T-12580",
+      "name": "A/C O-Ring & Gasket Kits",
+      "definition": "Assortments of refrigerant-compatible O-rings and sealing washers for air-conditioning lines, manifolds, and compressors, excluding orifice tubes and compressors.",
+      "synonyms": [
+        "A/C O-Ring Kit",
+        "A/C Seal Kit",
+        "A/C Compressor Gasket Kit",
+        "Air Conditioning O-Ring Assortment"
+      ],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-3",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control"
+      },
+      "google": {
+        "id": "2805",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control"
+      }
+    },
+    {
+      "id": "FRS-T-12581",
+      "name": "A/C Compressor Service Kits",
+      "definition": "Matched air-conditioning replacement bundles pairing an A/C compressor with a receiver-drier or accumulator, expansion valve or orifice tube, and service seals.",
+      "synonyms": [
+        "A/C Compressor Kit",
+        "A/C Compressor & Component Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-3-1",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3-1",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control > AC Compressors"
+      },
+      "google": {
+        "id": "2805",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control"
+      }
+    },
+    {
+      "id": "FRS-T-12582",
+      "name": "A/C Compressor Brackets",
+      "definition": "Cast or fabricated engine-mounted brackets that position and support the air-conditioning compressor on the accessory belt drive, excluding loose bolts sold separately.",
+      "synonyms": [
+        "A/C Compressor Bracket",
+        "A/C Compressor Bracket Kit",
+        "A/C Compressor Mounting Bracket",
+        "Air Conditioning Compressor Bracket"
+      ],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck"
+      ],
+      "shopify": {
+        "id": "vp-1-4-3",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control"
+      },
+      "google": {
+        "id": "2805",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control"
+      }
+    },
+    {
+      "id": "FRS-T-12583",
+      "name": "A/C Line Splice Kits",
+      "definition": "Compression union fittings and internal seal sleeves used to repair a damaged rigid metal air-conditioning line inline without replacing the complete hose assembly.",
+      "synonyms": [
+        "A/C Line Splice",
+        "Air Conditioning Line Repair Splice"
+      ],
+      "category": {
+        "id": "FRS-C-0043",
+        "name": "Cooling, Heating & AC"
+      },
+      "subcategory": {
+        "id": "FRS-C-0048",
+        "name": "Air Conditioning"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "rv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-3-4",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-3-4",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control > AC Hoses"
+      },
+      "google": {
+        "id": "2805",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Climate Control"
+      }
+    },
+    {
+      "id": "FRS-T-12584",
+      "name": "Handlebar Cable & Line Kits",
+      "definition": "Matched extended or replacement throttle, idle, clutch, brake-line, and switch-wire kits sized for aftermarket motorcycle or ATV handlebars.",
+      "synonyms": [
+        "Handlebar Cable Kit",
+        "Handlebar Control Kit",
+        "Handlebar Control Cable Kit",
+        "Ape Hanger Cable & Line Kit"
+      ],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0126",
+        "name": "Body & Rider Controls"
+      },
+      "vehicle_types": [
+        "motorcycle",
+        "atv_utv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-4",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      },
+      "google": {
+        "id": "8235",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      }
+    },
+    {
+      "id": "FRS-T-12585",
+      "name": "CVT Variator Roller Weights",
+      "definition": "Calibrated cylindrical roller or slider weight sets that travel inside a scooter, ATV, or UTV continuously variable transmission variator pulley, excluding hinged primary clutch flyweights.",
+      "synonyms": [
+        "Variator Rollers",
+        "Variator Roller Weights",
+        "CVT Variator Rollers",
+        "Variator Slider Weights"
+      ],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0125",
+        "name": "Engines & Drivetrain"
+      },
+      "vehicle_types": [
+        "scooter",
+        "atv_utv",
+        "motorcycle"
+      ],
+      "shopify": {
+        "id": "vp-1-4-19",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-19",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Transmission & Drivetrain Parts"
+      },
+      "google": {
+        "id": "2641",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Transmission & Drivetrain Parts"
+      }
+    },
+    {
+      "id": "FRS-T-12586",
+      "name": "Radiator Louvers",
+      "definition": "Molded slatted plastic grille panels mounted ahead of an off-road motorcycle or ATV radiator core to direct airflow and deflect roost and debris, excluding electric cooling fan shrouds.",
+      "synonyms": [
+        "Motorcycle Radiator Louvers",
+        "Dirt Bike Radiator Louvers"
+      ],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0123",
+        "name": "Motorcycle & Scooter Parts"
+      },
+      "vehicle_types": [
+        "motorcycle",
+        "atv_utv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-22",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-22",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Cooling Systems"
+      },
+      "google": {
+        "id": "899",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts"
+      }
+    },
+    {
+      "id": "FRS-T-12587",
+      "name": "Brake Caliper Mounting Spacers",
+      "definition": "Precision-machined spacers or shims installed between a brake caliper and its mounting bracket or spindle to center the caliper over the rotor.",
+      "synonyms": [
+        "Caliper Bracket Spacer",
+        "Brake Caliper Spacer",
+        "Caliper Bridge Spacer",
+        "Caliper Mounting Shims"
+      ],
+      "category": {
+        "id": "FRS-C-0067",
+        "name": "Brakes"
+      },
+      "subcategory": {
+        "id": "FRS-C-0071",
+        "name": "Calipers & Hardware"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "motorcycle",
+        "atv_utv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-1-3",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-1-3",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Braking > Brake Calipers"
+      },
+      "google": {
+        "id": "2977",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Braking"
+      }
+    },
+    {
+      "id": "FRS-T-12588",
+      "name": "HVAC Furnace Air Filters",
+      "definition": "Pleated disposable or washable return-air filter panels for shop, garage, or building heating and air-conditioning ducts, excluding vehicle cabin or engine air filters.",
+      "synonyms": [
+        "Home HVAC Filter",
+        "Furnace Air Filter",
+        "Building HVAC Air Filter"
+      ],
+      "category": {
+        "id": "FRS-C-0140",
+        "name": "Tools & Garage"
+      },
+      "subcategory": {
+        "id": "FRS-C-0151",
+        "name": "Fasteners & Shop Supplies"
+      },
+      "vehicle_types": [
+        "non_vehicle"
+      ],
+      "shopify": {
+        "id": "ha-6-10",
+        "gid": "gid://shopify/TaxonomyCategory/ha-6-10",
+        "path": "Hardware > Hardware Accessories > Filters & Screens"
+      },
+      "google": {
+        "id": "1816",
+        "path": "Hardware > Hardware Accessories > Filters & Screens"
+      }
+    },
+    {
+      "id": "FRS-T-12589",
+      "name": "Hood Pin Scuff Plates",
+      "definition": "Protective metal or composite trim rings mounted around hood pin openings on a hood panel to keep retaining clips from scratching paint, excluding complete hood pin kits.",
+      "synonyms": [
+        "Hood Pin Scuff Plate",
+        "Hood Pin Trim Rings"
+      ],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0084",
+        "name": "Hoods, Trunks & Tailgates"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ],
+      "shopify": {
+        "id": "vp-1-4-9-5",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-9-5",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts > Hoods"
+      },
+      "google": {
+        "id": "8227",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      }
+    },
+    {
+      "id": "FRS-T-12590",
+      "name": "Caster & Camber Alignment Slugs",
+      "definition": "Offset-bored cylindrical or slotted alignment inserts fitted into suspension arm mounts or upper control arm brackets to establish fixed caster or camber settings.",
+      "synonyms": [
+        "Control Arm Caster Slug",
+        "Alignment Caster Slugs",
+        "Camber & Caster Slugs"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0061",
+        "name": "Control Arms & Alignment"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "atv_utv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-17",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      },
+      "google": {
+        "id": "2935",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      }
+    },
+    {
+      "id": "FRS-T-12591",
+      "name": "Wastegate Valve Seats",
+      "definition": "Removable stainless-steel fire rings or sealing seats fitted into an external turbocharger wastegate body beneath the poppet valve.",
+      "synonyms": [
+        "Wastegate Valve Seat",
+        "Wastegate Fire Ring"
+      ],
+      "category": {
+        "id": "FRS-C-0001",
+        "name": "Air Intake & Boost"
+      },
+      "subcategory": {
+        "id": "FRS-C-0013",
+        "name": "Wastegates & Boost Control"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "atv_utv",
+        "marine"
+      ],
+      "shopify": {
+        "id": "vp-1-4-6",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      },
+      "google": {
+        "id": "2820",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      }
+    },
+    {
+      "id": "FRS-T-12592",
+      "name": "Quick-Turn Fastener Brackets",
+      "definition": "Weld-on or rivet-on mounting tabs and spring plates that anchor quarter-turn body fasteners and wire springs behind removable race car panels.",
+      "synonyms": [
+        "Quick Turn Fastener Brackets",
+        "Quarter-Turn Fastener Plates",
+        "DZUS Mounting Brackets"
+      ],
+      "category": {
+        "id": "FRS-C-0080",
+        "name": "Body & Exterior"
+      },
+      "subcategory": {
+        "id": "FRS-C-0083",
+        "name": "Fender Flares & Body Kits"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "atv_utv",
+        "motorcycle"
+      ],
+      "shopify": {
+        "id": "vp-1-4-9",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-9",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      },
+      "google": {
+        "id": "8227",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Frame & Body Parts"
+      }
+    },
+    {
+      "id": "FRS-T-12593",
+      "name": "Filler Neck Caps & Weld Bungs",
+      "definition": "Matched threaded or O-ring cap and weld-in bung assemblies used when fabricating custom fuel, oil, coolant, or breather tanks.",
+      "synonyms": [
+        "Filler Cap and Bung Kit",
+        "Weld-On Cap and Bung"
+      ],
+      "category": {
+        "id": "FRS-C-0029",
+        "name": "Fuel System"
+      },
+      "subcategory": {
+        "id": "FRS-C-0034",
+        "name": "Tanks, Lines & Fittings"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck",
+        "hd_truck",
+        "atv_utv",
+        "marine"
+      ],
+      "shopify": {
+        "id": "vp-1-4-10",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-10",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Fuel Systems"
+      },
+      "google": {
+        "id": "2727",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Fuel Systems"
+      }
+    },
+    {
+      "id": "FRS-T-12594",
+      "name": "Swingarm Guards",
+      "definition": "Molded plastic or composite protective shells that attach along motorcycle or ATV rear swingarm arms to guard against rock strikes and boot wear, excluding chain sliders.",
+      "synonyms": [
+        "Swingarm Guard",
+        "Motorcycle Swingarm Protectors"
+      ],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0124",
+        "name": "Suspension, Wheels & Brakes"
+      },
+      "vehicle_types": [
+        "motorcycle",
+        "atv_utv"
+      ],
+      "shopify": {
+        "id": "vp-1-4-17",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      },
+      "google": {
+        "id": "2935",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      }
+    },
+    {
+      "id": "FRS-T-12595",
+      "name": "Motorcycle Rearsets",
+      "definition": "Complete adjustable rear-mounted footpeg, shift pedal, brake pedal, and mounting plate assemblies for sport and track motorcycles.",
+      "synonyms": [
+        "Rearset Kit",
+        "Adjustable Motorcycle Rearsets",
+        "Sportbike Rearsets"
+      ],
+      "category": {
+        "id": "FRS-C-0121",
+        "name": "Motorcycles & Powersports"
+      },
+      "subcategory": {
+        "id": "FRS-C-0126",
+        "name": "Body & Rider Controls"
+      },
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "shopify": {
+        "id": "vp-1-4-4",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-4",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      },
+      "google": {
+        "id": "8235",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Controls"
+      }
+    },
+    {
+      "id": "FRS-T-12596",
+      "name": "Lower Arm Tie Bars",
+      "definition": "Rigid chassis brace bars linking the left and right lower control arm mounting bolts across the subframe to limit suspension deflection under cornering loads.",
+      "synonyms": [
+        "Lower Arm Bar",
+        "Subframe Lower Tie Bar"
+      ],
+      "category": {
+        "id": "FRS-C-0057",
+        "name": "Suspension & Steering"
+      },
+      "subcategory": {
+        "id": "FRS-C-0060",
+        "name": "Sway Bars & Braces"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ],
+      "shopify": {
+        "id": "vp-1-4-17",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-17",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      },
+      "google": {
+        "id": "2935",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Suspension Parts"
+      }
+    },
+    {
+      "id": "FRS-T-12597",
+      "name": "Pushrod Length Shims",
+      "definition": "Precision-thickness hardened shims placed beneath bolt-down rocker arm pedestals or stands to set hydraulic lifter preload and valvetrain geometry.",
+      "synonyms": [
+        "Pushrod Shims",
+        "Rocker Pedestal Shims"
+      ],
+      "category": {
+        "id": "FRS-C-0036",
+        "name": "Engine"
+      },
+      "subcategory": {
+        "id": "FRS-C-0038",
+        "name": "Cylinder Heads & Valvetrain"
+      },
+      "vehicle_types": [
+        "car",
+        "light_truck"
+      ],
+      "shopify": {
+        "id": "vp-1-4-6",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-6",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
+      },
+      "google": {
+        "id": "2820",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Engine Parts"
       }
     }
   ]
