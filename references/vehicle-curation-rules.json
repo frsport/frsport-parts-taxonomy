@@ -1818,7 +1818,9 @@
     "Seibon Carbon": "FRS-B-1815",
     "Truck-Lite": "FRS-B-1816",
     "Kelford Cams": "FRS-B-1817",
-    "ADVAN Racing": "FRS-B-1818"
+    "ADVAN Racing": "FRS-B-1818",
+    "Exergy Performance": "FRS-B-1819",
+    "AlphaRex": "FRS-B-1820"
   },
   "locked_vehicle_ids": {
     "Subaru|Impreza": "FRS-V-0001",
@@ -10512,7 +10514,28 @@
       ],
       "synonyms": [],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "DC Sports"
+        ],
+        "exclude_with": {
+          "DC Sports": [
+            "Integra DC",
+            "Acura DC",
+            "Honda DC",
+            "DC Sports 3",
+            "DC Sports edition",
+            "DC Sports model",
+            "DC Sports car",
+            "replacement gasket",
+            "gasket for",
+            "compatible",
+            "works with",
+            "use with"
+          ]
+        }
+      }
     },
     {
       "name": "DeatschWerks",
@@ -10687,9 +10710,17 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Diablo Sport"
+      ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "DiabloSport",
+          "Diablo Sport"
+        ]
+      }
     },
     {
       "name": "Diamond Back",
@@ -11955,10 +11986,48 @@
       ],
       "synonyms": [
         "Fleece Performance",
-        "Fleece Cheetah"
+        "Fleece Cheetah",
+        "Fleece Products",
+        "Fleece Parts"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Fleece Performance Engineering",
+          "Fleece Performance",
+          "Fleece Products",
+          "Fleece Parts"
+        ],
+        "exclude_with": {
+          "Fleece Products": [
+            "bag",
+            "bags",
+            "blanket",
+            "balaclava",
+            "lining",
+            "lined",
+            "liner",
+            "hoodie",
+            "jacket",
+            "apparel",
+            "helmet"
+          ],
+          "Fleece Parts": [
+            "bag",
+            "bags",
+            "blanket",
+            "balaclava",
+            "lining",
+            "lined",
+            "liner",
+            "hoodie",
+            "jacket",
+            "apparel",
+            "helmet"
+          ]
+        }
+      }
     },
     {
       "name": "Flex-a-lite",
@@ -13491,13 +13560,32 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "HPTuners",
+        "HPTuner"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card.",
       "shopper_search": {
         "names": [
-          "HP Tuners"
-        ]
+          "HP Tuners",
+          "HPTuners",
+          "HPTuner"
+        ],
+        "exclude_with": {
+          "HP Tuners": [
+            "RTD",
+            "RTD3"
+          ],
+          "HPTuners": [
+            "RTD",
+            "RTD3"
+          ],
+          "HPTuner": [
+            "RTD",
+            "RTD3"
+          ]
+        }
       }
     },
     {
@@ -19732,7 +19820,53 @@
         "SCT Tuners"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "SCT Performance",
+          "SCT"
+        ],
+        "exclude_with": {
+          "SCT Performance": [
+            "4 bank",
+            "4 pin",
+            "mount",
+            "mounts",
+            "mounting",
+            "bracket",
+            "cable",
+            "cables",
+            "replacement",
+            "connector",
+            "connectors",
+            "case",
+            "holder",
+            "pod",
+            "compatible",
+            "works with",
+            "use with"
+          ],
+          "SCT": [
+            "4 bank",
+            "4 pin",
+            "mount",
+            "mounts",
+            "mounting",
+            "bracket",
+            "cable",
+            "cables",
+            "replacement",
+            "connector",
+            "connectors",
+            "case",
+            "holder",
+            "pod",
+            "compatible",
+            "works with",
+            "use with"
+          ]
+        }
+      }
     },
     {
       "name": "SeaFoam",
@@ -20517,7 +20651,29 @@
       ],
       "synonyms": [],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Stillen"
+        ],
+        "exclude_with": {
+          "Stillen": [
+            "replacement",
+            "air filter",
+            "filters",
+            "filter",
+            "belt",
+            "pulley",
+            "idler",
+            "gasket",
+            "rebuild",
+            "coupler",
+            "compatible",
+            "works with",
+            "use with"
+          ]
+        }
+      }
     },
     {
       "name": "Stilo",
@@ -21454,10 +21610,83 @@
       ],
       "synonyms": [
         "Trick Flow Specialties",
-        "TFS"
+        "TFS",
+        "Trickflow"
       ],
       "sub_brands": [],
-      "notes": "Summit Racing public line card."
+      "notes": "Summit Racing public line card.",
+      "shopper_search": {
+        "names": [
+          "Trick Flow Specialties",
+          "Trick Flow",
+          "Trickflow"
+        ],
+        "exclude_with": {
+          "Trick Flow Specialties": [
+            "BBK",
+            "Wiseco",
+            "Cometic",
+            "Kooks",
+            "PRW",
+            "Stainless Works",
+            "T&D",
+            "T and D",
+            "SCE",
+            "Jesel",
+            "shaft rocker",
+            "shaft rockers",
+            "rocker shaft kit",
+            "exhaust flange",
+            "exhaust flanges",
+            "header",
+            "headers",
+            "piston",
+            "pistons"
+          ],
+          "Trick Flow": [
+            "BBK",
+            "Wiseco",
+            "Cometic",
+            "Kooks",
+            "PRW",
+            "Stainless Works",
+            "T&D",
+            "T and D",
+            "SCE",
+            "Jesel",
+            "shaft rocker",
+            "shaft rockers",
+            "rocker shaft kit",
+            "exhaust flange",
+            "exhaust flanges",
+            "header",
+            "headers",
+            "piston",
+            "pistons"
+          ],
+          "Trickflow": [
+            "BBK",
+            "Wiseco",
+            "Cometic",
+            "Kooks",
+            "PRW",
+            "Stainless Works",
+            "T&D",
+            "T and D",
+            "SCE",
+            "Jesel",
+            "shaft rocker",
+            "shaft rockers",
+            "rocker shaft kit",
+            "exhaust flange",
+            "exhaust flanges",
+            "header",
+            "headers",
+            "piston",
+            "pistons"
+          ]
+        }
+      }
     },
     {
       "name": "TRICO",
@@ -23169,6 +23398,44 @@
       "shopper_search": {
         "names": [
           "ADVAN Racing"
+        ]
+      }
+    },
+    {
+      "name": "Exergy Performance",
+      "official_name": "Exergy Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Exergy"
+      ],
+      "sub_brands": [],
+      "notes": "Diesel fuel systems. Manufacturer site at https://www.exergyperformance.com/.",
+      "shopper_search": {
+        "names": [
+          "Exergy Performance",
+          "Exergy"
+        ]
+      }
+    },
+    {
+      "name": "AlphaRex",
+      "official_name": "AlphaRex",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "AlphaRex USA",
+        "AlphaRexUSA"
+      ],
+      "sub_brands": [],
+      "notes": "Vehicle lighting. Manufacturer site at https://alpharexusa.com/.",
+      "shopper_search": {
+        "names": [
+          "AlphaRex",
+          "AlphaRex USA",
+          "AlphaRexUSA"
         ]
       }
     }

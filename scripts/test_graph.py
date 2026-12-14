@@ -1,5 +1,7 @@
 """Regression tests for the unified vehicle, brand, attribute, and applicability graph.
 Run with: python3 scripts/test_graph.py"""
+import json
+from pathlib import Path
 import unittest
 
 from query_graph import evaluate_parts, load_graph, part_summary, resolve_brand, resolve_ymm
@@ -38,6 +40,20 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')
         self.assertEqual(resolve_brand(self.graph, 'volkswagen')[0]['name'], 'VW')
         self.assertEqual(resolve_brand(self.graph, 'whiteline performance')[0]['name'], 'Whiteline')
+
+    def test_shopper_brand_seed_round_trip(self):
+        rules = Path(__file__).resolve().parents[1] / 'references' / 'vehicle-curation-rules.json'
+        seed = json.loads(rules.read_text(encoding='utf-8'))
+        ids = seed['locked_brand_ids']
+        expected = {b['id']: b for b in self.graph['brands']}
+        self.assertEqual(len(expected), len(seed['brands']))
+        self.assertEqual(len(ids), len(expected))
+        for row in seed['brands']:
+            key = ids[row['name']]
+            with self.subTest(brand=key):
+                self.assertEqual(expected[key], {'id': key, **row})
+        self.assertEqual(expected['FRS-B-0671']['shopper_search']['names'], ['DiabloSport', 'Diablo Sport'])
+        self.assertEqual(resolve_brand(self.graph, 'diablo sport')[0]['id'], 'FRS-B-0671')
 
     def test_shopper_brand_validation(self):
         from validate_graph import _check_brands

@@ -11,6 +11,7 @@ These public references identify the brands and their products. Each brand recor
 - Berk Technology — [Reference 1](https://berktechnology.com/), [Reference 2](https://berktechnology.com/product/bt1407-res/)
 - Cobb — [Reference 1](https://www.cobbtuning.com/)
 - Cusco — [Reference 1](https://www.cuscousainc.com/)
+- DiabloSport — [Holley](https://www.holley.com/brands/diablosport/). Accept the complete joined or spaced name. Keep Diablo available for vehicles and other product lines.
 - Eibach — [Reference 1](https://eibach.com/)
 - Enkei — [Reference 1](https://enkei.com/)
 - Ford Performance Parts — [Reference 1](https://www.fordracing.com/vehicles/parts), [Reference 2](https://www.fordracing.com/articles/enthusiasts/media-room/2025/08/future-for-ford-racing)
