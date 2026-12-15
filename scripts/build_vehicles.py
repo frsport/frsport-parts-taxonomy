@@ -498,7 +498,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
         '<p role="status" class="mut" id="brand-status"></p></div>'
         f'<section class="brand-group"><h2>Vehicle makes <span>({len(make_list):,})</span></h2>{brand_grid(make_list)}</section>'
         f'<section class="brand-group"><h2>Parts brands <span>({len(part_brand_list):,})</span></h2>{brand_grid(part_brand_list)}</section>'
-        '<p>Missing a brand? <a href="/contribute/">Suggest a change</a>.</p>'
+        '<p>Missing a brand? <a href="/suggest/?kind=brand">Suggest a change</a>.</p>'
         '<script defer src="/assets/brand-search.js"></script>'
     )
     write('brands/index.html', layout(

@@ -8,8 +8,6 @@
   const detail = document.getElementById('node-detail');
   const searchPage = detail.classList.contains('search-page');
   const sidebar = document.getElementById('explorer-sidebar');
-  const panel = nav.closest('.browser-panel');
-  const panelHead = panel?.querySelector('.browser-head');
   const clear = document.getElementById('explorer-clear');
   const heading = document.getElementById('explorer-nav-label');
   const smallScreen = matchMedia('(max-width: 767px)');
@@ -148,8 +146,7 @@
     replaceQuery();
     resultLimit = pageSize;
     renderNav();
-    const viewport = smallScreen.matches ? nav : panel;
-    if (viewport) viewport.scrollTop = 0;
+    if (sidebar) nav.scrollTop = 0;
     if (!search.value.trim()) showCurrentRow();
   }
 
@@ -158,14 +155,28 @@
   }
 
   function showRow(row) {
-    if (!row || (sidebar && !sidebar.open)) return;
-    const viewport = smallScreen.matches ? nav : panel;
-    if (!viewport) return;
-    const bounds = viewport.getBoundingClientRect();
-    const top = !smallScreen.matches && panelHead ? panelHead.getBoundingClientRect().bottom : bounds.top;
-    const item = row.getBoundingClientRect();
-    if (item.top < top) viewport.scrollTop += item.top - top;
-    else if (item.bottom > bounds.bottom) viewport.scrollTop += item.bottom - bounds.bottom;
+    if (!row || !sidebar?.open) return;
+    const bounds = nav.getBoundingClientRect();
+    const treeRow = row.closest('.tree-row');
+    const item = (treeRow || row).getBoundingClientRect();
+    const margin = 6; // Include the keyboard focus outline.
+    if (item.top < bounds.top + margin) {
+      nav.scrollTop += item.top - bounds.top - margin;
+    } else if (item.bottom > bounds.bottom - margin) {
+      let offset = item.bottom - bounds.bottom + margin;
+      if (treeRow) {
+        // Start on a complete row so the new top edge never splits an expand button.
+        for (const line of nav.querySelectorAll('.tree-row')) {
+          const top = line.getBoundingClientRect().top - bounds.top;
+          if (top >= offset) {
+            offset = top;
+            break;
+          }
+          if (line === treeRow) break;
+        }
+      }
+      nav.scrollTop += offset;
+    }
   }
 
   function showCurrentRow() {
