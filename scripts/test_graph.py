@@ -2,7 +2,7 @@
 Run with: python3 scripts/test_graph.py"""
 import unittest
 
-from query_graph import evaluate_parts, load_graph, part_summary, resolve_brand, resolve_ymm
+from query_graph import effective_traits, evaluate_parts, load_graph, part_summary, resolve_brand, resolve_ymm
 
 
 class UnifiedGraphTest(unittest.TestCase):
@@ -55,6 +55,43 @@ class UnifiedGraphTest(unittest.TestCase):
                       '2010 Auris Touring Sports', '2009 Prius+', '2007 Toyota Prius α']:
             with self.subTest(query=query):
                 self.assertEqual(resolve_ymm(self.graph, query)[1], [])
+
+    def test_tomei_model_names_and_chassis(self):
+        for query, expected in [
+            ('1974 Datsun 260Z', '0363'), ('1974 GRLS30', '0363'), ('1974 S30', '0363'),
+            ('1975 HLS30', '0364'), ('1978 Datsun 280Z', '0364'), ('1978 S30', '0364'),
+            ('1970 Nissan Bluebird 510', '0365'), ('1975 Bluebird U', '0365'),
+            ('1977 Bluebird 810', '0365'), ('1982 Bluebird 910', '0365'),
+            ('1994 FGY32', '0366'), ('2002 Nissan Cima F50', '0366'),
+            ('2007 Toyota FJ Cruiser', '0367'), ('2014 GSJ15', '0367'),
+            ('1992 Honda DA6', '0368'), ('1998 Honda DC2', '0368'), ('2002 Honda DC5', '0368'),
+            ('1995 HP10', '0369'), ('1990 Nissan Primera P10', '0369'),
+            ('1998 Sienna', '0370'), ('2011 XL30', '0370'), ('2021 Sienna Hybrid', '0370'),
+            ('1971 B110', '0371'), ('1976 B210', '0371'), ('1980 B310', '0371'),
+            ('1972 HLS30', '0353'), ('1979 Fairlady 280Z', '0038'), ('1979 280ZX', '0038'),
+            ('1972 Datsun 510', '0039'), ('Acura Integra', '0069'), ('Acura RSX', '0071'),
+            ('Toyota Sienta', '0231'), ('Sunny GTI-R', '0169'), ('B13 Sunny', '0196'),
+        ]:
+            with self.subTest(query=query):
+                _, hits = resolve_ymm(self.graph, query)
+                self.assertEqual(hits[0]['id'], 'FRS-V-' + expected)
+
+    def test_tomei_year_and_market_limits(self):
+        for query in ['1975 Datsun 260Z', '1974 280Z', '1979 Datsun 280Z', '1979 280Z',
+                      '1981 Bluebird 610', '2002 FGY32', '1994 Cima F50', '2015 FJ Cruiser',
+                      '1996 Honda Integra DC5', '2025 Honda Integra', '1996 HP10',
+                      '2003 Sienna AWD', '2020 Sienna Hybrid', '1972 B310']:
+            with self.subTest(query=query):
+                self.assertEqual(resolve_ymm(self.graph, query)[1], [])
+        for query, market in [('Datsun 280Z', 'JP'), ('Honda Integra', 'US'),
+                              ('Nissan Bluebird', 'US'), ('Toyota Sienna', 'JP')]:
+            with self.subTest(query=query, market=market):
+                self.assertEqual(resolve_ymm(self.graph, query, market=market)[1], [])
+        sienna = self.graph['vehicles_by_id']['FRS-V-0370']
+        self.assertNotIn('awd', effective_traits(sienna, 2003)[0])
+        self.assertIn('awd', effective_traits(sienna, 2004)[0])
+        self.assertNotIn('hybrid', effective_traits(sienna, 2020)[0])
+        self.assertIn('hybrid', effective_traits(sienna, 2021)[0])
 
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')

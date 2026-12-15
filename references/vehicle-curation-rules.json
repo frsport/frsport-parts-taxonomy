@@ -2173,7 +2173,16 @@
     "Toyota|Auris": "FRS-V-0359",
     "Toyota|Corolla Rumion": "FRS-V-0360",
     "Toyota|Prius v": "FRS-V-0361",
-    "Toyota|Ractis": "FRS-V-0362"
+    "Toyota|Ractis": "FRS-V-0362",
+    "Datsun|260Z": "FRS-V-0363",
+    "Datsun|280Z": "FRS-V-0364",
+    "Nissan|Bluebird": "FRS-V-0365",
+    "Nissan|Cima": "FRS-V-0366",
+    "Toyota|FJ Cruiser": "FRS-V-0367",
+    "Honda|Integra": "FRS-V-0368",
+    "Nissan|Primera": "FRS-V-0369",
+    "Toyota|Sienna": "FRS-V-0370",
+    "Nissan|Sunny": "FRS-V-0371"
   },
   "brands": [
     {
@@ -44654,6 +44663,716 @@
         }
       ],
       "notes": "Requested from the CUSCO catalog, 949 477 A and 949 540 A. Toyota introduced the second generation in Japan in November 2010. The Verso-S name refers to the European version."
+    },
+    {
+      "make": "Datsun",
+      "name": "260Z",
+      "synonyms": [
+        "Nissan 260Z"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1974,
+          1974
+        ]
+      ],
+      "markets": [
+        "US"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "S30",
+          "year_ranges": [
+            [
+              1974,
+              1974
+            ]
+          ],
+          "aliases": [
+            "RLS30",
+            "GRLS30"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Fairlady Z (S30)",
+      "notes": "Requested from the Tomei shift knob manual, TF101A-08201 and TF101C-08201. US dealers sold the 260Z for the 1974 model year. Other markets kept the name longer."
+    },
+    {
+      "make": "Datsun",
+      "name": "280Z",
+      "synonyms": [
+        "Nissan 280Z"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1975,
+          1978
+        ]
+      ],
+      "markets": [
+        "US"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "S30",
+          "year_ranges": [
+            [
+              1975,
+              1978
+            ]
+          ],
+          "aliases": [
+            "HLS30",
+            "GHLS30"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Fairlady Z (S30)",
+      "notes": "Requested from the Tomei shift knob manual, TF101A-08201 and TF101C-08201. The US 280Z used the S30 body. The 280ZX used the later S130 body."
+    },
+    {
+      "make": "Nissan",
+      "name": "Bluebird",
+      "synonyms": [
+        "Datsun Bluebird"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1967,
+          1983
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "automatic",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "510",
+          "year_ranges": [
+            [
+              1967,
+              1973
+            ]
+          ],
+          "aliases": [
+            "P510",
+            "Nissan Bluebird 510"
+          ]
+        },
+        {
+          "code": "610",
+          "year_ranges": [
+            [
+              1971,
+              1976
+            ]
+          ],
+          "aliases": [
+            "Bluebird U",
+            "Bluebird 610"
+          ]
+        },
+        {
+          "code": "810",
+          "year_ranges": [
+            [
+              1976,
+              1979
+            ]
+          ],
+          "aliases": [
+            "Bluebird 810"
+          ]
+        },
+        {
+          "code": "910",
+          "year_ranges": [
+            [
+              1979,
+              1983
+            ]
+          ],
+          "aliases": [
+            "Bluebird 910"
+          ]
+        },
+        {
+          "code": "910 Turbo",
+          "year_ranges": [
+            [
+              1980,
+              1983
+            ]
+          ],
+          "aliases": [
+            "Bluebird Turbo"
+          ],
+          "traits": [
+            "turbocharged"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Bluebird",
+      "notes": "Requested from the Tomei shift knob manual, TF101A-08201 and TF101C-08201. This entry covers Japanese 510 through 910 passenger cars. The US Datsun 510 has a separate entry."
+    },
+    {
+      "make": "Nissan",
+      "name": "Cima",
+      "synonyms": [
+        "Nissan Cima"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1991,
+          1996
+        ],
+        [
+          2001,
+          2010
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "automatic",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "FY32",
+          "year_ranges": [
+            [
+              1991,
+              1996
+            ]
+          ],
+          "aliases": [
+            "FGY32",
+            "Cima Y32"
+          ]
+        },
+        {
+          "code": "FY32 S-Four",
+          "year_ranges": [
+            [
+              1992,
+              1996
+            ]
+          ],
+          "aliases": [
+            "Cima S-Four"
+          ],
+          "traits": [
+            "awd"
+          ]
+        },
+        {
+          "code": "FY32 Touring",
+          "year_ranges": [
+            [
+              1993,
+              1996
+            ]
+          ],
+          "aliases": [
+            "Cima Touring"
+          ],
+          "traits": [
+            "turbocharged"
+          ]
+        },
+        {
+          "code": "F50",
+          "year_ranges": [
+            [
+              2001,
+              2010
+            ]
+          ],
+          "aliases": [
+            "Cima F50"
+          ],
+          "traits": [
+            "awd"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Cima",
+      "notes": "Requested from the Tomei TC101 differential chart, EX and HA rows. This entry covers Japanese FY32 and F50 models only. Confirm the FGY32 engine and build date separately."
+    },
+    {
+      "make": "Toyota",
+      "name": "FJ Cruiser",
+      "synonyms": [
+        "FJ Cruiser 4WD",
+        "FJ Cruiser 4x4",
+        "FJ Cruiser 4x2",
+        "FJC"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2007,
+          2014
+        ]
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_disc"
+      ],
+      "generations": [
+        {
+          "code": "XJ10",
+          "year_ranges": [
+            [
+              2007,
+              2014
+            ]
+          ],
+          "aliases": [
+            "GSJ10",
+            "GSJ15"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Toyota",
+          "model": "FJ Cruiser",
+          "years": [
+            2007,
+            2014
+          ],
+          "trims": []
+        }
+      ],
+      "nrcan": [
+        {
+          "make": "Toyota",
+          "models": [
+            "FJ Cruiser 4X4"
+          ],
+          "years": [
+            2007,
+            2007
+          ]
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "FJ Cruiser 4WD"
+          ],
+          "years": [
+            2008,
+            2014
+          ]
+        }
+      ],
+      "wikipedia": "Toyota FJ Cruiser",
+      "notes": "Requested from the Tomei shift knob manual, TF101A-08201 and TF101C-08201. This entry covers US and Canadian model years. Tomei lists gated automatics only. The Land Cruiser has a separate entry."
+    },
+    {
+      "make": "Honda",
+      "name": "Integra",
+      "synonyms": [
+        "JDM Integra"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1989,
+          2006
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "DA6",
+          "year_ranges": [
+            [
+              1989,
+              1993
+            ]
+          ],
+          "aliases": [
+            "Honda Integra DA6",
+            "Honda DA6"
+          ]
+        },
+        {
+          "code": "DC1 / DC2",
+          "year_ranges": [
+            [
+              1993,
+              2001
+            ]
+          ],
+          "aliases": [
+            "DC1",
+            "DC2",
+            "Honda Integra DC2",
+            "Honda DC2",
+            "Honda DC1"
+          ]
+        },
+        {
+          "code": "DB9",
+          "year_ranges": [
+            [
+              1993,
+              2001
+            ]
+          ],
+          "aliases": [
+            "Integra 4WD"
+          ],
+          "traits": [
+            "awd"
+          ]
+        },
+        {
+          "code": "DC5",
+          "year_ranges": [
+            [
+              2001,
+              2006
+            ]
+          ],
+          "aliases": [
+            "Honda Integra DC5",
+            "Honda DC5"
+          ]
+        }
+      ],
+      "wikipedia": "Honda Integra",
+      "notes": "Requested from the Tomei shift knob manual, TF101A-10501 and TF101C-10501. This entry covers Japanese generations two through four. Acura Integra and RSX keep their own entries."
+    },
+    {
+      "make": "Nissan",
+      "name": "Primera",
+      "synonyms": [
+        "Nissan Primera"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1990,
+          1995
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "P10",
+          "year_ranges": [
+            [
+              1990,
+              1995
+            ]
+          ],
+          "aliases": [
+            "HP10",
+            "Primera HP10"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Primera",
+      "notes": "Requested from the Tomei rocker arm stopper manual, TA311A-NS08A. This entry covers the Japanese P10 generation. The HP10 illustration cannot confirm fitment for every P10."
+    },
+    {
+      "make": "Toyota",
+      "name": "Sienna",
+      "synonyms": [
+        "Sienna minivan"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1998,
+          2026
+        ]
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "traits": [
+        "piston",
+        "naturally_aspirated",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "XL10",
+          "year_ranges": [
+            [
+              1998,
+              2003
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "automatic"
+          ]
+        },
+        {
+          "code": "XL20",
+          "year_ranges": [
+            [
+              2004,
+              2010
+            ]
+          ],
+          "aliases": [
+            "Sienna AWD",
+            "Sienna 4WD",
+            "Sienna 4x4"
+          ],
+          "traits": [
+            "gasoline",
+            "automatic",
+            "awd"
+          ]
+        },
+        {
+          "code": "XL30",
+          "year_ranges": [
+            [
+              2011,
+              2020
+            ]
+          ],
+          "aliases": [
+            "Sienna AWD"
+          ],
+          "traits": [
+            "gasoline",
+            "automatic",
+            "awd"
+          ]
+        },
+        {
+          "code": "XL40",
+          "year_ranges": [
+            [
+              2021,
+              2026
+            ]
+          ],
+          "aliases": [
+            "Sienna AWD",
+            "Sienna Hybrid"
+          ],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "awd"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Toyota",
+          "model": "Sienna",
+          "years": [
+            1998,
+            2026
+          ],
+          "trims": []
+        }
+      ],
+      "nrcan": [
+        {
+          "make": "Toyota",
+          "models": [
+            "Sienna"
+          ],
+          "years": [
+            1998,
+            2026
+          ]
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Sienna 4X4"
+          ],
+          "years": [
+            2004,
+            2006
+          ]
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Sienna AWD"
+          ],
+          "years": [
+            2007,
+            2009
+          ]
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Sienna 4WD"
+          ],
+          "years": [
+            2010,
+            2010
+          ]
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Sienna AWD"
+          ],
+          "years": [
+            2011,
+            2026
+          ]
+        }
+      ],
+      "wikipedia": "Toyota Sienna",
+      "notes": "Requested from the Tomei shift knob manual, TF101A-08201 and TF101C-08201. This entry covers US and Canadian model years. Toyota switched to hybrid power for 2021. Tomei lists gated automatics only."
+    },
+    {
+      "make": "Nissan",
+      "name": "Sunny",
+      "synonyms": [
+        "Datsun Sunny"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1970,
+          1981
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "automatic",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "B110",
+          "year_ranges": [
+            [
+              1970,
+              1973
+            ]
+          ],
+          "aliases": [
+            "Sunny 1200"
+          ]
+        },
+        {
+          "code": "B210",
+          "year_ranges": [
+            [
+              1973,
+              1977
+            ]
+          ],
+          "aliases": [
+            "Sunny B210"
+          ]
+        },
+        {
+          "code": "B310",
+          "year_ranges": [
+            [
+              1977,
+              1981
+            ]
+          ],
+          "aliases": [
+            "Sunny B310"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Sunny",
+      "notes": "Requested from the Tomei shift knob manual, TF101A-08201 and TF101C-08201. This entry covers Japanese B110, B210 and B310 passenger cars. Keep the later B13 and Sunny GTI-R separate."
     }
   ]
 }

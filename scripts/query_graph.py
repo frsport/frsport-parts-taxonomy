@@ -166,6 +166,14 @@ def resolve_ymm(graph, query, market=None):
                 rem_tokens.remove(tok)
                 break
     phrase = ' '.join(rem_tokens)
+    # A year or market filter can remove the exact badge. Do not replace it
+    # with a partial match from another model, such as 280ZX for 280Z.
+    filtered_badge = any(
+        ((year is not None and year not in v['years']) or (market and market not in v.get('markets', [])))
+        and (phrase in (_norm(v['name']), _norm(v['make']['name'] + ' ' + v['name']))
+             or any(phrase == _norm(s) for s in v['synonyms']))
+        for v in graph['vehicles']
+    )
     results = []
     for v in graph['vehicles']:
         if market and market not in (v.get('markets') or []):
@@ -193,6 +201,8 @@ def resolve_ymm(graph, query, market=None):
         elif any(phrase == f'{mt} {ms}'.strip() for mt in make_terms for ms in model_syns if mt and ms):
             score += 90
         else:
+            if filtered_badge:
+                continue
             # Mixing words from different trims can recreate an out-of-year badge.
             if any(a not in gen_aliases and (phrase == a or any(phrase == f'{m} {a}' for m in make_terms))
                    for a in other_years):
