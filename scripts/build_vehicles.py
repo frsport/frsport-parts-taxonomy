@@ -112,6 +112,30 @@ VEHICLE_JS = r"""(() => {
     if (models.some(v => v.id === prev)) dSel.value = prev;
   }
 
+  function showCards(items, render) {
+    const step = 24;
+    let count = 0;
+    const more = el('button', 'ymm-more');
+    more.type = 'button';
+    function appendBatch() {
+      const batch = items.slice(count, count + step).map(render);
+      out.append(...batch);
+      count += batch.length;
+      more.hidden = count >= items.length;
+      more.textContent = 'Show ' + Math.min(step, items.length - count) + ' more';
+      return batch[0];
+    }
+    out.replaceChildren();
+    appendBatch();
+    out.append(more);
+    more.onclick = () => {
+      more.remove();
+      const first = appendBatch();
+      out.append(more);
+      first.querySelector('a').focus();
+    };
+  }
+
   function renderDropdownSelection() {
     const mkt = kSel ? kSel.value : '';
     const yr = ySel.value ? Number(ySel.value) : null;
@@ -125,13 +149,22 @@ VEHICLE_JS = r"""(() => {
     }
     const list = DATA.vehicles.filter(v => matchesMarket(v, mkt) && (!yr || v.years.includes(yr)) && (!mk || v.make === mk));
     status.textContent = `${list.length} matching vehicle model${list.length === 1 ? '' : 's'}`;
-    out.replaceChildren(...list.slice(0, 24).map(v => renderCard(v, yr)));
+    showCards(list, v => renderCard(v, yr));
   }
 
   function runSearch() {
     const mkt = kSel ? kSel.value : '';
     const raw = qInp.value.trim();
     if (!raw) { renderDropdownSelection(); return; }
+    const id = norm(raw).match(/^frs ?v ?(\d{4,})$/);
+    if (id) {
+      const vehicle = byId.get('FRS-V-' + id[1]);
+      const found = vehicle && matchesMarket(vehicle, mkt);
+      status.textContent = found ? '1 matching vehicle model' : 'No matching vehicle in this market.';
+      out.replaceChildren();
+      if (found) out.append(renderCard(vehicle));
+      return;
+    }
     const tokens = norm(raw).split(' ').filter(Boolean);
     let year = null;
     const rem = [];
@@ -176,17 +209,20 @@ VEHICLE_JS = r"""(() => {
       out.replaceChildren(el('p', 'mut', 'No matching vehicle found. Try a model name, synonym (like MX-5, WRX STI, GT3 Cup), or chassis code (like S14, GDB, JA11).'));
       return;
     }
-    out.replaceChildren(...scored.slice(0, 24).map(x => renderCard(x.v, year, x.note)));
+    showCards(scored, x => renderCard(x.v, year, x.note));
   }
 
   if (kSel) kSel.addEventListener('change', () => { populateYears(); populateMakes(); populateModels(); qInp.value ? runSearch() : renderDropdownSelection(); });
   ySel.addEventListener('change', () => { qInp.value = ''; populateMakes(); populateModels(); renderDropdownSelection(); });
   mSel.addEventListener('change', () => { qInp.value = ''; populateModels(); renderDropdownSelection(); });
   dSel.addEventListener('change', () => { qInp.value = ''; renderDropdownSelection(); });
-  qInp.addEventListener('input', runSearch);
+  qInp.addEventListener('input', () => { if (DATA) runSearch(); });
 
   fetch('/vehicles/index.json')
-    .then(r => r.json())
+    .then(r => {
+      if (!r.ok) throw new Error('Vehicle index unavailable');
+      return r.json();
+    })
     .then(data => {
       DATA = data;
       for (const v of DATA.vehicles) byId.set(v.id, v);
@@ -196,12 +232,12 @@ VEHICLE_JS = r"""(() => {
       populateYears();
       populateMakes();
       populateModels();
-      const q = params.get('q');
+      const q = qInp.value || params.get('q');
       const mk = params.get('make');
       if (mk && [...mSel.options].some(o => o.value === mk)) { mSel.value = mk; populateModels(); }
       if (q) { qInp.value = q; runSearch(); } else renderDropdownSelection();
     })
-    .catch(() => { status.textContent = 'Vehicle search index unavailable; browse by make below.'; });
+    .catch(() => { status.textContent = 'Vehicle search is unavailable. Browse by make below.'; });
 })();
 """
 
@@ -211,10 +247,11 @@ VEH_STYLE = """
 .ymm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
 .ymm-field label{display:block;font-size:.82rem;font-weight:700;margin-bottom:4px;color:#525a50;text-transform:uppercase;letter-spacing:.04em}
 .ymm-field select,.ymm-field input{width:100%;padding:10px 12px;font-size:1rem;border:1px solid #858a7f;border-radius:8px;background:#fff;color:#20231f}
-.ymm-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin:14px 0}
+.ymm-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin:14px 0}
+.ymm-more{grid-column:1/-1;justify-self:center;padding:.6rem 1rem;font:inherit;font-weight:600;color:var(--fr-red);border:1px solid;border-radius:.5rem;background:white;cursor:pointer}
 .veh-card p{margin:6px 0;font-size:.93rem}
 .badge-ask{display:inline-block;background:#fff3cd;border:1px solid #e6c200;color:#5c4400;border-radius:6px;padding:1px 7px;font-size:.8rem;margin-left:6px}
-.split-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:16px}
+.split-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:16px}
 </style>
 """
 
@@ -292,15 +329,15 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
     make_cards = ''.join(
         f'<div class="card"><h3><a href="/b/{escape(b["id"])}/">{escape(b["name"])}</a></h3>'
         f'<div class="mut">{len(vehicles_by_make[b["id"]])} model{"s" if len(vehicles_by_make[b["id"]]) != 1 else ""} · '
-        f'<a href="/vehicles/?make={escape(b["name"])}">Filter YMM</a></div></div>'
+        f'<a href="/vehicles/?make={escape(b["name"])}">View models</a></div></div>'
         for b in sorted((b for b in brands if vehicles_by_make[b['id']]), key=lambda x: x['name'].casefold())
     )
     veh_home = (
         f'{VEH_STYLE}'
         '<div class="crumb"><a href="/">Home</a> › Vehicles</div>'
-        '<h1>Vehicles (3-Level Year / Make / Model)</h1>'
-        '<p class="mut">Shop-friendly vehicle naming across US (NHTSA vPIC), full Japan domestic &amp; 25-year JDM imports (MLIT), Canada (NRCan), Mexico, EU/UK, and factory race cars. '
-        'Pick a Year, Make, and Model—or type queries like <code>05 sti</code>, <code>2001 mx5</code>, <code>n-box</code>, <code>crown</code>, or <code>gt3 cup</code>.</p>'
+        '<h1>Vehicles</h1>'
+        '<p class="mut">Choose a year, make, and model. You can also search by ID, nickname, or chassis code, '
+        'such as <code>05 STI</code> or <code>S14</code>.</p>'
         '<section class="ymm-panel" aria-label="Year Make Model finder">'
         '<div class="ymm-grid">'
         '<div class="ymm-field"><label for="ymm-market">Market / Region</label><select id="ymm-market">'
@@ -319,6 +356,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
         '<div class="ymm-field"><label for="ymm-query">Quick search</label><input id="ymm-query" type="search" placeholder="e.g. 05 sti, mx5, acty, gt3 cup"></div>'
         '</div>'
         '<p id="ymm-status" class="mut" role="status" aria-live="polite">Loading vehicles…</p>'
+        '<h2 class="visually-hidden">Matching models</h2>'
         '<div id="ymm-results" class="ymm-cards"></div>'
         '</section>'
         '<script defer src="/vehicles/vehicles.js"></script>'
@@ -328,7 +366,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
     write('vehicles/index.html', layout(
         'Vehicles | FR SPORT Parts Taxonomy',
         veh_home,
-        'Browse 3-level Year, Make, and Model vehicles with colloquial names, chassis codes, and NHTSA/MLIT/NRCan/Wikipedia crosswalks.',
+        'Browse vehicle models by year, make, market, or chassis code.',
         version=version, active='vehicles', main_class='w record-page', browse_url='/explorer/',
     ))
 
@@ -347,9 +385,10 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
                 for g in v['generations']
             )
             gens_html = (
-                '<h2>Generations &amp; chassis codes (searchable without adding a 4th picker level)</h2>'
+                '<h2 id="generations">Generations &amp; chassis codes</h2>'
+                '<div class="wide-table" tabindex="0" role="region" aria-labelledby="generations">'
                 '<table><tr><th>Code</th><th>Years</th><th>Aliases</th><th>Additional traits</th></tr>'
-                f'{gen_rows}</table>'
+                f'{gen_rows}</table></div>'
             )
 
         prov_rows = []
@@ -383,8 +422,9 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
                 f'pageid <code>{w["pageid"]}</code> · revid <code>{w["revid"]}</code></td></tr>'
             )
         prov_html = (
-            '<h2>Official source crosswalks</h2>'
-            '<table><tr><th>Source</th><th>Years</th><th>Reference</th></tr>' + ''.join(prov_rows) + '</table>'
+            '<h2 id="sources">Official source crosswalks</h2>'
+            '<div class="wide-table" tabindex="0" role="region" aria-labelledby="sources">'
+            '<table><tr><th>Source</th><th>Years</th><th>Reference</th></tr>' + ''.join(prov_rows) + '</table></div>'
         ) if prov_rows else ''
 
         inc_items = ''.join(
@@ -440,24 +480,29 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
 
     def brand_grid(items):
         return '<div class="grid">' + ''.join(
-            f'<div class="card"><h3><a href="/b/{escape(b["id"])}/">{escape(b["name"])}</a></h3>'
+            f'<div class="card" data-aliases="{escape(json.dumps(b["synonyms"] + b["sub_brands"], ensure_ascii=False))}">'
+            f'<h3><a href="/b/{escape(b["id"])}/">{escape(b["name"])}</a></h3>'
             f'<div class="mut">{escape(b["official_name"])}</div>'
-            f'<div class="mut">{", ".join(escape(r) for r in b["roles"])}'
-            + (f' · {len(vehicles_by_make[b["id"]])} models' if vehicles_by_make[b['id']] else '')
-            + '</div></div>'
+            f'<small class="mut">{escape(b["id"])}</small>'
+            + (f' <span class="mut">· {len(vehicles_by_make[b["id"]])} model{"s" if len(vehicles_by_make[b["id"]]) != 1 else ""}</span>' if vehicles_by_make[b["id"]] else '')
+            + '</div>'
             for b in sorted(items, key=lambda x: x['name'].casefold())
         ) + '</div>'
 
     brands_home = (
         '<div class="crumb"><a href="/">Home</a> › Brands</div>'
-        f'<h1>Canonical Brands ({len(brands)})</h1>'
-        '<p class="mut">One short counter-recognized name per brand (such as <code>Dorman</code>, <code>Chevy</code>, <code>VW</code>, '
-        '<code>Whiteline</code>), with official names and sub-lines kept in aliases and notes.</p>'
-        f'<h2>Vehicle Makes &amp; OEM Brands ({len(make_list)})</h2>{brand_grid(make_list)}'
-        f'<h2>Aftermarket Part Brands ({len(part_brand_list)})</h2>{brand_grid(part_brand_list)}'
+        '<h1>Brands</h1>'
+        f'<p class="mut">Browse {len(brands):,} vehicle makes and parts brands. Choose a name to see its aliases and ID.</p>'
+        '<div class="brand-search" hidden><label for="brand-filter">Filter by name, alias, or ID</label>'
+        '<input id="brand-filter" type="search" placeholder="Try Chevrolet or FRS-B-0005" autocomplete="off">'
+        '<p role="status" class="mut" id="brand-status"></p></div>'
+        f'<section class="brand-group"><h2>Vehicle makes <span>({len(make_list):,})</span></h2>{brand_grid(make_list)}</section>'
+        f'<section class="brand-group"><h2>Parts brands <span>({len(part_brand_list):,})</span></h2>{brand_grid(part_brand_list)}</section>'
+        '<p>Missing a brand? <a href="/contribute/">Suggest a change</a>.</p>'
+        '<script defer src="/assets/brand-search.js"></script>'
     )
     write('brands/index.html', layout(
-        'Canonical Brands | FR SPORT Parts Taxonomy',
+        'Brands | FR SPORT Parts Taxonomy',
         brands_home,
         'Canonical vehicle makes and aftermarket parts brands with official names, sub-brands, and search synonyms.',
         version=version, active='brands', main_class='w record-page', browse_url='/explorer/',

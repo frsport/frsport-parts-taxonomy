@@ -559,8 +559,52 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; }
   .synonym-tags { margin-inline-start: 0; }
 }
 
+/* Searches from the homepage have room for the full path and permanent ID. */
+#node-detail.search-page {
+  max-width: 58rem;
+  margin-inline: auto;
+  min-height: 70vh;
+  padding-block: clamp(1.8rem, 4vw, 3.5rem);
+}
+.search-page .detail-heading { border: 0; padding-bottom: 1.45rem; }
+.search-page .search-box { margin-top: 1.3rem; }
+.search-page #explorer-search { font-size: 1rem; min-height: 3.2rem; }
+.search-page #explorer-nav { max-height: none; overflow: visible; padding: 0; }
+.search-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .5rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: .7rem;
+}
+.search-summary #explorer-nav-label {
+  font-size: 1.12rem;
+  letter-spacing: -.02em;
+  text-transform: none;
+  color: var(--ink);
+  margin: 0;
+}
+.search-summary #explorer-status { font-size: .9rem; margin: 0; }
+.search-page .search-result {
+  grid-template-columns: 1fr auto;
+  padding: 1rem .45rem;
+  scroll-margin-top: 5rem;
+  gap: .25rem .65rem;
+}
+.search-page .result-name { font-size: 1.05rem; }
+.search-page .result-path, .search-page .result-match { grid-column: 1; font-size: .875rem; }
+.result-id { grid-column: 2; grid-row: 1; align-self: center; color: var(--muted); font-size: .8rem; }
+.search-page .search-result:hover .result-name { text-decoration: underline; }
+.search-page .search-empty, .search-help { margin: 1.3rem 0; }
+@media (max-width: 37rem) {
+  .search-page .search-result { padding-inline: 0; }
+  .search-page .result-path, .search-page .result-match { grid-column: 1 / -1; }
+  .result-id { font-size: .73rem; }
+}
 @media (scripting: none) {
-  #explorer-search-form { display: none; }
+  #explorer-search-form, #explorer-status { display: none; }
 }
 @media (forced-colors: active) {
   .tree-link[aria-current], .search-result[aria-current] { text-decoration: underline; }

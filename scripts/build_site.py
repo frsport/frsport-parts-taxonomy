@@ -150,7 +150,7 @@ context['download_bytes'] = {name: (DATA / name).stat().st_size for name in grap
 w('index.html', layout(
     'FR SPORT Parts Taxonomy',
     homepage(context, T['terms'], C['categories']),
-    'A free field guide to the names people use at the parts counter. Mapped to Shopify and Google; eBay and Amazon coverage is on the way.',
+    'Search the open vehicle parts taxonomy by name, synonym, or ID. Browse categories, download JSON, or contribute on GitHub.',
     version=T['version'], main_class='home-page', browse_url='/explorer/'))
 guides = content_pages(context)
 for slug, (title, description, article) in guides.items():

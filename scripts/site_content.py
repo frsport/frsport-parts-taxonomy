@@ -24,34 +24,56 @@ def wordmark():
             'alt="FR SPORT">')
 
 
-def site_header(active="", skip_target="main-content", browse_url="/#categories"):
+def icon(name):
+    """Decorative symbols. Each control has a text label."""
+    paths = {
+        "arrow": 'M4 12h16m-7-7 7 7-7 7',
+        "external": 'M5 19 19 5M6 5h13v13',
+        "download": 'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
+        "search": 'M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z',
+        "branch": 'M6 8v8m0-8a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Zm0 13a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5ZM18 8a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5ZM18 8v1a4 4 0 0 1-4 4h-4a4 4 0 0 0-4 4',
+        "chevron": 'M9 5l7 7-7 7',
+        "data": 'M3 6c0-5 18-5 18 0S3 11 3 6Zm0 0v12c0 5 18 5 18 0V6M3 12c0 5 18 5 18 0',
+    }
+    return (f'<svg class="icon icon-{name}" width="20" height="20" viewBox="0 0 24 24" '
+            'fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
+            f'stroke-linejoin="round" aria-hidden="true"><path d="{paths[name]}"/></svg>')
+
+
+def site_header(active="", skip_target="main-content", browse_url="/explorer/"):
     def link(url, label, key):
         current = ' aria-current="page"' if active == key else ""
         return f'<a href="{url}"{current}>{escape(label)}</a>'
 
     return f"""<a class="skip-to-main" href="#{escape(skip_target)}">Skip to content</a>
 <header class="fr-header"><div class="shell">
-<a class="fr-brand" href="/">{wordmark()}<span class="brand-title">Parts Taxonomy</span></a>
+<a class="fr-brand" href="/">{wordmark()}<span class="brand-title">Taxonomy</span></a>
 <nav aria-label="Main navigation">
-{link(browse_url, 'Browse parts', 'explorer')}{link('/vehicles/', 'Vehicles', 'vehicles')}{link('/brands/', 'Brands', 'brands')}{link('/search/', 'Search', 'search')}{link('/guide/', 'How to use', 'guide')}{link('/about/', 'About', 'about')}{link('/suggest/', 'Suggest a change', 'suggest')}
-</nav><a class="get-data" href="/releases/#downloads">Get the data <span aria-hidden="true">↓</span></a>
-</div></header>"""
+{link(browse_url, 'Explore', 'explorer')}{link('/vehicles/', 'Vehicles', 'vehicles')}{link('/brands/', 'Brands', 'brands')}
+{link('/guide/', 'Guide', 'guide')}{link('/contribute/', 'Contribute', 'contribute')}
+</nav>
+<div class="fr-actions">
+<a class="repo-link" href="{REPO}" aria-label="GitHub repository"><img src="/assets/github.svg" alt="" width="20" height="20"><span>GitHub</span></a>
+<a class="get-data" href="/releases/#downloads">{icon("download")}<span>Get data</span></a>
+</div></div></header>"""
 
 
 def site_footer(version):
     return f"""<footer class="fr-footer"><div class="shell footer-grid">
-<div><a class="fr-brand" href="/">{wordmark()}<span class="brand-title">Parts Taxonomy</span></a>
-<p>Published by <a href="https://frsport.com">FR SPORT</a> · <a href="/releases/">Release {escape(version)}</a></p></div>
+<div><a href="/about/">FR SPORT Parts Taxonomy</a> <span aria-hidden="true">/</span>
+<a href="/releases/">Release {escape(version)}</a></div>
 <nav aria-label="Footer navigation">
-<a href="/faq/">FAQ</a><a href="/contribute/">Contribute</a><a href="/license/">License &amp; attribution</a><a href="{REPO}">GitHub ↗</a>
+<a href="/about/">About</a><a href="/faq/">FAQ</a><a href="/license/">License &amp; attribution</a><a href="{REPO}">GitHub {icon("external")}</a>
 </nav></div></footer>"""
 
 
-def layout(title, body, desc, *, version, active="", main_class="w", browse_url="/#categories"):
+def layout(title, body, desc, *, version, active="", main_class="w", browse_url="/explorer/"):
+    home_style = '<link rel="stylesheet" href="/assets/home.css">' if main_class == "home-page" else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(desc or title)}">
-<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/content.css">
+<link rel="preload" href="/assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/content.css">{home_style}
 <link rel="icon" href="/assets/thumbnailSq2.png" type="image/png" sizes="200x200">
 <link rel="apple-touch-icon" href="/assets/thumbnailSq2.png">
 <meta property="og:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
@@ -95,87 +117,95 @@ def release_context(metadata, terms, categories, data_dir=None):
 
 
 def homepage(context, terms, categories):
-    active_terms = [t for t in terms if not t.get("merged_into")]
-    family_totals = Counter((t.get("category") or t["family"])["id"] for t in active_terms)
-    families = sorted((c for c in categories if not c.get("merged_into") and c["level"] == 1),
-                      key=lambda c: c["name"].casefold())
+    active = [term for term in terms if not term.get("merged_into")]
+    totals = Counter((term.get("category") or term["family"])["id"] for term in active)
+    families = [c for c in categories if not c.get("merged_into") and c["level"] == 1]
 
-    def category_list(items):
-        links = []
-        for category in items:
-            cid = escape(category["id"])
-            count = family_totals[category["id"]]
-            noun = "term" if count == 1 else "terms"
-            links.append(f'<li><a href="/c/{cid}/"><strong>{escape(category["name"])}</strong>'
-                         f'<span>{count:,} {noun}</span><b aria-hidden="true">→</b></a></li>')
-        return '<ul class="category-list">' + "".join(links) + "</ul>"
+    def category_link(category):
+        cid = escape(category["id"])
+        count = totals[category["id"]]
+        noun = "term" if count == 1 else "terms"
+        return (f'<li><a href="/c/{cid}/">'
+                f'<svg class="part-icon" width="44" height="44" aria-hidden="true">'
+                f'<use href="/assets/categories.svg#{cid}"/></svg>'
+                f'<span><strong>{escape(category["name"])}</strong><small>{count:,} {noun}</small></span>'
+                f'{icon("chevron")}</a></li>')
 
-    directory = category_list(families[:8])
-    if len(families) > 8:
-        directory += (f'<details class="more-categories"><summary>More categories '
-                      f'<span>({len(families) - 8})</span></summary>{category_list(families[8:])}</details>')
-    stat_specs = [("terms", "Part terms", "/explorer/"), ("categories", "Top categories", "/#categories"),
-                  ("synonyms", "Synonyms", "/search/")]
-    if context.get("vehicles"):
-        stat_specs.append(("vehicles", "Vehicles", "/vehicles/"))
-    if context.get("brands"):
-        stat_specs.append(("brands", "Canonical brands", "/brands/"))
-    if context.get("attributes"):
-        stat_specs.append(("attributes", "Product metafields", "/releases/"))
-    if len(stat_specs) == 3:
-        stat_specs.insert(2, ("subcategories", "Subcategories", "/explorer/"))
-    stats = "".join(
-        f'<div><dt><a href="{href}">{label}</a></dt><dd><a href="{href}">{context[key]:,}</a></dd></div>'
-        for key, label, href in stat_specs
-    )
-    version = escape(context["release"])
-    rotor = next(t for t in terms if t["id"] == "FRS-T-0118")
-    if rotor.get("merged_into"):
-        rotor = next(t for t in active_terms if t["id"] == rotor["merged_into"])
+    # Link the illustration to its permanent record, including a future rename or merge.
+    turbo = next((t for t in terms if t["id"] == "FRS-T-0019"), None)
+    if turbo and turbo.get("merged_into"):
+        turbo = next(t for t in active if t["id"] == turbo["merged_into"])
+    figure = ""
+    if turbo:
+        tid = escape(turbo["id"])
+        figure = f"""<a class="part-figure" href="/t/{tid}/">
+          <img src="/assets/turbocharger.webp" alt="" width="1536" height="1024" fetchpriority="high">
+          <svg class="leader" viewBox="0 0 600 400" aria-hidden="true">
+            <path d="M342 260l49 67h42" fill="none" stroke="currentColor" stroke-width="1.3"/>
+            <circle cx="342" cy="260" r="4.5" fill="currentColor" stroke="white" stroke-width="2"/>
+          </svg>
+          <span class="figure-label"><small>{tid}</small><strong>{escape(turbo["name"])} {icon("arrow")}</strong></span>
+        </a>"""
+
     return f"""
-<section class="hero shell" aria-labelledby="home-title">
-  <div class="hero-copy">
-    <a class="release-tag" href="/releases/"><span aria-hidden="true"></span>Public release <b>{version}</b></a>
-    <h1 id="home-title">Parts<br>Taxonomy</h1>
-    <p>A free field guide to the names people use at the parts counter. Find a part, see what else it’s called, check vehicle applicability, and use canonical brands and metafields in your shop.</p>
-    <form class="part-search" action="/search/" method="get" role="search">
-      <span class="glass" aria-hidden="true"></span>
-      <label class="visually-hidden" for="part-query">Search part names and synonyms</label>
-      <input id="part-query" type="search" name="q" placeholder="Search part names" required>
-      <button type="submit">Search <span aria-hidden="true">→</span></button>
-    </form>
-    <div class="suggested"><span>Try</span> <a href="/search/?q=brake+pads">brake pads</a>
-    <a href="/search/?q=alternator">alternator</a> <a href="/vehicles/">Y/M/M vehicles</a> <a href="/brands/">brands</a></div>
-  </div>
-  <a class="specimen" href="/t/{escape(rotor["id"])}/">
-    <div class="plate"><span class="plate-label">Part reference</span>
-      <img src="/assets/brake-rotor.webp" width="855" height="711" alt="A slotted brake rotor with five lug holes and cooling vents between its two faces">
+<section class="hero" aria-labelledby="home-title">
+  <div class="shell hero-inner">
+    <div class="hero-copy">
+      <div class="project-meta"><a href="{REPO}">{icon("branch")} Open source</a>
+        <a href="/license/">{escape(context["data_license"])}</a></div>
+      <h1 id="home-title">Vehicle parts taxonomy</h1>
+      <p>Explore <strong>{context['terms']:,} part types</strong> with synonyms and permanent IDs.
+      Use the data in your project or <a href="/contribute/">help improve it</a>.</p>
+      <form class="part-search" action="/search/" method="get" role="search">
+        {icon("search")}
+        <label class="visually-hidden" for="part-query">Search by part name, synonym, or ID</label>
+        <input id="part-query" type="search" name="q" placeholder="Name, synonym, or ID"
+          autocomplete="off" spellcheck="false" enterkeyhint="search" required>
+        <kbd hidden aria-hidden="true">/</kbd>
+        <button type="submit">Search</button>
+        <div class="suggestions" hidden>
+          <ul id="part-matches" role="listbox" aria-label="Matching parts and categories"></ul>
+          <div class="search-note" role="status"></div>
+        </div>
+      </form>
+      <div class="examples"><span>Try</span>
+        <a href="/search/?q=brake+pads">Brake pads</a>
+        <a href="/search/?q=coilovers">Coilovers</a>
+        <a href="/search/?q=CAI">CAI</a>
+      </div>
+      <noscript><p>Search needs JavaScript. <a href="#categories">Browse all categories</a> instead.</p></noscript>
     </div>
-    <div class="specimen-caption"><div><span>{escape(rotor["id"])}</span>
-    <strong>{escape(rotor["name"])}</strong></div><b aria-hidden="true">→</b></div>
-  </a>
+    {figure}
+  </div>
 </section>
-<section class="release-strip" aria-label="Release statistics"><dl class="shell">{stats}</dl></section>
 <section class="directory shell" id="categories" aria-labelledby="browse-title">
-  <div class="section-intro"><h2 id="browse-title">Browse by category</h2>
-  <p>Choose a category, then a subcategory to see its part terms.</p></div>
-  {directory}
+  <div class="section-intro">
+    <h2 id="browse-title">Browse by category</h2>
+    <a class="text-link" href="/explorer/">Open explorer {icon("arrow")}</a>
+  </div>
+  <ul class="category-list">{"".join(map(category_link, families))}</ul>
+  <div class="other-directories">
+    <span>Also explore</span>
+    <a href="/vehicles/">{context["vehicles"]:,} vehicles {icon("arrow")}</a>
+    <a href="/brands/">{context["brands"]:,} brands {icon("arrow")}</a>
+  </div>
 </section>
-<section class="story-band"><div class="shell story-grid">
-  <div><h2>From our parts counter to yours</h2>
-  <p>FR SPORT has been run by enthusiasts for enthusiasts since 2001. We’re sharing the vocabulary behind our shelves so that anyone, from a one-person bike shop to a performance warehouse, can build a catalog customers know how to search.</p>
-  <p>The data is free to use under CC BY 4.0. Copy it, adapt it for your shop, and give FR SPORT credit with a link back.</p>
-  <a class="text-link" href="/license/">How to credit FR SPORT <span aria-hidden="true">→</span></a></div>
-  <div><h2>Where does a part belong?</h2>
-  <p>Name it the way you’d ask for it. Brake pads for the rear axle go under <a href="/t/FRS-T-0116/">Brake Pads</a>, with Rear as the position. An exhaust front pipe keeps its name because it’s a distinct component.</p>
-  <p>Browse two levels above the part. For example, you might file floor mats under Interior › Accessories › Floor Mats.</p>
-  <a class="text-link" href="/guide/">How to use the taxonomy <span aria-hidden="true">→</span></a></div>
-</div></section>
-<section class="channels shell"><div><h2>Connected graph &amp; storefront ready</h2>
-<p>Explore our <a href="/vehicles/">Year / Make / Model vehicle directory</a> (crosswalked to NHTSA, Japan MLIT, and Canada NRCan), deduplicated <a href="/brands/">canonical brands</a>, and Shopify-compatible metafields alongside Shopify and Google Shopping mappings.</p></div>
-<div class="channel-links"><a class="text-link" href="/vehicles/">Browse vehicles <span aria-hidden="true">→</span></a>
-<a class="text-link" href="/brands/">Browse brands <span aria-hidden="true">→</span></a>
-<a class="text-link" href="/releases/">Coverage &amp; downloads <span aria-hidden="true">→</span></a></div></section>
+<div class="project-band"><div class="shell project-grid">
+  <section aria-labelledby="use-title">
+    {icon("data")}<h2 id="use-title">Use the data</h2>
+    <p>Download names, category paths, and Shopify and Google mappings as JSON.
+    <a href="/license/">Credit FR SPORT</a> when you share the data.</p>
+    <div><a class="text-link" href="/releases/#downloads">Download JSON {icon("download")}</a>
+    <a class="text-link" href="/guide/">Read the guide {icon("arrow")}</a></div>
+  </section>
+  <section aria-labelledby="contribute-title">
+    {icon("branch")}<h2 id="contribute-title">Improve the taxonomy</h2>
+    <p>Know another name for a part? Open a GitHub issue to suggest a term or correct a category. No code required.</p>
+    <div><a class="text-link" href="/contribute/">Suggest a change {icon("arrow")}</a>
+    <a class="text-link" href="{REPO}/blob/main/CONTRIBUTING.md">Contributor guide {icon("external")}</a></div>
+  </section>
+</div></div>
+<script type="module" src="/assets/home-search.js"></script>
 """
 
 
