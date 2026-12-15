@@ -475,6 +475,51 @@ class UnifiedGraphTest(unittest.TestCase):
             self.assertTrue(hits, f'Expected brand match for {query!r}')
             self.assertEqual(hits[0]['name'], expected, f'{query!r} resolved to {hits[0]["name"]!r}')
 
+    def test_asap_canonical_brands(self):
+        from query_graph import resolve_brand
+
+        self.assertGreaterEqual(len(self.graph['brands']), 1950)
+
+        checks = [
+            ('Falcon Shocks', 'TeraFlex'),
+            ('C & R Racing', 'PWR'),
+            ('eTop', 'Bestop'),
+            ('Brawler', 'Holley'),
+            ('PROConnect', 'Holley'),
+            ('Retrobright', 'Holley'),
+            ('Holley Sniper EFI', 'Holley'),
+            ('BDS Performance Towing', 'BDS'),
+            ('Aussie Locker', 'Torq-Masters'),
+            ('TORQ Locker', 'Torq-Masters'),
+            ('Torq-Masters Axles', 'Torq-Masters'),
+            ('Interco', 'Super Swamper'),
+            ('Pacific Performance Engineering', 'PPE'),
+            ('Derive Systems', 'SCT'),
+            ('Quick Time', 'QTP'),
+            ('ADS Racing Shocks', 'ADS'),
+            ('OLM Outside Line Motoring', 'OLM'),
+            ('PRL Motorsports', 'PRL'),
+            ('XDP Xtreme Diesel Performance', 'XDP'),
+            ('SS Diesel Motorsport', 'S&S Diesel'),
+            ('Reel Driveline', 'J.E. Reel'),
+            ('GrimmSpeed', 'GrimmSpeed'),
+            ('TruHart', 'TruHart'),
+            ('M7 Speed', 'M7 Speed'),
+            ('APEX Chassis', 'APEX Chassis'),
+            ('Apex', 'Apex'),
+            ('Axiom Supply', 'Axiom Supply'),
+            ('Axiom', 'Axiom'),
+            ('Trail Gear Oasis', 'Trail Gear Oasis'),
+            ('Trail Gear', 'Trail Gear'),
+            ('Tuff Trail Gear', 'Tuff Trail Gear'),
+            ('Quadratec Wholesale', 'Quadratec'),
+            ('RealTruck', 'RealTruck'),
+        ]
+        for query, expected in checks:
+            hits = resolve_brand(self.graph, query)
+            self.assertTrue(hits, f'Expected brand match for {query!r}')
+            self.assertEqual(hits[0]['name'], expected, f'{query!r} resolved to {hits[0]["name"]!r}')
+
 
 if __name__ == '__main__':
     unittest.main()
