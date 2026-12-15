@@ -4,6 +4,10 @@ Thank you for helping improve the public parts vocabulary used at [taxonomy.frsp
 
 This taxonomy is an open, shopper-first list of vehicle and performance part terms, with common names, synonyms, vehicle-type tags, and mappings to the [Shopify Standard Product Taxonomy](https://github.com/Shopify/product-taxonomy) and Google product categories. Taxonomy data and docs are released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE), and build/review scripts under the [MIT License](LICENSE-CODE). By submitting a pull request or proposal, you agree your data contributions are licensed under CC BY 4.0 (and code contributions under MIT).
 
+To suggest a change, [use the email form](https://taxonomy.frsport.com/suggest/). No GitHub account is required.
+Include the record ID and a public example if you know them.
+Your email stays private. Your suggestion and example may appear publicly.
+
 Please read this guide and the [NOTICE](NOTICE) before you open a pull request.
 
 ## What belongs here

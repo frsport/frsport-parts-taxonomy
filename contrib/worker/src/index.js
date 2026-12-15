@@ -1,7 +1,7 @@
 // Contribution gateway for a public taxonomy site (reusable: change vars in wrangler.jsonc).
 // Flow: email code -> session cookie -> proposal -> GitHub issue (label "proposal") or queue.
 // No emails are ever written to GitHub. Secrets (Worker secrets): RESEND_API_KEY, PEPPER, ADMIN_KEY,
-// TURNSTILE_SECRET (optional), GITHUB_TOKEN (optional; without it proposals are queued and filed by review-once).
+// TURNSTILE_SECRET, GITHUB_TOKEN (optional; without it proposals are queued and filed by review-once).
 
 const TYPES = ['new_term', 'missing_term', 'rename', 'synonym', 'mapping_fix', 'move', 'vehicle', 'brand', 'attribute', 'part_vehicle_link', 'combined', 'other'];
 const COOKIE = '__Host-frs_session';
@@ -29,8 +29,15 @@ const EMAIL_RE = /^[^\s@<>"'`,;]{1,64}@[A-Za-z0-9.-]{1,190}\.[A-Za-z]{2,24}$/;
 
 async function bump(env, k, bucket, max) {
   // atomic increment; returns false when the limit is already used up
-  const r = await env.DB.prepare('INSERT INTO rate (k,bucket,n) VALUES (?,?,1) ON CONFLICT(k,bucket) DO UPDATE SET n=n+1 RETURNING n').bind(k, bucket).first();
-  return r.n <= max;
+  const row = await env.DB.prepare('INSERT INTO rate (k,bucket,n) VALUES (?,?,1) ON CONFLICT(k,bucket) DO UPDATE SET n=n+1 WHERE n < ? RETURNING n')
+    .bind(k, bucket, max).first();
+  return Boolean(row);
+}
+
+function configured(env) {
+  // Never expose an unprotected public form or accept submissions without a review path.
+  return Boolean(env.DB && env.PEPPER && env.RESEND_API_KEY && env.FROM_EMAIL &&
+    env.TURNSTILE_SITEKEY && env.TURNSTILE_SECRET && (env.ADMIN_KEY || env.GITHUB_TOKEN));
 }
 
 function emailAllowed(env, email) {
@@ -39,30 +46,37 @@ function emailAllowed(env, email) {
   return (env.EMAIL_ALLOW || '').toLowerCase().split(',').map((s) => s.trim()).filter(Boolean).some((a) => a === email || a === dom);
 }
 
-async function turnstileOk(env, token, ip) {
-  if (!env.TURNSTILE_SECRET) return true; // Turnstile is optional
-  if (!token) return false;
+async function turnstileOk(env, token, ip, hostname) {
+  if (!env.TURNSTILE_SECRET || typeof token !== 'string' || !token || token.length > 2048) return false;
   const body = new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token, remoteip: ip });
   const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body });
-  return !!(await r.json()).success;
+  if (!r.ok) return false;
+  const result = await r.json();
+  return result.success === true && result.hostname === hostname && result.action === 'taxonomy_email';
 }
 
 async function sendCode(env, email, code) {
-  const text = `Your FR SPORT Taxonomy verification code is ${code}.\n\nIt expires in 10 minutes. If you did not ask for it, ignore this email.\n`;
-  const html = `<p>Your FR SPORT Taxonomy verification code is:</p><p style="font-size:28px;letter-spacing:4px"><b>${code}</b></p><p>It expires in 10 minutes. If you did not ask for it, ignore this email.</p>`;
+  const text = `Your FR SPORT Taxonomy code is ${code}. Enter it on the suggestion page within 10 minutes.\n\nIf you did not request this code, you can ignore this message.`;
+  const html = `<p>Use this code to verify your email on the FR SPORT Taxonomy suggestion page.</p>
+    <p style="font-size:28px;letter-spacing:4px"><b>${code}</b></p>
+    <p>It expires in 10 minutes. If you did not request this code, you can ignore this message.</p>`;
   const r = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ from: env.FROM_EMAIL, to: [email], subject: `Your verification code: ${code}`, text, html }),
+    body: JSON.stringify({ from: env.FROM_EMAIL, to: [email], subject: 'Your FR SPORT Taxonomy verification code', text, html }),
   });
   if (!r.ok) throw new Error(`resend ${r.status}`);
 }
 
+function sessionToken(request) {
+  return /(?:^|;\s*)__Host-frs_session=([a-f0-9]{64})(?=;|$)/.exec(request.headers.get('cookie') || '')?.[1];
+}
+
 async function session(env, request) {
-  const m = /(?:^|;\s*)__Host-frs_session=([a-f0-9]{64})/.exec(request.headers.get('cookie') || '');
-  if (!m) return null;
+  const token = sessionToken(request);
+  if (!token) return null;
   const row = await env.DB.prepare('SELECT s.email_hash, v.email FROM sessions s JOIN verified_emails v USING(email_hash) WHERE s.token_hash=? AND s.expires_at>?')
-    .bind(await sha256(m[1]), now()).first();
+    .bind(await sha256(token), now()).first();
   return row || null;
 }
 
@@ -96,7 +110,8 @@ async function fileIssue(env, p) {
 }
 
 async function readJson(request) {
-  if (!/application\/json/.test(request.headers.get('content-type') || '')) return null;
+  if (!/^application\/json(?:;|$)/i.test(request.headers.get('content-type') || '')) return null;
+  if (Number(request.headers.get('content-length')) > 16384) return null;
   const origin = request.headers.get('origin');
   if (origin && origin !== new URL(request.url).origin) return null; // same-origin only
   try { return await request.json(); } catch { return null; }
@@ -106,7 +121,10 @@ async function handle(request, env) {
   const url = new URL(request.url);
   const path = url.pathname;
   const ip = request.headers.get('cf-connecting-ip') || '0.0.0.0';
-  const ipHash = (await hmac(env.PEPPER, 'ip:' + ip)).slice(0, 16);
+  if (path === '/api/config' && request.method === 'GET') {
+    return json({ types: TYPES, turnstile_sitekey: env.TURNSTILE_SITEKEY || null,
+      email_mode: env.EMAIL_MODE || 'allowlist', email_available: configured(env) });
+  }
 
   if (path.startsWith('/api/admin/')) {
     const auth = request.headers.get('authorization') || '';
@@ -123,8 +141,7 @@ async function handle(request, env) {
     return json({ error: 'not found' }, 404);
   }
 
-  if (path === '/api/config' && request.method === 'GET')
-    return json({ types: TYPES, turnstile_sitekey: env.TURNSTILE_SITEKEY || null, email_mode: env.EMAIL_MODE || 'allowlist' });
+  if (!configured(env)) return json({ error: 'Email suggestions are temporarily unavailable. Please try again later.' }, 503);
 
   if (path === '/api/me' && request.method === 'GET') {
     const s = await session(env, request);
@@ -138,36 +155,51 @@ async function handle(request, env) {
   if (!body) return json({ error: 'bad request' }, 400);
 
   if (path === '/api/logout') {
+    const token = sessionToken(request);
+    if (token) await env.DB.prepare('DELETE FROM sessions WHERE token_hash=?').bind(await sha256(token)).run();
     return json({ ok: true }, 200, { 'set-cookie': `${COOKIE}=; Path=/; Max-Age=0; Secure; HttpOnly; SameSite=Lax` });
   }
 
+  const ipHash = (await hmac(env.PEPPER, 'ip:' + ip)).slice(0, 16);
   if (path === '/api/verify/start') {
-    const email = cleanText(body.email, 254).toLowerCase();
-    if (!EMAIL_RE.test(email)) return json({ error: 'Enter a valid email address.' }, 400);
-    if (!(await turnstileOk(env, body.turnstile, ip))) return json({ error: 'Please complete the human check.' }, 400);
+    const email = String(body.email || '').trim().toLowerCase();
+    if (email.length > 254 || !EMAIL_RE.test(email)) return json({ error: 'Enter a valid email address.' }, 400);
+    if (!(await turnstileOk(env, body.turnstile, ip, url.hostname))) return json({ error: 'Please complete the verification check and try again.' }, 400);
     if (!emailAllowed(env, email)) return json({ error: 'Email sign-up is not open to the public yet. Please open an issue on GitHub in the meantime.' }, 403);
     const eh = await hmac(env.PEPPER, 'email:' + email);
-    if (!(await bump(env, 'code:email:' + eh, hour(), lim(env, 'LIMIT_CODES_PER_EMAIL_HOUR', 5))) ||
-        !(await bump(env, 'code:ip:' + ipHash, day(), lim(env, 'LIMIT_CODES_PER_IP_DAY', 20))))
+    if (!(await bump(env, 'code:ip:' + ipHash, day(), lim(env, 'LIMIT_CODES_PER_IP_DAY', 20))) ||
+        !(await bump(env, 'code:email:' + eh, hour(), lim(env, 'LIMIT_CODES_PER_EMAIL_HOUR', 5))) ||
+        !(await bump(env, 'code:all', day(), lim(env, 'LIMIT_CODES_GLOBAL_DAY', 200))))
       return json({ error: 'Too many codes requested. Try again later.' }, 429);
     const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1000000).padStart(6, '0');
-    await env.DB.prepare('INSERT INTO email_codes (email_hash,code_hash,expires_at,attempts) VALUES (?,?,?,0) ON CONFLICT(email_hash) DO UPDATE SET code_hash=excluded.code_hash, expires_at=excluded.expires_at, attempts=0')
-      .bind(eh, await hmac(env.PEPPER, `code:${eh}:${code}`), now() + 600).run();
-    try { await sendCode(env, email, code); } catch (e) { return json({ error: 'Could not send the email. Try again later.' }, 502); }
+    const digest = await hmac(env.PEPPER, `code:${eh}:${code}`);
+    const started = now();
+    const stored = await env.DB.prepare('INSERT INTO email_codes (email_hash,code_hash,expires_at,attempts) VALUES (?,?,?,0) ON CONFLICT(email_hash) DO UPDATE SET code_hash=excluded.code_hash, expires_at=excluded.expires_at, attempts=0 WHERE email_codes.expires_at<=? RETURNING expires_at')
+      .bind(eh, digest, started + 600, started + 540).first();
+    if (!stored) return json({ error: 'A code was just sent. Wait one minute before requesting another.' }, 429);
+    try {
+      await sendCode(env, email, code);
+    } catch {
+      await env.DB.prepare('DELETE FROM email_codes WHERE email_hash=? AND code_hash=?').bind(eh, digest).run();
+      return json({ error: 'Could not send the email. Try again later.' }, 502);
+    }
     return json({ ok: true });
   }
 
   if (path === '/api/verify/confirm') {
-    const email = cleanText(body.email, 254).toLowerCase();
-    const code = cleanText(body.code, 6);
+    const email = String(body.email || '').trim().toLowerCase();
+    const code = String(body.code || '').trim();
     if (!EMAIL_RE.test(email) || !/^\d{6}$/.test(code)) return json({ error: 'Enter the 6-digit code.' }, 400);
     const eh = await hmac(env.PEPPER, 'email:' + email);
-    const row = await env.DB.prepare('SELECT code_hash,expires_at,attempts FROM email_codes WHERE email_hash=?').bind(eh).first();
-    if (!row || row.expires_at < now() || row.attempts >= 5) return json({ error: 'That code expired. Request a new one.' }, 400);
-    await env.DB.prepare('UPDATE email_codes SET attempts=attempts+1 WHERE email_hash=?').bind(eh).run();
-    if (!safeEq(row.code_hash, await hmac(env.PEPPER, `code:${eh}:${code}`))) return json({ error: 'Wrong code.' }, 400);
-    await env.DB.prepare('DELETE FROM email_codes WHERE email_hash=?').bind(eh).run();
-    await env.DB.prepare('INSERT INTO verified_emails (email_hash,email,verified_at) VALUES (?,?,?) ON CONFLICT(email_hash) DO UPDATE SET verified_at=excluded.verified_at').bind(eh, email, now()).run();
+    // Claim one attempt atomically. Only one request can consume a matching code.
+    const row = await env.DB.prepare('UPDATE email_codes SET attempts=attempts+1 WHERE email_hash=? AND expires_at>? AND attempts<5 RETURNING code_hash')
+      .bind(eh, now()).first();
+    if (!row) return json({ error: 'That code expired or has no attempts left. Request a new one.' }, 400);
+    if (!safeEq(row.code_hash, await hmac(env.PEPPER, `code:${eh}:${code}`))) return json({ error: 'That code did not match. Try again.' }, 400);
+    const consumed = await env.DB.prepare('DELETE FROM email_codes WHERE email_hash=? AND code_hash=? AND expires_at>? RETURNING email_hash')
+      .bind(eh, row.code_hash, now()).first();
+    if (!consumed) return json({ error: 'This code was already used or expired. Request a new one.' }, 400);
+    await env.DB.prepare('INSERT INTO verified_emails (email_hash,email,verified_at) VALUES (?,?,?) ON CONFLICT(email_hash) DO UPDATE SET verified_at=excluded.verified_at WHERE verified_emails.verified_at<excluded.verified_at').bind(eh, email, now()).run();
     const token = randHex(32);
     await env.DB.prepare('INSERT INTO sessions (token_hash,email_hash,expires_at) VALUES (?,?,?)').bind(await sha256(token), eh, now() + 30 * 86400).run();
     return json({ ok: true }, 200, { 'set-cookie': `${COOKIE}=${token}; Path=/; Max-Age=${30 * 86400}; Secure; HttpOnly; SameSite=Lax` });
@@ -199,6 +231,16 @@ async function handle(request, env) {
     if (proposal.length < 10) return json({ error: 'Describe the change in at least a sentence.' }, 400);
     let evidence = cleanText(body.evidence_url, 500);
     if (evidence && !/^https?:\/\/[^\s<>"']+$/.test(evidence)) return json({ error: 'Evidence must be a web link starting with http(s)://.' }, 400);
+    if (evidence) {
+      let url;
+      try { url = new URL(evidence); } catch { return json({ error: 'Enter a valid public web link.' }, 400); }
+      if (url.username || url.password) return json({ error: 'Use a public link without login details.' }, 400);
+      evidence = url.href;
+    }
+    // Only suggestion text and public evidence can reach the review queue or GitHub.
+    if (/[^\s@]+@[^\s@]+\.[^\s@]+/.test(proposal) || /@|%40/i.test(evidence)) {
+      return json({ error: 'Remove email addresses from your suggestion and link. They may become public.' }, 400);
+    }
     if (/\b(pies|pcdb|aces|vcdb|padb)\b/i.test(proposal)) return json({ error: 'Please describe the change in your own words without licensed catalog names or ids.' }, 400);
     if (!(await bump(env, 'prop:email:' + s.email_hash, day(), lim(env, 'LIMIT_PROPOSALS_PER_EMAIL_DAY', 5))) ||
         !(await bump(env, 'prop:ip:' + ipHash, day(), lim(env, 'LIMIT_PROPOSALS_PER_IP_DAY', 10))) ||
@@ -211,10 +253,10 @@ async function handle(request, env) {
       try {
         const i = await fileIssue(env, p);
         await env.DB.prepare("UPDATE proposals SET status='filed', issue_number=?, issue_url=? WHERE id=?").bind(i.number, i.url, p.id).run();
-        return json({ ok: true, filed: true, issue_url: i.url });
+        return json({ ok: true, filed: true, issue_url: i.url, reference: p.id });
       } catch (e) { /* stays queued; review-once files it */ }
     }
-    return json({ ok: true, filed: false, queued: true });
+    return json({ ok: true, filed: false, queued: true, reference: p.id });
   }
   return json({ error: 'not found' }, 404);
 }

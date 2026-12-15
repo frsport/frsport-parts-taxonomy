@@ -14,12 +14,12 @@ maintainer ── reviews PR, CI runs scripts/validate.py ── merges ── b
 
 ## 1. The website part (`contrib/worker`, `contrib/widget`)
 
-- **Button.** `contrib/widget/suggest.js` adds "Suggest a change" to the header and a "Suggest a change / report an issue" button to every term page. `contrib/widget/inject.py` (run by `scripts/build_site.py`) copies it to `site/suggest.js`, creates `site/suggest/index.html` and adds one script tag to each page. If the markup of the site changes, only this widget needs a look.
+- **Entry points.** Anyone can [suggest a change](https://taxonomy.frsport.com/suggest/) without a GitHub account. Record links include the selected ID. The email form and human check load only on that page. The build copies these files from `contrib/widget/`.
 - **Form.** Type (new term, missing term, rename, synonym, mapping fix, move, other), term id, the proposal, a source link, and an email. **Missing term** is the no-stop path for classifiers: they keep the closest existing term, send the proposed name plus a product title or SKU, and continue working.
 - **Email check.** The visitor asks for a 6-digit code, sent by Resend from `no-reply@frsport.com`. The code lasts 10 minutes and 5 tries. A verified visitor gets a 30-day session cookie (HttpOnly). Verified emails are stored only in the Worker's D1 database (`verified_emails`). The email is never shown publicly and never sent to GitHub. GitHub shows only a hashed reference such as `u_3fa91c02be`.
-- **Limits.** Per email: 5 proposals a day and 5 codes an hour. Per IP (hashed): 10 proposals and 20 codes a day. Global: 200 proposals a day. Cloudflare Turnstile guards the code request. A hidden honeypot field catches simple bots. Text that names licensed catalogs is refused.
-- **Safe launch switch.** `EMAIL_MODE=allowlist` (default) sends codes only to addresses or domains in `EMAIL_ALLOW`. Set `EMAIL_MODE=open` to let the public in. That needs the owner's yes.
-- **GitHub issue.** With the Worker secret `GITHUB_TOKEN` the Worker files the issue at once (labels `proposal`, `proposal:<type>`). Without it the proposal is stored with status `queued`, and `review-once` files the issue on its next run.
+- **Limits.** Per email: 5 proposals a day and 5 codes an hour. Per IP (hashed): 10 proposals and 20 codes a day. The site accepts up to 200 proposals and 200 code requests per day. Wait a minute between sends. The Worker verifies the Turnstile response, hostname, and action before sending a code. A hidden honeypot field catches simple bots. Text that names licensed catalogs is refused.
+- **Email access.** `EMAIL_MODE=allowlist` restricts preview delivery to `EMAIL_ALLOW`. Production uses the owner-approved `EMAIL_MODE=open`. The API disables email intake if a required binding is missing.
+- **GitHub issue.** With the Worker secret `GITHUB_TOKEN` the Worker files the issue at once (labels `proposal`, `proposal:<type>`). Without that token, the Worker queues the suggestion for `review-once`. The contributor gets a reference either way. Run the queue step against the production URL to file queued issues. The verification address stays private. The proposal and its public link can be published.
 
 Worker secrets (names only): `RESEND_API_KEY`, `PEPPER`, `ADMIN_KEY`, `TURNSTILE_SECRET`, optional `GITHUB_TOKEN`. They live in Google Secret Manager project `frsport-215817` as `FRSPORT_TAXONOMY_RESEND_KEY`, `FRSPORT_TAXONOMY_PEPPER`, `FRSPORT_TAXONOMY_ADMIN_KEY`, `FRSPORT_TAXONOMY_TURNSTILE_SECRET` and (when it exists) `FRSPORT_TAXONOMY_GITHUB_TOKEN`. Never print values.
 
@@ -38,10 +38,11 @@ Use the Cloudflare credential recipe in `docs/build-and-deploy.md`.
 
 ### Promote to live (maintainer only)
 
-1. Create the live D1 database (`frsport-taxonomy-contrib`), run `schema.sql`, put its id in `env.live` in `wrangler.jsonc`.
-2. Put the same secrets on the live Worker: `wrangler secret put <NAME> --env live --config wrangler.jsonc`.
-3. `npx wrangler@4 deploy --env live --config wrangler.jsonc`. This replaces the static-only `frsport-taxonomy` Worker with the same name, now with `/api/*`.
-4. Keep `EMAIL_MODE=allowlist` until the owner approves public email codes.
+1. Follow the [build and deployment instructions](build-and-deploy.md) from the repository root.
+2. The root `wrangler.jsonc` owns the live Worker, its assets and the existing production D1 binding. Keep the preview configuration separate.
+3. Confirm the live database and four required secrets before enabling delivery. Never rerun setup against an existing database.
+4. Verify the site and `/api/config`. Check that the form loads, the verification challenge appears, and anonymous submissions are refused.
+5. If email delivery must pause, set the live mode to `allowlist` and deploy the reviewed change. Preserve the API and database bindings.
 
 ## 2. The review panel (`contrib/review`)
 

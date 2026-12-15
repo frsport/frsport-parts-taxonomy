@@ -121,7 +121,7 @@ def content_pages(context):
             off-road rigs, race cars and bicycles. Our scope also includes what keeps
             a shop running, from tools and supplies to team shirts. If we’re missing a
             term you use at the counter, we’d like to hear it.
-            <a href="/contribute/">Suggest a term</a>.</p>
+            <a href="/suggest/">Suggest a term</a>.</p>
             """,
         ),
         "guide": (
@@ -202,9 +202,14 @@ def content_pages(context):
             "Contribute to the taxonomy",
             "Know another name for a part? You can help with one example. No coding experience required.",
             f"""
-            <h2>Suggest a change on GitHub</h2>
-            <p><a href="/search/">Search the taxonomy</a> first. If you find the part,
-            copy its ID so others can find it too.</p>
+            <h2>Contribute with your email</h2>
+            <p><a href="/suggest/">Suggest a change</a> without a GitHub account.
+            Enter the code we send to your inbox, then describe the change.</p>
+            <p><a href="/search/">Search the taxonomy</a> first. On a record, choose
+            <strong>Suggest a change</strong> to include its ID automatically.</p>
+            <p>We keep your email private. A reviewer may share your suggestion and example link publicly.
+            Use your own words and leave out personal information and licensed catalog data.</p>
+            <h2>Prefer GitHub?</h2>
             <ul>
               <li><a href="{REPO}/issues/new?template=new-term.md">Suggest a missing part</a>.
               Describe what it does and where you would look for it.</li>
@@ -214,7 +219,6 @@ def content_pages(context):
               Share the page link and explain what needs to change.
               For a category mapping, include the official category link.</li>
             </ul>
-            <p>GitHub issues are public. Use your own words. Leave out private details and licensed catalog content.</p>
             <h2>Send a pull request</h2>
             <p>You can also improve the website, documentation, vehicle records, or data.
             <a href="{REPO}/issues">Check open issues</a> for work in progress.</p>

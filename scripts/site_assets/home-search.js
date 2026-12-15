@@ -78,7 +78,7 @@ async function suggest() {
     note.replaceChildren(link);
   } else {
     const directory = index.directoryFor(query);
-    link.href = directory?.href || '/contribute/';
+    link.href = directory?.href || '/suggest/';
     link.textContent = directory?.label || 'Suggest a missing term';
     note.replaceChildren(directory ? '' : 'No matches. ', link, '.');
   }

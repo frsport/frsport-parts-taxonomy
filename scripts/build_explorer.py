@@ -82,14 +82,15 @@ def shell(title, description, frame, detail, root_links, *, search_page=False):
 <div class="search-summary"><h2 id="explorer-nav-label">Browse categories</h2>
 <p id="explorer-status" role="status">Loading…</p></div>
 {navigation}
-<p class="search-help">Missing a name? <a href="/contribute/">Suggest a change</a>.</p>
+<p class="search-help">Missing a name? <a href="/suggest/">Suggest a change</a>.</p>
 </main>'''
     else:
         body = f'''<div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">
-<details open id="explorer-sidebar"><summary>Browse &amp; search</summary><div class="browser-head"><h2>Taxonomy explorer</h2>
+<details open id="explorer-sidebar"><summary>Browse &amp; search</summary>
+<div class="browser-body"><div class="browser-head"><h2>Taxonomy explorer</h2>
 {search_form}</div>
 <h3 id="explorer-nav-label">Browse categories</h3><p id="explorer-status" role="status" aria-live="polite"></p>
-{navigation}</details></aside>
+{navigation}</div></details></aside>
 <main id="node-detail" tabindex="-1">{detail}</main></div>'''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
