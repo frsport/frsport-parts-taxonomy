@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 1809,
+  "brand_count": 1954,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -4921,7 +4921,8 @@
       "synonyms": [
         "Drake Muscle Cars",
         "Drake Off Road",
-        "Drake Automotive"
+        "Drake Automotive",
+        "Scott Drake Classic"
       ],
       "sub_brands": [
         "Drake Muscle Cars",
@@ -4958,7 +4959,8 @@
       "synonyms": [
         "Fuel Offroad Atv",
         "Fuel Offroad",
-        "Fuel Wheels"
+        "Fuel Wheels",
+        "Fuel Off Road Wheels"
       ],
       "sub_brands": [
         "Fuel UTV"
@@ -4975,12 +4977,22 @@
       "synonyms": [
         "Holley Sniper",
         "Holley Performance",
-        "Terminator X"
+        "Terminator X",
+        "Holley Sniper EFI",
+        "Brawler",
+        "Holley Brawler",
+        "PROConnect",
+        "Holley PROConnect",
+        "Retrobright",
+        "Holley RetroBright"
       ],
       "sub_brands": [
         "Sniper EFI",
         "Terminator X",
-        "Dominator"
+        "Dominator",
+        "Brawler",
+        "PROConnect",
+        "RetroBright"
       ],
       "notes": "Includes Holley Sniper EFI product line."
     },
@@ -5013,7 +5025,8 @@
         "ICON Alloys",
         "ICON Impact Off-Road Armor",
         "IVD",
-        "ICON Suspension"
+        "ICON Suspension",
+        "ICON Impact Series Offroad Armor"
       ],
       "sub_brands": [
         "ICON Alloys",
@@ -5811,7 +5824,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Allied Wheel"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -5833,7 +5848,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "All Pro Off Road"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -6055,7 +6072,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "AMP Tires"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -6139,7 +6158,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Anvil Offroad"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -6152,7 +6173,8 @@
       ],
       "synonyms": [
         "Anzo USA",
-        "Anzo Lighting"
+        "Anzo Lighting",
+        "AnzoUSA"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -6289,7 +6311,8 @@
       ],
       "synonyms": [
         "ARP Bolts",
-        "ARP Studs"
+        "ARP Studs",
+        "ARP Racing Products"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -6885,9 +6908,12 @@
         "part_brand"
       ],
       "synonyms": [
-        "BDS Suspension"
+        "BDS Suspension",
+        "BDS Performance Towing"
       ],
-      "sub_brands": [],
+      "sub_brands": [
+        "BDS Performance Towing"
+      ],
       "notes": "Summit Racing public line card."
     },
     {
@@ -6991,8 +7017,13 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
-      "sub_brands": [],
+      "synonyms": [
+        "eTop",
+        "Bestop eTop"
+      ],
+      "sub_brands": [
+        "eTop"
+      ],
       "notes": "Summit Racing public line card."
     },
     {
@@ -7712,7 +7743,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Cali Offroad Wheels"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -8017,7 +8050,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Centerforce Clutch"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -8950,7 +8985,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Demon Fuel Systems"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -9072,7 +9109,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Diablo Sport"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -9269,7 +9308,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "DIY Autotune"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -9593,7 +9634,8 @@
       ],
       "synonyms": [
         "Earl's Performance",
-        "Earls"
+        "Earls",
+        "Earls Performance"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -10141,7 +10183,8 @@
         "part_brand"
       ],
       "synonyms": [
-        "FASS Fuel Systems"
+        "FASS Fuel Systems",
+        "Fass Fuel"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -10534,7 +10577,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Flowtech Exhaust"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -10712,7 +10757,8 @@
         "part_brand"
       ],
       "synonyms": [
-        "Frostbite Performance Cooling"
+        "Frostbite Performance Cooling",
+        "Frostbite Cooling"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -14496,7 +14542,8 @@
         "part_brand"
       ],
       "synonyms": [
-        "McGaughy's Suspension Parts"
+        "McGaughy's Suspension Parts",
+        "McGaughy's Suspension"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -14708,7 +14755,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Mickey Thompson Tires"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -14730,7 +14779,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Mile Marker Industries"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -15182,7 +15233,8 @@
       ],
       "synonyms": [
         "MSD Ignition",
-        "MSD Performance"
+        "MSD Performance",
+        "MSDIgnition"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -15253,7 +15305,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "NFab"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -15495,7 +15549,8 @@
       ],
       "synonyms": [
         "Nitrous Oxide Systems (NOS)",
-        "Nitrous Oxide Systems"
+        "Nitrous Oxide Systems",
+        "NOS Nitrous Oxide System"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -15565,7 +15620,8 @@
         "part_brand"
       ],
       "synonyms": [
-        "Nomad Wheels Co"
+        "Nomad Wheels Co",
+        "Nomad Wheels"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -15803,7 +15859,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "OMIX"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -16705,11 +16763,13 @@
     {
       "id": "FRS-B-1320",
       "name": "PPE",
-      "official_name": "PPE",
+      "official_name": "Pacific Performance Engineering (PPE)",
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Pacific Performance Engineering"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -17109,9 +17169,14 @@
         "part_brand"
       ],
       "synonyms": [
-        "PWR North America"
+        "PWR North America",
+        "C & R Racing",
+        "C&R Racing",
+        "PWR C&R"
       ],
-      "sub_brands": [],
+      "sub_brands": [
+        "C&R Racing"
+      ],
       "notes": "Summit Racing public line card."
     },
     {
@@ -17133,7 +17198,8 @@
         "part_brand"
       ],
       "synonyms": [
-        "Pypes Performance Exhaust"
+        "Pypes Performance Exhaust",
+        "Pypes Exhaust"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -17224,7 +17290,8 @@
       ],
       "synonyms": [
         "Quick Time Performance",
-        "QTP Cutouts"
+        "QTP Cutouts",
+        "Quick Time"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -17247,7 +17314,10 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "QuickCar Racing",
+        "QuickCar Racing Products"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -18075,7 +18145,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Ridler Wheel"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -18222,7 +18294,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "RockJock 4X4"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -18320,7 +18394,10 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Roll N Lock",
+        "Roll-N-Lock"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -18404,7 +18481,8 @@
         "part_brand"
       ],
       "synonyms": [
-        "Roto-Fab, LLC"
+        "Roto-Fab, LLC",
+        "Rotofab"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -18473,7 +18551,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "RT Off Road"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -18552,7 +18632,10 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Rust Buster",
+        "Rust Buster Frameworks"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -18897,7 +18980,8 @@
       ],
       "synonyms": [
         "SCT Performance",
-        "SCT Tuners"
+        "SCT Tuners",
+        "Derive Systems"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -19153,7 +19237,9 @@
         "part_brand"
       ],
       "synonyms": [
-        "Simpson Racing"
+        "Simpson Racing",
+        "Simpson Motorcycle",
+        "Simpson Safety"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -19317,7 +19403,8 @@
         "part_brand"
       ],
       "synonyms": [
-        "SPAL Automotive USA"
+        "SPAL Automotive USA",
+        "SPAL Fans"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -19768,7 +19855,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Stilo Helmets"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -19935,11 +20024,15 @@
     {
       "id": "FRS-B-1596",
       "name": "Super Swamper",
-      "official_name": "Super Swamper",
+      "official_name": "Interco Tire Corporation (Super Swamper)",
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Interco",
+        "Interco Tire",
+        "Interco Tire Corporation"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -20290,8 +20383,13 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
-      "sub_brands": [],
+      "synonyms": [
+        "Falcon Shocks",
+        "TeraFlex Falcon"
+      ],
+      "sub_brands": [
+        "Falcon Shocks"
+      ],
       "notes": "Summit Racing public line card."
     },
     {
@@ -20359,7 +20457,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Thermo Tec"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -20535,7 +20635,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Tonno Pro"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -20603,7 +20705,9 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Touren Wheels"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -20932,7 +21036,8 @@
         "part_brand"
       ],
       "synonyms": [
-        "Tuffy Security Products"
+        "Tuffy Security Products",
+        "Tuffy Products"
       ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
@@ -21686,7 +21791,10 @@
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Warn Winch",
+        "WARN Industries"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -21704,11 +21812,13 @@
     {
       "id": "FRS-B-1747",
       "name": "Waterman",
-      "official_name": "Waterman",
+      "official_name": "Waterman Racing Components",
       "roles": [
         "part_brand"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "Waterman Racing Components"
+      ],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
     },
@@ -22457,6 +22567,1780 @@
       "synonyms": [],
       "sub_brands": [],
       "notes": "Summit Racing public line card."
+    },
+    {
+      "id": "FRS-B-1810",
+      "name": "Torq-Masters",
+      "official_name": "Torq-Masters Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Aussie Locker",
+        "TORQ Locker",
+        "Torq-Masters Axles",
+        "Torq-Masters Industries"
+      ],
+      "sub_brands": [
+        "Aussie Locker",
+        "TORQ Locker"
+      ],
+      "notes": "Merged Torq-Masters Axles, Aussie Locker, and TORQ Locker from ASAP Network line card."
+    },
+    {
+      "id": "FRS-B-1811",
+      "name": "Adams Driveshaft",
+      "official_name": "Adams Driveshaft & Off Road",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1812",
+      "name": "ADS",
+      "official_name": "ADS Racing Shocks",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ADS Racing Shocks",
+        "ADS Shocks"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1813",
+      "name": "AJK Offroad",
+      "official_name": "AJK Offroad",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1814",
+      "name": "American Truxx",
+      "official_name": "American Truxx Wheels",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "American Truxx Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1815",
+      "name": "Anovia",
+      "official_name": "Anovia Wheels",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Anovia Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1816",
+      "name": "Anthem Off Road",
+      "official_name": "Anthem Off-Road Wheels",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Anthem Off-Road",
+        "Anthem Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1817",
+      "name": "APEX Chassis",
+      "official_name": "APEX Chassis",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1818",
+      "name": "Arkon Off Road",
+      "official_name": "ARKON Off-Road Wheels",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Arkon Off-Road",
+        "ARKON Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1819",
+      "name": "Attica 4x4",
+      "official_name": "Attica 4x4",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1820",
+      "name": "Axiom Supply",
+      "official_name": "Axiom Supply",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Axiom Supply Truck Parts"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1821",
+      "name": "Baja Kits",
+      "official_name": "Baja Kits",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1822",
+      "name": "BEDSLIDE",
+      "official_name": "BEDSLIDE (RealTruck)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Bed Slide"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1823",
+      "name": "BlackOps",
+      "official_name": "BlackOps 4x4",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Black Ops Offroad"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1824",
+      "name": "Braven Offroad",
+      "official_name": "Braven Offroad Tires",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Braven Tires"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1825",
+      "name": "Bulldog Winch",
+      "official_name": "Bulldog Winch Co LLC",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1826",
+      "name": "Cab Locker",
+      "official_name": "Cab Locker",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1827",
+      "name": "Calibrated Power",
+      "official_name": "Calibrated Power Solutions",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "DuramaxTuner"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1828",
+      "name": "Cargo Ease",
+      "official_name": "Cargo Ease Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1829",
+      "name": "CargoGlide",
+      "official_name": "CargoGlide (DECKED)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1830",
+      "name": "Carli",
+      "official_name": "Carli Suspension",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Carli Suspension"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1831",
+      "name": "Chassis Unlimited",
+      "official_name": "Chassis Unlimited, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1832",
+      "name": "Choate",
+      "official_name": "Choate Engineering Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Choate Performance",
+        "Choate Engineering"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1833",
+      "name": "Clayton Off Road",
+      "official_name": "Clayton Off Road Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Clayton Offroad"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1834",
+      "name": "ClearLidz",
+      "official_name": "ClearLidz",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1835",
+      "name": "CNC Fabrication",
+      "official_name": "CNC Fabrication LLC",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "CNC Fab"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1836",
+      "name": "Cognito",
+      "official_name": "Cognito Motorsports",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Cognito Motorsports Truck",
+        "Cognito Motorsports"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1837",
+      "name": "CPR Racing",
+      "official_name": "CPR Racing",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1838",
+      "name": "Customs Unlimited",
+      "official_name": "Customs Unlimited",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1839",
+      "name": "D2 Racing",
+      "official_name": "D2 Racing USA",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "D2 Coilovers"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1840",
+      "name": "Dan's Diesel",
+      "official_name": "Dan's Diesel Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Dan's Diesel Performance"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1841",
+      "name": "Dapper Lighting",
+      "official_name": "Dapper Lighting",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1842",
+      "name": "DDC",
+      "official_name": "DDC Wheels (Dualie Design Concepts)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "DDC Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1843",
+      "name": "Diamond Eye",
+      "official_name": "Diamond Eye Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Diamond Eye Performance"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1844",
+      "name": "DPC",
+      "official_name": "Diesel Performance Converters (DPC)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Diesel Performance Converters",
+        "DPC Converters"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1845",
+      "name": "Dig Rig",
+      "official_name": "Dig Rig Powersports",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Dig Rig Powersports"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1846",
+      "name": "Diver Down",
+      "official_name": "Diver Down Seat Covers",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1847",
+      "name": "DTE Systems",
+      "official_name": "DTE Systems GmbH",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "PedalBox",
+        "PowerControl"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1848",
+      "name": "DuroBumps",
+      "official_name": "DuroBumps",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1849",
+      "name": "Dynatrac",
+      "official_name": "Dynatrac Products Co.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1850",
+      "name": "Dynomite Diesel",
+      "official_name": "Dynomite Diesel Products (DDP)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "DDP"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1851",
+      "name": "eFlexFuel",
+      "official_name": "eFlexFuel Technology",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1852",
+      "name": "ENGO",
+      "official_name": "ENGO Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ENGO Winches"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1853",
+      "name": "EVO Manufacturing",
+      "official_name": "EVO Manufacturing",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "EVO Mfg"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1854",
+      "name": "Excessive Industries",
+      "official_name": "Excessive Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1855",
+      "name": "EZ LYNK",
+      "official_name": "EZ LYNK",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "EZ Lynk AutoAgent"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1856",
+      "name": "FactionFab",
+      "official_name": "FactionFab",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1857",
+      "name": "Factory Reproductions",
+      "official_name": "Factory Reproductions",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1858",
+      "name": "Flatline Van Co",
+      "official_name": "Flatline Van Co.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Flat Line Van Co"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1859",
+      "name": "FLATED",
+      "official_name": "FLATED",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1860",
+      "name": "FLOG Industries",
+      "official_name": "FLOG Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1861",
+      "name": "Freedom Off-Road",
+      "official_name": "Freedom Off-Road USA",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1862",
+      "name": "Full Send Diesel",
+      "official_name": "Full Send Diesel",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "FSD"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1863",
+      "name": "G&R Diesel",
+      "official_name": "G&R Diesel",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1864",
+      "name": "Gatekeeper Off-Road",
+      "official_name": "Gatekeeper Off-Road",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1865",
+      "name": "Grimm OffRoad",
+      "official_name": "Grimm OffRoad",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1866",
+      "name": "GrimmSpeed",
+      "official_name": "GrimmSpeed, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1867",
+      "name": "Heavy Metal Off-Road",
+      "official_name": "Heavy Metal Off-Road",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Heavy Metal Off Road"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1868",
+      "name": "Heim & Rod End",
+      "official_name": "Heim & Rod End",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1869",
+      "name": "Holders Diesel",
+      "official_name": "Holders Diesel Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Holders Diesel Performance"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1870",
+      "name": "HSP Diesel",
+      "official_name": "HSP Diesel",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1871",
+      "name": "Industrial Injection",
+      "official_name": "Industrial Injection",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1872",
+      "name": "Injected Motorsports",
+      "official_name": "Injected Motorsports",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1873",
+      "name": "J&M",
+      "official_name": "J&M Products (Hotpart)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "J&M Products",
+        "Hotpart"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1874",
+      "name": "KC Turbos",
+      "official_name": "KC Turbos",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1875",
+      "name": "KikBax",
+      "official_name": "KikBax Offroad",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "KikBax Offroad"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1876",
+      "name": "King 4WD",
+      "official_name": "King 4WD Parts",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1877",
+      "name": "Kraze",
+      "official_name": "Kraze Wheels",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Kraze Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1878",
+      "name": "Krazy Beaver",
+      "official_name": "Krazy Beaver Tools",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Krazy Beaver Tools"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1879",
+      "name": "Last Boks",
+      "official_name": "Last Boks",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1880",
+      "name": "Liberty's Full Send",
+      "official_name": "Liberty's Full Send Transmission (Liberty Diesel Performance)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Libertys Full Send Transmission",
+        "Liberty's Full Send Transmission",
+        "Liberty Diesel Performance"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1881",
+      "name": "LOGIQ",
+      "official_name": "LOGIQ Air Suspension",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Logiq Air Suspension"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1882",
+      "name": "M7 Speed",
+      "official_name": "M7 Speed (MINI Performance)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "M7 Tuning"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1883",
+      "name": "Mammoth",
+      "official_name": "Mammoth Off-Road",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mammoth Parts",
+        "Mammoth Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1884",
+      "name": "Max Sensor",
+      "official_name": "Max T.O.T.A.L. TPMS Sensor",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "MAX T.O.T.A.L.",
+        "Max TPMS"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1885",
+      "name": "Mazzi",
+      "official_name": "Mazzi Wheels",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Mazzi Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1886",
+      "name": "Merchant Automotive",
+      "official_name": "Merchant Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1887",
+      "name": "MoonFab",
+      "official_name": "MOONFAB",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Moon Fab"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1888",
+      "name": "Moose Knuckle",
+      "official_name": "Moose Knuckle Offroad",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Moose Knuckle Offroad"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1889",
+      "name": "Motobilt",
+      "official_name": "Motobilt, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1890",
+      "name": "Motor City Aftermarket",
+      "official_name": "Motor City Aftermarket",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1891",
+      "name": "MPD Racing",
+      "official_name": "Maryland Performance Diesel (MPD)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "MPD",
+        "Maryland Performance Diesel"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1892",
+      "name": "No Limit Fabrication",
+      "official_name": "No Limit Fabrication",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "No Limit Fab"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1893",
+      "name": "North Lights",
+      "official_name": "North Lights",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1894",
+      "name": "Octane Lighting",
+      "official_name": "Octane Lighting",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1895",
+      "name": "Off Road Monster",
+      "official_name": "Off Road Monster Wheels",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Off Road Monster Wheels"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1896",
+      "name": "Off Road Only",
+      "official_name": "Off Road Only (ORO)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ORO"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1897",
+      "name": "OLM",
+      "official_name": "OLM (Outside Line Motoring)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "OLM Outside Line Motoring",
+        "Outside Line Motoring"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1898",
+      "name": "ORIS",
+      "official_name": "ACPS Automotive (ORIS)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "ACPS ORIS",
+        "ORIS Towbars"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1899",
+      "name": "Perrycraft",
+      "official_name": "Perrycraft, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1900",
+      "name": "Power Tank",
+      "official_name": "Power Tank",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1901",
+      "name": "PRL",
+      "official_name": "PRL Motorsports",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "PRL Motorsports"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1902",
+      "name": "Prodigy Performance",
+      "official_name": "Prodigy Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1903",
+      "name": "Project X",
+      "official_name": "Project X Offroad",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Project X Offroad"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1904",
+      "name": "PureDPF",
+      "official_name": "PureDPF / Pure Diesel",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Pure Diesel"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1905",
+      "name": "Quadratec",
+      "official_name": "Quadratec, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Quadratec Wholesale"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1906",
+      "name": "Radflo",
+      "official_name": "Radflo Suspension Technology",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1907",
+      "name": "Rago Fabrication",
+      "official_name": "Rago Fabrication",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Rago Fab"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1908",
+      "name": "RealTruck",
+      "official_name": "RealTruck, Inc.",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Real Truck",
+        "RealTruck Off-Road"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1909",
+      "name": "Redline Cams",
+      "official_name": "Redline Cams",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1910",
+      "name": "J.E. Reel",
+      "official_name": "J.E. Reel Driveline",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Reel Driveline",
+        "JE Reel"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1911",
+      "name": "Reika",
+      "official_name": "Reika Vehicle Solutions",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Reika Vehicle Solutions"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1912",
+      "name": "RHI Automotive",
+      "official_name": "RHI Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1913",
+      "name": "Ride Shocks",
+      "official_name": "AccuTune Ride Shocks",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "AccuTune Ride"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1914",
+      "name": "Rival 4x4",
+      "official_name": "RIVAL 4x4",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1915",
+      "name": "ROX Offroad",
+      "official_name": "ROX Offroad",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1916",
+      "name": "RSI",
+      "official_name": "RSI SmartCap",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "SmartCap",
+        "RSI Offroad"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1917",
+      "name": "Rugged Liner",
+      "official_name": "Rugged Liner (RealTruck)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1918",
+      "name": "Ryans Diesel Service",
+      "official_name": "Ryan's Diesel Service",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ryan's Diesel Service"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1919",
+      "name": "Sawtooth",
+      "official_name": "Sawtooth Technologies",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Sawtooth Tonneau"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1920",
+      "name": "SBI",
+      "official_name": "S.B. International, Inc. (SBI)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "SB International",
+        "SBI Valvetrain"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1921",
+      "name": "Scorpion Extreme",
+      "official_name": "Scorpion Extreme Products",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Scorpion Extreme Products"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1922",
+      "name": "Scovel Motorsports",
+      "official_name": "Scovel Motorsports",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1923",
+      "name": "SDHQ",
+      "official_name": "SDHQ Offroad",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "SDHQ Offroad",
+        "SDHQ Built"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1924",
+      "name": "Sixxa Brake",
+      "official_name": "SIXXA Brake",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1925",
+      "name": "Skull Krushers",
+      "official_name": "Skull Krushers",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1926",
+      "name": "Snappin Turtle",
+      "official_name": "Snappin Turtle Tie-Downs",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1927",
+      "name": "Solid Axle",
+      "official_name": "Solid Axle Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1928",
+      "name": "Southern Truck",
+      "official_name": "Southern Truck Lifts",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Southern Truck Lifts"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1929",
+      "name": "Speed Stop",
+      "official_name": "Speed Stop",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1930",
+      "name": "SpeedStrap",
+      "official_name": "SpeedStrap",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1931",
+      "name": "sPOD",
+      "official_name": "sPOD Off-Road Power Systems",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "sPOD Offroad"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1932",
+      "name": "S&S Diesel",
+      "official_name": "S&S Diesel Motorsport",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "SS Diesel Motorsport",
+        "S&S Diesel Motorsport"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1933",
+      "name": "Synergy",
+      "official_name": "Synergy Manufacturing",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Synergy MFG",
+        "Synergy Manufacturing"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1934",
+      "name": "TAB Performance",
+      "official_name": "TAB Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1935",
+      "name": "Tameless Performance",
+      "official_name": "Tameless Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1936",
+      "name": "Thors Lightning",
+      "official_name": "Thor's Lightning Air Systems",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Thor's Lightning"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1937",
+      "name": "Thumper Fab",
+      "official_name": "Thumper Fab",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1938",
+      "name": "Ti22",
+      "official_name": "Ti22 Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ti22 Performance"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1939",
+      "name": "Top Gun Customz",
+      "official_name": "Top Gun Customz",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1940",
+      "name": "Touring Tech",
+      "official_name": "Touring Tech Performance",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1941",
+      "name": "Trail Gear Oasis",
+      "official_name": "Trail Gear Oasis",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1942",
+      "name": "TruHart",
+      "official_name": "TruHart Suspension",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1943",
+      "name": "Tuff Stuff Overland",
+      "official_name": "Tuff Stuff 4x4 / Overland",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1944",
+      "name": "Tuff Trail Gear",
+      "official_name": "Tuff Trail Gear",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1945",
+      "name": "Twisted Off Road",
+      "official_name": "Twisted Off-Road Wheels",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Twisted Off-Road"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1946",
+      "name": "U-Guard",
+      "official_name": "U-Guard Truck & SUV Accessories",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "U Guard"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1947",
+      "name": "Up Down Air",
+      "official_name": "Up Down Air Systems",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1948",
+      "name": "US Powertrain",
+      "official_name": "US Powertrain",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1949",
+      "name": "Van Compass",
+      "official_name": "Van Compass LLC",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1950",
+      "name": "VenomAire",
+      "official_name": "VenomAire",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1951",
+      "name": "Vivid Lumen",
+      "official_name": "Vivid Lumen Industries",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1952",
+      "name": "WinJet",
+      "official_name": "Winjet Automotive",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Winjet Automotive"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1953",
+      "name": "Wizard Works",
+      "official_name": "Wizard Works Off Road",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "Wizard Works Off Road"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1954",
+      "name": "XDP",
+      "official_name": "Xtreme Diesel Performance (XDP)",
+      "roles": [
+        "part_brand"
+      ],
+      "synonyms": [
+        "XDP Xtreme Diesel Performance",
+        "Xtreme Diesel Performance"
+      ],
+      "sub_brands": [],
+      "notes": "ASAP Network public line card."
     }
   ]
 }
