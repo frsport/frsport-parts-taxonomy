@@ -4509,6 +4509,187 @@
           ]
         }
       ]
+    },
+    {
+      "frs_id": "FRS-V-0354",
+      "spans": [
+        {
+          "mlit_make_name": "ニッサン",
+          "mlit_model_name": "ジューク",
+          "kata_shiki": [
+            "DBA-YF15",
+            "CBA-F15",
+            "CBA-NF15"
+          ],
+          "years": [
+            2010,
+            2020
+          ],
+          "engines": [
+            "HR15",
+            "MR16"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000139544.pdf#page=18"
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0357",
+      "spans": [
+        {
+          "mlit_make_name": "スバル",
+          "mlit_model_name": "エクシーガ",
+          "kata_shiki": [
+            "DBA-YA4",
+            "CBA-YA5",
+            "DBA-YA5",
+            "DBA-YA9",
+            "DBA-YAM"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/001178159.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0358",
+      "spans": [
+        {
+          "mlit_make_name": "スバル",
+          "mlit_model_name": "トレジア",
+          "kata_shiki": [
+            "DBA-NSP120X",
+            "DBA-NCP120X",
+            "DBA-NCP125X"
+          ],
+          "years": [
+            2010,
+            2016
+          ],
+          "engines": [
+            "1NR",
+            "1NZ"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000139544.pdf#page=37"
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0359",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "オーリス",
+          "kata_shiki": [
+            "DBA-NZE151H",
+            "DBA-NZE154H",
+            "DBA-ZRE152H",
+            "DBA-ZRE154H"
+          ],
+          "years": [
+            2006,
+            2012
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/001109875.pdf#page=2"
+        },
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "オーリス",
+          "kata_shiki": [
+            "DBA-NZE181H",
+            "DBA-NZE184H",
+            "DBA-ZRE186H",
+            "DBA-NRE185H",
+            "DAA-ZWE186H"
+          ],
+          "years": [
+            2012,
+            2018
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000988776.pdf#page=2, https://www.mlit.go.jp/common/001262982.pdf#page=2 and https://www.mlit.go.jp/report/press/content/001349633.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0360",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "カローラ ルミオン",
+          "kata_shiki": [
+            "DBA-NZE151N",
+            "DBA-ZRE152N",
+            "DBA-ZRE154N"
+          ],
+          "years": [
+            2007,
+            2015
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/001109875.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0361",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "プリウス α",
+          "kata_shiki": [
+            "DAA-ZVW40W",
+            "DAA-ZVW41W",
+            "6AA-ZVW40W",
+            "6AA-ZVW41W"
+          ],
+          "years": [
+            2011,
+            2021
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000206642.pdf#page=1 and https://www.mlit.go.jp/jidosha/content/gus_h30_toyota.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "frs_id": "FRS-V-0362",
+      "spans": [
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "ラクティス",
+          "kata_shiki": [
+            "DBA-NCP100",
+            "DBA-SCP100",
+            "CBA-NCP105"
+          ],
+          "years": [
+            2005,
+            2010
+          ],
+          "engines": [
+            "1NZ",
+            "2SZ"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000111199.pdf#page=2"
+        },
+        {
+          "mlit_make_name": "トヨタ",
+          "mlit_model_name": "ラクティス",
+          "kata_shiki": [
+            "DBA-NSP120",
+            "DBA-NCP120",
+            "DBA-NSP122",
+            "DBA-NCP122",
+            "DBA-NCP125"
+          ],
+          "years": [
+            2010,
+            2016
+          ],
+          "engines": [
+            "1NR",
+            "1NZ"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000139544.pdf#page=3 and page 4"
+        }
+      ]
     }
   ]
 }

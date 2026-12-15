@@ -165,7 +165,10 @@ VEHICLE_JS = r"""(() => {
       if (found) out.append(renderCard(vehicle));
       return;
     }
-    const tokens = norm(raw).split(' ').filter(Boolean);
+    // Preserve the wagon badges before punctuation and Greek characters are removed.
+    const badge = raw.replace(/\bprius\s*α(?![a-z0-9])/gi, 'Prius Alpha')
+      .replace(/\bprius\+(?![a-z0-9])/gi, 'Prius Plus');
+    const tokens = norm(badge).split(' ').filter(Boolean);
     let year = null;
     const rem = [];
     tokens.forEach((tok, idx) => {
@@ -181,11 +184,10 @@ VEHICLE_JS = r"""(() => {
       const makeTerms = [norm(v.make), ...(v.make_synonyms || []).map(norm)];
       const modelName = norm(v.name);
       const modelSyns = (v.synonyms || []).map(norm);
-      const genAliases = [];
+      const genAliases = [], otherYears = [];
       for (const g of v.generations || []) {
-        if (year === null || g.years.includes(year)) {
-          genAliases.push(norm(g.code), ...g.aliases.map(norm));
-        }
+        const target = year === null || g.years.includes(year) ? genAliases : otherYears;
+        target.push(norm(g.code), ...g.aliases.map(norm));
       }
       let score = 0;
       let note = '';
@@ -196,6 +198,8 @@ VEHICLE_JS = r"""(() => {
       else if (makeTerms.some(mt => phrase === `${mt} ${modelName}`.trim())) { score = 115; }
       else if (makeTerms.some(mt => modelSyns.some(ms => phrase === `${mt} ${ms}`.trim()))) { score = 90; note = 'Matched make + synonym'; }
       else {
+        if (otherYears.some(a => !genAliases.includes(a) &&
+            (phrase === a || makeTerms.some(m => phrase === m + ' ' + a)))) continue;
         const hay = new Set([...makeTerms, modelName, ...modelSyns, ...genAliases].join(' ').split(' ').filter(Boolean));
         if (rem.length && rem.every(t => hay.has(t))) {
           score = 60 + (rem.includes(modelName) ? 20 : 0);

@@ -33,6 +33,29 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertEqual(year, 1999)
         self.assertEqual(hits[0]['id'], 'FRS-V-0008')
 
+    def test_cusco_vehicle_names_and_chassis(self):
+        for query, expected in [
+            ('1970 Datsun S30', '0353'), ('2011 Nissan Juke F15', '0354'),
+            ('2019 Subaru Ascent', '0355'), ('2006 B9 Tribeca', '0356'),
+            ('YA5', '0357'), ('2011 Subaru NSP120X', '0358'),
+            ('NZE151H', '0359'), ('Rumion ZRE152N', '0360'),
+            ('Prius α', '0361'), ('Toyota Prius+', '0361'), ('2012 Prius v', '0361'),
+            ('Prius', '0053'), ('Prius c', '0230'), ('2006 NCP100', '0362'),
+            ('2007 Impreza S-GT GH8', '0002'), ('1983 Corolla Levin', '0040'),
+            ('1985 Sprinter Trueno', '0040'), ('2008 Galant Fortis Ralliart', '0076'),
+            ('2008 Evo X', '0075'), ('1972 S30', '0353'),
+        ]:
+            with self.subTest(query=query):
+                _, hits = resolve_ymm(self.graph, query)
+                self.assertEqual(hits[0]['id'], 'FRS-V-' + expected)
+
+    def test_cusco_generation_limits(self):
+        for query in ['1974 240Z', '1970 240Z automatic', '2007 Mitsubishi Galant Fortis Ralliart',
+                      '2012 GH8', '2024 Juke NISMO', '2018 Exiga GT', '2008 Auris Hybrid',
+                      '2010 Auris Touring Sports', '2009 Prius+', '2007 Toyota Prius α']:
+            with self.subTest(query=query):
+                self.assertEqual(resolve_ymm(self.graph, query)[1], [])
+
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')

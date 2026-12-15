@@ -147,6 +147,9 @@ def evaluate_parts(graph, vehicle, year):
 
 
 def resolve_ymm(graph, query, market=None):
+    # These regional badges would otherwise become an exact match for the hatchback.
+    query = re.sub(r'\bprius\s*α\b', 'Prius Alpha', query, flags=re.I)
+    query = re.sub(r'\bprius\+(?![a-z0-9])', 'Prius Plus', query, flags=re.I)
     tokens = _norm(query).split()
     year = None
     rem_tokens = []
@@ -173,10 +176,10 @@ def resolve_ymm(graph, query, market=None):
         make_terms = [_norm(make['name']), _norm(make['official_name']), *(_norm(s) for s in make['synonyms'])]
         model_name = _norm(v['name'])
         model_syns = [_norm(s) for s in v['synonyms']]
-        gen_aliases = []
+        gen_aliases, other_years = [], []
         for g in v.get('generations', []):
-            if year is None or year in g['years']:
-                gen_aliases.extend([_norm(g['code']), *(_norm(a) for a in g['aliases'])])
+            target = gen_aliases if year is None or year in g['years'] else other_years
+            target.extend([_norm(g['code']), *(_norm(a) for a in g['aliases'])])
 
         score = 0
         if phrase == model_name:
@@ -190,6 +193,10 @@ def resolve_ymm(graph, query, market=None):
         elif any(phrase == f'{mt} {ms}'.strip() for mt in make_terms for ms in model_syns if mt and ms):
             score += 90
         else:
+            # Mixing words from different trims can recreate an out-of-year badge.
+            if any(a not in gen_aliases and (phrase == a or any(phrase == f'{m} {a}' for m in make_terms))
+                   for a in other_years):
+                continue
             all_words = set(' '.join([*make_terms, model_name, *model_syns, *gen_aliases]).split())
             if rem_tokens and all(t in all_words for t in rem_tokens):
                 score += 60

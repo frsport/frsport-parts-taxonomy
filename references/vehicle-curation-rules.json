@@ -2163,7 +2163,17 @@
     "Isuzu|Elf": "FRS-V-0349",
     "Isuzu|Como": "FRS-V-0350",
     "Isuzu|VehiCROSS": "FRS-V-0351",
-    "Isuzu|Trooper": "FRS-V-0352"
+    "Isuzu|Trooper": "FRS-V-0352",
+    "Datsun|240Z": "FRS-V-0353",
+    "Nissan|Juke": "FRS-V-0354",
+    "Subaru|Ascent": "FRS-V-0355",
+    "Subaru|Tribeca": "FRS-V-0356",
+    "Subaru|Exiga": "FRS-V-0357",
+    "Subaru|Trezia": "FRS-V-0358",
+    "Toyota|Auris": "FRS-V-0359",
+    "Toyota|Corolla Rumion": "FRS-V-0360",
+    "Toyota|Prius v": "FRS-V-0361",
+    "Toyota|Ractis": "FRS-V-0362"
   },
   "brands": [
     {
@@ -22986,6 +22996,23 @@
           ]
         },
         {
+          "code": "GH8",
+          "year_ranges": [
+            [
+              2007,
+              2011
+            ]
+          ],
+          "aliases": [
+            "Impreza GH8",
+            "Impreza S-GT GH8",
+            "Impreza 2.0GT GH8"
+          ],
+          "traits": [
+            "automatic"
+          ]
+        },
+        {
           "code": "VA",
           "year_ranges": [
             [
@@ -23052,7 +23079,7 @@
         }
       ],
       "wikipedia": "Subaru WRX",
-      "notes": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here.",
+      "notes": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here. The CUSCO catalog uses GH8 for Japanese turbo Imprezas. Check the badge and transmission separately.",
       "markets": [
         "US",
         "CA",
@@ -25275,7 +25302,7 @@
           "code": "AE86",
           "year_ranges": [
             [
-              1984,
+              1983,
               1987
             ]
           ],
@@ -25283,7 +25310,9 @@
             "AE86",
             "Hachi-Roku",
             "GTS",
-            "SR5"
+            "SR5",
+            "Corolla Levin",
+            "Sprinter Trueno"
           ],
           "traits": [
             "rwd"
@@ -25387,7 +25416,8 @@
             2022
           ]
         }
-      ]
+      ],
+      "notes": "The CUSCO catalog uses Corolla Levin and Sprinter Trueno for the AE86. Toyota launched both in Japan in May 1983."
     },
     {
       "make": "Toyota",
@@ -27999,6 +28029,38 @@
             "OZ Rally",
             "GTS",
             "Ralliart"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "The CUSCO catalog lists the Japanese Galant Fortis Ralliart as CY4A. Keep Lancer Evolution X (CZ4A) separate.",
+      "generations": [
+        {
+          "code": "CY4A",
+          "year_ranges": [
+            [
+              2007,
+              2015
+            ]
+          ],
+          "aliases": [
+            "Galant Fortis"
+          ]
+        },
+        {
+          "code": "CY4A Ralliart",
+          "year_ranges": [
+            [
+              2008,
+              2015
+            ]
+          ],
+          "aliases": [
+            "Galant Fortis Ralliart"
           ]
         }
       ]
@@ -43582,6 +43644,1016 @@
       ],
       "wikipedia": "Isuzu Trooper",
       "notes": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
+    },
+    {
+      "make": "Datsun",
+      "name": "240Z",
+      "synonyms": [
+        "Nissan 240Z",
+        "Fairlady 240Z"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1970,
+          1973
+        ]
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "S30 (1970)",
+          "year_ranges": [
+            [
+              1970,
+              1970
+            ]
+          ],
+          "aliases": [
+            "S30",
+            "HLS30",
+            "HS30"
+          ]
+        },
+        {
+          "code": "S30 (1971–1973)",
+          "year_ranges": [
+            [
+              1971,
+              1973
+            ]
+          ],
+          "aliases": [
+            "S30",
+            "HLS30",
+            "HS30",
+            "240Z automatic"
+          ],
+          "traits": [
+            "automatic"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Fairlady Z (S30)",
+      "notes": "Requested from the CUSCO catalog, 246 261 E. The 240Z uses the S30 body. US model years started in 1970. Japan added the 240Z in 1971. The optional automatic arrived for 1971."
+    },
+    {
+      "make": "Nissan",
+      "name": "Juke",
+      "synonyms": [
+        "Nissan Juke"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2010,
+          2026
+        ]
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "eps",
+        "rear_disc"
+      ],
+      "generations": [
+        {
+          "code": "F15",
+          "year_ranges": [
+            [
+              2010,
+              2020
+            ]
+          ],
+          "aliases": [
+            "YF15",
+            "NF15"
+          ],
+          "traits": [
+            "diesel",
+            "naturally_aspirated",
+            "awd",
+            "cvt"
+          ]
+        },
+        {
+          "code": "F15 NISMO",
+          "year_ranges": [
+            [
+              2013,
+              2017
+            ]
+          ],
+          "aliases": [
+            "Juke NISMO"
+          ]
+        },
+        {
+          "code": "F15 NISMO RS",
+          "year_ranges": [
+            [
+              2014,
+              2017
+            ]
+          ],
+          "aliases": [
+            "Juke NISMO RS"
+          ]
+        },
+        {
+          "code": "F16",
+          "year_ranges": [
+            [
+              2019,
+              2026
+            ]
+          ],
+          "aliases": [
+            "Juke F16"
+          ],
+          "traits": [
+            "dct"
+          ]
+        },
+        {
+          "code": "F16 Hybrid",
+          "year_ranges": [
+            [
+              2022,
+              2026
+            ]
+          ],
+          "aliases": [
+            "Juke Hybrid"
+          ],
+          "traits": [
+            "hybrid",
+            "naturally_aspirated",
+            "automatic"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Nissan",
+          "model": "Juke",
+          "years": [
+            2011,
+            2012
+          ],
+          "trims": [
+            "S",
+            "SV",
+            "SL"
+          ]
+        },
+        {
+          "make": "Nissan",
+          "model": "Juke",
+          "years": [
+            2013,
+            2013
+          ],
+          "trims": [
+            "S",
+            "SV",
+            "SL",
+            "NISMO"
+          ]
+        },
+        {
+          "make": "Nissan",
+          "model": "Juke",
+          "years": [
+            2014,
+            2017
+          ],
+          "trims": [
+            "S",
+            "SV",
+            "SL",
+            "NISMO",
+            "NISMO RS"
+          ]
+        }
+      ],
+      "nrcan": [
+        {
+          "make": "Nissan",
+          "models": [
+            "Juke",
+            "Juke AWD"
+          ],
+          "years": [
+            2011,
+            2017
+          ]
+        },
+        {
+          "make": "Nissan",
+          "models": [
+            "Juke Nismo RS",
+            "Juke Nismo RS AWD"
+          ],
+          "years": [
+            2015,
+            2017
+          ]
+        }
+      ],
+      "mlit": [
+        {
+          "make_jp": "ニッサン",
+          "model_jp": "ジューク",
+          "years": [
+            2010,
+            2020
+          ],
+          "kata_shiki": [
+            "DBA-YF15",
+            "CBA-F15",
+            "CBA-NF15"
+          ],
+          "engines": [
+            "HR15",
+            "MR16"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000139544.pdf#page=18"
+        }
+      ],
+      "wikipedia": "Nissan Juke",
+      "notes": "Requested from the CUSCO catalog, 271 477 A. US F15 model years were 2011–2017. Japanese F15 sales continued through 2020. Europe introduced F16 in 2019. NISMO trim years refer to the US."
+    },
+    {
+      "make": "Subaru",
+      "name": "Ascent",
+      "synonyms": [
+        "Ascent AWD"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2019,
+          2026
+        ]
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "boxer",
+        "turbocharged",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "WM",
+          "year_ranges": [
+            [
+              2019,
+              2026
+            ]
+          ],
+          "aliases": [
+            "Ascent WM"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Subaru",
+          "model": "Ascent",
+          "years": [
+            2019,
+            2026
+          ],
+          "trims": [
+            "Premium",
+            "Limited",
+            "Touring"
+          ]
+        }
+      ],
+      "nrcan": [
+        {
+          "make": "Subaru",
+          "models": [
+            "Ascent AWD"
+          ],
+          "years": [
+            2019,
+            2026
+          ]
+        }
+      ],
+      "notes": "Requested from the CUSCO catalog, 6A1 489 A. Subaru introduced the Ascent in North America for model year 2019."
+    },
+    {
+      "make": "Subaru",
+      "name": "Tribeca",
+      "synonyms": [
+        "B9 Tribeca",
+        "Tribeca AWD"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2006,
+          2014
+        ]
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "boxer",
+        "naturally_aspirated",
+        "awd",
+        "automatic",
+        "rear_disc"
+      ],
+      "generations": [
+        {
+          "code": "WX",
+          "year_ranges": [
+            [
+              2006,
+              2014
+            ]
+          ],
+          "aliases": [
+            "Tribeca WX"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Subaru",
+          "model": "B9 Tribeca",
+          "years": [
+            2006,
+            2014
+          ],
+          "trims": [
+            "Limited"
+          ],
+          "notes": "vPIC retains the original B9 Tribeca name for the later Tribeca."
+        }
+      ],
+      "nrcan": [
+        {
+          "make": "Subaru",
+          "models": [
+            "B9 Tribeca AWD"
+          ],
+          "years": [
+            2006,
+            2006
+          ]
+        },
+        {
+          "make": "Subaru",
+          "models": [
+            "B9 Tribeca"
+          ],
+          "years": [
+            2007,
+            2007
+          ]
+        },
+        {
+          "make": "Subaru",
+          "models": [
+            "Tribeca AWD"
+          ],
+          "years": [
+            2008,
+            2008
+          ]
+        },
+        {
+          "make": "Subaru",
+          "models": [
+            "Tribeca"
+          ],
+          "years": [
+            2009,
+            2009
+          ]
+        },
+        {
+          "make": "Subaru",
+          "models": [
+            "Tribeca AWD"
+          ],
+          "years": [
+            2010,
+            2014
+          ]
+        }
+      ],
+      "notes": "Requested from the CUSCO catalog, 6A1 489 A. Subaru shortened B9 Tribeca to Tribeca for model year 2008."
+    },
+    {
+      "make": "Subaru",
+      "name": "Exiga",
+      "synonyms": [
+        "Subaru Exiga"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2008,
+          2018
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "boxer",
+        "naturally_aspirated",
+        "awd",
+        "rear_disc"
+      ],
+      "generations": [
+        {
+          "code": "YA4",
+          "year_ranges": [
+            [
+              2008,
+              2012
+            ]
+          ],
+          "aliases": [
+            "Exiga YA4"
+          ],
+          "traits": [
+            "fwd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "YA5",
+          "year_ranges": [
+            [
+              2008,
+              2015
+            ]
+          ],
+          "aliases": [
+            "Exiga YA5",
+            "Exiga GT"
+          ],
+          "traits": [
+            "turbocharged",
+            "automatic"
+          ]
+        },
+        {
+          "code": "YA9",
+          "year_ranges": [
+            [
+              2009,
+              2012
+            ]
+          ],
+          "aliases": [
+            "Exiga YA9"
+          ],
+          "traits": [
+            "cvt"
+          ]
+        },
+        {
+          "code": "YAM",
+          "year_ranges": [
+            [
+              2012,
+              2018
+            ]
+          ],
+          "aliases": [
+            "Exiga YAM"
+          ],
+          "traits": [
+            "cvt"
+          ]
+        },
+        {
+          "code": "YAM Crossover 7",
+          "year_ranges": [
+            [
+              2015,
+              2018
+            ]
+          ],
+          "aliases": [
+            "Exiga Crossover 7",
+            "Crossover 7"
+          ]
+        }
+      ],
+      "mlit": [
+        {
+          "make_jp": "スバル",
+          "model_jp": "エクシーガ",
+          "kata_shiki": [
+            "DBA-YA4",
+            "CBA-YA5",
+            "DBA-YA5",
+            "DBA-YA9",
+            "DBA-YAM"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/001178159.pdf#page=1"
+        }
+      ],
+      "notes": "Requested from the CUSCO catalog, 692 474 L, 692 474 T and 692 540 A. Subaru introduced the Exiga Crossover 7 in Japan in 2015."
+    },
+    {
+      "make": "Subaru",
+      "name": "Trezia",
+      "synonyms": [
+        "Trezia NSP120X"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2010,
+          2016
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt"
+      ],
+      "generations": [
+        {
+          "code": "XP120",
+          "year_ranges": [
+            [
+              2010,
+              2016
+            ]
+          ],
+          "aliases": [
+            "NSP120X",
+            "NCP120X",
+            "NCP125X"
+          ]
+        }
+      ],
+      "mlit": [
+        {
+          "make_jp": "スバル",
+          "model_jp": "トレジア",
+          "kata_shiki": [
+            "DBA-NSP120X",
+            "DBA-NCP120X",
+            "DBA-NCP125X"
+          ],
+          "years": [
+            2010,
+            2016
+          ],
+          "engines": [
+            "1NR",
+            "1NZ"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000139544.pdf#page=37"
+        }
+      ],
+      "notes": "Requested from the CUSCO catalog, 949 540 A. Toyota built this hatchback for Subaru. The Trezia carries the Subaru badge."
+    },
+    {
+      "make": "Toyota",
+      "name": "Auris",
+      "synonyms": [
+        "Toyota Auris"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2006,
+          2019
+        ]
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "cvt",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "E150",
+          "year_ranges": [
+            [
+              2006,
+              2012
+            ]
+          ],
+          "aliases": [
+            "NZE151H",
+            "NZE154H",
+            "ZRE152H",
+            "ZRE154H"
+          ]
+        },
+        {
+          "code": "E180",
+          "year_ranges": [
+            [
+              2012,
+              2019
+            ]
+          ],
+          "aliases": [
+            "NZE181H",
+            "NZE184H",
+            "ZRE186H",
+            "NRE185H",
+            "ZWE186H"
+          ]
+        },
+        {
+          "code": "Auris Hybrid",
+          "year_ranges": [
+            [
+              2010,
+              2019
+            ]
+          ],
+          "aliases": [
+            "Auris HSD"
+          ],
+          "traits": [
+            "hybrid"
+          ]
+        },
+        {
+          "code": "E180 Touring Sports",
+          "year_ranges": [
+            [
+              2013,
+              2019
+            ]
+          ],
+          "aliases": [
+            "Auris Touring Sports"
+          ]
+        }
+      ],
+      "mlit": [
+        {
+          "make_jp": "トヨタ",
+          "model_jp": "オーリス",
+          "kata_shiki": [
+            "DBA-NZE151H",
+            "DBA-NZE154H",
+            "DBA-ZRE152H",
+            "DBA-ZRE154H"
+          ],
+          "years": [
+            2006,
+            2012
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/001109875.pdf#page=2"
+        },
+        {
+          "make_jp": "トヨタ",
+          "model_jp": "オーリス",
+          "kata_shiki": [
+            "DBA-NZE181H",
+            "DBA-NZE184H",
+            "DBA-ZRE186H",
+            "DBA-NRE185H",
+            "DAA-ZWE186H"
+          ],
+          "years": [
+            2012,
+            2018
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000988776.pdf#page=2, https://www.mlit.go.jp/common/001262982.pdf#page=2 and https://www.mlit.go.jp/report/press/content/001349633.pdf#page=2"
+        }
+      ],
+      "notes": "Requested from the CUSCO catalog, 942 475 A. Japanese production ended in 2018. UK sales continued into 2019."
+    },
+    {
+      "make": "Toyota",
+      "name": "Corolla Rumion",
+      "synonyms": [
+        "Rumion ZRE152N",
+        "Corolla Rumion ZRE152N"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2007,
+          2015
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "E150",
+          "year_ranges": [
+            [
+              2007,
+              2015
+            ]
+          ],
+          "aliases": [
+            "NZE151N",
+            "ZRE152N",
+            "ZRE154N"
+          ]
+        }
+      ],
+      "mlit": [
+        {
+          "make_jp": "トヨタ",
+          "model_jp": "カローラ ルミオン",
+          "kata_shiki": [
+            "DBA-NZE151N",
+            "DBA-ZRE152N",
+            "DBA-ZRE154N"
+          ],
+          "years": [
+            2007,
+            2015
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/001109875.pdf#page=2"
+        }
+      ],
+      "notes": "Requested from the CUSCO catalog, 925 311 A30, 942 311 B16 and 942 475 A. This Japanese hatchback predates the Indian Rumion MPV."
+    },
+    {
+      "make": "Toyota",
+      "name": "Prius v",
+      "synonyms": [
+        "Prius Alpha",
+        "Prius α",
+        "Prius Plus",
+        "Prius+",
+        "ZVW40",
+        "ZVW41",
+        "ZVW40W",
+        "ZVW41W"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2011,
+          2021
+        ]
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "traits": [
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "cvt",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "nhtsa": [
+        {
+          "make": "Toyota",
+          "model": "Prius V",
+          "years": [
+            2012,
+            2014
+          ],
+          "trims": [
+            "Two",
+            "Three",
+            "Five"
+          ]
+        },
+        {
+          "make": "Toyota",
+          "model": "Prius V",
+          "years": [
+            2015,
+            2017
+          ],
+          "trims": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ]
+        }
+      ],
+      "nrcan": [
+        {
+          "make": "Toyota",
+          "models": [
+            "Prius v"
+          ],
+          "years": [
+            2012,
+            2018
+          ]
+        }
+      ],
+      "mlit": [
+        {
+          "make_jp": "トヨタ",
+          "model_jp": "プリウス α",
+          "kata_shiki": [
+            "DAA-ZVW40W",
+            "DAA-ZVW41W",
+            "6AA-ZVW40W",
+            "6AA-ZVW41W"
+          ],
+          "years": [
+            2011,
+            2021
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000206642.pdf#page=1 and https://www.mlit.go.jp/jidosha/content/gus_h30_toyota.pdf#page=6"
+        }
+      ],
+      "notes": "Requested from the CUSCO catalog, 951 540 ALHD and 952 492 REN. Toyota sold this wagon as Prius α in Japan and Prius+ in Europe. US model years ran from 2012 through 2017. Canada continued through 2018."
+    },
+    {
+      "make": "Toyota",
+      "name": "Ractis",
+      "synonyms": [
+        "Ractis 1.3",
+        "Ractis 1.5"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2005,
+          2016
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "cvt"
+      ],
+      "generations": [
+        {
+          "code": "XP100",
+          "year_ranges": [
+            [
+              2005,
+              2010
+            ]
+          ],
+          "aliases": [
+            "SCP100",
+            "NCP100",
+            "NCP105"
+          ],
+          "traits": [
+            "automatic"
+          ]
+        },
+        {
+          "code": "XP120",
+          "year_ranges": [
+            [
+              2010,
+              2016
+            ]
+          ],
+          "aliases": [
+            "NSP120",
+            "NSP122",
+            "NCP120",
+            "NCP122",
+            "NCP125",
+            "Verso-S"
+          ]
+        }
+      ],
+      "mlit": [
+        {
+          "make_jp": "トヨタ",
+          "model_jp": "ラクティス",
+          "kata_shiki": [
+            "DBA-NCP100",
+            "DBA-SCP100",
+            "CBA-NCP105"
+          ],
+          "years": [
+            2005,
+            2010
+          ],
+          "engines": [
+            "1NZ",
+            "2SZ"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000111199.pdf#page=2"
+        },
+        {
+          "make_jp": "トヨタ",
+          "model_jp": "ラクティス",
+          "kata_shiki": [
+            "DBA-NSP120",
+            "DBA-NCP120",
+            "DBA-NSP122",
+            "DBA-NCP122",
+            "DBA-NCP125"
+          ],
+          "years": [
+            2010,
+            2016
+          ],
+          "engines": [
+            "1NR",
+            "1NZ"
+          ],
+          "notes": "MLIT Japan https://www.mlit.go.jp/common/000139544.pdf#page=3 and page 4"
+        }
+      ],
+      "notes": "Requested from the CUSCO catalog, 949 477 A and 949 540 A. Toyota introduced the second generation in Japan in November 2010. The Verso-S name refers to the European version."
     }
   ]
 }
