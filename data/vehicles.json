@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 352,
+  "vehicle_count": 355,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -6030,7 +6030,6 @@
         1998,
         1999,
         2000,
-        2001,
         2002,
         2003,
         2004,
@@ -6051,6 +6050,47 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "Z30",
+          "years": [
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000
+          ],
+          "aliases": [
+            "JZZ30",
+            "UZZ30",
+            "SC300",
+            "SC400",
+            "2JZ-GE"
+          ]
+        },
+        {
+          "code": "Z40",
+          "years": [
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010
+          ],
+          "aliases": [
+            "UZZ40",
+            "SC430"
+          ]
+        }
       ],
       "markets": [
         "US",
@@ -6144,6 +6184,36 @@
         "hydraulic_ps",
         "coil_spring"
       ],
+      "generations": [
+        {
+          "code": "V35",
+          "years": [
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ],
+          "aliases": [
+            "V35",
+            "CV35",
+            "G35 Coupe",
+            "G35 Sedan",
+            "VQ35DE"
+          ]
+        },
+        {
+          "code": "V36",
+          "years": [
+            2007,
+            2008
+          ],
+          "aliases": [
+            "V36",
+            "VQ35HR"
+          ]
+        }
+      ],
       "markets": [
         "US",
         "CA"
@@ -6181,6 +6251,27 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "V36",
+          "years": [
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013
+          ],
+          "aliases": [
+            "V36",
+            "CV36",
+            "HV36",
+            "G37 Coupe",
+            "G37 Convertible",
+            "G37 Sedan"
+          ]
+        }
       ],
       "markets": [
         "US",
@@ -6225,6 +6316,29 @@
         "eps",
         "coil_spring"
       ],
+      "generations": [
+        {
+          "code": "V37",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "V37",
+            "VQ37",
+            "VR30"
+          ]
+        }
+      ],
       "markets": [
         "US",
         "CA"
@@ -6245,7 +6359,6 @@
       "years": [
         2014,
         2015,
-        2016,
         2017,
         2018,
         2019,
@@ -6264,6 +6377,36 @@
         "rear_disc",
         "eps",
         "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "CV36",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [
+            "CV36",
+            "HV36",
+            "G37 Coupe"
+          ]
+        },
+        {
+          "code": "CV37",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [
+            "CV37",
+            "VR30",
+            "Red Sport 400"
+          ]
+        }
       ],
       "markets": [
         "US",
@@ -10306,6 +10449,34 @@
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "BK1",
+          "years": [
+            2010,
+            2011,
+            2012
+          ],
+          "aliases": [
+            "BK1",
+            "2.0T",
+            "3.8"
+          ]
+        },
+        {
+          "code": "BK2",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [
+            "BK2",
+            "Genesis Coupe 3.8 GDI"
+          ]
+        }
       ],
       "markets": [
         "US",
@@ -17022,6 +17193,109 @@
         "coil_spring",
         "rhd"
       ],
+      "generations": [
+        {
+          "code": "R32",
+          "years": [
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994
+          ],
+          "aliases": [
+            "HCR32",
+            "HR32",
+            "GTS-t"
+          ]
+        },
+        {
+          "code": "R33",
+          "years": [
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
+          ],
+          "aliases": [
+            "ECR33",
+            "ER33",
+            "GTS25t"
+          ]
+        },
+        {
+          "code": "R34",
+          "years": [
+            1998,
+            1999,
+            2000,
+            2001,
+            2002
+          ],
+          "aliases": [
+            "ER34",
+            "25GT-t"
+          ]
+        },
+        {
+          "code": "V35",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ],
+          "aliases": [
+            "V35"
+          ]
+        },
+        {
+          "code": "V36",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014
+          ],
+          "aliases": [
+            "V36"
+          ]
+        },
+        {
+          "code": "V37",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "V37",
+            "RV37",
+            "HV37"
+          ]
+        }
+      ],
       "markets": [
         "JP"
       ],
@@ -22242,6 +22516,174 @@
         "UK"
       ],
       "notes": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
+    },
+    {
+      "id": "FRS-V-0353",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Veloster",
+      "synonyms": [
+        "Hyundai Veloster",
+        "Veloster Turbo",
+        "Veloster R-Spec",
+        "Veloster Turbo R-Spec"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "eps",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "FS",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "aliases": [
+            "FS",
+            "Veloster Turbo",
+            "Rally Edition"
+          ]
+        },
+        {
+          "code": "JS",
+          "years": [
+            2019,
+            2020,
+            2021
+          ],
+          "aliases": [
+            "JS",
+            "Turbo Ultimate"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Covers the regular and Turbo Veloster. There was no 2018 US model year. The Veloster N is its own model (FRS-V-0149)."
+    },
+    {
+      "id": "FRS-V-0354",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "GTO",
+      "synonyms": [
+        "Pontiac GTO",
+        "Goat",
+        "Holden Monaro"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "V2/VZ",
+          "years": [
+            2004,
+            2005,
+            2006
+          ],
+          "aliases": [
+            "Monaro",
+            "LS1 GTO",
+            "LS2 GTO"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Covers the 2004-2006 Holden Monaro-based GTO (LS1 in 2004, LS2 in 2005-2006). The classic 1964-1974 GTO is not listed yet."
+    },
+    {
+      "id": "FRS-V-0355",
+      "make": {
+        "id": "FRS-B-0016",
+        "name": "Infiniti"
+      },
+      "name": "Q40",
+      "synonyms": [
+        "Infiniti Q40",
+        "G37 Sedan"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2015
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "V36",
+          "years": [
+            2015
+          ],
+          "aliases": [
+            "V36",
+            "G37 Sedan"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "The 2015 Q40 is the renamed G37 sedan."
     }
   ]
 }
