@@ -177,6 +177,11 @@ VEHICLE_JS = r"""(() => {
       else rem.push(tok);
     });
     const phrase = rem.join(' ');
+    // A filtered badge such as 280Z must not fall back to a partial 280ZX match.
+    const filteredBadge = DATA.vehicles.some(v =>
+      (!matchesMarket(v, mkt) || (year !== null && !v.years.includes(year))) &&
+      (phrase === norm(v.name) || phrase === norm(v.make + ' ' + v.name) ||
+       v.synonyms.some(s => norm(s) === phrase)));
     const scored = [];
     for (const v of DATA.vehicles) {
       if (!matchesMarket(v, mkt)) continue;
@@ -198,7 +203,7 @@ VEHICLE_JS = r"""(() => {
       else if (makeTerms.some(mt => phrase === `${mt} ${modelName}`.trim())) { score = 115; }
       else if (makeTerms.some(mt => modelSyns.some(ms => phrase === `${mt} ${ms}`.trim()))) { score = 90; note = 'Matched make + synonym'; }
       else {
-        if (otherYears.some(a => !genAliases.includes(a) &&
+        if (filteredBadge || otherYears.some(a => !genAliases.includes(a) &&
             (phrase === a || makeTerms.some(m => phrase === m + ' ' + a)))) continue;
         const hay = new Set([...makeTerms, modelName, ...modelSyns, ...genAliases].join(' ').split(' ').filter(Boolean));
         if (rem.length && rem.every(t => hay.has(t))) {
