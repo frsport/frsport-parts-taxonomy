@@ -2308,7 +2308,24 @@
     "Isuzu|Elf": "FRS-V-0349",
     "Isuzu|Como": "FRS-V-0350",
     "Isuzu|VehiCROSS": "FRS-V-0351",
-    "Isuzu|Trooper": "FRS-V-0352"
+    "Isuzu|Trooper": "FRS-V-0352",
+    "Nissan|Avenir": "FRS-V-0353",
+    "Nissan|Leopard": "FRS-V-0354",
+    "Nissan|Prairie": "FRS-V-0355",
+    "Nissan|Liberty": "FRS-V-0356",
+    "Nissan|R'nessa": "FRS-V-0357",
+    "Nissan|Teana": "FRS-V-0358",
+    "Nissan|Presage": "FRS-V-0359",
+    "Nissan|Fuga": "FRS-V-0360",
+    "Nissan|Presea": "FRS-V-0361",
+    "Nissan|Wingroad": "FRS-V-0362",
+    "Nissan|Rasheen": "FRS-V-0363",
+    "Nissan|Almera Tino": "FRS-V-0364",
+    "Nissan|Pulsar": "FRS-V-0365",
+    "Toyota|Soarer": "FRS-V-0366",
+    "Toyota|Mark II Blit": "FRS-V-0367",
+    "Toyota|Progres": "FRS-V-0368",
+    "Toyota|Origin": "FRS-V-0369"
   },
   "brands": [
     {
@@ -24978,7 +24995,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2004,
+          2000,
           2021
         ]
       ],
@@ -24998,7 +25015,7 @@
           "code": "GDB",
           "year_ranges": [
             [
-              2004,
+              2000,
               2007
             ]
           ],
@@ -25013,7 +25030,7 @@
           "code": "GRB/GVB",
           "year_ranges": [
             [
-              2008,
+              2007,
               2014
             ]
           ],
@@ -25028,7 +25045,7 @@
           "code": "VAB",
           "year_ranges": [
             [
-              2015,
+              2014,
               2021
             ]
           ],
@@ -25067,7 +25084,7 @@
         }
       ],
       "wikipedia": "Subaru WRX",
-      "notes": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only.",
+      "notes": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only. Japanese sales started earlier than US model years: GDB in 2000, GRB in October 2007 and VAB in 2014.",
       "markets": [
         "US",
         "CA",
@@ -25099,7 +25116,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2013,
+          2012,
           2020
         ],
         [
@@ -25124,7 +25141,7 @@
           "code": "ZC6",
           "year_ranges": [
             [
-              2013,
+              2012,
               2020
             ]
           ],
@@ -25191,7 +25208,8 @@
             2026
           ]
         }
-      ]
+      ],
+      "notes": "Production of the ZC6 began in January 2012 for Japan. US model years start in 2013."
     },
     {
       "make": "Subaru",
@@ -25288,7 +25306,7 @@
       "vehicle_type": "light_truck",
       "year_ranges": [
         [
-          1998,
+          1997,
           2026
         ]
       ],
@@ -25330,7 +25348,41 @@
             2026
           ]
         }
-      ]
+      ],
+      "generations": [
+        {
+          "code": "SF",
+          "year_ranges": [
+            [
+              1997,
+              2002
+            ]
+          ],
+          "aliases": [
+            "SF5"
+          ]
+        },
+        {
+          "code": "SG",
+          "year_ranges": [
+            [
+              2002,
+              2008
+            ]
+          ],
+          "aliases": [
+            "SG5",
+            "SG9",
+            "Forester STI"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Japanese sales began in 1997. The SG9 Forester STI was sold in Japan."
     },
     {
       "make": "Subaru",
@@ -25388,7 +25440,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1990,
+          1989,
           2025
         ]
       ],
@@ -25432,7 +25484,70 @@
             2025
           ]
         }
-      ]
+      ],
+      "generations": [
+        {
+          "code": "BC/BF",
+          "year_ranges": [
+            [
+              1989,
+              1994
+            ]
+          ],
+          "aliases": [
+            "BC5",
+            "BF5",
+            "Legacy RS"
+          ]
+        },
+        {
+          "code": "BD/BG",
+          "year_ranges": [
+            [
+              1993,
+              1999
+            ]
+          ],
+          "aliases": [
+            "BD5",
+            "BG5",
+            "GT-B"
+          ]
+        },
+        {
+          "code": "BE/BH",
+          "year_ranges": [
+            [
+              1998,
+              2004
+            ]
+          ],
+          "aliases": [
+            "BE5",
+            "BH5",
+            "B4"
+          ]
+        },
+        {
+          "code": "BL/BP",
+          "year_ranges": [
+            [
+              2003,
+              2009
+            ]
+          ],
+          "aliases": [
+            "BL5",
+            "BP5"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Japanese sales began in 1989. Generation aliases include the Japanese turbo chassis codes BC5 through BP5."
     },
     {
       "make": "Subaru",
@@ -25574,7 +25689,8 @@
           "aliases": [
             "NB1",
             "NB2",
-            "NB8C"
+            "NB8C",
+            "NB6C"
           ],
           "traits": [
             "hydraulic_ps"
@@ -25761,11 +25877,7 @@
       "year_ranges": [
         [
           1979,
-          1991
-        ],
-        [
-          1993,
-          1995
+          2002
         ]
       ],
       "traits": [
@@ -25819,12 +25931,13 @@
           "code": "FD",
           "year_ranges": [
             [
-              1993,
-              1995
+              1991,
+              2002
             ]
           ],
           "aliases": [
-            "FD3S"
+            "FD3S",
+            "Efini RX-7"
           ],
           "traits": [
             "turbocharged",
@@ -25856,7 +25969,7 @@
         }
       ],
       "wikipedia": "Mazda RX-7",
-      "notes": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not.",
+      "notes": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not. Japan sold the FD3S from October 1991 to August 2002. North American FD model years ran from 1993 to 1995.",
       "markets": [
         "US",
         "CA",
@@ -26193,7 +26306,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1989,
+          1983,
           2002
         ]
       ],
@@ -26211,6 +26324,19 @@
         "rhd"
       ],
       "generations": [
+        {
+          "code": "S12",
+          "year_ranges": [
+            [
+              1983,
+              1988
+            ]
+          ],
+          "aliases": [
+            "S12",
+            "RS-X"
+          ]
+        },
         {
           "code": "S13",
           "year_ranges": [
@@ -26237,7 +26363,8 @@
             "CS14",
             "S14",
             "Zenki",
-            "Kouki"
+            "Kouki",
+            "200SX"
           ]
         },
         {
@@ -26251,14 +26378,17 @@
           "aliases": [
             "S15",
             "Spec-R",
-            "Spec-S"
+            "Spec-S",
+            "200SX"
           ]
         }
       ],
       "wikipedia": "Nissan Silvia",
-      "notes": "Non-US JDM S-chassis platform documented via Wikipedia where NHTSA vPIC has no US entry. 25-year US import eligible (S13 1989–1993, S14 1994–1998, S15 1999–2001).",
+      "notes": "Non-US JDM S-chassis platform documented via Wikipedia where NHTSA vPIC has no US entry. 25-year US import eligible (S13 1989–1993, S14 1994–1998, S15 1999–2001). The S12 runs from August 1983 to May 1988 and includes the CA18DET RS-X. Europe sold the S14 as the 200SX.",
       "markets": [
-        "JP"
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -26266,7 +26396,8 @@
       "name": "180SX",
       "synonyms": [
         "RPS13",
-        "Nissan 180SX"
+        "Nissan 180SX",
+        "200SX S13"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -26289,6 +26420,20 @@
       ],
       "generations": [
         {
+          "code": "RS13U",
+          "year_ranges": [
+            [
+              1989,
+              1994
+            ]
+          ],
+          "aliases": [
+            "RS13",
+            "RS13U",
+            "200SX"
+          ]
+        },
+        {
           "code": "RPS13",
           "year_ranges": [
             [
@@ -26303,9 +26448,11 @@
         }
       ],
       "wikipedia": "Nissan 180SX",
-      "notes": "JDM hatchback S13 fastback sourced from Wikipedia. 25-year US import eligible through 1998.",
+      "notes": "JDM hatchback S13 fastback sourced from Wikipedia. 25-year US import eligible through 1998. Europe sold this body as the CA18DET 200SX (RS13U), built until December 1993 and sold in the UK through 1994.",
       "markets": [
-        "JP"
+        "JP",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -26396,7 +26543,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2009,
+          2007,
           2024
         ]
       ],
@@ -26415,7 +26562,7 @@
           "code": "R35",
           "year_ranges": [
             [
-              2009,
+              2007,
               2024
             ]
           ],
@@ -26460,7 +26607,8 @@
             2024
           ]
         }
-      ]
+      ],
+      "notes": "Production for Japan began in December 2007. US model years run from 2009 to 2024."
     },
     {
       "make": "Nissan",
@@ -26469,13 +26617,16 @@
         "300 ZX",
         "Fairlady Z Z32",
         "Z31",
-        "Z32"
+        "Z32",
+        "Fairlady Z Z31",
+        "200ZR",
+        "300ZR"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1984,
-          1996
+          1983,
+          2000
         ]
       ],
       "traits": [
@@ -26495,25 +26646,31 @@
           "code": "Z31",
           "year_ranges": [
             [
-              1984,
+              1983,
               1989
             ]
           ],
           "aliases": [
-            "Z31"
+            "Z31",
+            "HZ31",
+            "RZ31",
+            "Fairlady Z"
           ]
         },
         {
           "code": "Z32",
           "year_ranges": [
             [
-              1990,
-              1996
+              1989,
+              2000
             ]
           ],
           "aliases": [
             "Z32",
-            "Twin Turbo"
+            "Twin Turbo",
+            "GZ32",
+            "GCZ32",
+            "Fairlady Z"
           ]
         }
       ],
@@ -26533,7 +26690,13 @@
           ]
         }
       ],
-      "wikipedia": "Nissan 300ZX"
+      "wikipedia": "Nissan 300ZX",
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Sold in Japan as the Fairlady Z from 1983 to 2000, including the RB20DET 200ZR. US model years ran from 1984 to 1996."
     },
     {
       "make": "Nissan",
@@ -26546,7 +26709,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2003,
+          2002,
           2009
         ]
       ],
@@ -26566,7 +26729,7 @@
           "code": "Z33",
           "year_ranges": [
             [
-              2003,
+              2002,
               2009
             ]
           ],
@@ -26574,7 +26737,8 @@
             "Z33",
             "DE",
             "HR",
-            "Nismo 350Z"
+            "Nismo 350Z",
+            "Fairlady Z"
           ]
         }
       ],
@@ -26616,7 +26780,8 @@
             2009
           ]
         }
-      ]
+      ],
+      "notes": "Japanese Fairlady Z sales began in July 2002. US model years start in 2003."
     },
     {
       "make": "Nissan",
@@ -26629,7 +26794,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2009,
+          2008,
           2020
         ]
       ],
@@ -26649,13 +26814,14 @@
           "code": "Z34",
           "year_ranges": [
             [
-              2009,
+              2008,
               2020
             ]
           ],
           "aliases": [
             "Z34",
-            "Nismo 370Z"
+            "Nismo 370Z",
+            "Fairlady Z"
           ]
         }
       ],
@@ -26695,7 +26861,8 @@
             2020
           ]
         }
-      ]
+      ],
+      "notes": "The Japanese Fairlady Z went on sale in December 2008. US model years start in 2009."
     },
     {
       "make": "Nissan",
@@ -26708,7 +26875,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2023,
+          2022,
           2026
         ]
       ],
@@ -26728,14 +26895,15 @@
           "code": "RZ34",
           "year_ranges": [
             [
-              2023,
+              2022,
               2026
             ]
           ],
           "aliases": [
             "RZ34",
             "400Z",
-            "Z Nismo"
+            "Z Nismo",
+            "Fairlady Z"
           ]
         }
       ],
@@ -26769,7 +26937,8 @@
             2026
           ]
         }
-      ]
+      ],
+      "notes": "Production began in April 2022 and Japanese Fairlady Z sales followed that year. US model years start in 2023."
     },
     {
       "make": "Nissan",
@@ -27174,6 +27343,64 @@
           ]
         },
         {
+          "code": "AE92",
+          "year_ranges": [
+            [
+              1987,
+              1991
+            ]
+          ],
+          "aliases": [
+            "AE92",
+            "Corolla Levin",
+            "Sprinter Trueno",
+            "GT-Z"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "AE101",
+          "year_ranges": [
+            [
+              1991,
+              1995
+            ]
+          ],
+          "aliases": [
+            "AE101",
+            "Corolla Levin",
+            "Sprinter Trueno",
+            "Corolla Ceres",
+            "Sprinter Marino",
+            "Corolla FX-GT",
+            "GT-Apex"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "AE111",
+          "year_ranges": [
+            [
+              1995,
+              2000
+            ]
+          ],
+          "aliases": [
+            "AE111",
+            "Corolla Levin",
+            "Sprinter Trueno",
+            "Sprinter Carib",
+            "BZ-R"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
           "code": "E210",
           "year_ranges": [
             [
@@ -27358,8 +27585,8 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2017,
-          2020
+          2012,
+          2021
         ]
       ],
       "traits": [
@@ -27379,8 +27606,8 @@
           "code": "ZN6",
           "year_ranges": [
             [
-              2017,
-              2020
+              2012,
+              2021
             ]
           ],
           "aliases": [
@@ -27434,7 +27661,8 @@
             2020
           ]
         }
-      ]
+      ],
+      "notes": "Production ran from January 2012 to March 2021 for Japan and Europe. US model years run from 2017 to 2020. Earlier US cars are the Scion FR-S."
     },
     {
       "make": "Toyota",
@@ -27565,13 +27793,15 @@
           "year_ranges": [
             [
               1986,
-              1992
+              1993
             ]
           ],
           "aliases": [
             "MK3",
             "MA70",
-            "JZA70"
+            "JZA70",
+            "GA70",
+            "2.5GT Twin Turbo"
           ],
           "traits": [
             "hydraulic_ps"
@@ -27646,7 +27876,8 @@
             2026
           ]
         }
-      ]
+      ],
+      "notes": "The Japanese A70, including the JZA70 2.5GT Twin Turbo, was built until April 1993."
     },
     {
       "make": "Toyota",
@@ -27661,14 +27892,6 @@
       "year_ranges": [
         [
           1985,
-          1989
-        ],
-        [
-          1991,
-          1995
-        ],
-        [
-          2000,
           2005
         ]
       ],
@@ -27702,8 +27925,8 @@
           "code": "SW20",
           "year_ranges": [
             [
-              1991,
-              1995
+              1989,
+              1999
             ]
           ],
           "aliases": [
@@ -27723,7 +27946,8 @@
           "aliases": [
             "ZZW30",
             "MRS",
-            "MR2 Spyder"
+            "MR2 Spyder",
+            "MR-S"
           ]
         }
       ],
@@ -27743,7 +27967,13 @@
           ]
         }
       ],
-      "wikipedia": "Toyota MR2"
+      "wikipedia": "Toyota MR2",
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Japan sold the SW20 from 1989 to August 1999. US SW20 model years ran from 1991 to 1995."
     },
     {
       "make": "Toyota",
@@ -27803,7 +28033,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1992,
+          1984,
           2001
         ]
       ],
@@ -27821,6 +28051,32 @@
         "rhd"
       ],
       "generations": [
+        {
+          "code": "X70",
+          "year_ranges": [
+            [
+              1984,
+              1988
+            ]
+          ],
+          "aliases": [
+            "GX71",
+            "GT Twin Turbo"
+          ]
+        },
+        {
+          "code": "X80",
+          "year_ranges": [
+            [
+              1988,
+              1992
+            ]
+          ],
+          "aliases": [
+            "GX81",
+            "JZX81"
+          ]
+        },
         {
           "code": "JZX90",
           "year_ranges": [
@@ -27849,7 +28105,7 @@
         }
       ],
       "wikipedia": "Toyota Chaser",
-      "notes": "JDM 1JZ-GTE sport sedan sourced from Wikipedia. 25-year US import eligible (JZX90/JZX100).",
+      "notes": "JDM 1JZ-GTE sport sedan sourced from Wikipedia. 25-year US import eligible (JZX90/JZX100). The X70 (GX71 1G-GTE) and X80 generations run from 1984 to 1992.",
       "markets": [
         "JP"
       ]
@@ -28391,20 +28647,22 @@
           "code": "EF",
           "year_ranges": [
             [
-              1988,
+              1987,
               1991
             ]
           ],
           "aliases": [
             "EF",
-            "ED"
+            "ED",
+            "EF9",
+            "SiR"
           ]
         },
         {
           "code": "EG",
           "year_ranges": [
             [
-              1992,
+              1991,
               1995
             ]
           ],
@@ -28412,7 +28670,10 @@
             "EG",
             "EH",
             "EJ1",
-            "EJ2"
+            "EJ2",
+            "EG6",
+            "EG9",
+            "SiR"
           ]
         },
         {
@@ -28912,14 +29173,15 @@
           "code": "EF8/ED9",
           "year_ranges": [
             [
-              1988,
+              1987,
               1991
             ]
           ],
           "aliases": [
             "ED8",
             "ED9",
-            "EF8"
+            "EF8",
+            "CR-X SiR"
           ]
         }
       ],
@@ -28938,7 +29200,13 @@
           ]
         }
       ],
-      "wikipedia": "Honda CR-X"
+      "wikipedia": "Honda CR-X",
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "The second generation launched in Japan in 1987. The Japanese CR-X SiR (EF8) used the B16A."
     },
     {
       "make": "Honda",
@@ -28951,8 +29219,8 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1993,
-          1997
+          1992,
+          1998
         ]
       ],
       "traits": [
@@ -28978,7 +29246,13 @@
             "VTEC"
           ]
         }
-      ]
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP"
+      ],
+      "notes": "Sold in Japan and Europe as the CR-X del Sol from 1992 to 1998. US model years ran from 1993 to 1997."
     },
     {
       "make": "Honda",
@@ -29760,11 +30034,7 @@
       "year_ranges": [
         [
           2003,
-          2006
-        ],
-        [
-          2008,
-          2015
+          2016
         ]
       ],
       "traits": [
@@ -29783,7 +30053,7 @@
           "year_ranges": [
             [
               2003,
-              2006
+              2007
             ]
           ],
           "aliases": [
@@ -29792,15 +30062,18 @@
             "Evo VIII",
             "Evo 9",
             "Evo IX",
-            "4G63"
+            "4G63",
+            "CT9W",
+            "Evo Wagon",
+            "Evolution Wagon"
           ]
         },
         {
           "code": "CZ4A (Evo X)",
           "year_ranges": [
             [
-              2008,
-              2015
+              2007,
+              2016
             ]
           ],
           "aliases": [
@@ -29834,7 +30107,7 @@
         }
       ],
       "wikipedia": "Mitsubishi Lancer Evolution",
-      "notes": "Colloquial name Evo; NHTSA calls it Lancer Evolution. Evo VIII/IX/X generations stay searchable without splitting the 3-level tree.",
+      "notes": "Colloquial name Evo; NHTSA calls it Lancer Evolution. Evo VIII/IX/X generations stay searchable without splitting the 3-level tree. Japanese Evo IX sales, including the CT9W wagon, ran into 2007. Evo X production ran from October 2007 to May 2016.",
       "markets": [
         "US",
         "CA",
@@ -38608,7 +38881,9 @@
         "Crown Sport",
         "GRS184",
         "GRS204",
-        "AZSH35"
+        "AZSH35",
+        "Crown Estate",
+        "JZS171W"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -39743,7 +40018,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1988,
+          1984,
           2004
         ]
       ],
@@ -39765,7 +40040,75 @@
         "rhd"
       ],
       "wikipedia": "Toyota Mark II",
-      "notes": "Iconic JDM 1JZ-GTE RWD sports sedan sibling to Chaser and Cresta."
+      "notes": "Iconic JDM 1JZ-GTE RWD sports sedan sibling to Chaser and Cresta. The X70 (GX71 1G-GTE) starts in 1984. The 2002-2007 Blit wagon has its own entry.",
+      "generations": [
+        {
+          "code": "X70",
+          "year_ranges": [
+            [
+              1984,
+              1988
+            ]
+          ],
+          "aliases": [
+            "GX71",
+            "GT Twin Turbo"
+          ]
+        },
+        {
+          "code": "X80",
+          "year_ranges": [
+            [
+              1988,
+              1992
+            ]
+          ],
+          "aliases": [
+            "GX81",
+            "JZX81"
+          ]
+        },
+        {
+          "code": "X90",
+          "year_ranges": [
+            [
+              1992,
+              1996
+            ]
+          ],
+          "aliases": [
+            "JZX90",
+            "Tourer V"
+          ]
+        },
+        {
+          "code": "X100",
+          "year_ranges": [
+            [
+              1996,
+              2000
+            ]
+          ],
+          "aliases": [
+            "JZX100",
+            "Tourer V"
+          ]
+        },
+        {
+          "code": "X110",
+          "year_ranges": [
+            [
+              2000,
+              2004
+            ]
+          ],
+          "aliases": [
+            "JZX110",
+            "iR-V",
+            "Grande G-tb"
+          ]
+        }
+      ]
     },
     {
       "make": "Toyota",
@@ -40717,12 +41060,13 @@
         "V37",
         "RV37",
         "400R",
-        "HV37"
+        "HV37",
+        "R31 Skyline"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1989,
+          1985,
           2026
         ]
       ],
@@ -40756,7 +41100,23 @@
         }
       ],
       "wikipedia": "Nissan Skyline",
-      "notes": "JDM Skyline sedans and coupes (R32/R33/R34 GTS-t/GTT plus V35/V36/V37 400R, distinct from GT-R)."
+      "notes": "JDM Skyline sedans and coupes (R31 HR31 GTS-R, R32/R33/R34 GTS-t/GTT plus V35/V36/V37 400R, distinct from GT-R).",
+      "generations": [
+        {
+          "code": "R31",
+          "year_ranges": [
+            [
+              1985,
+              1989
+            ]
+          ],
+          "aliases": [
+            "R31",
+            "HR31",
+            "GTS-R"
+          ]
+        }
+      ]
     },
     {
       "make": "Nissan",
@@ -40823,6 +41183,7 @@
       "make": "Nissan",
       "name": "Serena",
       "synonyms": [
+        "C23",
         "C25",
         "C26",
         "C27",
@@ -45277,7 +45638,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1988,
+          1987,
           2002
         ]
       ],
@@ -45298,7 +45659,48 @@
         "coil_spring"
       ],
       "wikipedia": "Mitsubishi Galant VR-4",
-      "notes": "4G63T E39A WRC pioneer and 6A13TT twin-turbo V6 EC5A/EC5W JDM VR-4."
+      "notes": "4G63T E39A WRC pioneer and 6A13TT twin-turbo V6 EC5A/EC5W JDM VR-4.",
+      "generations": [
+        {
+          "code": "E39A",
+          "year_ranges": [
+            [
+              1987,
+              1992
+            ]
+          ],
+          "aliases": [
+            "E38A",
+            "E39A"
+          ]
+        },
+        {
+          "code": "E84A",
+          "year_ranges": [
+            [
+              1992,
+              1997
+            ]
+          ],
+          "aliases": [
+            "E84A"
+          ]
+        },
+        {
+          "code": "EC5A/EC5W",
+          "year_ranges": [
+            [
+              1996,
+              2002
+            ]
+          ],
+          "aliases": [
+            "EC5A",
+            "EC5W",
+            "Legnum VR-4"
+          ]
+        }
+      ]
     },
     {
       "make": "Isuzu",
@@ -45466,6 +45868,964 @@
       ],
       "wikipedia": "Isuzu Trooper",
       "notes": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
+    },
+    {
+      "make": "Nissan",
+      "name": "Avenir",
+      "synonyms": [
+        "Nissan Avenir"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1990,
+          2005
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "W10",
+          "year_ranges": [
+            [
+              1990,
+              1998
+            ]
+          ],
+          "aliases": [
+            "W10",
+            "PW10",
+            "PNW10",
+            "Avenir Salut"
+          ]
+        },
+        {
+          "code": "W11",
+          "year_ranges": [
+            [
+              1998,
+              2005
+            ]
+          ],
+          "aliases": [
+            "W11",
+            "PW11",
+            "PNW11",
+            "Avenir Blastar"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Avenir",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR20 camshafts and connecting rods). Japanese-market wagon. The Expert van is not included."
+    },
+    {
+      "make": "Nissan",
+      "name": "Leopard",
+      "synonyms": [
+        "Nissan Leopard",
+        "Leopard J Ferie"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1980,
+          2000
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "F30",
+          "year_ranges": [
+            [
+              1980,
+              1986
+            ]
+          ],
+          "aliases": [
+            "F30"
+          ]
+        },
+        {
+          "code": "F31",
+          "year_ranges": [
+            [
+              1986,
+              1992
+            ]
+          ],
+          "aliases": [
+            "F31",
+            "UF31"
+          ]
+        },
+        {
+          "code": "Y32",
+          "year_ranges": [
+            [
+              1992,
+              1996
+            ]
+          ],
+          "aliases": [
+            "Y32",
+            "JY32",
+            "J Ferie"
+          ]
+        },
+        {
+          "code": "Y33",
+          "year_ranges": [
+            [
+              1996,
+              2000
+            ]
+          ],
+          "aliases": [
+            "Y33",
+            "JY33"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Leopard",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (VG30DE solid lifters and shims for F31 and Y32 cars). The Y32 was sold as the Leopard J Ferie."
+    },
+    {
+      "make": "Nissan",
+      "name": "Prairie",
+      "synonyms": [
+        "Nissan Prairie",
+        "Prairie Joy"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1982,
+          1998
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "M10",
+          "year_ranges": [
+            [
+              1982,
+              1988
+            ]
+          ],
+          "aliases": [
+            "M10"
+          ]
+        },
+        {
+          "code": "M11",
+          "year_ranges": [
+            [
+              1988,
+              1998
+            ]
+          ],
+          "aliases": [
+            "M11",
+            "Prairie Joy"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Prairie",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR20 connecting rods for the Prairie Joy). Japanese-market Prairie. The 1998-2004 M12 is listed as Liberty."
+    },
+    {
+      "make": "Nissan",
+      "name": "Liberty",
+      "synonyms": [
+        "Nissan Liberty",
+        "Prairie Liberty"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1998,
+          2004
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "M12",
+          "year_ranges": [
+            [
+              1998,
+              2004
+            ]
+          ],
+          "aliases": [
+            "M12",
+            "PM12",
+            "PNM12"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Prairie",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR20 connecting rods). Launched in 1998 as the Prairie Liberty. Nissan dropped the Prairie name in November 1998."
+    },
+    {
+      "make": "Nissan",
+      "name": "R'nessa",
+      "synonyms": [
+        "Nissan R'nessa",
+        "Rnessa"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1997,
+          2001
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "N30",
+          "year_ranges": [
+            [
+              1997,
+              2001
+            ]
+          ],
+          "aliases": [
+            "N30",
+            "NN30",
+            "GT Turbo"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan R'nessa",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR20 connecting rods). The GT Turbo used the SR20DET with all-wheel drive."
+    },
+    {
+      "make": "Nissan",
+      "name": "Teana",
+      "synonyms": [
+        "Nissan Teana"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2003,
+          2014
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "J31",
+          "year_ranges": [
+            [
+              2003,
+              2008
+            ]
+          ],
+          "aliases": [
+            "J31"
+          ]
+        },
+        {
+          "code": "J32",
+          "year_ranges": [
+            [
+              2008,
+              2014
+            ]
+          ],
+          "aliases": [
+            "J32"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Teana",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (VQ35DE connecting rods for the J31). Japanese-market J31 and J32 sedans."
+    },
+    {
+      "make": "Nissan",
+      "name": "Presage",
+      "synonyms": [
+        "Nissan Presage"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1998,
+          2009
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "U30",
+          "year_ranges": [
+            [
+              1998,
+              2003
+            ]
+          ],
+          "aliases": [
+            "U30"
+          ]
+        },
+        {
+          "code": "U31",
+          "year_ranges": [
+            [
+              2003,
+              2009
+            ]
+          ],
+          "aliases": [
+            "U31"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Presage",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (VQ35DE connecting rods for the U31). Japanese-market minivan."
+    },
+    {
+      "make": "Nissan",
+      "name": "Fuga",
+      "synonyms": [
+        "Nissan Fuga"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2004,
+          2022
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "Y50",
+          "year_ranges": [
+            [
+              2004,
+              2009
+            ]
+          ],
+          "aliases": [
+            "Y50",
+            "PY50",
+            "350GT"
+          ]
+        },
+        {
+          "code": "Y51",
+          "year_ranges": [
+            [
+              2009,
+              2022
+            ]
+          ],
+          "aliases": [
+            "Y51",
+            "370GT"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Fuga",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (VQ35DE connecting rods for the Y50 350GT). Export versions were badged Infiniti M. This entry covers the Japanese Fuga."
+    },
+    {
+      "make": "Nissan",
+      "name": "Presea",
+      "synonyms": [
+        "Nissan Presea"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1990,
+          2000
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "R10",
+          "year_ranges": [
+            [
+              1990,
+              1995
+            ]
+          ],
+          "aliases": [
+            "R10"
+          ]
+        },
+        {
+          "code": "R11",
+          "year_ranges": [
+            [
+              1995,
+              2000
+            ]
+          ],
+          "aliases": [
+            "R11"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Presea",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR18 and SR20 connecting rods). Japanese-market four-door hardtop."
+    },
+    {
+      "make": "Nissan",
+      "name": "Wingroad",
+      "synonyms": [
+        "Nissan Wingroad",
+        "Wing Road"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1996,
+          2018
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "Y10",
+          "year_ranges": [
+            [
+              1996,
+              1999
+            ]
+          ],
+          "aliases": [
+            "Y10"
+          ]
+        },
+        {
+          "code": "Y11",
+          "year_ranges": [
+            [
+              1999,
+              2005
+            ]
+          ],
+          "aliases": [
+            "Y11"
+          ]
+        },
+        {
+          "code": "Y12",
+          "year_ranges": [
+            [
+              2005,
+              2018
+            ]
+          ],
+          "aliases": [
+            "Y12"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan AD",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR18 and SR20 connecting rods for the Y10). Passenger wagon built alongside the AD van, which keeps its own entry."
+    },
+    {
+      "make": "Nissan",
+      "name": "Rasheen",
+      "synonyms": [
+        "Nissan Rasheen",
+        "Rasheen Forza"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1994,
+          2000
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "awd",
+        "manual",
+        "automatic",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "RB14",
+          "year_ranges": [
+            [
+              1994,
+              2000
+            ]
+          ],
+          "aliases": [
+            "RB14",
+            "RFNB14",
+            "RHNB14",
+            "RKNB14"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Rasheen",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR18 and SR20 connecting rods). All-wheel-drive wagon on the B14 Sunny platform."
+    },
+    {
+      "make": "Nissan",
+      "name": "Almera Tino",
+      "synonyms": [
+        "Nissan Almera Tino",
+        "Tino",
+        "Nissan Tino"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1998,
+          2006
+        ]
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "cvt",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "V10",
+          "year_ranges": [
+            [
+              1998,
+              2006
+            ]
+          ],
+          "aliases": [
+            "V10"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Almera Tino",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR20 connecting rods). Sold as the Tino in Japan from 1998 to 2003 and built in Spain for Europe from 2000 to 2006."
+    },
+    {
+      "make": "Nissan",
+      "name": "Pulsar",
+      "synonyms": [
+        "Nissan Pulsar",
+        "Pulsar Serie"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1990,
+          2000
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "N14",
+          "year_ranges": [
+            [
+              1990,
+              1995
+            ]
+          ],
+          "aliases": [
+            "N14"
+          ]
+        },
+        {
+          "code": "N15",
+          "year_ranges": [
+            [
+              1995,
+              2000
+            ]
+          ],
+          "aliases": [
+            "N15",
+            "VZ-R"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Pulsar",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (SR18 and SR20 connecting rods). Japanese N14 and N15 cars. The turbo GTI-R keeps its own entry."
+    },
+    {
+      "make": "Toyota",
+      "name": "Soarer",
+      "synonyms": [
+        "Toyota Soarer"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1981,
+          1991
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "Z10",
+          "year_ranges": [
+            [
+              1981,
+              1985
+            ]
+          ],
+          "aliases": [
+            "Z10",
+            "GZ10",
+            "MZ11"
+          ]
+        },
+        {
+          "code": "Z20",
+          "year_ranges": [
+            [
+              1986,
+              1991
+            ]
+          ],
+          "aliases": [
+            "Z20",
+            "GZ20",
+            "MZ20",
+            "MZ21"
+          ]
+        }
+      ],
+      "wikipedia": "Toyota Soarer",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (T-TRAX differential parts for the Z20). The 1991-2005 Z30 and Z40 Soarers are listed under Lexus SC."
+    },
+    {
+      "make": "Toyota",
+      "name": "Mark II Blit",
+      "synonyms": [
+        "Blit",
+        "Mark 2 Blit",
+        "Mark II Wagon Blit"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2002,
+          2007
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "hydraulic_ps",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "X110",
+          "year_ranges": [
+            [
+              2002,
+              2007
+            ]
+          ],
+          "aliases": [
+            "JZX110W",
+            "JZX115W",
+            "GX110W",
+            "GX115W",
+            "iR-V"
+          ]
+        }
+      ],
+      "wikipedia": "Toyota Mark II Blit",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (1JZ-GTE VVT-i camshafts, ARMS turbo kits and timing belts). The wagon stayed on sale until 2007, after the Mark II sedan ended in 2004."
+    },
+    {
+      "make": "Toyota",
+      "name": "Progres",
+      "synonyms": [
+        "Progrès",
+        "Toyota Progres"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1998,
+          2007
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "XG10",
+          "year_ranges": [
+            [
+              1998,
+              2007
+            ]
+          ],
+          "aliases": [
+            "JCG10",
+            "JCG11"
+          ]
+        }
+      ],
+      "wikipedia": "Toyota Progrès",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (1JZ timing belts and 2JZ oil pump drive gears)."
+    },
+    {
+      "make": "Toyota",
+      "name": "Origin",
+      "synonyms": [
+        "Toyota Origin"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2000,
+          2001
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "automatic",
+        "coil_spring",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "JCG17",
+          "year_ranges": [
+            [
+              2000,
+              2001
+            ]
+          ],
+          "aliases": [
+            "JCG17"
+          ]
+        }
+      ],
+      "wikipedia": "Toyota Origin",
+      "notes": "Requested from FR SPORT's in-stock Tomei Powered parts fitment work (2JZ oil pump drive gears). About 1,000 cars were built on the Progrès platform."
     }
   ]
 }
