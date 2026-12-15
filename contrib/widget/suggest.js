@@ -3,24 +3,24 @@
    - On /suggest/ renders the form: verify email (6-digit code) -> proposal form.
    No cookies are set by this script; the session cookie is HttpOnly and set by the Worker. */
 (function () {
-  var TARGET = (location.pathname.match(/\/[tvb]\/(FRS-[TVB]-\d{4,})\/?/) || [])[1] || '';
-  var TERM = TARGET.indexOf('FRS-T-') === 0 ? TARGET : '';
-  var TERM_NAME = TARGET ? ((document.querySelector('h1') || {}).textContent || '') : '';
   function el(tag, attrs, kids) {
     var e = document.createElement(tag);
     Object.keys(attrs || {}).forEach(function (k) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); });
     (kids || []).forEach(function (c) { e.appendChild(c); });
     return e;
   }
-  function suggestUrl() {
-    if (!TARGET) return '/suggest/';
-    var kind = TARGET.indexOf('FRS-V-') === 0 ? '&kind=vehicle' : (TARGET.indexOf('FRS-B-') === 0 ? '&kind=brand' : '');
-    return '/suggest/?term=' + encodeURIComponent(TARGET) + '&name=' + encodeURIComponent(TERM_NAME) + kind;
-  }
   function addLinks() {
     if (location.pathname.indexOf('/suggest') === 0) return;
+    var TARGET = (location.pathname.match(/\/[tvb]\/(FRS-[TVB]-\d{4,})\/?/) || [])[1] || '';
+    var TERM = TARGET.indexOf('FRS-T-') === 0 ? TARGET : '';
+    var TERM_NAME = TARGET ? ((document.querySelector('h1') || {}).textContent || '') : '';
+    function suggestUrl() {
+      if (!TARGET) return '/suggest/';
+      var kind = TARGET.indexOf('FRS-V-') === 0 ? '&kind=vehicle' : (TARGET.indexOf('FRS-B-') === 0 ? '&kind=brand' : '');
+      return '/suggest/?term=' + encodeURIComponent(TARGET) + '&name=' + encodeURIComponent(TERM_NAME) + kind;
+    }
     var nav = document.querySelector('header nav') || document.querySelector('header .w') || document.querySelector('header');
-    if (nav && !document.getElementById('frs-suggest-nav')) {
+    if (nav && !nav.querySelector('a[href="/contribute/"], a[href="/suggest/"], #frs-suggest-nav')) {
       var a = el('a', { id: 'frs-suggest-nav', href: suggestUrl(), text: 'Suggest a change' });
       a.style.marginLeft = '14px';
       nav.appendChild(a);
@@ -28,18 +28,17 @@
     var h1 = document.querySelector('h1');
     if (TARGET && h1 && !document.getElementById('frs-suggest-btn')) {
       var wrap = el('div', { id: 'frs-suggest-actions' });
-      wrap.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px';
-      var b = el('a', { id: 'frs-suggest-btn', href: suggestUrl(), text: 'Suggest a change / report an issue' });
-      b.style.cssText = 'display:inline-block;padding:8px 14px;border:2px solid #d71920;border-radius:8px;font-weight:600;color:#d71920;text-decoration:none';
+      var b = el('a', { id: 'frs-suggest-btn', href: suggestUrl(), text: 'Suggest a change' });
       wrap.appendChild(b);
       if (TERM) {
         var missUrl = '/suggest/?term=' + encodeURIComponent(TERM) + '&name=' + encodeURIComponent(TERM_NAME) + '&kind=missing';
         var m = el('a', { id: 'frs-missing-btn', href: missUrl, text: 'Missing term' });
-        m.style.cssText = 'display:inline-block;padding:8px 14px;border:2px solid #1a1a1a;border-radius:8px;font-weight:600;color:#1a1a1a;text-decoration:none';
-        m.title = 'Keep going: park this product on this closest term and tell us the name you need.';
+        m.title = 'Suggest a missing part type.';
         wrap.appendChild(m);
       }
-      h1.insertAdjacentElement('afterend', wrap);
+      const heading = h1.closest('.detail-heading');
+      if (heading) heading.appendChild(wrap);
+      else h1.insertAdjacentElement('afterend', wrap);
     }
   }
   function api(path, body) {
@@ -50,6 +49,9 @@
     var root = document.getElementById('frs-suggest');
     if (!root) return;
     var params = new URLSearchParams(location.search);
+    var target = document.getElementById('suggest-target');
+    var id = params.get('term');
+    if (target && /^FRS-[TVB]-\d{4,}$/.test(id)) target.textContent = 'Reference ID: ' + id;
     var msg = el('p', { id: 'frs-msg', role: 'status' });
     var step1 = el('div'), step2 = el('div');
     root.appendChild(msg); root.appendChild(step1); root.appendChild(step2);
@@ -120,7 +122,7 @@
       else if (params.get('kind') === 'brand') { type.value = 'brand'; }
       if (params.get('name')) step2.appendChild(el('p', { text: 'Target entry: ' + params.get('name') + (params.get('term') ? ' (' + params.get('term') + ')' : '') }));
       if (params.get('kind') === 'missing') {
-        step2.appendChild(el('p', { text: 'Keep going. Tag the product with this closest term for now, tell us the name you need, and we will add the term and list the product for retagging.' }));
+        step2.appendChild(el('p', { text: 'Tell us the missing part name and how it differs from the closest match.' }));
       }
       step2.appendChild(field('Type', type)); step2.appendChild(field('Target or existing ID (part, vehicle, or brand)', term));
       missingBox.appendChild(field('Proposed part name', proposed));
@@ -144,11 +146,19 @@
         }).catch(function () { say('Network error. Try again.', true); });
       };
     }
-    fetch('/api/config').then(function (r) { return r.json(); }).then(function (c) { cfg = c; return fetch('/api/me', { credentials: 'same-origin' }); })
-      .then(function (r) { return r.json(); }).then(function (m) {
+    fetch('/api/config').then(function (r) {
+      // Static deployments use the GitHub links above without the optional gateway.
+      if (r.status === 404 && target) return null;
+      return r.json();
+    }).then(function (c) {
+      if (!c) return;
+      cfg = c;
+      return fetch('/api/me', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (m) {
         if (m.verified) { say('Signed in as ' + m.email + '.'); showProposalStep(); } else showEmailStep();
-      }).catch(function () { say('The suggestion form is not available right now. You can open an issue on GitHub instead.', true); });
+      });
+    }).catch(function () { say('The suggestion form is not available right now. You can open an issue on GitHub instead.', true); });
   }
+  document.addEventListener('taxonomy:navigate', addLinks);
   function init() { addLinks(); form(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

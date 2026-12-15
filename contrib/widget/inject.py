@@ -14,12 +14,22 @@ if not SITE.is_dir():
     sys.exit('site/ missing: run scripts/build_site.py first')
 shutil.copy(pathlib.Path(__file__).with_name('suggest.js'), SITE / 'suggest.js')
 
-MAIN = '<h1>Suggest a change</h1><p>Spot a missing part, a wrong name, a missing synonym or a bad mapping? Tell us. Use the words mechanics and enthusiasts use.</p><p>If you are classifying a product and the right term is not here, open the closest term and click <strong>Missing term</strong>. Tag the product with that closest term for now, send the name you need plus the product title or SKU, and keep going. The review panel adds the term; catalog bots later use the reassign list in <code>data/reassign-queue.jsonl</code> to move the product. Nothing is written to the store from this site.</p><div id="frs-suggest"><noscript>Turn on JavaScript to use this form, or open an issue on GitHub.</noscript></div>'
+MAIN = """<h1>Suggest a change</h1>
+<p id="suggest-target"></p>
+<p>Choose a GitHub issue template. Include a public example and the part ID if you know it.</p>
+<ul>
+<li><a href="https://github.com/frsport/frsport-parts-taxonomy/issues/new?template=new-term.md">Suggest a missing part</a></li>
+<li><a href="https://github.com/frsport/frsport-parts-taxonomy/issues/new?template=synonym-or-rename.md">Add a synonym or correct a name</a></li>
+<li><a href="https://github.com/frsport/frsport-parts-taxonomy/issues/new">Report another issue</a></li>
+</ul>
+<p>Issues are public. Leave out private details and licensed catalog data.</p>
+<p><a href="/contribute/">Read the contribution guide</a></p>
+<div id="frs-suggest"></div>"""
 base = SITE / 'about' / 'index.html'
 if base.exists():
     h = base.read_text()
     h = re.sub(r'<title>.*?</title>', '<title>Suggest a change | FR SPORT Parts Taxonomy</title>', h, count=1, flags=re.S)
-    h, n = re.subn(r'<main\b[^>]*>.*?</main>', lambda m: '<main id="main-content" tabindex="-1" class="w">' + MAIN + '</main>', h, count=1, flags=re.S)
+    h, n = re.subn(r'<main\b[^>]*>.*?</main>', lambda m: '<main id="main-content" tabindex="-1" class="w record-page">' + MAIN + '</main>', h, count=1, flags=re.S)
     if n == 0:
         h = None
 else:
@@ -30,7 +40,7 @@ if h is None:
          '<main class="w">' + MAIN + '</main></body></html>')
 h = re.sub(r'<meta name="description"[^>]*>', '<meta name="description" content="Suggest a change to the FR SPORT Parts Taxonomy.">', h, count=1)
 h = h.replace('<head>', '<head><meta name="robots" content="noindex">', 1)
-h = h.replace(' aria-current="page"', '').replace('<a href="/suggest/">Suggest a change</a>', '<a href="/suggest/" aria-current="page">Suggest a change</a>')
+h = h.replace(' aria-current="page"', '')
 (SITE / 'suggest').mkdir(exist_ok=True)
 (SITE / 'suggest' / 'index.html').write_text(h)
 

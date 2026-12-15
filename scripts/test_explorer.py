@@ -5,9 +5,37 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from build_explorer import build_explorer, explorer_tree
+from site_content import homepage, release_context
 
 
 class ExplorerBuildTest(unittest.TestCase):
+    def test_homepage_lists_active_categories_and_contributor_paths(self):
+        categories = [
+            {'id': 'FRS-C-0001', 'name': 'Intake & Boost', 'level': 1},
+            {'id': 'FRS-C-0002', 'name': 'Hardware', 'level': 2},
+            {'id': 'FRS-C-0003', 'name': 'Old name', 'level': 1, 'merged_into': 'FRS-C-0001'},
+            {'id': 'FRS-C-0004', 'name': 'Brakes', 'level': 1},
+        ]
+        terms = [
+            {'id': 'FRS-T-0019', 'name': 'Retired title', 'merged_into': 'FRS-T-0020'},
+            {'id': 'FRS-T-0020', 'name': 'Turbocharger', 'category': categories[0], 'synonyms': []},
+            {'id': 'FRS-T-0021', 'name': 'Bolt', 'category': categories[0], 'synonyms': []},
+            {'id': 'FRS-T-0022', 'name': 'Pads', 'category': categories[3], 'synonyms': []},
+        ]
+        context = release_context({'version': 'test', 'license': 'CC BY 4.0'}, terms, categories)
+        page = homepage(context, terms, categories)
+        self.assertEqual(page.count('href="/c/'), 2)
+        self.assertIn('Intake &amp; Boost</strong><small>2 terms', page)
+        self.assertIn('Brakes</strong><small>1 term</small>', page)
+        self.assertIn('3 part types', page)
+        self.assertIn('href="/t/FRS-T-0020/"', page)
+        self.assertNotIn('FRS-T-0019', page)
+        self.assertIn('action="/search/" method="get"', page)
+        self.assertIn('name="q"', page)
+        for link in ('/contribute/', '/releases/#downloads', '/license/', '/guide/', '/explorer/'):
+            self.assertIn(f'href="{link}"', page)
+        self.assertIn('/blob/main/CONTRIBUTING.md', page)
+
     def test_merged_nodes_and_supplemental_mappings(self):
         categories = [
             {'id': 'FRS-C-0001', 'name': 'Brakes', 'level': 1, 'parent_id': None},
@@ -43,7 +71,12 @@ class ExplorerBuildTest(unittest.TestCase):
         self.assertEqual(index['FRS-T-0001']['synonyms'], ['Disc pads'])
         self.assertNotIn('Rear Brake Pads', pages['c/FRS-C-0002/index.html'])
         self.assertIn('1 part type', pages['explorer/index.html'])
-
+        search = pages['search/index.html']
+        self.assertEqual(search.count('id="explorer-search"'), 1)
+        self.assertIn('href="/c/FRS-C-0001/"', search)
+        self.assertIn('href="/contribute/"', search)
+        self.assertNotIn('id="explorer-sidebar"', search)
+        self.assertIn('id="explorer-sidebar"', detail)
 
     def test_brand_synonyms_are_listed_separately(self):
         cats = [{'id': 'FRS-C-0001', 'name': 'Air Intake & Boost', 'level': 1, 'parent_id': None},
