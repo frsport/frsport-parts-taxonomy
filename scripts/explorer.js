@@ -6,6 +6,7 @@
   const search = document.getElementById('explorer-search');
   const status = document.getElementById('explorer-status');
   const detail = document.getElementById('node-detail');
+  const searchPage = detail.classList.contains('search-page');
   const sidebar = document.getElementById('explorer-sidebar');
   const panel = nav.closest('.browser-panel');
   const panelHead = panel?.querySelector('.browser-head');
@@ -14,11 +15,8 @@
   const smallScreen = matchMedia('(max-width: 767px)');
   const root = location.pathname.replace(/(?:explorer|search|[ct]\/FRS-[CT]-\d+)\/?(?:index\.html)?$/, '');
   const pageSize = 40;
-  const byId = new Map();
-  const children = new Map();
   const expanded = new Set();
-  const entries = new Map();
-  const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+  let index;
   let displayedURL = new URL(location.href);
   let activeId = idFromPath(displayedURL.pathname);
   let pending;
@@ -36,78 +34,17 @@
     return path.match(/\/(?:t|c)\/(FRS-[TC]-\d+)\/?(?:index\.html)?$/)?.[1];
   }
 
-  function kind(node) {
-    if (node.id.startsWith('FRS-T-')) return 'term';
-    return node.parent_id ? 'subcategory' : 'category';
-  }
-
-  function urlFor(node) {
-    return `${root}${kind(node) === 'term' ? 't' : 'c'}/${node.id}/`;
-  }
-
-  function normalize(value) {
-    return value.normalize('NFKD').toLowerCase().replace(/\p{M}/gu, '')
-      .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  }
-
-  function canonical(id) {
-    let node = byId.get(id);
-    const seen = new Set();
-    while (node?.merged_into && !seen.has(node.id)) {
-      seen.add(node.id);
-      node = byId.get(node.merged_into);
-    }
-    return node?.merged_into ? undefined : node;
-  }
-
-  function parents(node) {
-    const list = [];
-    const seen = new Set([node.id]);
-    let parent = canonical(node.parent_id);
-    while (parent && !seen.has(parent.id)) {
-      seen.add(parent.id);
-      list.unshift(parent);
-      parent = canonical(parent.parent_id);
-    }
-    return list;
-  }
-
-  function prepare(nodes) {
-    for (const node of nodes) byId.set(node.id, node);
-    for (const node of nodes) {
-      if (node.merged_into) continue;
-      const parentId = canonical(node.parent_id)?.id || null;
-      if (!children.has(parentId)) children.set(parentId, []);
-      children.get(parentId).push(node);
-      const path = parents(node).map(parent => parent.name).join(' › ');
-      entries.set(node.id, { node, name: normalize(node.name), path, words: new Map() });
-    }
-    for (const list of children.values()) list.sort((a, b) => collator.compare(a.name, b.name));
-    for (const node of nodes) {
-      const entry = entries.get(canonical(node.id)?.id);
-      if (!entry) continue;
-      const words = [node.id, ...(node.synonyms || []), ...(node.aliases || [])];
-      if (node.merged_into) words.push(node.name);
-      for (const word of words) {
-        const key = normalize(word);
-        if (key && key !== entry.name && !entry.words.has(key)) entry.words.set(key, word);
-      }
-    }
-    for (const entry of entries.values()) {
-      entry.allWords = [entry.name, ...entry.words.keys(), normalize(entry.path)].join(' | ');
-    }
-  }
-
   function revealActive() {
-    const node = byId.get(activeId);
+    const node = index.byId.get(activeId);
     if (!node) return;
-    for (const parent of parents(node)) expanded.add(parent.id);
-    if (children.has(node.id)) expanded.add(node.id);
+    for (const parent of index.parents(node)) expanded.add(parent.id);
+    if (index.children.has(node.id)) expanded.add(node.id);
   }
 
   function nodeLink(node, className) {
     const link = el('a', className);
-    link.href = urlFor(node);
+    const path = index.urlFor(node);
+    link.href = searchPage ? writeQuery(new URL(path, location.href)) : path;
     link.dataset.id = node.id;
     if (node.id === activeId) link.setAttribute('aria-current', 'page');
     return link;
@@ -115,12 +52,12 @@
 
   function treeList(parentId) {
     const list = el('ul', 'tree-list');
-    for (const node of children.get(parentId) || []) {
+    for (const node of index.children.get(parentId) || []) {
       const item = el('li');
       const row = el('div', 'tree-row');
-      row.dataset.kind = kind(node);
+      row.dataset.kind = index.kind(node);
       const open = expanded.has(node.id);
-      if (children.has(node.id)) {
+      if (index.children.has(node.id)) {
         const toggle = el('button', 'tree-toggle');
         toggle.type = 'button';
         toggle.dataset.toggle = node.id;
@@ -134,40 +71,10 @@
       link.textContent = node.name;
       row.append(link);
       item.append(row);
-      if (open && children.has(node.id)) item.append(treeList(node.id));
+      if (open && index.children.has(node.id)) item.append(treeList(node.id));
       list.append(item);
     }
     return list;
-  }
-
-  // Prefer exact names and aliases, then prefixes and phrases before scattered words.
-  function rank(field, query, tokens) {
-    if (field === query) return 0;
-    if (field.startsWith(query)) return 2;
-    if (field.includes(query)) return 4;
-    if (tokens.every(token => field.includes(token))) return 6;
-    return Infinity;
-  }
-
-  function findMatches(query) {
-    if (!query) return [];
-    const tokens = query.split(' ');
-    const results = [];
-    for (const entry of entries.values()) {
-      let score = rank(entry.name, query, tokens);
-      let alias = '';
-      for (const [key, word] of entry.words) {
-        const aliasScore = rank(key, query, tokens) + 1;
-        if (aliasScore < score) {
-          score = aliasScore;
-          alias = word;
-        }
-      }
-      if (score === Infinity && tokens.every(token => entry.allWords.includes(token))) score = 8;
-      if (score !== Infinity) results.push({ entry, score, alias });
-    }
-    return results.sort((a, b) => a.score - b.score || collator.compare(a.entry.name, b.entry.name)
-      || Number(kind(b.entry.node) === 'term') - Number(kind(a.entry.node) === 'term'));
   }
 
   function renderResults() {
@@ -176,10 +83,11 @@
       const node = entry.node;
       const item = el('li');
       const link = nodeLink(node, 'search-result');
-      link.dataset.kind = kind(node);
+      link.dataset.kind = index.kind(node);
       link.append(el('span', 'result-name', node.name));
       link.append(el('span', 'result-path', entry.path || 'Top category'));
       if (alias && alias !== node.id) link.append(el('span', 'result-match', `Matches “${alias}”`));
+      if (searchPage) link.append(el('code', 'result-id', node.id));
       item.append(link);
       list.append(item);
     }
@@ -189,7 +97,23 @@
       more.type = 'button';
       nav.append(more);
     }
-    if (!matches.length) nav.append(el('p', 'search-empty', 'Try a shorter name, another spelling, or a part ID.'));
+    if (!matches.length) {
+      const message = el('p', 'search-empty');
+      nav.append(message);
+      const directory = index.directoryFor(search.value);
+      if (directory) {
+        const link = el('a', '', directory.label);
+        link.href = directory.href;
+        message.append(link);
+        return;
+      }
+      message.append('Try another name or a part ID. You can also search ');
+      const vehicles = el('a', '', 'vehicles');
+      const brands = el('a', '', 'brands');
+      vehicles.href = writeQuery(new URL('/vehicles/', location.href));
+      brands.href = writeQuery(new URL('/brands/', location.href));
+      message.append(vehicles, ' or ', brands, '.');
+    }
   }
 
   function renderNav() {
@@ -197,11 +121,11 @@
     if (clear) clear.hidden = !search.value;
     if (heading) heading.textContent = searching ? 'Search results' : 'Browse categories';
     if (searching) {
-      matches = findMatches(normalize(search.value));
+      matches = index.findMatches(search.value);
       status.textContent = `${matches.length.toLocaleString()} ${matches.length === 1 ? 'match' : 'matches'}`;
       renderResults();
     } else {
-      const count = (children.get(null) || []).length;
+      const count = (index.children.get(null) || []).length;
       status.textContent = `${count} top ${count === 1 ? 'category' : 'categories'}`;
       nav.replaceChildren(treeList(null));
     }
@@ -311,6 +235,7 @@
       const description = page.querySelector('meta[name="description"]');
       if (description) document.querySelector('meta[name="description"]').content = description.content;
       detail.replaceChildren(...next.childNodes);
+      document.dispatchEvent(new Event('taxonomy:navigate'));
       enableCopyActions();
       search.value = new URL(location.href).searchParams.get('q') || '';
       const restore = mode === 'pop' && history.state?.returnId;
@@ -397,23 +322,25 @@
       } else if (link.classList.contains('tree-link') && ['ArrowLeft', 'ArrowRight'].includes(event.key)) {
         event.preventDefault();
         const right = event.key === 'ArrowRight';
-        if (children.has(id) && expanded.has(id) !== right) {
+        if (index.children.has(id) && expanded.has(id) !== right) {
           toggleBranch(id, `a[data-id="${id}"]`);
         } else {
-          const neighbor = right ? children.get(id)?.[0] : canonical(byId.get(id).parent_id);
+          const neighbor = right ? index.children.get(id)?.[0] : index.canonical(index.byId.get(id).parent_id);
           if (neighbor) nav.querySelector(`a[data-id="${neighbor.id}"]`)?.focus();
         }
       }
     });
+    // Full-page results use normal links so Back restores the query and scroll position.
+    if (searchPage) return;
     document.addEventListener('click', event => {
       if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const link = event.target.closest('a[href]');
       if (!link || link.target || link.hasAttribute('download')) return;
       const url = new URL(link.href);
-      const node = canonical(idFromPath(url.pathname));
+      const node = index.canonical(idFromPath(url.pathname));
       if (!node || url.origin !== location.origin || !url.pathname.startsWith(root) || url.hash) return;
       event.preventDefault();
-      const next = new URL(urlFor(node), location.href);
+      const next = new URL(index.urlFor(node), location.href);
       if (next.pathname !== location.pathname || activeId !== node.id) {
         navigate(next, 'push', nav.contains(link) ? node.id : null);
       } else {
@@ -444,13 +371,13 @@
     if (!retry) search.value = params.get('q') || search.value;
     setSidebarForPage();
     try {
-      const response = await fetch(`${root}explorer/index.json`, { cache: retry ? 'reload' : 'default' });
+      const [{ createIndex }, response] = await Promise.all([
+        import('../assets/search-index.js'),
+        fetch(`${root}explorer/index.json`, { cache: retry ? 'reload' : 'default' }),
+      ]);
       if (!response.ok) throw new Error('Index unavailable');
-      prepare((await response.json()).nodes);
+      index = createIndex((await response.json()).nodes, root);
     } catch {
-      byId.clear();
-      children.clear();
-      entries.clear();
       status.textContent = 'Search could not load. You can still browse by category.';
       const button = el('button', 'show-more', 'Retry search');
       button.type = 'button';
@@ -469,8 +396,12 @@
     showCurrentRow();
     const requestedId = !activeId && params.get('node');
     if (requestedId) {
-      const node = canonical(requestedId.toUpperCase());
-      if (node) navigate(writeQuery(new URL(urlFor(node), location.href)), 'replace');
+      const node = index.canonical(requestedId.toUpperCase());
+      if (node) {
+        const target = writeQuery(new URL(index.urlFor(node), location.href));
+        if (searchPage) location.replace(target);
+        else navigate(target, 'replace');
+      }
       else status.textContent = 'Unknown taxonomy ID. Search by name or browse below.';
     }
   }

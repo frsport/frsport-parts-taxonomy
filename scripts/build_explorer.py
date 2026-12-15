@@ -68,8 +68,29 @@ def site_frame(version):
     return header, '', ''
 
 
-def shell(title, description, frame, detail, root_links):
+def shell(title, description, frame, detail, root_links, *, search_page=False):
     header, footer, frame_style = frame
+    search_form = '''<form id="explorer-search-form" role="search" action="/search/">
+<label class="sr-only" for="explorer-search">Search by part name, synonym or ID</label>
+<div class="search-box"><input id="explorer-search" name="q" type="search" placeholder="Part name, synonym or ID" autocomplete="off" spellcheck="false">
+<button id="explorer-clear" type="button" hidden>Clear</button></div></form>'''
+    navigation = f'''<noscript><p class="detail-note">Search requires JavaScript. Browse the category links below.</p></noscript>
+<nav id="explorer-nav" aria-labelledby="explorer-nav-label">{root_links}</nav>'''
+    if search_page:
+        body = f'''<main id="node-detail" class="search-page" tabindex="-1">
+<div class="detail-heading"><h1>Search parts</h1>{search_form}</div>
+<div class="search-summary"><h2 id="explorer-nav-label">Browse categories</h2>
+<p id="explorer-status" role="status">Loading…</p></div>
+{navigation}
+<p class="search-help">Missing a name? <a href="/contribute/">Suggest a change</a>.</p>
+</main>'''
+    else:
+        body = f'''<div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">
+<details open id="explorer-sidebar"><summary>Browse &amp; search</summary><div class="browser-head"><h2>Taxonomy explorer</h2>
+{search_form}</div>
+<h3 id="explorer-nav-label">Browse categories</h3><p id="explorer-status" role="status" aria-live="polite"></p>
+{navigation}</details></aside>
+<main id="node-detail" tabindex="-1">{detail}</main></div>'''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | FR SPORT Parts Taxonomy</title><meta name="description" content="{escape(description)}">
@@ -80,16 +101,7 @@ def shell(title, description, frame, detail, root_links):
 <meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://taxonomy.frsport.com/assets/thumbnailSq2.png">
 <link rel="stylesheet" href="/explorer/explorer.css">{frame_style}<script defer src="/explorer/explorer.js"></script></head>
 <body>{header}
-<div class="explorer-layout"><aside class="browser-panel" aria-label="Taxonomy browser">
-<details open id="explorer-sidebar"><summary>Browse &amp; search</summary><div class="browser-head"><h2>Taxonomy explorer</h2>
-<form id="explorer-search-form" role="search" action="/search/">
-<label class="sr-only" for="explorer-search">Search by part name, synonym or ID</label>
-<div class="search-box"><input id="explorer-search" name="q" type="search" placeholder="Part name, synonym or ID" autocomplete="off" spellcheck="false">
-<button id="explorer-clear" type="button" hidden>Clear</button></div></form></div>
-<h3 id="explorer-nav-label">Browse categories</h3><p id="explorer-status" role="status" aria-live="polite"></p>
-<noscript><p class="detail-note">Search requires JavaScript. Browse the category links below.</p></noscript>
-<nav id="explorer-nav" aria-labelledby="explorer-nav-label">{root_links}</nav></details></aside>
-<main id="node-detail" tabindex="-1">{detail}</main></div>{footer}</body></html>'''
+{body}{footer}</body></html>'''
 
 
 def redirect_html(old, target):
@@ -204,7 +216,7 @@ def build_explorer(write, terms_data, categories_data, data_dir):
     landing = landing_html(roots, counts)
     for route, title in [('explorer', 'Parts explorer'), ('search', 'Search part types')]:
         write(f'{route}/index.html', shell(title, 'Browse the FR SPORT parts tree or search by name, synonym or ID.',
-                                           frame, landing, root_links))
+                                           frame, landing, root_links, search_page=route == 'search'))
     for filename in ('explorer.js', 'explorer.css'):
         write(f'explorer/{filename}', (ASSETS / filename).read_text())
 

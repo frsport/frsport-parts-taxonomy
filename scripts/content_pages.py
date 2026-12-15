@@ -48,8 +48,9 @@ def attribution(release, license_name):
         (US NHTSA vPIC Public Domain, Japan MLIT PDL 1.0, Canada NRCan Open Government Licence,
         and Wikipedia CC BY-SA 4.0). When redistributing that material, include the upstream copyright and
         permission notices. <a href="https://github.com/frsport/frsport-parts-taxonomy/blob/main/NOTICE">Get the full upstream notice</a>.</p>
-        <p>The site uses Barlow Condensed for headings.
-        <a href="/assets/Barlow-LICENSE.txt">Read the font license</a>.</p>"""
+        <p>The site includes <a href="/assets/Inter-LICENSE.txt">Inter</a> and
+        <a href="/assets/Barlow-LICENSE.txt">Barlow Condensed</a> under the SIL Open Font License.
+        The GitHub mark comes from <a href="/assets/Octicons-LICENSE.txt">Octicons (MIT)</a>.</p>"""
 
 
 def release_downloads(context):
@@ -59,8 +60,8 @@ def release_downloads(context):
     files = (
         ("terms.json", "Term records"),
         ("categories.json", "Category tree"),
-        ("vehicles.json", "3-level vehicles"),
-        ("brands.json", "Canonical brands"),
+        ("vehicles.json", "Vehicle models"),
+        ("brands.json", "Brands"),
         ("attributes.json", "Product attributes"),
         ("term-attributes.json", "Term attribute bindings"),
         ("part-applicability.json", "Part applicability rules"),
@@ -198,32 +199,32 @@ def content_pages(context):
             """,
         ),
         "contribute": (
-            "Contribute a correction",
-            "Suggest a part, add a name people search for, or correct a category or channel mapping.",
+            "Contribute to the taxonomy",
+            "Know another name for a part? You can help with one example. No coding experience required.",
             f"""
-            <p>If you know what a part is called at the track, in a bike shop or at a
-            service counter, that’s a good place to start. A public example and a few
-            words about the part are enough to open a suggestion.</p>
-            <h2>Choose the change</h2>
+            <h2>Suggest a change on GitHub</h2>
+            <p><a href="/search/">Search the taxonomy</a> first. If you find the part,
+            copy its ID so others can find it too.</p>
             <ul>
-              <li><strong>Another name for the same part.</strong> Search the existing terms.
-              Include the FRS ID, your suggested wording and an example of how people use it.
-              <a href="{REPO}/issues/new?template=synonym-or-rename.md">Suggest a synonym or rename</a>.</li>
-              <li><strong>A missing part.</strong> Describe what comes in the box, what
-              job it does and which category and subcategory fit. Write the description
-              in your own words. <a href="{REPO}/issues/new?template=new-term.md">Propose a new term</a>.</li>
-              <li><strong>A filing or mapping mistake.</strong> Send the term ID, the
-              current placement and the one you’d use. For a channel mapping, link
-              the official category. <a href="{REPO}/issues/new">Report a correction</a>.</li>
+              <li><a href="{REPO}/issues/new?template=new-term.md">Suggest a missing part</a>.
+              Describe what it does and where you would look for it.</li>
+              <li><a href="{REPO}/issues/new?template=synonym-or-rename.md">Add a synonym or correct a name</a>.
+              Include the ID, your wording, and a public example.</li>
+              <li><a href="{REPO}/issues/new">Report a problem</a>.
+              Share the page link and explain what needs to change.
+              For a category mapping, include the official category link.</li>
             </ul>
-            <h2>Send an edit</h2>
-            <p>Use a branch for one change. For a rename, keep the FRS ID and include
-            the old name as a synonym if people still use it. Run
-            <code>python3 scripts/validate.py</code> and <code>python3 scripts/build_site.py</code>,
-            then fill in the pull request template. FR SPORT reviews submissions and
-            Dung Nguyen merges approved changes.</p>
-            <p><a href="{REPO}/blob/main/CONTRIBUTING.md">Read the contribution guide</a>
-            or <a href="/search/">search existing terms</a>.</p>
+            <p>GitHub issues are public. Use your own words. Leave out private details and licensed catalog content.</p>
+            <h2>Send a pull request</h2>
+            <p>You can also improve the website, documentation, vehicle records, or data.
+            <a href="{REPO}/issues">Check open issues</a> for work in progress.</p>
+            <ol>
+              <li>Read the <a href="{REPO}/blob/main/CONTRIBUTING.md">contribution guide</a> and
+              <a href="/license/">license terms</a>.</li>
+              <li>Make one change on a branch. Keep permanent IDs intact.</li>
+              <li>Run the <a href="{REPO}#quick-start">project checks</a> and complete the pull request template.</li>
+            </ol>
+            <p>FR SPORT maintainers review proposals and pull requests before publication.</p>
             """,
         ),
         "releases": (
@@ -242,7 +243,8 @@ def content_pages(context):
             and Google taxonomy version {escape(context["google_version"])}.
             <a href="https://github.com/Shopify/product-taxonomy">Browse Shopify’s taxonomy and crosswalks</a>.</p>
             <h2 id="downloads">Download the data</h2>
-            <p>Save the release files below. Term records hold part names, synonyms and channel mappings; the category tree lists browse levels; vehicle, brand, attribute and rule files connect the rest of the commerce graph.</p>
+            <p>Start with <strong>Term records</strong> for names, synonyms, and mappings.
+            Use the <strong>Category tree</strong> to organize them by category and subcategory.</p>
             {release_downloads(context)}
             <p>Keep the <a href="/data/LICENSE.txt">FR SPORT {escape(context["data_license"])} data license</a>,
             <a href="/data/CODE-LICENSE.txt">MIT code license</a> and
