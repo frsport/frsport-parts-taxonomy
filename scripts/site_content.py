@@ -200,9 +200,9 @@ def homepage(context, terms, categories):
   </section>
   <section aria-labelledby="contribute-title">
     {icon("branch")}<h2 id="contribute-title">Improve the taxonomy</h2>
-    <p>Know another name for a part? Open a GitHub issue to suggest a term or correct a category. No code required.</p>
-    <div><a class="text-link" href="/contribute/">Suggest a change {icon("arrow")}</a>
-    <a class="text-link" href="{REPO}/blob/main/CONTRIBUTING.md">Contributor guide {icon("external")}</a></div>
+    <p>Know another name for a part? Suggest a change with your email address. No GitHub account needed.</p>
+    <div><a class="text-link" href="/suggest/">Suggest a change {icon("arrow")}</a>
+    <a class="text-link" href="/contribute/">Contributor guide {icon("arrow")}</a></div>
   </section>
 </div></div>
 <script type="module" src="/assets/home-search.js"></script>

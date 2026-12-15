@@ -19,7 +19,7 @@ Terms use the words shoppers and mechanics actually search for, such as Brake Pa
 | `data/crosswalks/` | Official vehicle crosswalks (NHTSA vPIC, Japan MLIT, Canada NRCan, Wikipedia) and supplier crosswalks |
 | `scripts/validate.py`, `scripts/query_graph.py` | Validates schema/links (`validate.py`) and queries YMM + part fitment (`query_graph.py`) |
 | `scripts/build_site.py` | Builds the static site into `site/` (Explorer, `/vehicles/`, `/brands/`, guides, and JSON feeds) |
-| `wrangler.jsonc` | Cloudflare Workers static-assets config for taxonomy.frsport.com |
+| `wrangler.jsonc` | Live Cloudflare Worker for the site and email suggestions |
 | `contrib/` | Suggest-a-change form, Worker API, and review panel (see `docs/CONTRIBUTIONS.md`) |
 | `docs/` | How the data and [unified graph](docs/unified-graph-spec.md) work, crosswalks, build and deploy |
 | `AGENTS.md` | Short rules for AI agents and bots that work in this repo |
@@ -29,10 +29,13 @@ Terms use the words shoppers and mechanics actually search for, such as Brake Pa
 ```bash
 python3 scripts/validate.py
 python3 scripts/test_explorer.py && python3 scripts/test_graph.py
+node --test scripts/test_search.mjs contrib/worker/test.mjs  # Node 24
 python3 scripts/build_site.py      # output in site/
 ```
 
 ## Contributing
+
+[Suggest a change by email](https://taxonomy.frsport.com/suggest/). You can contribute without a GitHub account.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/editing-terms.md](docs/editing-terms.md). Every change goes through a pull request. Only Dung Nguyen merges.
 

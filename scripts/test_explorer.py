@@ -1,5 +1,9 @@
 """Regression tests for explorer links and optional release data. Run with python3 scripts/test_explorer.py."""
 import json
+import re
+import shutil
+import subprocess
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -34,7 +38,35 @@ class ExplorerBuildTest(unittest.TestCase):
         self.assertIn('name="q"', page)
         for link in ('/contribute/', '/releases/#downloads', '/license/', '/guide/', '/explorer/'):
             self.assertIn(f'href="{link}"', page)
-        self.assertIn('/blob/main/CONTRIBUTING.md', page)
+        self.assertIn('href="/suggest/"', page)
+        self.assertIn('No GitHub account needed', page)
+
+    def test_email_form_is_built_once_and_only_loaded_at_suggest(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            widget = Path(__file__).resolve().parents[1] / 'contrib' / 'widget'
+            dest = root / 'contrib' / 'widget'
+            shutil.copytree(widget, dest)
+            site = root / 'site'
+            (site / 'about').mkdir(parents=True)
+            about = site / 'about' / 'index.html'
+            about.write_text('<html><head><title>About</title></head><body><main>About</main></body></html>')
+            for _ in range(2):
+                subprocess.run([sys.executable, '-X', 'utf8', str(dest / 'inject.py')], check=True, capture_output=True)
+            page = (site / 'suggest' / 'index.html').read_text(encoding='utf-8')
+            self.assertEqual(about.read_text().count('src="/suggest.js"'), 1)
+            self.assertNotIn('suggest-form.js', about.read_text())
+            self.assertIn('No GitHub account needed', page)
+            self.assertIn('autocomplete="one-time-code"', page)
+            self.assertIn('href="/license/"', page)
+            for asset in ('suggest.js', 'assets/suggest-form.js', 'assets/suggest.css'):
+                self.assertEqual(page.count(f'"/{asset}"'), 1)
+                self.assertEqual((site / asset).read_bytes(), (widget / Path(asset).name).read_bytes())
+            ids = re.findall(r'\bid="([^"]+)"', page)
+            self.assertEqual(len(ids), len(set(ids)))
+            script = (site / 'assets' / 'suggest-form.js').read_text(encoding='utf-8')
+            for control in re.findall(r"byId\('([^']+)'\)", script):
+                self.assertIn(control, ids)
 
     def test_merged_nodes_and_supplemental_mappings(self):
         categories = [
@@ -74,7 +106,8 @@ class ExplorerBuildTest(unittest.TestCase):
         search = pages['search/index.html']
         self.assertEqual(search.count('id="explorer-search"'), 1)
         self.assertIn('href="/c/FRS-C-0001/"', search)
-        self.assertIn('href="/contribute/"', search)
+        self.assertIn('href="/suggest/"', search)
+        self.assertIn('<div class="browser-body"><div class="browser-head">', detail)
         self.assertNotIn('id="explorer-sidebar"', search)
         self.assertIn('id="explorer-sidebar"', detail)
 

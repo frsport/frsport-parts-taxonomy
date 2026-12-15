@@ -123,13 +123,7 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; }
   position: sticky;
   top: var(--header-height);
   align-self: start;
-  height: calc(100vh - var(--header-height));
-  height: calc(100dvh - var(--header-height));
   min-width: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
-  scroll-padding-top: 7rem;
   border-right: 1px solid var(--line);
   background: var(--surface);
 }
@@ -141,14 +135,27 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; }
 }
 @media (min-width: 768px) {
   #explorer-sidebar[open] > summary { display: none; }
+  /* Keep the search field outside the scroll area, even when text wraps. */
+  .browser-body {
+    display: flex;
+    flex-direction: column;
+    height: max(19rem, calc(100vh - var(--header-height)));
+    height: max(19rem, calc(100dvh - var(--header-height)));
+  }
+  .browser-body > :not(#explorer-nav) { flex: none; }
+  .browser-body #explorer-nav {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scroll-padding-block: .4rem;
+  }
   .fr-header { position: sticky; top: 0; z-index: 3; }
   /* The shared header's 4.8rem shell sits above a one-pixel bottom border. */
   .fr-header ~ .explorer-layout { --header-height: calc(4.8rem + 1px); }
 }
 .browser-head {
-  position: sticky;
-  top: 0;
-  z-index: 1;
   padding: 1.45rem 1.15rem 1rem;
   background: var(--surface);
 }
@@ -534,7 +541,6 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; }
   .explorer-layout { display: block; min-height: initial; }
   .browser-panel {
     position: static;
-    height: auto;
     border-right: 0;
     border-bottom: 1px solid var(--line);
     overflow: visible;
@@ -543,7 +549,7 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; }
     padding-inline: 1.1rem;
     font-weight: 650;
   }
-  .browser-head { position: static; padding: .35rem 1.1rem .7rem; }
+  .browser-head { padding: .35rem 1.1rem .7rem; }
   #explorer-search { min-height: 2.75rem; font-size: 1rem; }
   #explorer-nav { max-height: 44vh; max-height: 44dvh; overflow-y: auto; }
   .tree-link { min-height: 2.65rem; padding-block: .65rem; }

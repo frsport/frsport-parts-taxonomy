@@ -1,8 +1,7 @@
 {
-  // Contribution gateway + static site. Top level = PREVIEW Worker (workers.dev).
+  // Preview only. Production uses the repository root wrangler.jsonc.
   // Build the site first: python3 scripts/build_site.py (it also runs contrib/widget/inject.py).
   // Deploy preview: npx wrangler@4 deploy --config contrib/worker/wrangler.jsonc
-  // LIVE (maintainer only, after review): see docs/CONTRIBUTIONS.md "Promote to live".
   "name": "frsport-taxonomy-preview",
   "main": "src/index.js",
   "compatibility_date": "2026-11-01",
@@ -31,36 +30,7 @@
     "LIMIT_PROPOSALS_PER_IP_DAY": "10",
     "LIMIT_CODES_PER_EMAIL_HOUR": "5",
     "LIMIT_CODES_PER_IP_DAY": "20",
+    "LIMIT_CODES_GLOBAL_DAY": "200",
     "LIMIT_PROPOSALS_GLOBAL_DAY": "200"
-  },
-  "env": {
-    "live": {
-      "name": "frsport-taxonomy",
-      "workers_dev": false,
-      "routes": [{ "pattern": "taxonomy.frsport.com", "custom_domain": true }],
-      "assets": {
-        "directory": "../../site",
-        "binding": "ASSETS",
-        "html_handling": "auto-trailing-slash",
-        "not_found_handling": "404-page",
-        "run_worker_first": ["/api/*"]
-      },
-      "d1_databases": [
-        { "binding": "DB", "database_name": "frsport-taxonomy-contrib", "database_id": "115a5fa2-bee6-4443-8d0b-dfe3d2c540a1" }
-      ],
-      "vars": {
-        "PROJECT": "taxonomy",
-        "REPO": "frsport/frsport-parts-taxonomy",
-        "FROM_EMAIL": "FR SPORT Taxonomy <no-reply@frsport.com>",
-        "EMAIL_MODE": "allowlist",
-        "EMAIL_ALLOW": "frsport.com",
-        "TURNSTILE_SITEKEY": "0x4AAAAAAGcVc054O4BLS-fT",
-        "LIMIT_PROPOSALS_PER_EMAIL_DAY": "5",
-        "LIMIT_PROPOSALS_PER_IP_DAY": "10",
-        "LIMIT_CODES_PER_EMAIL_HOUR": "5",
-        "LIMIT_CODES_PER_IP_DAY": "20",
-        "LIMIT_PROPOSALS_GLOBAL_DAY": "200"
-      }
-    }
   }
 }
