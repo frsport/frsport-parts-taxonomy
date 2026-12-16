@@ -180,8 +180,9 @@ def _check_brands(brands, errors):
     _check_shared_shopper_names(brands, errors)
 
 
-def _brand_spellings(row):
-    for value in (row.get('name'), row.get('official_name'), *row.get('synonyms', []), *row.get('sub_brands', [])):
+def _brand_spellings(row, lines=True):
+    for value in (row.get('name'), row.get('official_name'), *row.get('synonyms', []),
+                  *(row.get('sub_brands', []) if lines else [])):
         if isinstance(value, str) and _shopper_words(value):
             yield _shopper_words(value)
 
@@ -210,10 +211,11 @@ def _check_shared_shopper_names(brands, errors):
             if not isinstance(name, str):
                 continue
             words = _shopper_words(name)
-            if words in {_shopper_words(s) for s in active.get(parent, {}).get('sub_brands', [])}:
-                shared = users.get(words, set()) - {bid, parent}
-            else:
-                shared = users.get(words, set()) - {bid}
+            shared = users.get(words, set()) - {bid}
+            # Only the parent's own product line is excused, never its name, official name or synonyms.
+            if parent in shared and words not in set(_brand_spellings(active[parent], lines=False)) and \
+                    words in {_shopper_words(s) for s in active[parent].get('sub_brands', [])}:
+                shared.discard(parent)
             if shared:
                 errors.append(f'{bid}: shopper name {name!r} is shared with {sorted(shared)}')
 
