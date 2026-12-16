@@ -87,6 +87,14 @@ class UnifiedGraphTest(unittest.TestCase):
         del rows['FRS-B-1811']['shopper_search']['parent']
         _check_brands(rows, errors := [])
         self.assertIn("FRS-B-1811: shopper name 'Motorcraft' is shared with ['FRS-B-0004']", errors)
+        # The parent's own name, official name or synonyms are never excused.
+        rows['FRS-B-1811']['shopper_search']['parent'] = 'FRS-B-0004'
+        _check_brands(rows, errors := [])
+        self.assertEqual([e for e in errors if 'FRS-B-1811' in e], [])
+        rows['FRS-B-0004']['synonyms'].append('Motorcraft')
+        _check_brands(rows, errors := [])
+        self.assertIn("FRS-B-1811: shopper name 'Motorcraft' is shared with ['FRS-B-0004']", errors)
+        rows['FRS-B-0004']['synonyms'].remove('Motorcraft')
         # A parent must actually list the brand as a sub_brand.
         rows['FRS-B-1811']['shopper_search']['parent'] = 'FRS-B-0003'
         _check_brands(rows, errors := [])
