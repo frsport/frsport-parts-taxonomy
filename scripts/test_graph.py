@@ -60,7 +60,7 @@ class UnifiedGraphTest(unittest.TestCase):
         from copy import deepcopy
         rows = {b['id']: deepcopy(b) for b in self.graph['brands']}
         hps = next(b for b in rows.values() if b['name'] == 'HPS')
-        self.assertIn('pads', hps['shopper_search']['exclude_with']['HPS'])
+        self.assertEqual(hps['shopper_search']['names'], ['HPS Performance'])
         self.assertEqual(resolve_brand(self.graph, 'Ford Racing')[0]['name'], 'Ford Performance Parts')
         other = next(b for b in rows.values() if b['name'] == 'Berk Technology')
         other['synonyms'].append('HPS')
@@ -68,8 +68,29 @@ class UnifiedGraphTest(unittest.TestCase):
         other['shopper_search']['exclude_with'] = {'unreviewed': ['brakes']}
         errors = []
         _check_brands(rows, errors)
-        self.assertTrue(any('overlaps' in error for error in errors))
+        self.assertTrue(any("'HPS' is shared with" in error for error in errors))
         self.assertTrue(any('exclusion needs a reviewed name' in error for error in errors))
+
+    def test_shopper_name_shared_with_another_brand_or_line(self):
+        from validate_graph import _check_brands
+        from copy import deepcopy
+        rows = {b['id']: deepcopy(b) for b in self.graph['brands']}
+        _check_brands(rows, errors := [])
+        self.assertEqual([e for e in errors if 'shared with' in e or 'parent' in e], [])
+        # "HPS" is also Hawk's HPS pad line, so it cannot select HPS Performance.
+        hps = rows['FRS-B-0011']
+        hps['shopper_search']['names'].append('HPS')
+        _check_brands(rows, errors := [])
+        self.assertIn("FRS-B-0011: shopper name 'HPS' is shared with ['FRS-B-0057']", errors)
+        hps['shopper_search']['names'].remove('HPS')
+        # Ford lists Motorcraft as its own line; without the declared parent the name is shared.
+        del rows['FRS-B-1811']['shopper_search']['parent']
+        _check_brands(rows, errors := [])
+        self.assertIn("FRS-B-1811: shopper name 'Motorcraft' is shared with ['FRS-B-0004']", errors)
+        # A parent must actually list the brand as a sub_brand.
+        rows['FRS-B-1811']['shopper_search']['parent'] = 'FRS-B-0003'
+        _check_brands(rows, errors := [])
+        self.assertTrue(any('FRS-B-1811: shopper_search parent' in e for e in errors))
 
     def test_sound_damping_search_names_distinguish_product_formats(self):
         from validate_graph import check_shopper_names

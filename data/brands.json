@@ -200,27 +200,8 @@
       "notes": "Aftermarket intake kits and silicone hoses; aligns with brand:HPS tags in data/synonym-sources.json.",
       "shopper_search": {
         "names": [
-          "HPS Performance",
-          "HPS"
-        ],
-        "exclude_with": {
-          "HPS": [
-            "hawk",
-            "brake",
-            "brakes",
-            "braking",
-            "pad",
-            "pads",
-            "compound",
-            "compounds",
-            "rotor",
-            "rotors",
-            "caliper",
-            "calipers",
-            "5.0",
-            "plus"
-          ]
-        }
+          "HPS Performance"
+        ]
       }
     },
     {
@@ -22917,7 +22898,8 @@
       "shopper_search": {
         "names": [
           "Motorcraft"
-        ]
+        ],
+        "parent": "FRS-B-0004"
       }
     },
     {
@@ -22938,7 +22920,8 @@
           "Ford Performance Parts",
           "Ford Performance",
           "Ford Racing"
-        ]
+        ],
+        "parent": "FRS-B-0004"
       }
     },
     {
