@@ -137,7 +137,7 @@ def _check_shopper_search(row, synonyms, roles, owners, errors):
     if 'part_brand' not in roles:
         errors.append(f'{bid}: shopper_search requires a part brand')
     known = {row.get('name'), row.get('official_name'), *synonyms}
-    names = check_shopper_names(search, bid, known, owners, errors, optional={'exclude_with'})
+    names = check_shopper_names(search, bid, known, owners, errors, optional={'exclude_with', 'parent'})
     if names is None:
         return
     exclusions = search.get('exclude_with', {})
@@ -177,6 +177,45 @@ def _check_brands(brands, errors):
         if name in names:
             errors.append(f'{bid}: duplicate canonical brand name with {names[name]}')
         names[name] = bid
+    _check_shared_shopper_names(brands, errors)
+
+
+def _brand_spellings(row):
+    for value in (row.get('name'), row.get('official_name'), *row.get('synonyms', []), *row.get('sub_brands', [])):
+        if isinstance(value, str) and _shopper_words(value):
+            yield _shopper_words(value)
+
+
+# A shopper name selects one brand's filter, so it is valid only while no other brand, vendor or product line
+# (sub_brand) uses the same words. "HPS" is HPS Performance and also Hawk's HPS pad line, so it cannot select
+# either brand. The one allowed exception is a declared parent that lists this brand as its own product line
+# (Ford lists Motorcraft): searching that name still means this brand.
+def _check_shared_shopper_names(brands, errors):
+    active = {bid: row for bid, row in brands.items() if 'merged_into' not in row}
+    users = {}
+    for bid, row in active.items():
+        for words in _brand_spellings(row):
+            users.setdefault(words, set()).add(bid)
+    for bid, row in active.items():
+        search = row.get('shopper_search')
+        if not isinstance(search, dict):
+            continue
+        parent = search.get('parent')
+        own = set(_brand_spellings(row))
+        if parent is not None and (parent == bid or parent not in active or
+                                   not own & {_shopper_words(s) for s in active[parent].get('sub_brands', [])}):
+            errors.append(f'{bid}: shopper_search parent must be another brand that lists this brand as a sub_brand')
+            parent = None
+        for name in search.get('names', []):
+            if not isinstance(name, str):
+                continue
+            words = _shopper_words(name)
+            if words in {_shopper_words(s) for s in active.get(parent, {}).get('sub_brands', [])}:
+                shared = users.get(words, set()) - {bid, parent}
+            else:
+                shared = users.get(words, set()) - {bid}
+            if shared:
+                errors.append(f'{bid}: shopper name {name!r} is shared with {sorted(shared)}')
 
 
 def _check_attributes(attrs, errors):

@@ -39,8 +39,15 @@ Match complete words and ignore case. Punctuation separates words.
 Use a name only when the store can bind its ID to one current brand.
 A query naming several brands stays open. Keep remaining words as the product search.
 
+A spelling is valid only when no other brand, vendor or product line uses the same words: no other active brand may
+have it as its name, official name, synonym or `sub_brands` entry. `HPS` is both HPS Performance and Hawk's HPS pad
+line, so only `HPS Performance` selects that brand and a plain `hps` search stays open.
+One exception: `shopper_search.parent` names a parent brand that lists this brand in its own `sub_brands`
+(Ford lists Motorcraft). Only that parent's matching `sub_brands` entry is then ignored. Declare it only for a true
+parent company. `scripts/validate.py` enforces both rules.
+
 An optional `exclude_with` object maps a reviewed spelling to conflicting words or phrases.
-For example, `HPS` selects HPS Performance in `hps intake`. The word `pads` suppresses that shortcut in `hps pads`.
+For example, the word `springs` could suppress a shortcut where a brand name is also a product word.
 A product class can also follow a brand, as in `eibach springs`. Here the reviewed spelling is `Eibach`, leaving `springs` for product search.
 The seed reads these fields from `references/vehicle-curation-rules.json`. [Public brand references](../references/shopper-brand-names.md)
 
