@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 352,
+  "vehicle_count": 414,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -1066,7 +1066,8 @@
       "name": "Silverado",
       "synonyms": [
         "Silverado 1500",
-        "Chevrolet Silverado"
+        "Chevrolet Silverado",
+        "Silverado Cheyenne"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -1117,7 +1118,8 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX"
       ],
       "notes": "Uses canonical short make name Chevy (official name Chevrolet in brands.json) and avoids bed/cab explosion."
     },
@@ -1802,7 +1804,9 @@
       "name": "Mazda3",
       "synonyms": [
         "Mazda 3",
-        "Axela"
+        "Axela",
+        "3 Sport",
+        "Mazda3 Sport"
       ],
       "vehicle_type": "car",
       "years": [
@@ -1844,7 +1848,8 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX"
       ]
     },
     {
@@ -2672,7 +2677,9 @@
       "name": "Frontier",
       "synonyms": [
         "Navara",
-        "Nissan Frontier"
+        "Nissan Frontier",
+        "NP300",
+        "NP300 Frontier"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -2723,7 +2730,8 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX"
       ]
     },
     {
@@ -3923,7 +3931,8 @@
       },
       "name": "Prius",
       "synonyms": [
-        "Prius Prime"
+        "Prius Prime",
+        "Prius v"
       ],
       "vehicle_type": "car",
       "years": [
@@ -4937,6 +4946,7 @@
       ],
       "vehicle_type": "car",
       "years": [
+        2006,
         2007,
         2008,
         2009,
@@ -6279,7 +6289,8 @@
       "name": "F-250",
       "synonyms": [
         "F250",
-        "Super Duty F-250"
+        "Super Duty F-250",
+        "F-250 Super Duty"
       ],
       "vehicle_type": "hd_truck",
       "years": [
@@ -6349,7 +6360,8 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX"
       ]
     },
     {
@@ -6361,7 +6373,8 @@
       "name": "F-350",
       "synonyms": [
         "F350",
-        "Super Duty F-350"
+        "Super Duty F-350",
+        "F-350 Super Duty"
       ],
       "vehicle_type": "hd_truck",
       "years": [
@@ -6431,7 +6444,8 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX"
       ]
     },
     {
@@ -6862,6 +6876,9 @@
       ],
       "vehicle_type": "car",
       "years": [
+        2008,
+        2009,
+        2010,
         2011,
         2012,
         2013,
@@ -6886,7 +6903,8 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX"
       ]
     },
     {
@@ -7101,7 +7119,11 @@
       "synonyms": [
         "Silverado 2500HD",
         "Silverado 3500HD",
-        "Duramax Silverado"
+        "Duramax Silverado",
+        "Silverado 2500",
+        "Silverado 3500",
+        "Silverado 2500 HD",
+        "Silverado 3500 HD"
       ],
       "vehicle_type": "hd_truck",
       "years": [
@@ -7588,7 +7610,10 @@
       "synonyms": [
         "Sierra 1500",
         "Sierra 2500HD",
-        "GMC Sierra"
+        "GMC Sierra",
+        "Sierra 2500 HD",
+        "Sierra 3500 HD",
+        "Sierra HD"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -8398,7 +8423,10 @@
       "synonyms": [
         "VW Golf",
         "Golf TDI",
-        "Golf TSI"
+        "Golf TSI",
+        "Golf SportWagen",
+        "SportWagen",
+        "Golf Wagon"
       ],
       "vehicle_type": "car",
       "years": [
@@ -8618,7 +8646,13 @@
         "E46",
         "E90",
         "F30",
-        "G20"
+        "G20",
+        "318i",
+        "318is",
+        "320i",
+        "323i",
+        "323ti",
+        "330e"
       ],
       "vehicle_type": "car",
       "years": [
@@ -9143,34 +9177,48 @@
         "E39 M5",
         "E60 M5",
         "F10 M5",
-        "F90 M5"
+        "F90 M5",
+        "M5 Touring",
+        "M5 Competition"
       ],
       "vehicle_type": "car",
       "years": [
+        1985,
+        1986,
+        1987,
         1988,
+        1989,
+        1990,
         1991,
         1992,
         1993,
+        1994,
+        1995,
+        1998,
+        1999,
         2000,
         2001,
         2002,
         2003,
+        2005,
         2006,
         2007,
         2008,
         2009,
         2010,
+        2011,
+        2012,
         2013,
         2014,
         2015,
         2016,
+        2017,
         2018,
         2019,
         2020,
         2021,
         2022,
         2023,
-        2024,
         2025,
         2026
       ],
@@ -9190,7 +9238,9 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -9206,7 +9256,9 @@
         "M235i",
         "M240i",
         "F22",
-        "G42"
+        "G42",
+        "220i",
+        "235i"
       ],
       "vehicle_type": "car",
       "years": [
@@ -9347,7 +9399,8 @@
         "B6 A4",
         "B7 A4",
         "B8 A4",
-        "B9 A4"
+        "B9 A4",
+        "A4 allroad"
       ],
       "vehicle_type": "car",
       "years": [
@@ -9472,10 +9525,24 @@
       "synonyms": [
         "8P A3",
         "8V A3",
-        "8Y A3"
+        "8Y A3",
+        "A3 Quattro",
+        "A3 Sportback",
+        "8L",
+        "8P"
       ],
       "vehicle_type": "car",
       "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
         2006,
         2007,
         2008,
@@ -9513,7 +9580,10 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -9529,6 +9599,20 @@
       ],
       "vehicle_type": "car",
       "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
         2015,
         2016,
         2017,
@@ -9554,7 +9638,9 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -9567,10 +9653,16 @@
       "synonyms": [
         "Mk1 TT",
         "Mk2 TT",
-        "Mk3 TT"
+        "Mk3 TT",
+        "TT Quattro",
+        "TT RS",
+        "TT RS Quattro",
+        "TTS"
       ],
       "vehicle_type": "car",
       "years": [
+        1998,
+        1999,
         2000,
         2001,
         2002,
@@ -9610,7 +9702,9 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -11273,7 +11367,12 @@
         "FJ60",
         "FJ80",
         "FZJ80",
-        "HZJ77"
+        "HZJ77",
+        "LC70",
+        "LC76",
+        "LC78",
+        "LC79",
+        "Troop Carrier"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -12772,6 +12871,9 @@
       ],
       "vehicle_type": "car",
       "years": [
+        2012,
+        2013,
+        2014,
         2015,
         2016,
         2017,
@@ -12888,7 +12990,8 @@
         2006,
         2007,
         2008,
-        2009
+        2009,
+        2010
       ],
       "traits": [
         "gasoline",
@@ -13912,7 +14015,6 @@
       },
       "name": "205 GTI",
       "synonyms": [
-        "205",
         "205 T16",
         "205 Rallye",
         "205 1.9 GTI"
@@ -22242,6 +22344,3496 @@
         "UK"
       ],
       "notes": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
+    },
+    {
+      "id": "FRS-V-0353",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "A5",
+      "synonyms": [
+        "A5 Sportback",
+        "A5 Cabriolet",
+        "S5",
+        "B8 A5",
+        "B9 A5"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "dct",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0354",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "RS5",
+      "synonyms": [
+        "RS 5",
+        "RS5 Sportback"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "awd",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0355",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "A6",
+      "synonyms": [
+        "S6",
+        "A6 allroad",
+        "C6 A6",
+        "C7 A6"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "turbocharged",
+        "supercharged",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "dct",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0356",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "A8",
+      "synonyms": [
+        "S8",
+        "A8 L"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "turbocharged",
+        "naturally_aspirated",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0357",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "Q2",
+      "synonyms": [
+        "SQ2"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Small crossover not sold in the US."
+    },
+    {
+      "id": "FRS-V-0358",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "RS Q3",
+      "synonyms": [
+        "RSQ3",
+        "RS Q3 Sportback"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "High-performance Q3 crossover with the 2.5 five-cylinder."
+    },
+    {
+      "id": "FRS-V-0359",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "1 Series",
+      "synonyms": [
+        "128i",
+        "130i",
+        "135i",
+        "M135i",
+        "118i",
+        "120i",
+        "E82",
+        "E87",
+        "F20",
+        "F40"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0360",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "4 Series",
+      "synonyms": [
+        "420i",
+        "428i",
+        "430i",
+        "435i",
+        "440i",
+        "420i Gran Coupe",
+        "440i Gran Coupe",
+        "M440i",
+        "F32",
+        "F36",
+        "G22",
+        "G26"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "eps"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0361",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "5 Series",
+      "synonyms": [
+        "525i",
+        "528i",
+        "530i",
+        "535i",
+        "540i",
+        "545i",
+        "550i",
+        "E39",
+        "E60",
+        "F10",
+        "G30"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0362",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "6 Series",
+      "synonyms": [
+        "640i",
+        "650i",
+        "6 Series Gran Coupe",
+        "E24",
+        "E63",
+        "F06",
+        "F12",
+        "F13"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0363",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "M6",
+      "synonyms": [
+        "M6 Gran Coupe",
+        "M6 Convertible"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1987,
+        1988,
+        1989,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0364",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "7 Series",
+      "synonyms": [
+        "740i",
+        "740Li",
+        "740Le",
+        "740Le xDrive",
+        "745e",
+        "745Le",
+        "745Le xDrive",
+        "750i",
+        "750Li",
+        "750Li xDrive",
+        "760Li",
+        "E65",
+        "F01",
+        "G11",
+        "G12"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0365",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "i8",
+      "synonyms": [
+        "i8 Roadster"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "turbocharged",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0366",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "CT5",
+      "synonyms": [
+        "CT5-V",
+        "CT5-V Blackwing"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "supercharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0367",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "Escalade",
+      "synonyms": [
+        "Escalade ESV",
+        "Escalade EXT",
+        "Escalade V"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "supercharged",
+        "rwd",
+        "4wd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0368",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "C/K Pickup",
+      "synonyms": [
+        "C10",
+        "C15",
+        "C1500",
+        "C20",
+        "C2500",
+        "K10",
+        "K1500",
+        "Squarebody"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Pre-Silverado full-size pickups; Mexico used C15 badges."
+    },
+    {
+      "id": "FRS-V-0369",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Suburban",
+      "synonyms": [
+        "Suburban 1500",
+        "Suburban 2500",
+        "Sonora"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Mexico sold the 2000-2006 Suburban as the Chevrolet Sonora."
+    },
+    {
+      "id": "FRS-V-0370",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Tahoe",
+      "synonyms": [
+        "Tahoe Z71",
+        "Tahoe RST",
+        "Tahoe High Country"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0371",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Equinox",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "ev",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0372",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Captiva Sport",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0373",
+      "make": {
+        "id": "FRS-B-0025",
+        "name": "Ram"
+      },
+      "name": "3500",
+      "synonyms": [
+        "Ram 3500 HD",
+        "Dodge Ram 3500",
+        "3500 Dually"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "lhd",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0374",
+      "make": {
+        "id": "FRS-B-0025",
+        "name": "Ram"
+      },
+      "name": "4000",
+      "synonyms": [
+        "Ram 4000",
+        "Dodge Ram 4000",
+        "4000 Chassis Cab"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "lhd"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexico-market chassis cab truck sold as Dodge Ram 4000, then Ram 4000."
+    },
+    {
+      "id": "FRS-V-0375",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "E-Series",
+      "synonyms": [
+        "Econoline",
+        "E-150",
+        "E-250",
+        "E-350",
+        "E-450",
+        "Econoline 150",
+        "Econoline 350",
+        "Club Wagon",
+        "Econoline Van"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0376",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "F-450",
+      "synonyms": [
+        "F-450 Super Duty",
+        "F-450 Dually"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "lhd",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0377",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "F-550",
+      "synonyms": [
+        "F-550 Super Duty"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "lhd"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0378",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Explorer",
+      "synonyms": [
+        "Explorer ST",
+        "Explorer Sport Trac",
+        "Explorer Timberline"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0379",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "EcoSport",
+      "synonyms": [
+        "Eco Sport"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0380",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Ka",
+      "synonyms": [
+        "Ka+"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Small car sold in Mexico, Europe and South America."
+    },
+    {
+      "id": "FRS-V-0381",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Mondeo",
+      "synonyms": [
+        "Mondeo ST220",
+        "Mondeo ST"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold in Mexico and Europe; the US got it as the Contour and later the Fusion."
+    },
+    {
+      "id": "FRS-V-0382",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Transit",
+      "synonyms": [
+        "Transit Custom",
+        "Transit Connect",
+        "Transit Van",
+        "Transit Cutaway"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "ev",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0383",
+      "make": {
+        "id": "FRS-B-0027",
+        "name": "GMC"
+      },
+      "name": "Yukon",
+      "synonyms": [
+        "Yukon XL",
+        "Yukon Denali",
+        "Yukon AT4"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0384",
+      "make": {
+        "id": "FRS-B-0027",
+        "name": "GMC"
+      },
+      "name": "Jimmy",
+      "synonyms": [
+        "S-15 Jimmy",
+        "S15 Jimmy"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Compact S-15 based SUV; Canada kept the Jimmy name after the US switched to Envoy. The full-size K5 Jimmy is not covered here."
+    },
+    {
+      "id": "FRS-V-0385",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "City",
+      "synonyms": [
+        "City Sedan",
+        "Grace"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "cvt",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "JP"
+      ]
+    },
+    {
+      "id": "FRS-V-0386",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "CRF250R",
+      "synonyms": [
+        "CRF 250R"
+      ],
+      "vehicle_type": "motorcycle",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "manual"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK",
+        "JP"
+      ]
+    },
+    {
+      "id": "FRS-V-0387",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "CRF450R",
+      "synonyms": [
+        "CRF 450R"
+      ],
+      "vehicle_type": "motorcycle",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "manual"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK",
+        "JP"
+      ]
+    },
+    {
+      "id": "FRS-V-0388",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Tucson",
+      "synonyms": [
+        "ix35",
+        "Tucson N Line"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold as the ix35 in Europe (2010-2015)."
+    },
+    {
+      "id": "FRS-V-0389",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Santa Fe",
+      "synonyms": [
+        "Santa Fe XL",
+        "Santa Fe Sport"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0390",
+      "make": {
+        "id": "FRS-B-0016",
+        "name": "Infiniti"
+      },
+      "name": "QX60",
+      "synonyms": [
+        "JX35"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0391",
+      "make": {
+        "id": "FRS-B-0016",
+        "name": "Infiniti"
+      },
+      "name": "QX70",
+      "synonyms": [
+        "FX35",
+        "FX37",
+        "FX45",
+        "FX50"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU"
+      ]
+    },
+    {
+      "id": "FRS-V-0392",
+      "make": {
+        "id": "FRS-B-1956",
+        "name": "Jaguar"
+      },
+      "name": "I-Pace",
+      "synonyms": [
+        "iPace",
+        "I Pace"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "ev",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0393",
+      "make": {
+        "id": "FRS-B-1956",
+        "name": "Jaguar"
+      },
+      "name": "S-Type",
+      "synonyms": [
+        "S Type",
+        "S-Type R"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "supercharged",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0394",
+      "make": {
+        "id": "FRS-B-1957",
+        "name": "Kawasaki"
+      },
+      "name": "Teryx",
+      "synonyms": [
+        "Teryx4",
+        "Teryx H2"
+      ],
+      "vehicle_type": "atv_utv",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "4wd",
+        "cvt"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Side-by-side; the Teryx H2 models are supercharged."
+    },
+    {
+      "id": "FRS-V-0395",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Forte",
+      "synonyms": [
+        "Forte5",
+        "Forte Koup",
+        "Forte GT"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "cvt",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0396",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Optima",
+      "synonyms": [
+        "Magentis",
+        "K5"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU"
+      ],
+      "notes": "Canada and Europe called the 2001-2010 car the Magentis; renamed K5 for 2021."
+    },
+    {
+      "id": "FRS-V-0397",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "CX-50",
+      "synonyms": [
+        "CX50",
+        "CX-50 Turbo"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0398",
+      "make": {
+        "id": "FRS-B-1958",
+        "name": "Mercury"
+      },
+      "name": "Tracer",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0399",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Murano",
+      "synonyms": [
+        "Murano CrossCabriolet"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0400",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Pathfinder",
+      "synonyms": [
+        "Pathfinder Rock Creek",
+        "R50",
+        "R51",
+        "R52",
+        "R53"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "fwd",
+        "4wd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0401",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Hardbody",
+      "synonyms": [
+        "D21",
+        "Nissan Pickup",
+        "Estaquitas"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "hydraulic_ps"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "D21 pickup; Mexico kept building it as the Pickup through 2008."
+    },
+    {
+      "id": "FRS-V-0402",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Tiida",
+      "synonyms": [
+        "Tiida Hatchback",
+        "C11",
+        "C12"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "JP"
+      ]
+    },
+    {
+      "id": "FRS-V-0403",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "205",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring",
+        "lhd",
+        "rhd"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Covers the non-GTI 205; the GTI has its own record."
+    },
+    {
+      "id": "FRS-V-0404",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "307",
+      "synonyms": [
+        "307 SW",
+        "307 CC"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "lhd",
+        "rhd"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0405",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "406",
+      "synonyms": [
+        "406 Coupe",
+        "406 Break"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "lhd",
+        "rhd"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0406",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "G4",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexico-market version of the Chevrolet Cobalt."
+    },
+    {
+      "id": "FRS-V-0407",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "G5",
+      "synonyms": [
+        "G5 GT",
+        "Pursuit"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Sold as the Pursuit in Canada for 2005-2006."
+    },
+    {
+      "id": "FRS-V-0408",
+      "make": {
+        "id": "FRS-B-1959",
+        "name": "Smart"
+      },
+      "name": "Fortwo",
+      "synonyms": [
+        "Fortwo Cabrio",
+        "W450",
+        "W451",
+        "W453"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "ev",
+        "turbocharged",
+        "naturally_aspirated",
+        "rwd",
+        "automatic",
+        "dct",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0409",
+      "make": {
+        "id": "FRS-B-0001",
+        "name": "Subaru"
+      },
+      "name": "Ascent",
+      "synonyms": [
+        "Ascent Onyx",
+        "Ascent Touring"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "boxer",
+        "turbocharged",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0410",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "SX4",
+      "synonyms": [
+        "SX4 Crossover",
+        "SX4 S-Cross",
+        "S-Cross"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0411",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Venza",
+      "synonyms": [
+        "Venza Hybrid"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0412",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Beetle",
+      "synonyms": [
+        "New Beetle",
+        "Beetle Convertible",
+        "Beetle Turbo",
+        "Beetle TDI"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Covers the 1998-2019 front-engine Beetle; the original air-cooled car is the Vocho."
+    },
+    {
+      "id": "FRS-V-0413",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Nivus",
+      "synonyms": [
+        "Nivus GTS"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Small crossover sold in Mexico and South America."
+    },
+    {
+      "id": "FRS-V-0414",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "CC",
+      "synonyms": [
+        "Passat CC"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "turbocharged",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
     }
   ]
 }

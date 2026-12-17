@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 1954,
+  "brand_count": 1959,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -24341,6 +24341,76 @@
       ],
       "sub_brands": [],
       "notes": "ASAP Network public line card."
+    },
+    {
+      "id": "FRS-B-1955",
+      "name": "Cadillac",
+      "official_name": "Cadillac",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Cadillac OEM",
+        "Cadillac Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "General Motors luxury make and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-1956",
+      "name": "Jaguar",
+      "official_name": "Jaguar Cars",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Jaguar OEM",
+        "Jaguar Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "British automaker and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-1957",
+      "name": "Kawasaki",
+      "official_name": "Kawasaki Motors",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Kawasaki OEM",
+        "Kawasaki Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese maker of motorcycles, ATVs and side-by-sides, and OEM parts brand."
+    },
+    {
+      "id": "FRS-B-1958",
+      "name": "Mercury",
+      "official_name": "Mercury",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Former Ford Motor Company make (1938-2011)."
+    },
+    {
+      "id": "FRS-B-1959",
+      "name": "Smart",
+      "official_name": "smart Automobile",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "smart car"
+      ],
+      "sub_brands": [],
+      "notes": "City car make, formerly part of Mercedes-Benz."
     }
   ]
 }

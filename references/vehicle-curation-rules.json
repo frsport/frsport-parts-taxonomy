@@ -24692,6 +24692,71 @@
       ],
       "sub_brands": [],
       "notes": "ASAP Network public line card."
+    },
+    {
+      "name": "Cadillac",
+      "official_name": "Cadillac",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Cadillac OEM",
+        "Cadillac Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "General Motors luxury make and OEM parts brand."
+    },
+    {
+      "name": "Jaguar",
+      "official_name": "Jaguar Cars",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Jaguar OEM",
+        "Jaguar Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "British automaker and OEM parts brand."
+    },
+    {
+      "name": "Kawasaki",
+      "official_name": "Kawasaki Motors",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Kawasaki OEM",
+        "Kawasaki Genuine"
+      ],
+      "sub_brands": [],
+      "notes": "Japanese maker of motorcycles, ATVs and side-by-sides, and OEM parts brand."
+    },
+    {
+      "name": "Mercury",
+      "official_name": "Mercury",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Former Ford Motor Company make (1938-2011)."
+    },
+    {
+      "name": "Smart",
+      "official_name": "smart Automobile",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "smart car"
+      ],
+      "sub_brands": [],
+      "notes": "City car make, formerly part of Mercedes-Benz."
     }
   ],
   "vehicles": [
@@ -25935,7 +26000,9 @@
       "name": "Mazda3",
       "synonyms": [
         "Mazda 3",
-        "Axela"
+        "Axela",
+        "3 Sport",
+        "Mazda3 Sport"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -25982,6 +26049,11 @@
             2026
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
       ]
     },
     {
@@ -26907,7 +26979,9 @@
       "name": "Frontier",
       "synonyms": [
         "Navara",
-        "Nissan Frontier"
+        "Nissan Frontier",
+        "NP300",
+        "NP300 Frontier"
       ],
       "vehicle_type": "light_truck",
       "year_ranges": [
@@ -26946,6 +27020,11 @@
             "SL"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
       ]
     },
     {
@@ -28119,7 +28198,8 @@
       "make": "Toyota",
       "name": "Prius",
       "synonyms": [
-        "Prius Prime"
+        "Prius Prime",
+        "Prius v"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -29192,7 +29272,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2007,
+          2006,
           2020
         ]
       ],
@@ -30764,7 +30844,8 @@
       "name": "F-250",
       "synonyms": [
         "F250",
-        "Super Duty F-250"
+        "Super Duty F-250",
+        "F-250 Super Duty"
       ],
       "vehicle_type": "hd_truck",
       "year_ranges": [
@@ -30806,6 +30887,11 @@
             "Tremor"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
       ]
     },
     {
@@ -30813,7 +30899,8 @@
       "name": "F-350",
       "synonyms": [
         "F350",
-        "Super Duty F-350"
+        "Super Duty F-350",
+        "F-350 Super Duty"
       ],
       "vehicle_type": "hd_truck",
       "year_ranges": [
@@ -30854,6 +30941,11 @@
             "Platinum"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
       ]
     },
     {
@@ -31239,7 +31331,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2011,
+          2008,
           2019
         ]
       ],
@@ -31269,6 +31361,11 @@
             "Titanium"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
       ]
     },
     {
@@ -31466,7 +31563,8 @@
       "name": "Silverado",
       "synonyms": [
         "Silverado 1500",
-        "Chevrolet Silverado"
+        "Chevrolet Silverado",
+        "Silverado Cheyenne"
       ],
       "vehicle_type": "light_truck",
       "year_ranges": [
@@ -31539,7 +31637,12 @@
           ]
         }
       ],
-      "notes": "Uses canonical short make name Chevy (official name Chevrolet in brands.json) and avoids bed/cab explosion."
+      "notes": "Uses canonical short make name Chevy (official name Chevrolet in brands.json) and avoids bed/cab explosion.",
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
     },
     {
       "make": "Chevy",
@@ -31547,7 +31650,11 @@
       "synonyms": [
         "Silverado 2500HD",
         "Silverado 3500HD",
-        "Duramax Silverado"
+        "Duramax Silverado",
+        "Silverado 2500",
+        "Silverado 3500",
+        "Silverado 2500 HD",
+        "Silverado 3500 HD"
       ],
       "vehicle_type": "hd_truck",
       "year_ranges": [
@@ -31947,7 +32054,10 @@
       "synonyms": [
         "Sierra 1500",
         "Sierra 2500HD",
-        "GMC Sierra"
+        "GMC Sierra",
+        "Sierra 2500 HD",
+        "Sierra 3500 HD",
+        "Sierra HD"
       ],
       "vehicle_type": "light_truck",
       "year_ranges": [
@@ -32844,7 +32954,10 @@
       "synonyms": [
         "VW Golf",
         "Golf TDI",
-        "Golf TSI"
+        "Golf TSI",
+        "Golf SportWagen",
+        "SportWagen",
+        "Golf Wagon"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -33000,7 +33113,13 @@
         "E46",
         "E90",
         "F30",
-        "G20"
+        "G20",
+        "318i",
+        "318is",
+        "320i",
+        "323i",
+        "323ti",
+        "330e"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -33540,32 +33659,26 @@
         "E39 M5",
         "E60 M5",
         "F10 M5",
-        "F90 M5"
+        "F90 M5",
+        "M5 Touring",
+        "M5 Competition"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
-          1988,
-          1988
+          1985,
+          1995
         ],
         [
-          1991,
-          1993
-        ],
-        [
-          2000,
+          1998,
           2003
         ],
         [
-          2006,
-          2010
+          2005,
+          2023
         ],
         [
-          2013,
-          2016
-        ],
-        [
-          2018,
+          2025,
           2026
         ]
       ],
@@ -33597,6 +33710,12 @@
             "CS"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -33608,7 +33727,9 @@
         "M235i",
         "M240i",
         "F22",
-        "G42"
+        "G42",
+        "220i",
+        "235i"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -33769,7 +33890,8 @@
         "B6 A4",
         "B7 A4",
         "B8 A4",
-        "B9 A4"
+        "B9 A4",
+        "A4 allroad"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -33868,12 +33990,16 @@
       "synonyms": [
         "8P A3",
         "8V A3",
-        "8Y A3"
+        "8Y A3",
+        "A3 Quattro",
+        "A3 Sportback",
+        "8L",
+        "8P"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2006,
+          1996,
           2026
         ]
       ],
@@ -33905,6 +34031,13 @@
             "quattro"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -33917,7 +34050,11 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2015,
+          1999,
+          2003
+        ],
+        [
+          2006,
           2026
         ]
       ],
@@ -33944,6 +34081,12 @@
             "Prestige"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -33952,12 +34095,16 @@
       "synonyms": [
         "Mk1 TT",
         "Mk2 TT",
-        "Mk3 TT"
+        "Mk3 TT",
+        "TT Quattro",
+        "TT RS",
+        "TT RS Quattro",
+        "TTS"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2000,
+          1998,
           2023
         ]
       ],
@@ -33988,6 +34135,12 @@
             "quattro"
           ]
         }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -35579,7 +35732,12 @@
         "FJ60",
         "FJ80",
         "FZJ80",
-        "HZJ77"
+        "HZJ77",
+        "LC70",
+        "LC76",
+        "LC78",
+        "LC79",
+        "Troop Carrier"
       ],
       "vehicle_type": "light_truck",
       "year_ranges": [
@@ -36780,7 +36938,7 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2015,
+          2012,
           2019
         ]
       ],
@@ -36947,7 +37105,7 @@
       "year_ranges": [
         [
           2005,
-          2009
+          2010
         ]
       ],
       "markets": [
@@ -37813,7 +37971,6 @@
       "make": "Peugeot",
       "name": "205 GTI",
       "synonyms": [
-        "205",
         "205 T16",
         "205 Rallye",
         "205 1.9 GTI"
@@ -45466,6 +45623,2134 @@
       ],
       "wikipedia": "Isuzu Trooper",
       "notes": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
+    },
+    {
+      "make": "Audi",
+      "name": "A5",
+      "synonyms": [
+        "A5 Sportback",
+        "A5 Cabriolet",
+        "S5",
+        "B8 A5",
+        "B9 A5"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2008,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "dct",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "wikipedia": "Audi A5",
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Audi",
+      "name": "RS5",
+      "synonyms": [
+        "RS 5",
+        "RS5 Sportback"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2010,
+          2015
+        ],
+        [
+          2018,
+          2025
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "awd",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Audi",
+      "name": "A6",
+      "synonyms": [
+        "S6",
+        "A6 allroad",
+        "C6 A6",
+        "C7 A6"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1995,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "turbocharged",
+        "supercharged",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "dct",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "wikipedia": "Audi A6",
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Audi",
+      "name": "A8",
+      "synonyms": [
+        "S8",
+        "A8 L"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1994,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "turbocharged",
+        "naturally_aspirated",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "air_suspension"
+      ],
+      "wikipedia": "Audi A8",
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Audi",
+      "name": "Q2",
+      "synonyms": [
+        "SQ2"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2016,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "wikipedia": "Audi Q2",
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Small crossover not sold in the US."
+    },
+    {
+      "make": "Audi",
+      "name": "RS Q3",
+      "synonyms": [
+        "RSQ3",
+        "RS Q3 Sportback"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2013,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "wikipedia": "Audi Q3",
+      "markets": [
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "High-performance Q3 crossover with the 2.5 five-cylinder."
+    },
+    {
+      "make": "BMW",
+      "name": "1 Series",
+      "synonyms": [
+        "128i",
+        "130i",
+        "135i",
+        "M135i",
+        "118i",
+        "120i",
+        "E82",
+        "E87",
+        "F20",
+        "F40"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2004,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "4 Series",
+      "synonyms": [
+        "420i",
+        "428i",
+        "430i",
+        "435i",
+        "440i",
+        "420i Gran Coupe",
+        "440i Gran Coupe",
+        "M440i",
+        "F32",
+        "F36",
+        "G22",
+        "G26"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2014,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "eps"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "5 Series",
+      "synonyms": [
+        "525i",
+        "528i",
+        "530i",
+        "535i",
+        "540i",
+        "545i",
+        "550i",
+        "E39",
+        "E60",
+        "F10",
+        "G30"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1972,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "6 Series",
+      "synonyms": [
+        "640i",
+        "650i",
+        "6 Series Gran Coupe",
+        "E24",
+        "E63",
+        "F06",
+        "F12",
+        "F13"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1976,
+          1989
+        ],
+        [
+          2004,
+          2023
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "M6",
+      "synonyms": [
+        "M6 Gran Coupe",
+        "M6 Convertible"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1987,
+          1989
+        ],
+        [
+          2006,
+          2010
+        ],
+        [
+          2012,
+          2018
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "7 Series",
+      "synonyms": [
+        "740i",
+        "740Li",
+        "740Le",
+        "740Le xDrive",
+        "745e",
+        "745Le",
+        "745Le xDrive",
+        "750i",
+        "750Li",
+        "750Li xDrive",
+        "760Li",
+        "E65",
+        "F01",
+        "G11",
+        "G12"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1977,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "i8",
+      "synonyms": [
+        "i8 Roadster"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2014,
+          2020
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "turbocharged",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "name": "CT5",
+      "synonyms": [
+        "CT5-V",
+        "CT5-V Blackwing"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2020,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "supercharged",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "name": "Escalade",
+      "synonyms": [
+        "Escalade ESV",
+        "Escalade EXT",
+        "Escalade V"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1999,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "supercharged",
+        "rwd",
+        "4wd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Chevy",
+      "name": "C/K Pickup",
+      "synonyms": [
+        "C10",
+        "C15",
+        "C1500",
+        "C20",
+        "C2500",
+        "K10",
+        "K1500",
+        "Squarebody"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1960,
+          1999
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Pre-Silverado full-size pickups; Mexico used C15 badges."
+    },
+    {
+      "make": "Chevy",
+      "name": "Suburban",
+      "synonyms": [
+        "Suburban 1500",
+        "Suburban 2500",
+        "Sonora"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1960,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Mexico sold the 2000-2006 Suburban as the Chevrolet Sonora."
+    },
+    {
+      "make": "Chevy",
+      "name": "Tahoe",
+      "synonyms": [
+        "Tahoe Z71",
+        "Tahoe RST",
+        "Tahoe High Country"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1995,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Chevy",
+      "name": "Equinox",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2005,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "ev",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Chevy",
+      "name": "Captiva Sport",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2008,
+          2015
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Ram",
+      "name": "3500",
+      "synonyms": [
+        "Ram 3500 HD",
+        "Dodge Ram 3500",
+        "3500 Dually"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2011,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "lhd",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Ram",
+      "name": "4000",
+      "synonyms": [
+        "Ram 4000",
+        "Dodge Ram 4000",
+        "4000 Chassis Cab"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          2005,
+          2023
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "lhd"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexico-market chassis cab truck sold as Dodge Ram 4000, then Ram 4000."
+    },
+    {
+      "make": "Ford",
+      "name": "E-Series",
+      "synonyms": [
+        "Econoline",
+        "E-150",
+        "E-250",
+        "E-350",
+        "E-450",
+        "Econoline 150",
+        "Econoline 350",
+        "Club Wagon",
+        "Econoline Van"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1975,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Ford",
+      "name": "F-450",
+      "synonyms": [
+        "F-450 Super Duty",
+        "F-450 Dually"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          1999,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "lhd",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Ford",
+      "name": "F-550",
+      "synonyms": [
+        "F-550 Super Duty"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          1999,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "lhd"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Ford",
+      "name": "Explorer",
+      "synonyms": [
+        "Explorer ST",
+        "Explorer Sport Trac",
+        "Explorer Timberline"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1991,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Ford",
+      "name": "EcoSport",
+      "synonyms": [
+        "Eco Sport"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2003,
+          2022
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Ford",
+      "name": "Ka",
+      "synonyms": [
+        "Ka+"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1996,
+          2021
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Small car sold in Mexico, Europe and South America."
+    },
+    {
+      "make": "Ford",
+      "name": "Mondeo",
+      "synonyms": [
+        "Mondeo ST220",
+        "Mondeo ST"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1993,
+          2022
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold in Mexico and Europe; the US got it as the Contour and later the Fusion."
+    },
+    {
+      "make": "Ford",
+      "name": "Transit",
+      "synonyms": [
+        "Transit Custom",
+        "Transit Connect",
+        "Transit Van",
+        "Transit Cutaway"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1965,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "ev",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "rwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "GMC",
+      "name": "Yukon",
+      "synonyms": [
+        "Yukon XL",
+        "Yukon Denali",
+        "Yukon AT4"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1992,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "GMC",
+      "name": "Jimmy",
+      "synonyms": [
+        "S-15 Jimmy",
+        "S15 Jimmy"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1983,
+          2005
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Compact S-15 based SUV; Canada kept the Jimmy name after the US switched to Envoy. The full-size K5 Jimmy is not covered here."
+    },
+    {
+      "make": "Honda",
+      "name": "City",
+      "synonyms": [
+        "City Sedan",
+        "Grace"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1981,
+          1994
+        ],
+        [
+          2009,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "cvt",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "JP"
+      ]
+    },
+    {
+      "make": "Honda",
+      "name": "CRF250R",
+      "synonyms": [
+        "CRF 250R"
+      ],
+      "vehicle_type": "motorcycle",
+      "year_ranges": [
+        [
+          2004,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "manual"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK",
+        "JP"
+      ]
+    },
+    {
+      "make": "Honda",
+      "name": "CRF450R",
+      "synonyms": [
+        "CRF 450R"
+      ],
+      "vehicle_type": "motorcycle",
+      "year_ranges": [
+        [
+          2002,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "manual"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK",
+        "JP"
+      ]
+    },
+    {
+      "make": "Hyundai",
+      "name": "Tucson",
+      "synonyms": [
+        "ix35",
+        "Tucson N Line"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2005,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold as the ix35 in Europe (2010-2015)."
+    },
+    {
+      "make": "Hyundai",
+      "name": "Santa Fe",
+      "synonyms": [
+        "Santa Fe XL",
+        "Santa Fe Sport"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2001,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Infiniti",
+      "name": "QX60",
+      "synonyms": [
+        "JX35"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2013,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Infiniti",
+      "name": "QX70",
+      "synonyms": [
+        "FX35",
+        "FX37",
+        "FX45",
+        "FX50"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2003,
+          2017
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU"
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "name": "I-Pace",
+      "synonyms": [
+        "iPace",
+        "I Pace"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2018,
+          2024
+        ]
+      ],
+      "traits": [
+        "ev",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "name": "S-Type",
+      "synonyms": [
+        "S Type",
+        "S-Type R"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1999,
+          2008
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "supercharged",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Kawasaki",
+      "name": "Teryx",
+      "synonyms": [
+        "Teryx4",
+        "Teryx H2"
+      ],
+      "vehicle_type": "atv_utv",
+      "year_ranges": [
+        [
+          2008,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "supercharged",
+        "4wd",
+        "cvt"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Side-by-side; the Teryx H2 models are supercharged."
+    },
+    {
+      "make": "Kia",
+      "name": "Forte",
+      "synonyms": [
+        "Forte5",
+        "Forte Koup",
+        "Forte GT"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2010,
+          2024
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "cvt",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Kia",
+      "name": "Optima",
+      "synonyms": [
+        "Magentis",
+        "K5"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2001,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU"
+      ],
+      "notes": "Canada and Europe called the 2001-2010 car the Magentis; renamed K5 for 2021."
+    },
+    {
+      "make": "Mazda",
+      "name": "CX-50",
+      "synonyms": [
+        "CX50",
+        "CX-50 Turbo"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2023,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "awd",
+        "automatic",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Mercury",
+      "name": "Tracer",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1988,
+          1989
+        ],
+        [
+          1991,
+          1999
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "make": "Nissan",
+      "name": "Murano",
+      "synonyms": [
+        "Murano CrossCabriolet"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2003,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "wikipedia": "Nissan Murano",
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Nissan",
+      "name": "Pathfinder",
+      "synonyms": [
+        "Pathfinder Rock Creek",
+        "R50",
+        "R51",
+        "R52",
+        "R53"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1987,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "fwd",
+        "4wd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Nissan",
+      "name": "Hardbody",
+      "synonyms": [
+        "D21",
+        "Nissan Pickup",
+        "Estaquitas"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1986,
+          2008
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "4wd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "leaf_spring",
+        "hydraulic_ps"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "D21 pickup; Mexico kept building it as the Pickup through 2008."
+    },
+    {
+      "make": "Nissan",
+      "name": "Tiida",
+      "synonyms": [
+        "Tiida Hatchback",
+        "C11",
+        "C12"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2004,
+          2018
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX",
+        "JP"
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "name": "205",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1983,
+          1998
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring",
+        "lhd",
+        "rhd"
+      ],
+      "wikipedia": "Peugeot 205",
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Covers the non-GTI 205; the GTI has its own record."
+    },
+    {
+      "make": "Peugeot",
+      "name": "307",
+      "synonyms": [
+        "307 SW",
+        "307 CC"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2001,
+          2010
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "lhd",
+        "rhd"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "name": "406",
+      "synonyms": [
+        "406 Coupe",
+        "406 Break"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1995,
+          2004
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_disc",
+        "coil_spring",
+        "lhd",
+        "rhd"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Pontiac",
+      "name": "G4",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2005,
+          2009
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexico-market version of the Chevrolet Cobalt."
+    },
+    {
+      "make": "Pontiac",
+      "name": "G5",
+      "synonyms": [
+        "G5 GT",
+        "Pursuit"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2005,
+          2010
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Sold as the Pursuit in Canada for 2005-2006."
+    },
+    {
+      "make": "Smart",
+      "name": "Fortwo",
+      "synonyms": [
+        "Fortwo Cabrio",
+        "W450",
+        "W451",
+        "W453"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1998,
+          2024
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "ev",
+        "turbocharged",
+        "naturally_aspirated",
+        "rwd",
+        "automatic",
+        "dct",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Subaru",
+      "name": "Ascent",
+      "synonyms": [
+        "Ascent Onyx",
+        "Ascent Touring"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2019,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "boxer",
+        "turbocharged",
+        "awd",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "make": "Suzuki",
+      "name": "SX4",
+      "synonyms": [
+        "SX4 Crossover",
+        "SX4 S-Cross",
+        "S-Cross"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2007,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "wikipedia": "Suzuki SX4",
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Toyota",
+      "name": "Venza",
+      "synonyms": [
+        "Venza Hybrid"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2009,
+          2017
+        ],
+        [
+          2021,
+          2024
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "automatic",
+        "cvt",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "make": "VW",
+      "name": "Beetle",
+      "synonyms": [
+        "New Beetle",
+        "Beetle Convertible",
+        "Beetle Turbo",
+        "Beetle TDI"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1998,
+          2010
+        ],
+        [
+          2012,
+          2019
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Covers the 1998-2019 front-engine Beetle; the original air-cooled car is the Vocho."
+    },
+    {
+      "make": "VW",
+      "name": "Nivus",
+      "synonyms": [
+        "Nivus GTS"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2020,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Small crossover sold in Mexico and South America."
+    },
+    {
+      "make": "VW",
+      "name": "CC",
+      "synonyms": [
+        "Passat CC"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2009,
+          2017
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "diesel",
+        "turbocharged",
+        "naturally_aspirated",
+        "fwd",
+        "awd",
+        "manual",
+        "automatic",
+        "dct",
+        "rear_disc",
+        "coil_spring"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
     }
   ]
 }
