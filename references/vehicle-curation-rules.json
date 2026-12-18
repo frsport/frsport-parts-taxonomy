@@ -49595,6 +49595,84 @@
         "manual"
       ],
       "notes": "First European Fiesta. Check the generation for 1983 cars. North American model years differ."
+    },
+    {
+      "make": "Toyota",
+      "name": "Carina G Limited",
+      "synonyms": [
+        "Carina G Limited 16V",
+        "Carina G Ltd"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1988,
+          1992
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "AT171",
+          "year_ranges": [
+            [
+              1988,
+              1992
+            ]
+          ],
+          "aliases": [
+            "Carina AT171"
+          ]
+        }
+      ],
+      "notes": "Confirm the G Limited grade and 16-valve 1.6L 4A-GE on the AT171 sedan. Check the August 1989 engine revision."
+    },
+    {
+      "make": "Toyota",
+      "name": "Carina GT",
+      "synonyms": [
+        "Carina 1.6 GT",
+        "Carina GT 20V"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1996,
+          2001
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "AT210",
+          "year_ranges": [
+            [
+              1996,
+              2001
+            ]
+          ],
+          "aliases": [
+            "Carina AT210"
+          ]
+        }
+      ],
+      "notes": "Japanese AT210 sports sedan with the 20-valve 1.6L 4A-GE. Toyota listed the grade as 1.6 GT from August 1998."
     }
   ]
 }

@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 443,
+  "vehicle_count": 445,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -27650,6 +27650,98 @@
         "EU"
       ],
       "notes": "First European Fiesta. Check the generation for 1983 cars. North American model years differ."
+    },
+    {
+      "id": "FRS-V-0444",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Carina G Limited",
+      "synonyms": [
+        "Carina G Limited 16V",
+        "Carina G Ltd"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "AT171",
+          "years": [
+            1988,
+            1989,
+            1990,
+            1991,
+            1992
+          ],
+          "aliases": [
+            "Carina AT171"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Confirm the G Limited grade and 16-valve 1.6L 4A-GE on the AT171 sedan. Check the August 1989 engine revision."
+    },
+    {
+      "id": "FRS-V-0445",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Carina GT",
+      "synonyms": [
+        "Carina 1.6 GT",
+        "Carina GT 20V"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "AT210",
+          "years": [
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001
+          ],
+          "aliases": [
+            "Carina AT210"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese AT210 sports sedan with the 20-valve 1.6L 4A-GE. Toyota listed the grade as 1.6 GT from August 1998."
     }
   ]
 }

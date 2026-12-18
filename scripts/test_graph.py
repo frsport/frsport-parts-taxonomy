@@ -243,6 +243,28 @@ class UnifiedGraphTest(unittest.TestCase):
             self.assertEqual(resolve_ymm(self.graph, query)[1], [], query)
         self.assertEqual(resolve_ymm(self.graph, '2005 Mark X', market='JP')[1][0]['make']['name'], 'Toyota')
 
+    def test_japanese_carina_engines(self):
+        for vid, name, chassis, grade, first, last in [
+            ('FRS-V-0444', 'Carina G Limited', 'AT171', 'Carina G Ltd', 1988, 1992),
+            ('FRS-V-0445', 'Carina GT', 'AT210', 'Carina 1.6 GT', 1996, 2001),
+        ]:
+            for yr in range(first, last + 1):
+                for term in (name, chassis, grade):
+                    q = f'{yr} Toyota {term}'
+                    year, cars = resolve_ymm(self.graph, q, market='JP')
+                    self.assertEqual(year, yr, q)
+                    self.assertEqual([c['id'] for c in cars], [vid], q)
+                    self.assertEqual(cars[0]['markets'], ['JP'])
+                    self.assertEqual(cars[0]['generations'][0]['code'], chassis)
+                    self.assertTrue({'naturally_aspirated', 'fwd'} <= set(cars[0]['traits']))
+                    self.assertEqual(resolve_ymm(self.graph, q, market='US')[1], [], q)
+            for yr in (first - 1, last + 1):
+                self.assertEqual(resolve_ymm(self.graph, f'{yr} {chassis}', market='JP')[1], [])
+        for q in ('1990 Carina GT', '2000 Carina G Limited', '1995 Carina',
+                  '1998 Carina AT171', '1990 Carina AT210', '1989 AT171 4A-FE',
+                  '1990 Carina SE', '1996 AT210 16V'):
+            self.assertEqual(resolve_ymm(self.graph, q, market='JP')[1], [], q)
+
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')
