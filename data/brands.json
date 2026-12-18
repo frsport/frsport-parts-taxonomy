@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 1960,
+  "brand_count": 1962,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -24422,6 +24422,30 @@
       "synonyms": [],
       "sub_brands": [],
       "notes": "US vehicle make. Mopar has a separate parts brand record."
+    },
+    {
+      "id": "FRS-B-1961",
+      "name": "MG",
+      "official_name": "MG",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "M.G."
+      ],
+      "sub_brands": [],
+      "notes": "British car make. The initials come from Morris Garages."
+    },
+    {
+      "id": "FRS-B-1962",
+      "name": "Triumph",
+      "official_name": "Triumph Motor Company",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "British car make. Use the full model name to distinguish cars from motorcycles."
     }
   ]
 }

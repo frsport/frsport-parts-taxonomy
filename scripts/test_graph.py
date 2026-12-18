@@ -188,6 +188,61 @@ class UnifiedGraphTest(unittest.TestCase):
             self.assertTrue(required.issubset(traits), query)
             self.assertTrue(forbidden.isdisjoint(traits), query)
 
+    def test_classic_models_by_year_and_market(self):
+        for i, (make, name, market, start, end) in enumerate([
+            ('Jeep', 'CJ-2A', 'US', 1945, 1949),
+            ('Jeep', 'CJ-3A', 'US', 1949, 1953),
+            ('Jeep', 'CJ-3B', 'US', 1953, 1968),
+            ('MG', 'MGA Twin Cam', 'UK', 1958, 1960),
+            ('Jaguar', 'Mark 2', 'UK', 1959, 1967),
+            ('Jaguar', 'Mark X', 'UK', 1961, 1966),
+            ('Triumph', 'GT6', 'UK', 1966, 1973),
+            ('Fiat', '124 Sport Spider', 'EU', 1966, 1974),
+            ('BMW', '3.0 S', 'EU', 1971, 1977),
+            ('BMW', '3.0 Si', 'EU', 1971, 1977),
+            ('BMW', '3.0 CS', 'EU', 1971, 1975),
+            ('BMW', '3.0 CSi', 'EU', 1971, 1975),
+            ('Lotus', 'Elite', 'UK', 1974, 1982),
+            ('Ford', 'Fiesta Mk1', 'EU', 1976, 1983),
+        ], start=430):
+            vid = f'FRS-V-{i:04d}'
+            for yr in range(start, end + 1):
+                q = f'{yr} {make} {name}'
+                year, hits = resolve_ymm(self.graph, q, market=market)
+                self.assertEqual(year, yr, q)
+                self.assertEqual([v['id'] for v in hits], [vid], q)
+            for yr in [start - 1, end + 1]:
+                q = f'{yr} {make} {name}'
+                self.assertEqual(resolve_ymm(self.graph, q, market=market)[1], [], q)
+            outside = 'JP' if market == 'US' else 'US'
+            self.assertEqual(resolve_ymm(self.graph, f'{start} {make} {name}', market=outside)[1], [], name)
+
+    def test_classic_series_and_similar_names(self):
+        for q, name, traits in [
+            ('1949 Willys CJ2A', 'CJ-2A', {'4wd', 'light_truck'}),
+            ('1949 Jeep CJ3A', 'CJ-3A', {'4wd', 'light_truck'}),
+            ('1953 Jeep CJ3B', 'CJ-3B', {'4wd', 'light_truck'}),
+            ('1958 MGA DOHC', 'MGA Twin Cam', {'rear_disc'}),
+            ('1959 Jaguar Mk II', 'Mark 2', {'rear_disc'}),
+            ('1961 Jaguar Mk X', 'Mark X', {'rear_disc'}),
+            ('1968 Triumph GT 6', 'GT6', {'manual'}),
+            ('1967 Fiat 124 Spider', '124 Sport Spider', {'rear_disc'}),
+            ('1977 BMW 3.0S', '3.0 S', {'rwd'}),
+            ('1977 BMW 3.0Si', '3.0 Si', {'rwd'}),
+            ('1975 BMW E9 3.0CS', '3.0 CS', {'rwd'}),
+            ('1975 BMW E9 3.0CSi', '3.0 CSi', {'rwd'}),
+            ('1981 Lotus Type 83', 'Elite', {'rwd'}),
+            ('1977 Ford Fiesta', 'Fiesta Mk1', {'fwd'}),
+        ]:
+            year, hits = resolve_ymm(self.graph, q)
+            self.assertEqual([v['name'] for v in hits], [name], q)
+            self.assertTrue(traits.issubset(evaluate_parts(self.graph, hits[0], year)[2]), q)
+        for query in ['1978 Lotus Type 83', '1981 Lotus Type 75', '1966 GT6 Mk2',
+                      '1969 Triumph GT6 Mk3', '1972 GT6 Mk1', '1975 BMW E3 3.0CSi',
+                      '1977 BMW E9 3.0Si', '1958 MG MGA Twin Cam Turbo']:
+            self.assertEqual(resolve_ymm(self.graph, query)[1], [], query)
+        self.assertEqual(resolve_ymm(self.graph, '2005 Mark X', market='JP')[1][0]['make']['name'], 'Toyota')
+
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')
