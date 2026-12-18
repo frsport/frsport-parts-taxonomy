@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 414,
+  "vehicle_count": 421,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -25834,6 +25834,345 @@
         "EU",
         "UK"
       ]
+    },
+    {
+      "id": "FRS-V-0415",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "PT Cruiser",
+      "synonyms": [
+        "PTCruiser",
+        "PT Cruiser 150 hp"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "PT Cruiser manual",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009
+          ],
+          "aliases": [
+            "PT Cruiser 5 speed"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "PT Cruiser Convertible",
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008
+          ],
+          "aliases": [
+            "PT Convertible",
+            "PT Cruiser Convertible manual"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "PT Cruiser Classic",
+          "years": [
+            2010
+          ],
+          "aliases": []
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "Naturally aspirated 2.4L engine. Check the body and transmission. Select PT Cruiser Turbo for 180 hp or GT for high output."
+    },
+    {
+      "id": "FRS-V-0416",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "PT Cruiser GT",
+      "synonyms": [
+        "PT GT",
+        "GT Cruiser",
+        "PT Cruiser GT Turbo",
+        "PTCruiser GT"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "PT Cruiser GT Convertible",
+          "years": [
+            2005,
+            2006,
+            2007
+          ],
+          "aliases": [
+            "PT GT Convertible"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "The GT has a high-output 2.4L turbo engine. Check the body and transmission."
+    },
+    {
+      "id": "FRS-V-0417",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Stealth",
+      "synonyms": [
+        "Stealth R/T",
+        "Stealth RT"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "Stealth ES",
+          "years": [
+            1991,
+            1992,
+            1993
+          ],
+          "aliases": []
+        },
+        {
+          "code": "Stealth R/T Luxury",
+          "years": [
+            1994
+          ],
+          "aliases": [
+            "Stealth RT Luxury"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "Front-wheel drive. Check the 3.0L V6 cylinder heads and trim. Select Stealth R/T Turbo for the all-wheel-drive model."
+    },
+    {
+      "id": "FRS-V-0418",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Stealth R/T Turbo",
+      "synonyms": [
+        "Stealth Turbo",
+        "Stealth RT Turbo",
+        "Stealth Twin Turbo",
+        "Stealth TT",
+        "Stealth R/T Turbo AWD"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "manual"
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "The twin-turbo V6 drives all four wheels. The manual transmission changed from five to six speeds for 1994."
+    },
+    {
+      "id": "FRS-V-0419",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Solara",
+      "synonyms": [
+        "Camry Solara",
+        "Solara Coupe",
+        "Camry Solara Coupe"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Camry Solara coupe. Check the engine and transmission. Select Solara Convertible for the open body."
+    },
+    {
+      "id": "FRS-V-0420",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "PT Cruiser Turbo",
+      "synonyms": [
+        "PT Cruiser 180 hp",
+        "PT Cruiser Turbo 180",
+        "PT Cruiser 180hp",
+        "PTCruiser Turbo"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "PT Cruiser Turbo Convertible",
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008
+          ],
+          "aliases": [
+            "PT Cruiser Convertible 180 hp"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "The 180 hp turbo engine uses a four-speed automatic only. Check the engine option. The GT uses a different turbo setup."
+    },
+    {
+      "id": "FRS-V-0421",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Solara Convertible",
+      "synonyms": [
+        "Camry Solara Convertible",
+        "Solara Cabriolet"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "The convertible uses a V6 and an automatic transmission. Check the model year and engine displacement."
     }
   ]
 }

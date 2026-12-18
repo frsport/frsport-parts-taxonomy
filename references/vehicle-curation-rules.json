@@ -24757,6 +24757,16 @@
       ],
       "sub_brands": [],
       "notes": "City car make, formerly part of Mercedes-Benz."
+    },
+    {
+      "name": "Chrysler",
+      "official_name": "Chrysler (Stellantis)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "US vehicle make. Mopar has a separate parts brand record."
     }
   ],
   "vehicles": [
@@ -47751,6 +47761,555 @@
         "EU",
         "UK"
       ]
+    },
+    {
+      "make": "Chrysler",
+      "name": "PT Cruiser",
+      "synonyms": [
+        "PTCruiser",
+        "PT Cruiser 150 hp"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2001,
+          2010
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "PT Cruiser manual",
+          "year_ranges": [
+            [
+              2001,
+              2009
+            ]
+          ],
+          "aliases": [
+            "PT Cruiser 5 speed"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "PT Cruiser Convertible",
+          "year_ranges": [
+            [
+              2005,
+              2008
+            ]
+          ],
+          "aliases": [
+            "PT Convertible",
+            "PT Cruiser Convertible manual"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "PT Cruiser Classic",
+          "year_ranges": [
+            [
+              2010,
+              2010
+            ]
+          ],
+          "aliases": []
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2001,
+            2001
+          ],
+          "trims": [
+            "Base",
+            "Limited"
+          ]
+        },
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2002,
+            2007
+          ],
+          "trims": [
+            "Base",
+            "Touring",
+            "Limited"
+          ]
+        },
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2008,
+            2008
+          ],
+          "trims": [
+            "LX",
+            "Touring",
+            "Convertible"
+          ]
+        },
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2009,
+            2009
+          ],
+          "trims": [
+            "LX",
+            "Touring"
+          ]
+        },
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2010,
+            2010
+          ],
+          "trims": [
+            "Classic"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "Naturally aspirated 2.4L engine. Check the body and transmission. Select PT Cruiser Turbo for 180 hp or GT for high output."
+    },
+    {
+      "make": "Chrysler",
+      "name": "PT Cruiser GT",
+      "synonyms": [
+        "PT GT",
+        "GT Cruiser",
+        "PT Cruiser GT Turbo",
+        "PTCruiser GT"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2003,
+          2007
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "manual",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "PT Cruiser GT Convertible",
+          "year_ranges": [
+            [
+              2005,
+              2007
+            ]
+          ],
+          "aliases": [
+            "PT GT Convertible"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2003,
+            2007
+          ],
+          "trims": [
+            "GT"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "The GT has a high-output 2.4L turbo engine. Check the body and transmission."
+    },
+    {
+      "make": "Dodge",
+      "name": "Stealth",
+      "synonyms": [
+        "Stealth R/T",
+        "Stealth RT"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1991,
+          1996
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "Stealth ES",
+          "year_ranges": [
+            [
+              1991,
+              1993
+            ]
+          ],
+          "aliases": []
+        },
+        {
+          "code": "Stealth R/T Luxury",
+          "year_ranges": [
+            [
+              1994,
+              1994
+            ]
+          ],
+          "aliases": [
+            "Stealth RT Luxury"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Dodge",
+          "model": "Stealth",
+          "years": [
+            1991,
+            1993
+          ],
+          "trims": [
+            "Base",
+            "ES",
+            "R/T"
+          ]
+        },
+        {
+          "make": "Dodge",
+          "model": "Stealth",
+          "years": [
+            1994,
+            1994
+          ],
+          "trims": [
+            "Base",
+            "R/T",
+            "R/T Luxury"
+          ]
+        },
+        {
+          "make": "Dodge",
+          "model": "Stealth",
+          "years": [
+            1995,
+            1996
+          ],
+          "trims": [
+            "Base",
+            "R/T"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "Front-wheel drive. Check the 3.0L V6 cylinder heads and trim. Select Stealth R/T Turbo for the all-wheel-drive model."
+    },
+    {
+      "make": "Dodge",
+      "name": "Stealth R/T Turbo",
+      "synonyms": [
+        "Stealth Turbo",
+        "Stealth RT Turbo",
+        "Stealth Twin Turbo",
+        "Stealth TT",
+        "Stealth R/T Turbo AWD"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1991,
+          1996
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "awd",
+        "manual"
+      ],
+      "nhtsa": [
+        {
+          "make": "Dodge",
+          "model": "Stealth",
+          "years": [
+            1991,
+            1996
+          ],
+          "trims": [
+            "R/T Turbo"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "The twin-turbo V6 drives all four wheels. The manual transmission changed from five to six speeds for 1994."
+    },
+    {
+      "make": "Toyota",
+      "name": "Solara",
+      "synonyms": [
+        "Camry Solara",
+        "Solara Coupe",
+        "Camry Solara Coupe"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1999,
+          2008
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "automatic"
+      ],
+      "nhtsa": [
+        {
+          "make": "Toyota",
+          "model": "Camry Solara",
+          "years": [
+            1999,
+            2003
+          ],
+          "trims": [
+            "SE",
+            "SLE"
+          ]
+        },
+        {
+          "make": "Toyota",
+          "model": "Camry Solara",
+          "years": [
+            2004,
+            2006
+          ],
+          "trims": [
+            "SE",
+            "SE Sport",
+            "SLE"
+          ]
+        },
+        {
+          "make": "Toyota",
+          "model": "Camry Solara",
+          "years": [
+            2007,
+            2008
+          ],
+          "trims": [
+            "SE",
+            "Sport",
+            "SLE"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "nrcan": [
+        {
+          "make": "Toyota",
+          "models": [
+            "Camry Solara"
+          ],
+          "years": [
+            1999,
+            2008
+          ]
+        }
+      ],
+      "notes": "Camry Solara coupe. Check the engine and transmission. Select Solara Convertible for the open body."
+    },
+    {
+      "make": "Chrysler",
+      "name": "PT Cruiser Turbo",
+      "synonyms": [
+        "PT Cruiser 180 hp",
+        "PT Cruiser Turbo 180",
+        "PT Cruiser 180hp",
+        "PTCruiser Turbo"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2004,
+          2009
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "PT Cruiser Turbo Convertible",
+          "year_ranges": [
+            [
+              2005,
+              2008
+            ]
+          ],
+          "aliases": [
+            "PT Cruiser Convertible 180 hp"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2004,
+            2007
+          ],
+          "trims": [
+            "Touring",
+            "Limited"
+          ]
+        },
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2008,
+            2008
+          ],
+          "trims": [
+            "Touring",
+            "Limited",
+            "Convertible"
+          ]
+        },
+        {
+          "make": "Chrysler",
+          "model": "PT Cruiser",
+          "years": [
+            2009,
+            2009
+          ],
+          "trims": [
+            "Touring",
+            "Limited"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "The 180 hp turbo engine uses a four-speed automatic only. Check the engine option. The GT uses a different turbo setup."
+    },
+    {
+      "make": "Toyota",
+      "name": "Solara Convertible",
+      "synonyms": [
+        "Camry Solara Convertible",
+        "Solara Cabriolet"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2000,
+          2008
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "automatic"
+      ],
+      "nhtsa": [
+        {
+          "make": "Toyota",
+          "model": "Camry Solara",
+          "years": [
+            2000,
+            2006
+          ],
+          "trims": [
+            "SE",
+            "SLE"
+          ]
+        },
+        {
+          "make": "Toyota",
+          "model": "Camry Solara",
+          "years": [
+            2007,
+            2008
+          ],
+          "trims": [
+            "SE",
+            "Sport",
+            "SLE"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "nrcan": [
+        {
+          "make": "Toyota",
+          "models": [
+            "Camry Solara Convertible"
+          ],
+          "years": [
+            2000,
+            2008
+          ]
+        }
+      ],
+      "notes": "The convertible uses a V6 and an automatic transmission. Check the model year and engine displacement."
     }
   ]
 }

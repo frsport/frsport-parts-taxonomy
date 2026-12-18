@@ -33,6 +33,70 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertEqual(year, 1999)
         self.assertEqual(hits[0]['id'], 'FRS-V-0008')
 
+    def test_stealth_drivetrains_and_trim_dates(self):
+        _, fwd = resolve_ymm(self.graph, '1994 Dodge Stealth RT Luxury', market='US')
+        _, turbo = resolve_ymm(self.graph, '95 Stealth R/T Turbo AWD', market='US')
+        self.assertEqual([v['name'] for v in fwd], ['Stealth'])
+        self.assertEqual([v['name'] for v in turbo], ['Stealth R/T Turbo'])
+        self.assertIn(1994, fwd[0]['years'])
+        for row, required, forbidden in [
+            (fwd[0], {'fwd', 'naturally_aspirated'}, {'awd', 'turbocharged'}),
+            (turbo[0], {'awd', 'turbocharged', 'manual'}, {'fwd', 'naturally_aspirated', 'automatic'}),
+        ]:
+            full = self.graph['vehicles_by_id'][row['id']]
+            self.assertEqual(full['years'], list(range(1991, 1997)))
+            self.assertTrue(required.issubset(row['traits']))
+            self.assertTrue(forbidden.isdisjoint(row['traits']))
+        for query in ('1993 Stealth RT Luxury', '1995 Stealth RT Luxury', '1994 Stealth ES',
+                      '1990 Stealth', '1997 Stealth'):
+            self.assertEqual(resolve_ymm(self.graph, query, market='US')[1], [], query)
+
+    def test_pt_cruiser_engines_and_body_dates(self):
+        self.assertEqual(resolve_brand(self.graph, 'Chrysler')[0]['name'], 'Chrysler')
+        self.assertEqual(resolve_brand(self.graph, 'Mopar')[0]['name'], 'Mopar')
+        _, rows = resolve_ymm(self.graph, '2004 Chrysler PT Cruiser', market='US')
+        models = {v['name']: self.graph['vehicles_by_id'][v['id']] for v in rows}
+        self.assertEqual(set(models), {'PT Cruiser', 'PT Cruiser GT', 'PT Cruiser Turbo'})
+        ordinary, gt, turbo = (models[k] for k in ('PT Cruiser', 'PT Cruiser GT', 'PT Cruiser Turbo'))
+        self.assertEqual(gt['years'], list(range(2003, 2008)))
+        self.assertEqual(turbo['years'], list(range(2004, 2010)))
+        for model in (gt, turbo):
+            self.assertIn('turbocharged', model['traits'])
+            self.assertNotIn('naturally_aspirated', model['traits'])
+        self.assertIn('manual', gt['traits'])
+        self.assertNotIn('manual', turbo['traits'])
+        self.assertIn('automatic', turbo['traits'])
+        for year in range(2001, 2011):
+            traits = evaluate_parts(self.graph, ordinary, year)[2]
+            self.assertNotIn('turbocharged', traits)
+            self.assertEqual('manual' in traits, year < 2010, year)
+        for query in ('2002 PT Cruiser GT', '2008 PT Cruiser GT', '2010 PT Cruiser Turbo',
+                      '2004 PT Cruiser Convertible', '2009 PT Cruiser Convertible',
+                      '2004 PT Cruiser 180 hp manual', '2010 PT Cruiser manual'):
+            self.assertEqual(resolve_ymm(self.graph, query, market='US')[1], [], query)
+        for query, model in [('05 PT GT Convertible', gt), ('2008 PT Cruiser Convertible 180 hp', turbo),
+                             ('2010 PT Cruiser Classic', ordinary)]:
+            _, hits = resolve_ymm(self.graph, query, market='US')
+            self.assertEqual([v['id'] for v in hits], [model['id']])
+
+    def test_solara_name_and_regional_boundaries(self):
+        for market in ('US', 'CA'):
+            for query in ('1999 Toyota Solara', '2008 Toyota Camry Solara'):
+                _, rows = resolve_ymm(self.graph, query, market=market)
+                self.assertEqual(rows[0]['name'], 'Solara')
+                coupe = self.graph['vehicles_by_id'][rows[0]['id']]
+                self.assertEqual(coupe['years'], list(range(1999, 2009)))
+                self.assertIn('fwd', coupe['traits'])
+            for year in range(2000, 2009):
+                _, rows = resolve_ymm(self.graph, f'{year} Toyota Camry Solara Convertible', market=market)
+                self.assertEqual([v['name'] for v in rows], ['Solara Convertible'])
+                self.assertIn('automatic', rows[0]['traits'])
+                self.assertNotIn('manual', rows[0]['traits'])
+            for query in ('1998 Solara', '1999 Solara Convertible', '2009 Solara'):
+                self.assertEqual(resolve_ymm(self.graph, query, market=market)[1], [])
+        for query in ('1996 Stealth', '2008 Solara', '2001 PT Cruiser'):
+            self.assertEqual(resolve_ymm(self.graph, query, market='JP')[1], [])
+
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')
