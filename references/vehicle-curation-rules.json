@@ -24767,6 +24767,28 @@
       "synonyms": [],
       "sub_brands": [],
       "notes": "US vehicle make. Mopar has a separate parts brand record."
+    },
+    {
+      "name": "MG",
+      "official_name": "MG",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "M.G."
+      ],
+      "sub_brands": [],
+      "notes": "British car make. The initials come from Morris Garages."
+    },
+    {
+      "name": "Triumph",
+      "official_name": "Triumph Motor Company",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "British car make. Use the full model name to distinguish cars from motorcycles."
     }
   ],
   "vehicles": [
@@ -49137,6 +49159,442 @@
         }
       ],
       "notes": "The 2000 and 2001 cars use front-wheel drive. The 2012 return brought rear-wheel drive and an all-wheel-drive 3.7L option."
+    },
+    {
+      "make": "Jeep",
+      "name": "CJ-2A",
+      "synonyms": [
+        "CJ2A",
+        "CJ 2A",
+        "Willys CJ2A",
+        "Willys CJ-2A"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1945,
+          1949
+        ]
+      ],
+      "markets": [
+        "US"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "4wd",
+        "manual"
+      ],
+      "notes": "Early civilian Jeep with a split windshield. Check the series on 1949 vehicles."
+    },
+    {
+      "make": "Jeep",
+      "name": "CJ-3A",
+      "synonyms": [
+        "CJ3A",
+        "CJ 3A",
+        "Willys CJ3A",
+        "Willys CJ-3A"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1949,
+          1953
+        ]
+      ],
+      "markets": [
+        "US"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "4wd",
+        "manual"
+      ],
+      "notes": "A one-piece windshield helps identify the CJ-3A. Check the series on 1949 and 1953 vehicles."
+    },
+    {
+      "make": "Jeep",
+      "name": "CJ-3B",
+      "synonyms": [
+        "CJ3B",
+        "CJ 3B",
+        "Willys CJ3B",
+        "Willys CJ-3B"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1953,
+          1968
+        ]
+      ],
+      "markets": [
+        "US"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "4wd",
+        "manual"
+      ],
+      "notes": "The tall hood clears the Hurricane engine. US production continued through 1968. After 1964, check for commercial, military or export use."
+    },
+    {
+      "make": "MG",
+      "name": "MGA Twin Cam",
+      "synonyms": [
+        "MGA Twin-Cam",
+        "MGA Twincam",
+        "MGA DOHC"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1958,
+          1960
+        ]
+      ],
+      "markets": [
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd",
+        "rear_disc"
+      ],
+      "notes": "The 1,588 cc Twin Cam has disc brakes at both ends. The standard pushrod MGA is a separate version."
+    },
+    {
+      "make": "Jaguar",
+      "name": "Mark 2",
+      "synonyms": [
+        "Mk 2",
+        "Mk2",
+        "Mark II",
+        "Mk II",
+        "MkII"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1959,
+          1967
+        ]
+      ],
+      "markets": [
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd",
+        "rear_disc"
+      ],
+      "notes": "The saloon came with 2.4, 3.4 and 3.8 litre engines. Confirm the engine and the build date."
+    },
+    {
+      "make": "Jaguar",
+      "name": "Mark X",
+      "synonyms": [
+        "Mk X",
+        "MkX",
+        "Mk 10",
+        "Mark 10"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1961,
+          1966
+        ]
+      ],
+      "markets": [
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd",
+        "rear_disc"
+      ],
+      "notes": "The original 3.8 litre saloon preceded the 4.2. Check the engine on 1964 cars. The 420G followed in 1966."
+    },
+    {
+      "make": "Triumph",
+      "name": "GT6",
+      "synonyms": [
+        "GT 6",
+        "GT-6"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1966,
+          1973
+        ]
+      ],
+      "markets": [
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd",
+        "manual"
+      ],
+      "generations": [
+        {
+          "code": "Mark I",
+          "year_ranges": [
+            [
+              1966,
+              1968
+            ]
+          ],
+          "aliases": [
+            "GT6 Mk I",
+            "GT6 Mk1",
+            "GT6 Mark 1"
+          ]
+        },
+        {
+          "code": "Mark II",
+          "year_ranges": [
+            [
+              1968,
+              1970
+            ]
+          ],
+          "aliases": [
+            "GT6 Mk II",
+            "GT6 Mk2",
+            "GT6 Mark 2"
+          ]
+        },
+        {
+          "code": "Mark III",
+          "year_ranges": [
+            [
+              1970,
+              1973
+            ]
+          ],
+          "aliases": [
+            "GT6 Mk III",
+            "GT6 Mk3",
+            "GT6 Mark 3"
+          ]
+        }
+      ],
+      "notes": "Six-cylinder fastback. Check the series in 1968 and 1970."
+    },
+    {
+      "make": "Fiat",
+      "name": "124 Sport Spider",
+      "synonyms": [
+        "124 Spider",
+        "Spider 124"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1966,
+          1974
+        ]
+      ],
+      "markets": [
+        "EU"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd",
+        "rear_disc"
+      ],
+      "notes": "Original European roadster from its Turin debut through the switch to export production. Later export and modern versions have separate histories."
+    },
+    {
+      "make": "BMW",
+      "name": "3.0 S",
+      "synonyms": [
+        "3.0S",
+        "E3 3.0 S",
+        "E3 3.0S"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1971,
+          1977
+        ]
+      ],
+      "markets": [
+        "EU"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd"
+      ],
+      "notes": "E3 sedan with carburetors. Check the badge against the injected 3.0 Si."
+    },
+    {
+      "make": "BMW",
+      "name": "3.0 Si",
+      "synonyms": [
+        "3.0Si",
+        "E3 3.0 Si",
+        "E3 3.0Si"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1971,
+          1977
+        ]
+      ],
+      "markets": [
+        "EU"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd"
+      ],
+      "notes": "E3 sedan with fuel injection. The E9 coupe has a different body."
+    },
+    {
+      "make": "BMW",
+      "name": "3.0 CS",
+      "synonyms": [
+        "3.0CS",
+        "E9 3.0 CS",
+        "E9 3.0CS"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1971,
+          1975
+        ]
+      ],
+      "markets": [
+        "EU"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd"
+      ],
+      "notes": "E9 coupe with carburetors. The injected coupe carries the CSi badge."
+    },
+    {
+      "make": "BMW",
+      "name": "3.0 CSi",
+      "synonyms": [
+        "3.0CSi",
+        "E9 3.0 CSi",
+        "E9 3.0CSi"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1971,
+          1975
+        ]
+      ],
+      "markets": [
+        "EU"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd"
+      ],
+      "notes": "E9 coupe with fuel injection. Check the body and badge before selecting a part."
+    },
+    {
+      "make": "Lotus",
+      "name": "Elite",
+      "synonyms": [
+        "Elite shooting brake"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1974,
+          1982
+        ]
+      ],
+      "markets": [
+        "UK"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "rwd"
+      ],
+      "generations": [
+        {
+          "code": "Type 75",
+          "year_ranges": [
+            [
+              1974,
+              1979
+            ]
+          ],
+          "aliases": [
+            "Elite 75",
+            "Elite Type 75"
+          ]
+        },
+        {
+          "code": "Type 83",
+          "year_ranges": [
+            [
+              1980,
+              1982
+            ]
+          ],
+          "aliases": [
+            "Elite 83",
+            "Elite Type 83",
+            "Elite 2.2",
+            "Elite S2.2"
+          ]
+        }
+      ],
+      "notes": "Four-seat Elite. The Type 75 has a 2.0 litre engine. The Type 83 uses the 2.2."
+    },
+    {
+      "make": "Ford",
+      "name": "Fiesta Mk1",
+      "synonyms": [
+        "Fiesta Mk I",
+        "Fiesta I",
+        "Fiesta Mark 1",
+        "Fiesta first generation"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1976,
+          1983
+        ]
+      ],
+      "markets": [
+        "EU"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "fwd",
+        "manual"
+      ],
+      "notes": "First European Fiesta. Check the generation for 1983 cars. North American model years differ."
     }
   ]
 }
