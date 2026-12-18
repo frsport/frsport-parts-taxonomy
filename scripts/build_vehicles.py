@@ -24,7 +24,7 @@ VEHICLE_JS = r"""(() => {
   let vehicles = [];
   const byId = new Map();
 
-  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const norm = s => String(s || '').toLowerCase().replace(/ü/g, 'u').replace(/[^a-z0-9]+/g, ' ').trim();
   const expandYear = tok => {
     if (/^(19|20)\d{2}$/.test(tok)) return Number(tok);
     if (/^\d{2}$/.test(tok)) {
@@ -203,6 +203,16 @@ VEHICLE_JS = r"""(() => {
       for (const g of v.generations || []) {
         if (year !== null && !g.years.includes(year)) continue;
         const names = [norm(g.code), ...g.aliases.map(norm)];
+        if (g.grade_aliases) {
+          const chassis = new Set(names.slice(1).join(' ').split(' '));
+          const requested = new Set(extra.filter(t => !chassis.has(t)));
+          const grades = g.grade_aliases.map(norm);
+          if (requested.size && !grades.some(label => {
+            const words = new Set(label.split(' '));
+            return words.size === requested.size && [...requested].every(t => words.has(t));
+          })) continue;
+          names.push(...grades);
+        }
         const words = new Set(names.join(' ').split(' '));
         if (!extra.every(t => words.has(t))) continue;
         matched.push(g);

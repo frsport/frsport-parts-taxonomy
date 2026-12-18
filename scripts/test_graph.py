@@ -282,6 +282,73 @@ class UnifiedGraphTest(unittest.TestCase):
                 _check_vehicles({evo['id']: v}, self.graph['brands_by_id'], {}, {'car'}, errors)
                 self.assertEqual(bool(errors), scope != ['JP'], errors)
 
+    def test_skyline_gt_r_year_and_grade(self):
+        skyline = 'FRS-V-0026'
+        cases = {
+            '1990 Nissan Skyline GT-R Nismo': 'BNR32 (Nismo)',
+            '93 R32 Vspec': 'BNR32 (V-Spec)',
+            '94 BNR32 V-Spec II': 'BNR32 (V-Spec II)',
+            '96 R33 LM Limited': 'BCNR33 (LM Limited)',
+            '1996 BCNR33 Vspec LM Limited': 'BCNR33 (V-Spec LM Limited)',
+            '1998 R33 Autech 40th Anniversary': 'BCNR33 (Autech 40th Anniversary)',
+            '1999 BNR34 V-Spec N1': 'BNR34 (V-Spec N1)',
+            '00 R34 Vspec N1': 'BNR34 (V-Spec N1)',
+            '2000 V-Spec II N1 Nissan Skyline': 'BNR34 (V-Spec II N1)',
+            '2001 VspecII N1 R34': 'BNR34 (V-Spec II N1)',
+            '2001 BNR34 M-Spec': 'BNR34 (M-Spec)',
+            '2002 M-Spec Nür': 'BNR34 (M-Spec Nür)',
+            '2002 R34 Vspec II Nur': 'BNR34 (V-Spec II Nür)',
+        }
+        for query, code in cases.items():
+            with self.subTest(query=query):
+                _, hits = resolve_ymm(self.graph, query, market='JP')
+                self.assertEqual(hits[0]['id'], skyline)
+                self.assertEqual([g['code'] for g in hits[0]['generations']], [code])
+        for query in ('1995 R32 GT-R', '1993 R33 GT-R', '1998 R34 GT-R',
+                      '1991 R32 Nismo', '1995 LM Limited', '1997 R33 Autech',
+                      '1999 V-Spec II N1', '2001 V-Spec N1', '2001 M-Spec Nur',
+                      '2002 R34 M-Spec II', '1996 BNR32 GT-R LM Limited'):
+            with self.subTest(query=query):
+                _, hits = resolve_ymm(self.graph, query)
+                self.assertNotIn(skyline, [v['id'] for v in hits])
+        _, hits = resolve_ymm(self.graph, '2000 R34 N1', market='JP')
+        self.assertEqual([g['code'] for g in hits[0]['generations']],
+                         ['BNR34 (V-Spec N1)', 'BNR34 (V-Spec II N1)'])
+        _, hits = resolve_ymm(self.graph, 'R34 V-Spec N1', market='UK')
+        self.assertNotIn(skyline, [v['id'] for v in hits])
+        _, hits = resolve_ymm(self.graph, 'R34 V-Spec', market='UK')
+        self.assertEqual(hits[0]['years'], [1999, 2000])
+        _, hits = resolve_ymm(self.graph, 'R33 GT-R')
+        self.assertEqual(hits[0]['years'], list(range(1995, 1999)))
+
+    def test_japan_only_r35_years(self):
+        r35 = 'FRS-V-0027'
+        for y in (2007, 2008, 2025):
+            _, hits = resolve_ymm(self.graph, f'{y} R35 GT-R')
+            self.assertEqual(hits[0]['id'], r35)
+            self.assertEqual(hits[0]['markets'], ['JP'])
+            for market in ('US', 'CA', 'UK', 'EU'):
+                _, hits = resolve_ymm(self.graph, f'{y} Nissan GT-R', market=market)
+                self.assertNotIn(r35, [v['id'] for v in hits])
+        _, hits = resolve_ymm(self.graph, 'R35', market='JP')
+        self.assertEqual(hits[0]['id'], r35)
+        self.assertEqual(hits[0]['years'], list(range(2007, 2026)))
+        for market in ('US', 'CA', 'UK', 'EU'):
+            _, hits = resolve_ymm(self.graph, 'R35', market=market)
+            self.assertEqual(hits[0]['id'], r35)
+            self.assertFalse({2007, 2008, 2025}.intersection(hits[0]['years']))
+
+    def test_grade_alias_validation(self):
+        from validate_graph import _check_vehicles
+
+        v = self.graph['vehicles_by_id']['FRS-V-0026']
+        for terms in ([], 'Autech', [' '], ['N1', 'N1'], ['Autech']):
+            with self.subTest(terms=terms):
+                row = dict(v, generations=[dict(v['generations'][0], grade_aliases=terms)])
+                errors = []
+                _check_vehicles({v['id']: row}, self.graph['brands_by_id'], {}, {'car'}, errors)
+                self.assertEqual(bool(errors), terms != ['Autech'], errors)
+
     def test_full_japan_mlit_catalog_coverage(self):
         import json
         from pathlib import Path
