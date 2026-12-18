@@ -163,6 +163,17 @@ def vehicle_for_market(vehicle, market):
     return dict(vehicle, years=years, generations=visible) if years else None
 
 
+def model_make_synonyms(make, vehicle):
+    """Keep a make alias in the generation that uses it as a full model name."""
+    synonyms = make.get('synonyms', [])
+    if not synonyms:
+        return []
+    aliases = {_norm(s) for g in vehicle.get('generations', []) for s in g['aliases']}
+    models = {_norm(n) for n in [vehicle['name'], *vehicle['synonyms']]}
+    # Eunos is a Mazda synonym. Eunos Roadster belongs to the first generation.
+    return [s for s in synonyms if not any(f'{_norm(s)} {model}' in aliases for model in models)]
+
+
 def resolve_ymm(graph, query, market=None):
     tokens = _norm(query).split()
     year = None
@@ -188,7 +199,8 @@ def resolve_ymm(graph, query, market=None):
         if year is not None and year not in v['years']:
             continue
         make = graph['brands_by_id'][v['make']['id']]
-        make_terms = [_norm(make['name']), _norm(make['official_name']), *(_norm(s) for s in make['synonyms'])]
+        make_terms = [_norm(make['name']), _norm(make['official_name']),
+                      *(_norm(s) for s in model_make_synonyms(make, vehicle))]
         model_name = _norm(v['name'])
         model_syns = [_norm(s) for s in v['synonyms']]
         # All words beyond make and model must agree on one generation.

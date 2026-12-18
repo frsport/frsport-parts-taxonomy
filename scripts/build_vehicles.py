@@ -5,7 +5,7 @@ from html import escape
 import json
 from pathlib import Path
 
-from query_graph import evaluate_parts, vehicle_for_market
+from query_graph import evaluate_parts, model_make_synonyms, vehicle_for_market
 from site_content import layout
 
 
@@ -331,7 +331,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
             'id': v['id'],
             'make': v['make']['name'],
             'make_id': v['make']['id'],
-            'make_synonyms': [mk.get('official_name', ''), *(mk.get('synonyms') or [])],
+            'make_synonyms': [mk.get('official_name', ''), *model_make_synonyms(mk, v)],
             'name': v['name'],
             'synonyms': v['synonyms'],
             'vehicle_type': v['vehicle_type'],
