@@ -48310,6 +48310,833 @@
         }
       ],
       "notes": "The convertible uses a V6 and an automatic transmission. Check the model year and engine displacement."
+    },
+    {
+      "make": "Honda",
+      "name": "Domani",
+      "synonyms": [
+        "Domani sedan"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1992,
+          2000
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "MA4",
+          "year_ranges": [
+            [
+              1992,
+              1997
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "MA5",
+          "year_ranges": [
+            [
+              1992,
+              1997
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "MA6",
+          "year_ranges": [
+            [
+              1992,
+              1997
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "MA7",
+          "year_ranges": [
+            [
+              1994,
+              1997
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "MB3",
+          "year_ranges": [
+            [
+              1997,
+              2000
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "MB4",
+          "year_ranges": [
+            [
+              1997,
+              2000
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "MB5",
+          "year_ranges": [
+            [
+              1997,
+              2000
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "MB4 16X",
+          "year_ranges": [
+            [
+              1997,
+              2000
+            ]
+          ],
+          "aliases": [
+            "Domani 16X"
+          ],
+          "traits": [
+            "fwd",
+            "cvt"
+          ]
+        }
+      ],
+      "notes": "Japanese sedan. Check the chassis code for the January 1997 change. The 16X uses a continuously variable transmission."
+    },
+    {
+      "make": "Honda",
+      "name": "Orthia",
+      "synonyms": [
+        "Orthia wagon"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1996,
+          2002
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "EL1",
+          "year_ranges": [
+            [
+              1996,
+              1999
+            ]
+          ],
+          "aliases": [
+            "Orthia 1.8",
+            "Orthia GX"
+          ],
+          "traits": [
+            "fwd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "EL2",
+          "year_ranges": [
+            [
+              1996,
+              2002
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "EL3",
+          "year_ranges": [
+            [
+              1996,
+              2002
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "EL2 5MT",
+          "year_ranges": [
+            [
+              1999,
+              2002
+            ]
+          ],
+          "aliases": [
+            "Orthia EL2 manual"
+          ],
+          "traits": [
+            "fwd",
+            "manual"
+          ]
+        },
+        {
+          "code": "EL3 5MT",
+          "year_ranges": [
+            [
+              1999,
+              2002
+            ]
+          ],
+          "aliases": [
+            "Orthia EL3 manual"
+          ],
+          "traits": [
+            "awd",
+            "manual"
+          ]
+        }
+      ],
+      "notes": "Japanese wagon. The 1.8L EL1 ended in May 1999. The 2.0L gained a manual option in June 1999."
+    },
+    {
+      "make": "Honda",
+      "name": "Edix",
+      "synonyms": [
+        "Edix minivan"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2004,
+          2009
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "automatic",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "BE1",
+          "year_ranges": [
+            [
+              2004,
+              2006
+            ]
+          ],
+          "aliases": [
+            "Edix 17X"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "BE2",
+          "year_ranges": [
+            [
+              2004,
+              2006
+            ]
+          ],
+          "aliases": [
+            "Edix 17X 4WD"
+          ],
+          "traits": [
+            "awd"
+          ]
+        },
+        {
+          "code": "BE3",
+          "year_ranges": [
+            [
+              2004,
+              2009
+            ]
+          ],
+          "aliases": [
+            "Edix 20X"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "BE4",
+          "year_ranges": [
+            [
+              2004,
+              2009
+            ]
+          ],
+          "aliases": [
+            "Edix 20X 4WD"
+          ],
+          "traits": [
+            "awd"
+          ]
+        },
+        {
+          "code": "BE8",
+          "year_ranges": [
+            [
+              2006,
+              2009
+            ]
+          ],
+          "aliases": [
+            "Edix 24S"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        }
+      ],
+      "notes": "Six seats in two rows. Check the November 2006 change from the 1.7L option to the 2.4L option. The 2.0L continued."
+    },
+    {
+      "make": "Honda",
+      "name": "Torneo",
+      "synonyms": [
+        "Torneo sedan"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1997,
+          2002
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "CF3",
+          "year_ranges": [
+            [
+              1997,
+              2002
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "CF4",
+          "year_ranges": [
+            [
+              1997,
+              2002
+            ]
+          ],
+          "aliases": [
+            "Torneo SiR"
+          ],
+          "traits": [
+            "fwd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "CF5",
+          "year_ranges": [
+            [
+              1997,
+              2002
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "CF4 SiRT",
+          "year_ranges": [
+            [
+              1997,
+              2000
+            ]
+          ],
+          "aliases": [
+            "Torneo SiRT",
+            "CF4 5MT"
+          ],
+          "traits": [
+            "fwd",
+            "manual"
+          ]
+        },
+        {
+          "code": "CL3",
+          "year_ranges": [
+            [
+              2000,
+              2002
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "CF4 5MT",
+          "year_ranges": [
+            [
+              1997,
+              2000
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "manual"
+          ]
+        }
+      ],
+      "notes": "Japanese sedan with a 1.8L or 2.0L engine. The SiR uses an automatic. Search SiRT for the manual SiR-T. Select Torneo Euro R for CL1."
+    },
+    {
+      "make": "Honda",
+      "name": "Torneo Euro R",
+      "synonyms": [
+        "Torneo EuroR",
+        "Torneo H22A"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2000,
+          2002
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "CL1",
+          "year_ranges": [
+            [
+              2000,
+              2002
+            ]
+          ],
+          "aliases": [
+            "Torneo CL1"
+          ]
+        }
+      ],
+      "notes": "The Torneo Euro R arrived in June 2000. It pairs the 2.2L H22A with a five-speed manual transmission."
+    },
+    {
+      "make": "Honda",
+      "name": "Stream",
+      "synonyms": [
+        "Stream minivan"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2000,
+          2014
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "RN1",
+          "year_ranges": [
+            [
+              2000,
+              2006
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "RN2",
+          "year_ranges": [
+            [
+              2000,
+              2006
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "RN3",
+          "year_ranges": [
+            [
+              2000,
+              2006
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "RN4",
+          "year_ranges": [
+            [
+              2001,
+              2006
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "RN5",
+          "year_ranges": [
+            [
+              2003,
+              2006
+            ]
+          ],
+          "aliases": [
+            "Stream K20B"
+          ],
+          "traits": [
+            "fwd",
+            "cvt"
+          ]
+        },
+        {
+          "code": "RN6",
+          "year_ranges": [
+            [
+              2006,
+              2014
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "RN7",
+          "year_ranges": [
+            [
+              2006,
+              2014
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd",
+            "automatic"
+          ]
+        },
+        {
+          "code": "RN8",
+          "year_ranges": [
+            [
+              2006,
+              2014
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd",
+            "cvt"
+          ]
+        },
+        {
+          "code": "RN9",
+          "year_ranges": [
+            [
+              2006,
+              2014
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd",
+            "automatic"
+          ]
+        }
+      ],
+      "notes": "The first 2.0L four-wheel-drive model went on sale in January 2001. Check the chassis code for the July 2006 redesign."
+    },
+    {
+      "make": "Nissan",
+      "name": "Skyline Crossover",
+      "synonyms": [
+        "Skyline Cross Over"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2009,
+          2016
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "automatic",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "J50",
+          "year_ranges": [
+            [
+              2009,
+              2016
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "rwd"
+          ]
+        },
+        {
+          "code": "NJ50",
+          "year_ranges": [
+            [
+              2009,
+              2016
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ]
+        }
+      ],
+      "notes": "Japanese crossover with a 3.7L V6. Check the body before using the grade. The J50 370GT drives the rear wheels. The NJ50 370GT FOUR drives all four wheels."
+    },
+    {
+      "make": "Mitsubishi",
+      "name": "Proudia",
+      "synonyms": [
+        "Proudia sedan"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2000,
+          2001
+        ],
+        [
+          2012,
+          2016
+        ]
+      ],
+      "markets": [
+        "JP"
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "automatic",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "S32A",
+          "year_ranges": [
+            [
+              2000,
+              2001
+            ]
+          ],
+          "aliases": [
+            "Proudia 3.5"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "S33A",
+          "year_ranges": [
+            [
+              2000,
+              2001
+            ]
+          ],
+          "aliases": [
+            "Proudia 4.5"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "BY51",
+          "year_ranges": [
+            [
+              2012,
+              2016
+            ]
+          ],
+          "aliases": [
+            "Proudia 250",
+            "Proudia 250VIP",
+            "Proudia 250 VIP"
+          ],
+          "traits": [
+            "rwd"
+          ]
+        },
+        {
+          "code": "BKY51",
+          "year_ranges": [
+            [
+              2012,
+              2016
+            ]
+          ],
+          "aliases": [
+            "Proudia 370VIP",
+            "Proudia 370 VIP"
+          ],
+          "traits": [
+            "rwd"
+          ]
+        },
+        {
+          "code": "BKNY51",
+          "year_ranges": [
+            [
+              2012,
+              2016
+            ]
+          ],
+          "aliases": [
+            "Proudia 370 4WD"
+          ],
+          "traits": [
+            "awd"
+          ]
+        }
+      ],
+      "notes": "The 2000 and 2001 cars use front-wheel drive. The 2012 return brought rear-wheel drive and an all-wheel-drive 3.7L option."
     }
   ]
 }
