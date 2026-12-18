@@ -33,6 +33,81 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertEqual(year, 1999)
         self.assertEqual(hits[0]['id'], 'FRS-V-0008')
 
+    def test_japanese_evo_years_and_chassis(self):
+        from query_graph import effective_traits
+
+        evo_id = 'FRS-V-0075'
+        for query in ('92 evo 1', '1994 Evo II', '1996 Evolution III', '96 ce9a',
+                      '1996 CN9A', '1998 evo v', '2000 cp9a', '2001 Evo VII',
+                      '2002 Evo 7 GT-A'):
+            with self.subTest(query=query):
+                _, hits = resolve_ymm(self.graph, query, market='JP')
+                self.assertEqual(hits[0]['id'], evo_id)
+                for market in ('US', 'CA', 'UK', 'EU'):
+                    _, hits = resolve_ymm(self.graph, query, market=market)
+                    self.assertNotIn(evo_id, [v['id'] for v in hits])
+        for query in ('1995 CN9A', '1997 CE9A', '1996 Evo VIII', '2001 Evo VII GT-A', '2005 Evo III'):
+            _, hits = resolve_ymm(self.graph, query)
+            self.assertNotIn(evo_id, [v['id'] for v in hits])
+        _, hits = resolve_ymm(self.graph, 'Evo VIII', market='US')
+        self.assertEqual(hits[0]['id'], evo_id)
+        self.assertNotIn(1996, hits[0]['years'])
+        self.assertFalse(resolve_ymm(self.graph, 'CE9A', market='US')[1])
+        evo = self.graph['vehicles_by_id'][evo_id]
+        self.assertEqual(set(effective_traits(evo, 1996)[1]), {'CE9A (Evo III)', 'CN9A (Evo IV)'})
+        self.assertNotIn('automatic', effective_traits(evo, 2001)[0])
+        self.assertIn('automatic', effective_traits(evo, 2002)[0])
+
+    def test_evo_queries_require_one_matching_generation(self):
+        for bad in ('1996 CE9A Evo IV', 'CN9A Evo III', '2002 CE9A', 'Evo III GT-A'):
+            self.assertFalse(resolve_ymm(self.graph, bad)[1])
+        for query, years, count in [
+            ('1996 Evo', [1996], 2), ('1996 CN9A', [1996], 1),
+            ('Evo III', [1995, 1996], 1), ('2002 CT9A', [2002], 2),
+        ]:
+            with self.subTest(query=query):
+                _, hits = resolve_ymm(self.graph, query)
+                self.assertEqual(hits[0]['years'], years)
+                self.assertEqual(hits[0]['markets'], ['JP'])
+                self.assertEqual(len(hits[0]['generations']), count)
+        year, hits = resolve_ymm(self.graph, 'Evo III')
+        parts, _, traits, codes = evaluate_parts(self.graph, hits[0], year)
+        self.assertEqual(codes, ['CE9A (Evo III)'])
+        self.assertFalse({'automatic', 'dct'} & set(traits))
+        self.assertNotIn('FRS-T-2674', {p['term_id'] for p in parts})
+        year, hits = resolve_ymm(self.graph, '2002 Evo VII GT-A')
+        parts, _, traits, codes = evaluate_parts(self.graph, hits[0], year)
+        self.assertEqual(codes, ['CT9A (Evo VII GT-A)'])
+        self.assertIn('automatic', traits)
+        self.assertNotIn('manual', traits)
+        self.assertNotIn('FRS-T-0089', {p['term_id'] for p in parts})
+
+    def test_overlapping_markets_and_years(self):
+        from query_graph import vehicle_for_market
+
+        jp = dict(years=[1995, 1996], markets=['JP'])
+        shared = dict(years=[1996])
+        v = dict(years=[1995, 1996, 1997], markets=['JP', 'US'], generations=[jp, shared])
+        self.assertIs(vehicle_for_market(v, None), v)
+        self.assertIs(vehicle_for_market(v, 'JP'), v)
+        self.assertIsNone(vehicle_for_market(v, 'CA'))
+        us = vehicle_for_market(v, 'US')
+        self.assertEqual(us['years'], [1996, 1997])
+        self.assertEqual(us['generations'], [shared])
+        self.assertIsNone(vehicle_for_market(dict(v, years=[1995], generations=[jp]), 'US'))
+        self.assertEqual(v['years'], [1995, 1996, 1997])
+
+    def test_generation_markets_must_be_valid(self):
+        from validate_graph import _check_vehicles
+
+        evo = self.graph['vehicles_by_id']['FRS-V-0075']
+        for scope in ([], ['JP', 'JP'], ['MX'], 'JP', ['JP']):
+            with self.subTest(scope=scope):
+                v = dict(evo, generations=[dict(evo['generations'][0], markets=scope)])
+                errors = []
+                _check_vehicles({evo['id']: v}, self.graph['brands_by_id'], {}, {'car'}, errors)
+                self.assertEqual(bool(errors), scope != ['JP'], errors)
+
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')
