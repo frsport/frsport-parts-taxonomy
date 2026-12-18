@@ -234,7 +234,10 @@ def _check_vehicles(vehicles, brands, attr_by_handle, vt_set, errors):
                     if not isinstance(g, dict):
                         errors.append(f'{vid}.generations[{idx}]: expected object')
                         continue
-                    _check_fields(g, {'code', 'years', 'aliases'}, f'{vid}.generations[{idx}]', errors, optional={'traits', 'markets'})
+                    _check_fields(g, {'code', 'years', 'aliases'}, f'{vid}.generations[{idx}]', errors,
+                                  optional={'traits', 'markets', 'grade_aliases'})
+                    if 'grade_aliases' in g:
+                        _text_list(g, 'grade_aliases', f'{vid}.generations[{idx}]', errors, allow_empty=False)
                     if 'markets' in g:
                         path = f'{vid}.generations[{idx}]'
                         scope = _text_list(g, 'markets', path, errors, allow_empty=False)

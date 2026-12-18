@@ -26385,9 +26385,6 @@
       "name": "Skyline GT-R",
       "synonyms": [
         "Skyline GTR",
-        "R32 GT-R",
-        "R33 GT-R",
-        "R34 GT-R",
         "Godzilla"
       ],
       "vehicle_type": "car",
@@ -26419,7 +26416,67 @@
           ],
           "aliases": [
             "BNR32",
+            "R32 GT-R"
+          ]
+        },
+        {
+          "code": "BNR32 (Nismo)",
+          "year_ranges": [
+            [
+              1990,
+              1990
+            ]
+          ],
+          "aliases": [
+            "BNR32",
             "R32"
+          ],
+          "grade_aliases": [
+            "Nismo"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BNR32 (V-Spec)",
+          "year_ranges": [
+            [
+              1993,
+              1994
+            ]
+          ],
+          "aliases": [
+            "BNR32",
+            "R32"
+          ],
+          "grade_aliases": [
+            "V-Spec",
+            "Vspec"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BNR32 (V-Spec II)",
+          "year_ranges": [
+            [
+              1994,
+              1994
+            ]
+          ],
+          "aliases": [
+            "BNR32",
+            "R32"
+          ],
+          "grade_aliases": [
+            "V-Spec II",
+            "Vspec II",
+            "VspecII"
+          ],
+          "markets": [
+            "JP"
           ]
         },
         {
@@ -26432,7 +26489,87 @@
           ],
           "aliases": [
             "BCNR33",
+            "R33 GT-R"
+          ]
+        },
+        {
+          "code": "BCNR33 (V-Spec)",
+          "year_ranges": [
+            [
+              1995,
+              1998
+            ]
+          ],
+          "aliases": [
+            "BCNR33",
             "R33"
+          ],
+          "grade_aliases": [
+            "V-Spec",
+            "Vspec"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BCNR33 (LM Limited)",
+          "year_ranges": [
+            [
+              1996,
+              1996
+            ]
+          ],
+          "aliases": [
+            "BCNR33",
+            "R33"
+          ],
+          "grade_aliases": [
+            "LM Limited"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BCNR33 (V-Spec LM Limited)",
+          "year_ranges": [
+            [
+              1996,
+              1996
+            ]
+          ],
+          "aliases": [
+            "BCNR33",
+            "R33"
+          ],
+          "grade_aliases": [
+            "V-Spec LM Limited",
+            "Vspec LM Limited"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BCNR33 (Autech 40th Anniversary)",
+          "year_ranges": [
+            [
+              1998,
+              1998
+            ]
+          ],
+          "aliases": [
+            "BCNR33",
+            "R33"
+          ],
+          "grade_aliases": [
+            "Autech 40th Anniversary",
+            "Autech",
+            "Autech Version 40th Anniversary"
+          ],
+          "markets": [
+            "JP"
           ]
         },
         {
@@ -26445,13 +26582,164 @@
           ],
           "aliases": [
             "BNR34",
-            "R34",
-            "V-Spec"
+            "R34 GT-R"
+          ]
+        },
+        {
+          "code": "BNR34 (V-Spec)",
+          "year_ranges": [
+            [
+              1999,
+              2000
+            ]
+          ],
+          "aliases": [
+            "BNR34",
+            "R34"
+          ],
+          "grade_aliases": [
+            "V-Spec",
+            "Vspec"
+          ],
+          "markets": [
+            "JP",
+            "UK"
+          ]
+        },
+        {
+          "code": "BNR34 (V-Spec N1)",
+          "year_ranges": [
+            [
+              1999,
+              2000
+            ]
+          ],
+          "aliases": [
+            "BNR34",
+            "R34"
+          ],
+          "grade_aliases": [
+            "V-Spec N1",
+            "Vspec N1",
+            "N1"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BNR34 (V-Spec II)",
+          "year_ranges": [
+            [
+              2000,
+              2002
+            ]
+          ],
+          "aliases": [
+            "BNR34",
+            "R34"
+          ],
+          "grade_aliases": [
+            "V-Spec II",
+            "Vspec II",
+            "VspecII"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BNR34 (V-Spec II N1)",
+          "year_ranges": [
+            [
+              2000,
+              2002
+            ]
+          ],
+          "aliases": [
+            "BNR34",
+            "R34"
+          ],
+          "grade_aliases": [
+            "V-Spec II N1",
+            "Vspec II N1",
+            "VspecII N1",
+            "N1"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BNR34 (M-Spec)",
+          "year_ranges": [
+            [
+              2001,
+              2002
+            ]
+          ],
+          "aliases": [
+            "BNR34",
+            "R34"
+          ],
+          "grade_aliases": [
+            "M-Spec",
+            "Mspec"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BNR34 (M-Spec Nür)",
+          "year_ranges": [
+            [
+              2002,
+              2002
+            ]
+          ],
+          "aliases": [
+            "BNR34",
+            "R34"
+          ],
+          "grade_aliases": [
+            "M-Spec Nür",
+            "M-Spec Nur",
+            "Mspec Nur",
+            "Nür",
+            "Nur"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "BNR34 (V-Spec II Nür)",
+          "year_ranges": [
+            [
+              2002,
+              2002
+            ]
+          ],
+          "aliases": [
+            "BNR34",
+            "R34"
+          ],
+          "grade_aliases": [
+            "V-Spec II Nür",
+            "V-Spec II Nur",
+            "Vspec II Nur",
+            "VspecII Nur",
+            "Nür",
+            "Nur"
+          ],
+          "markets": [
+            "JP"
           ]
         }
       ],
       "wikipedia": "Nissan Skyline",
-      "notes": "JDM RB26DETT ATTESA AWD GT-R generations sourced from Wikipedia. 25-year US import eligible (R32/R33/R34).",
+      "notes": "Check the chassis and build month. The Japanese V-Spec N1 and V-Spec II N1 overlap in the 2000 catalog year. Nissan introduced the second series in October. The 1998 Autech GT-R is a four-door BCNR33.",
       "markets": [
         "JP",
         "UK"
@@ -26468,8 +26756,8 @@
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2009,
-          2024
+          2007,
+          2025
         ]
       ],
       "traits": [
@@ -26484,6 +26772,21 @@
       ],
       "generations": [
         {
+          "code": "R35 (Japan launch)",
+          "year_ranges": [
+            [
+              2007,
+              2008
+            ]
+          ],
+          "aliases": [
+            "R35"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
           "code": "R35",
           "year_ranges": [
             [
@@ -26496,6 +26799,22 @@
             "CBA",
             "DBA",
             "Nismo GT-R"
+          ]
+        },
+        {
+          "code": "R35 (Japan final year)",
+          "year_ranges": [
+            [
+              2025,
+              2025
+            ]
+          ],
+          "aliases": [
+            "R35",
+            "Nismo GT-R"
+          ],
+          "markets": [
+            "JP"
           ]
         }
       ],
@@ -26532,7 +26851,8 @@
             2024
           ]
         }
-      ]
+      ],
+      "notes": "Japanese R35 sales began in December 2007. Production ended in August 2025. The 2007, 2008 and 2025 entries cover Japan only."
     },
     {
       "make": "Nissan",

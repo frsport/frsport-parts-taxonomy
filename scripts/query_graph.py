@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def _norm(text):
-    return re.sub(r'[^a-z0-9]+', ' ', text.casefold()).strip()
+    return re.sub(r'[^a-z0-9]+', ' ', text.casefold().replace('ü', 'u')).strip()
 
 
 def _expand_year(token):
@@ -199,6 +199,13 @@ def resolve_ymm(graph, query, market=None):
             if year is not None and year not in g['years']:
                 continue
             names = [_norm(g['code']), *(_norm(a) for a in g['aliases'])]
+            if g.get('grade_aliases'):
+                # V-Spec N1 and V-Spec II N1 can share a chassis and a year.
+                grades = [_norm(label) for label in g['grade_aliases']]
+                requested = extra - set(' '.join(names[1:]).split())
+                if requested and not any(requested == set(label.split()) for label in grades):
+                    continue
+                names.extend(grades)
             if extra and not extra.issubset(' '.join(names).split()):
                 continue
             matched.append(g)

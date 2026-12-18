@@ -140,6 +140,8 @@ def main():
                     gr['traits'] = list(g['traits'])
                 if 'markets' in g:
                     gr['markets'] = list(g['markets'])
+                if 'grade_aliases' in g:
+                    gr['grade_aliases'] = list(g['grade_aliases'])
                 gens.append(gr)
             rec['generations'] = gens
         if v.get('fitment_facets'):
