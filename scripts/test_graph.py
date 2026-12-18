@@ -35,6 +35,12 @@ class UnifiedGraphTest(unittest.TestCase):
 
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
+        for line in ('HELP', 'OE Solutions', 'HD Solutions', 'First Stop', 'Autograde',
+                     'Champ', 'Conduct-Tite', 'Premium', 'TECHoice'):
+            label = 'Dorman - ' + line
+            brand = resolve_brand(self.graph, label)[0]
+            self.assertEqual(brand['id'], 'FRS-B-0009')
+            self.assertIn(label, brand['synonyms'])
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')
         self.assertEqual(resolve_brand(self.graph, 'volkswagen')[0]['name'], 'VW')
         self.assertEqual(resolve_brand(self.graph, 'whiteline performance')[0]['name'], 'Whiteline')
@@ -298,7 +304,8 @@ class UnifiedGraphTest(unittest.TestCase):
             'data/crosswalks/wikipedia-vehicles.json',
         ):
             doc = json.loads((root / rel).read_text(encoding='utf-8'))
-            self.assertEqual(doc.get('version'), '2026.12.07', rel)
+            expected = '2026.12.18' if rel == 'data/brands.json' else '2026.12.07'
+            self.assertEqual(doc.get('version'), expected, rel)
             self.assertNotIn('proto', str(doc.get('version')), rel)
 
         self.assertGreaterEqual(len(self.graph['attrs']), 30)
