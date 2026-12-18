@@ -25585,7 +25585,6 @@
         "MX-5 Miata",
         "MX5",
         "Roadster",
-        "Eunos Roadster",
         "Mazda Roadster"
       ],
       "vehicle_type": "car",
@@ -25604,8 +25603,6 @@
         "piston",
         "naturally_aspirated",
         "rwd",
-        "manual",
-        "automatic",
         "rear_disc",
         "coil_spring"
       ],
@@ -25622,10 +25619,13 @@
             "NA6",
             "NA8",
             "NA6CE",
-            "NA8C"
+            "NA8C",
+            "Eunos Roadster"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "manual",
+            "automatic"
           ]
         },
         {
@@ -25642,7 +25642,9 @@
             "NB8C"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "manual",
+            "automatic"
           ]
         },
         {
@@ -25660,7 +25662,245 @@
             "NCEC"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "manual",
+            "automatic"
+          ]
+        },
+        {
+          "code": "NC (3rd Generation Limited)",
+          "year_ranges": [
+            [
+              2006,
+              2006
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "3rd Generation Limited",
+            "Third Generation Limited"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "NC (GX)",
+          "year_ranges": [
+            [
+              2006,
+              2015
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "GX"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "NC (GS 6MT)",
+          "year_ranges": [
+            [
+              2006,
+              2008
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "GS",
+            "GS 6MT"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "NC (GS)",
+          "year_ranges": [
+            [
+              2009,
+              2015
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "GS"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "NC (GT)",
+          "year_ranges": [
+            [
+              2006,
+              2015
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "GT"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "NC (GT Special Version)",
+          "year_ranges": [
+            [
+              2008,
+              2008
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "Special Version",
+            "GT Special Version"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "NC (SV)",
+          "year_ranges": [
+            [
+              2007,
+              2009
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "SV"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual"
+          ],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "NC (SV Special Version)",
+          "year_ranges": [
+            [
+              2012,
+              2012
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "Special Version",
+            "SV",
+            "SV Special Version"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "NC (25th Anniversary Edition)",
+          "year_ranges": [
+            [
+              2015,
+              2015
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "25th Anniversary Edition",
+            "25th Anniversary"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "NC (GT 25th Anniversary Edition)",
+          "year_ranges": [
+            [
+              2015,
+              2015
+            ]
+          ],
+          "aliases": [
+            "NC"
+          ],
+          "grade_aliases": [
+            "25th Anniversary Edition",
+            "25th Anniversary",
+            "GT 25th Anniversary Edition",
+            "GT 25th Anniversary"
+          ],
+          "traits": [
+            "hydraulic_ps",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "CA"
           ]
         },
         {
@@ -25679,7 +25919,9 @@
             "RF"
           ],
           "traits": [
-            "eps"
+            "eps",
+            "manual",
+            "automatic"
           ]
         }
       ],
@@ -25704,7 +25946,7 @@
         }
       ],
       "wikipedia": "Mazda MX-5",
-      "notes": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata.",
+      "notes": "NHTSA uses MX-5. The US had no 1998 model year. Mazda sold the 2004 and 2005 turbo model as the Mazdaspeed Miata. The Canadian 2008 Special Version used the GT trim. Check the market and year before using SV.",
       "markets": [
         "US",
         "CA",
@@ -29384,14 +29626,12 @@
       "make": "Honda",
       "name": "S2000",
       "synonyms": [
-        "S2K",
-        "AP1",
-        "AP2"
+        "S2K"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2000,
+          1999,
           2009
         ]
       ],
@@ -29416,7 +29656,12 @@
           ],
           "aliases": [
             "AP1",
-            "F20C"
+            "F20C",
+            "F20C1"
+          ],
+          "markets": [
+            "US",
+            "CA"
           ]
         },
         {
@@ -29430,7 +29675,184 @@
           "aliases": [
             "AP2",
             "F22C",
-            "CR"
+            "F22C1"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "AP2 (CR)",
+          "year_ranges": [
+            [
+              2008,
+              2009
+            ]
+          ],
+          "aliases": [
+            "AP2",
+            "F22C",
+            "F22C1"
+          ],
+          "grade_aliases": [
+            "CR",
+            "Club Racer"
+          ],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "AP1 (Japan)",
+          "year_ranges": [
+            [
+              1999,
+              2005
+            ]
+          ],
+          "aliases": [
+            "AP1",
+            "F20C"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "AP1 (Type V)",
+          "year_ranges": [
+            [
+              2000,
+              2005
+            ]
+          ],
+          "aliases": [
+            "AP1",
+            "F20C"
+          ],
+          "grade_aliases": [
+            "Type V",
+            "TypeV",
+            "VGS"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "AP2 (Japan)",
+          "year_ranges": [
+            [
+              2005,
+              2009
+            ]
+          ],
+          "aliases": [
+            "AP2",
+            "F22C"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "AP2 (Type V)",
+          "year_ranges": [
+            [
+              2005,
+              2007
+            ]
+          ],
+          "aliases": [
+            "AP2",
+            "F22C"
+          ],
+          "grade_aliases": [
+            "Type V",
+            "TypeV",
+            "VGS"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "AP2 (Type S)",
+          "year_ranges": [
+            [
+              2007,
+              2009
+            ]
+          ],
+          "aliases": [
+            "AP2",
+            "F22C"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "TypeS"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "AP1 (Europe)",
+          "year_ranges": [
+            [
+              1999,
+              2009
+            ]
+          ],
+          "aliases": [
+            "AP1",
+            "F20C",
+            "F20C2"
+          ],
+          "markets": [
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "AP1 (Ultimate Edition)",
+          "year_ranges": [
+            [
+              2009,
+              2009
+            ]
+          ],
+          "aliases": [
+            "AP1",
+            "F20C",
+            "F20C2"
+          ],
+          "grade_aliases": [
+            "Ultimate Edition"
+          ],
+          "markets": [
+            "EU"
+          ]
+        },
+        {
+          "code": "AP1 (GT Edition 100)",
+          "year_ranges": [
+            [
+              2009,
+              2009
+            ]
+          ],
+          "aliases": [
+            "AP1",
+            "F20C",
+            "F20C2"
+          ],
+          "grade_aliases": [
+            "GT Edition 100"
+          ],
+          "markets": [
+            "UK"
           ]
         }
       ],
@@ -29440,6 +29862,17 @@
           "model": "S2000",
           "years": [
             2000,
+            2007
+          ],
+          "trims": [
+            "Base"
+          ]
+        },
+        {
+          "make": "Honda",
+          "model": "S2000",
+          "years": [
+            2008,
             2009
           ],
           "trims": [
@@ -29455,7 +29888,8 @@
         "JP",
         "EU",
         "UK"
-      ]
+      ],
+      "notes": "Check the original market and build date. North America changed to AP2 for model year 2004. Japan changed in November 2005. Japanese Type V started in July 2000. Type S followed in October 2007. Europe kept the 2.0 litre engine."
     },
     {
       "make": "Honda",

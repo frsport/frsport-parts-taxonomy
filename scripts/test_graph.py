@@ -282,6 +282,86 @@ class UnifiedGraphTest(unittest.TestCase):
                 _check_vehicles({evo['id']: v}, self.graph['brands_by_id'], {}, {'car'}, errors)
                 self.assertEqual(bool(errors), scope != ['JP'], errors)
 
+    def test_s2000_by_market_and_build_year(self):
+        car = 'FRS-V-0063'
+        for market, query, codes in [
+            ('JP', '99 S2000', ['AP1 (Japan)']),
+            ('JP', '2000 AP1 TypeV', ['AP1 (Type V)']),
+            ('JP', '2005 S2000 Type V', ['AP1 (Type V)', 'AP2 (Type V)']),
+            ('JP', '2005 AP1 VGS', ['AP1 (Type V)']),
+            ('JP', '06 F22C S2K Type V', ['AP2 (Type V)']),
+            ('JP', '2007 Type S S2000', ['AP2 (Type S)']),
+            ('JP', '2009 AP2 TypeS', ['AP2 (Type S)']),
+            ('US', '2003 S2K F20C1', ['AP1']),
+            ('US', '04 S2000 AP2', ['AP2']),
+            ('CA', '2009 Honda S2000 F22C1', ['AP2']),
+            ('US', '2008 AP2 CR', ['AP2 (CR)']),
+            ('US', '09 S2000 Club Racer', ['AP2 (CR)']),
+            ('EU', '2009 S2000 Ultimate Edition', ['AP1 (Ultimate Edition)']),
+            ('UK', 'AP1 GT Edition 100 2009', ['AP1 (GT Edition 100)']),
+            ('UK', '08 S2000 F20C2', ['AP1 (Europe)']),
+        ]:
+            with self.subTest(market=market, query=query):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertEqual(hits[0]['id'], car)
+                self.assertEqual(hits[0]['years'], [year])
+                self.assertEqual([g['code'] for g in hits[0]['generations']], codes)
+        for market, query in [
+            ('JP', '99 S2000 Type V'), ('JP', '2004 AP2'), ('JP', '2006 AP1'),
+            ('JP', '2006 AP2 Type S'), ('JP', '08 Type V S2000'), ('JP', '2008 AP2 CR'),
+            ('US', '99 Honda S2000'), ('US', '2004 AP1 F22C'), ('US', '2007 S2000 CR'),
+            ('US', '2008 S2000 Type S'), ('US', '01 S2K Type V'), ('CA', '08 S2K CR'),
+            ('EU', '2009 S2000 AP2'), ('UK', '09 S2000 Ultimate Edition'),
+            ('EU', '09 S2000 GT Edition 100'), ('UK', '08 S2000 GT Edition 100'),
+        ]:
+            with self.subTest(market=market, query=query):
+                _, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertNotIn(car, [h['id'] for h in hits])
+
+    def test_miata_nc_grades(self):
+        from query_graph import effective_traits
+
+        car = 'FRS-V-0004'
+        for market, query, code, has_auto in [
+            ('US', '2006 Miata 3rd Generation Limited', '3rd Generation Limited', False),
+            ('CA', '06 MX5 Third Generation Limited', '3rd Generation Limited', False),
+            ('CA', '2007 NC GS', 'GS 6MT', False),
+            ('CA', '09 MX-5 GS', 'GS', True),
+            ('CA', '2011 GX MX-5', 'GX', True),
+            ('CA', '2012 Miata GX', 'GX', True),
+            ('CA', '08 Mazda MX-5 Special Version', 'GT Special Version', False),
+            ('US', '08 MX5 SV', 'SV', False),
+            ('CA', '12 Miata SV', 'SV Special Version', True),
+            ('CA', '15 MX-5 GT 25th Anniversary Edition', 'GT 25th Anniversary Edition', True),
+            ('US', '2015 NC 25th Anniversary', '25th Anniversary Edition', True),
+        ]:
+            with self.subTest(market=market, query=query):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertEqual(hits[0]['id'], car)
+                self.assertEqual([g['code'] for g in hits[0]['generations']], [f'NC ({code})'])
+                traits, _ = effective_traits(hits[0], year)
+                self.assertTrue({'manual', 'hydraulic_ps'} <= traits)
+                self.assertEqual('automatic' in traits, has_auto)
+        for market, query in [
+            ('US', '2007 MX-5 3rd Generation Limited'), ('US', '2012 MX5 SV'),
+            ('CA', '2008 NC SV'), ('CA', '2009 NC GT Special Version'),
+            ('CA', '2015 NC SV'), ('CA', '16 MX-5 GX'), ('US', '15 MX5 GT 25th Anniversary'),
+            ('CA', '2012 Eunos Roadster SV'), ('US', '08 Eunos Roadster SV'),
+            ('JP', '2000 Eunos Roadster'), ('JP', 'Eunos Roadster ND'),
+            ('JP', '2009 MX5 GS'), ('US', '08 NC GX'), ('UK', '07 Miata GT'),
+        ]:
+            with self.subTest(market=market, query=query):
+                _, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertNotIn(car, [h['id'] for h in hits])
+        model = self.graph['vehicles_by_id'][car]
+        _, roadsters = resolve_ymm(self.graph, 'Eunos Roadster', market='JP')
+        self.assertEqual(roadsters[0]['id'], car)
+        self.assertEqual([g['code'] for g in roadsters[0]['generations']], ['NA'])
+        self.assertEqual(resolve_brand(self.graph, 'Eunos')[0]['name'], 'Mazda')
+        self.assertEqual(resolve_ymm(self.graph, '12 Roadster SV', market='CA')[1][0]['id'], car)
+        for year in model['years']:
+            self.assertTrue({'manual', 'automatic'} <= effective_traits(model, year)[0])
+
     def test_skyline_gt_r_year_and_grade(self):
         skyline = 'FRS-V-0026'
         cases = {
