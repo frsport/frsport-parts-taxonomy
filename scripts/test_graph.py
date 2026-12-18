@@ -97,6 +97,97 @@ class UnifiedGraphTest(unittest.TestCase):
         for query in ('1996 Stealth', '2008 Solara', '2001 PT Cruiser'):
             self.assertEqual(resolve_ymm(self.graph, query, market='JP')[1], [])
 
+    def test_japan_model_years_and_markets(self):
+        for make, name, start, end in [
+            ('Honda', 'Domani', 1992, 2000),
+            ('Honda', 'Orthia', 1996, 2002),
+            ('Honda', 'Edix', 2004, 2009),
+            ('Honda', 'Torneo', 1997, 2002),
+            ('Honda', 'Torneo Euro R', 2000, 2002),
+            ('Honda', 'Stream', 2000, 2014),
+            ('Nissan', 'Skyline Crossover', 2009, 2016),
+            ('Mitsubishi', 'Proudia', 2000, 2016),
+        ]:
+            query = f'{make} {name}'
+            _, hits = resolve_ymm(self.graph, query, market='JP')
+            row = hits[0]
+            self.assertEqual((row['make']['name'], row['name']), (make, name))
+            self.assertEqual(row['markets'], ['JP'])
+            years = set(range(start, end + 1))
+            if name == 'Proudia':
+                years.difference_update(range(2002, 2012))
+            self.assertEqual(row['years'], sorted(years))
+            for year in range(start - 1, end + 2):
+                _, rows = resolve_ymm(self.graph, f'{year} {query}', market='JP')
+                if year in years:
+                    self.assertEqual(rows[0]['id'], row['id'], (query, year))
+                else:
+                    self.assertEqual(rows, [], (query, year))
+
+    def test_honda_model_changes_and_shared_codes(self):
+        for query, expected in [
+            ('1994 Domani MA7', 'Domani'), ('1997 Honda MB4', 'Domani'),
+            ('1999 Orthia EL1', 'Orthia'), ('02 Orthia EL3', 'Orthia'),
+            ('06 Edix 17X', 'Edix'), ('06 Edix 24S', 'Edix'),
+            ('1999 Torneo CF4 SiRT', 'Torneo'), ('00 Torneo CL3', 'Torneo'),
+            ('2000 Honda CL1', 'Torneo Euro R'), ('2002 Torneo H22A', 'Torneo Euro R'),
+            ('2001 Honda RN4', 'Stream'), ('03 Stream K20B', 'Stream'),
+            ('2006 Honda RN1', 'Stream'), ('2006 Subaru RN1', 'Stella'),
+            ('06 Honda RN6', 'Stream'), ('14 Honda RN9', 'Stream'),
+        ]:
+            _, hits = resolve_ymm(self.graph, query, market='JP')
+            self.assertEqual([r['name'] for r in hits], [expected], query)
+        _, both = resolve_ymm(self.graph, '2006 RN1', market='JP')
+        self.assertEqual({r['name'] for r in both}, {'Stella', 'Stream'})
+        self.assertEqual(resolve_ymm(self.graph, '1999 MB4', market='CA')[1][0]['name'], 'EL')
+        for query in ('1993 Domani MA7', '1996 Honda MB4', '1998 Domani MA5', '00 Orthia EL1',
+                      '2005 Edix 24S', '2007 Edix 17X', '1999 Torneo CL3', '1999 Torneo CL1',
+                      '2001 Torneo SiRT', '1999 Honda Torneo CF4 SiR manual', '2000 Stream RN4', '2002 Stream RN5', '2005 Honda RN6',
+                      '2007 Stream RN1'):
+            self.assertEqual(resolve_ymm(self.graph, query, market='JP')[1], [], query)
+
+    def test_japan_drivetrains_and_body_types(self):
+        for query, name, required, forbidden in [
+            ('2001 Torneo Euro R', 'Torneo Euro R', {'manual', 'fwd'}, {'automatic', 'awd'}),
+            ('2001 Proudia S33A', 'Proudia', {'fwd'}, {'rwd', 'awd'}),
+            ('2012 Mitsubishi Proudia', 'Proudia', {'rwd', 'awd'}, {'fwd'}),
+            ('2016 Proudia 370 4WD', 'Proudia', {'awd'}, {'fwd'}),
+            ('2010 Nissan NJ50', 'Skyline Crossover', {'light_truck', 'awd'}, {'car'}),
+        ]:
+            year, hits = resolve_ymm(self.graph, query, market='JP')
+            self.assertEqual([v['name'] for v in hits], [name], query)
+            traits = evaluate_parts(self.graph, hits[0], year)[2]
+            self.assertTrue(required.issubset(traits), query)
+            self.assertTrue(forbidden.isdisjoint(traits), query)
+        self.assertEqual(resolve_ymm(self.graph, '2010 Nissan Skyline', market='JP')[1][0]['name'], 'Skyline')
+        for query in ('2000 Proudia 370VIP', '2014 Proudia S32A', '2008 Skyline Crossover',
+                      '2017 Skyline Crossover NJ50', '2010 Skyline 370GT', '2010 Skyline FOUR'):
+            self.assertEqual(resolve_ymm(self.graph, query, market='JP')[1], [], query)
+
+    def test_japan_chassis_traits(self):
+        for query, code, required, forbidden in [
+            ('1999 Honda Domani 16X', 'MB4 16X', {'fwd', 'cvt'}, {'awd', 'manual'}),
+            ('2001 Orthia EL3 5MT', 'EL3 5MT', {'manual', 'awd'}, {'automatic', 'fwd'}),
+            ('2006 Edix 24S', 'BE8', {'automatic', 'fwd'}, {'awd'}),
+            ('1999 Torneo SiR', 'CF4', {'automatic', 'fwd'}, {'manual', 'awd'}),
+            ('1999 Torneo SiRT', 'CF4 SiRT', {'manual', 'fwd'}, {'automatic', 'awd'}),
+            ('2001 Torneo CF5', 'CF5', {'automatic', 'awd'}, {'manual', 'fwd'}),
+            ('2003 Stream K20B', 'RN5', {'cvt', 'fwd'}, {'awd'}),
+            ('2007 Stream RN9', 'RN9', {'automatic', 'awd'}, {'cvt', 'fwd'}),
+            ('2012 Mitsubishi BY51', 'BY51', {'rwd'}, {'fwd', 'awd'}),
+            ('2012 Proudia 370 VIP', 'BKY51', {'rwd'}, {'fwd', 'awd'}),
+            ('2016 Proudia 370 4WD', 'BKNY51', {'awd'}, {'rwd', 'fwd'}),
+            ('2010 Nissan J50', 'J50', {'rwd'}, {'awd'}),
+            ('2010 Nissan NJ50', 'NJ50', {'awd'}, {'rwd'}),
+        ]:
+            year, hits = resolve_ymm(self.graph, query, market='JP')
+            self.assertEqual(len(hits), 1, query)
+            car = hits[0]
+            group, = [g for g in car['generations'] if g['code'] == code and year in g['years']]
+            traits = set(car['traits']) | set(group['traits'])
+            self.assertTrue(required.issubset(traits), query)
+            self.assertTrue(forbidden.isdisjoint(traits), query)
+
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')
