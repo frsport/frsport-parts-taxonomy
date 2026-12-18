@@ -24873,11 +24873,7 @@
       "make": "Subaru",
       "name": "WRX",
       "synonyms": [
-        "Impreza WRX",
-        "Subaru WRX",
-        "WRX TR",
-        "WRX Limited",
-        "WRX Premium"
+        "Subaru WRX"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -24892,7 +24888,6 @@
         "boxer",
         "turbocharged",
         "awd",
-        "manual",
         "rear_disc",
         "coil_spring"
       ],
@@ -24910,10 +24905,47 @@
             "GDA",
             "Bugeye",
             "Blobeye",
-            "Hawkeye"
+            "Hawkeye",
+            "WRX Limited",
+            "WRX Premium",
+            "Impreza WRX"
           ],
           "traits": [
+            "manual",
             "automatic",
+            "hydraulic_ps"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "JP",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "GD (Impreza WRX TR)",
+          "year_ranges": [
+            [
+              2006,
+              2007
+            ]
+          ],
+          "aliases": [
+            "GD",
+            "GDA",
+            "Hawkeye",
+            "Impreza WRX"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "TR",
+            "TR 5MT"
+          ],
+          "traits": [
+            "manual",
             "hydraulic_ps"
           ]
         },
@@ -24928,10 +24960,21 @@
           "aliases": [
             "GR",
             "GV",
-            "GH"
+            "GH",
+            "WRX Limited",
+            "WRX Premium",
+            "Impreza WRX"
           ],
           "traits": [
+            "manual",
             "hydraulic_ps"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "JP",
+            "EU",
+            "UK"
           ]
         },
         {
@@ -24944,11 +24987,21 @@
           ],
           "aliases": [
             "VAG",
-            "FA20 WRX"
+            "FA20 WRX",
+            "WRX Limited",
+            "WRX Premium"
           ],
           "traits": [
+            "manual",
             "cvt",
             "eps"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "JP",
+            "EU",
+            "UK"
           ]
         },
         {
@@ -24964,7 +25017,403 @@
             "FA24 WRX"
           ],
           "traits": [
+            "manual",
             "cvt",
+            "eps"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "JP",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "VB (Sport)",
+          "year_ranges": [
+            [
+              2022,
+              2025
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ],
+          "traits": [
+            "manual",
+            "cvt",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (Sport-tech SPT)",
+          "year_ranges": [
+            [
+              2022,
+              2023
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Sport-tech",
+            "Sporttech",
+            "Sport-tech SPT",
+            "Sporttech SPT"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (Sport-tech 6MT)",
+          "year_ranges": [
+            [
+              2022,
+              2025
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Sport-tech",
+            "Sporttech",
+            "Sport-tech 6MT",
+            "Sporttech 6MT"
+          ],
+          "traits": [
+            "manual",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (RS)",
+          "year_ranges": [
+            [
+              2024,
+              2024
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "RS",
+            "RS 6MT"
+          ],
+          "traits": [
+            "manual",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (GT, Canada)",
+          "year_ranges": [
+            [
+              2024,
+              2025
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "GT",
+            "GT SPT"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (tS 6MT)",
+          "year_ranges": [
+            [
+              2025,
+              2025
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "tS",
+            "tS 6MT"
+          ],
+          "traits": [
+            "manual",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (High)",
+          "year_ranges": [
+            [
+              2025,
+              2025
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "High",
+            "High 6MT"
+          ],
+          "traits": [
+            "manual",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (Performance)",
+          "year_ranges": [
+            [
+              2025,
+              2025
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "Performance",
+            "Performance 6MT"
+          ],
+          "traits": [
+            "manual",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (tS CVT)",
+          "year_ranges": [
+            [
+              2025,
+              2025
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "tS",
+            "tS CVT"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (GT, US)",
+          "year_ranges": [
+            [
+              2022,
+              2026
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "GT",
+            "GT SPT"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (TR 6MT, US)",
+          "year_ranges": [
+            [
+              2024,
+              2024
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "TR",
+            "TR 6MT"
+          ],
+          "traits": [
+            "manual",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (Premium 6MT, US)",
+          "year_ranges": [
+            [
+              2022,
+              2026
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Premium",
+            "Premium 6MT"
+          ],
+          "traits": [
+            "manual",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (Premium SPT, US)",
+          "year_ranges": [
+            [
+              2022,
+              2025
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Premium",
+            "Premium SPT"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (Limited 6MT, US)",
+          "year_ranges": [
+            [
+              2022,
+              2026
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited",
+            "Limited 6MT"
+          ],
+          "traits": [
+            "manual",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (Limited SPT, US)",
+          "year_ranges": [
+            [
+              2022,
+              2026
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited",
+            "Limited SPT"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ]
+        },
+        {
+          "code": "VB (tS 6MT, US)",
+          "year_ranges": [
+            [
+              2025,
+              2026
+            ]
+          ],
+          "aliases": [
+            "VB",
+            "FA24 WRX"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "tS",
+            "tS 6MT"
+          ],
+          "traits": [
+            "manual",
             "eps"
           ]
         }
@@ -25001,13 +25450,14 @@
         }
       ],
       "wikipedia": "Subaru WRX",
-      "notes": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here.",
+      "notes": "Subaru listed early WRX models under Impreza through 2014. The US TR came as a 2006–2007 Impreza sedan and a 2024 WRX. Both use manual transmissions. Canadian Sport-tech buyers had two transmissions in 2022 and 2023 and a manual in 2024 and 2025. For 2025, US and Canadian tS sedans have manual transmissions. The Mexican tS sedan has a CVT. Mexican entries cover the 2025 sedan only.",
       "markets": [
         "US",
         "CA",
         "JP",
         "EU",
-        "UK"
+        "UK",
+        "MX"
       ],
       "mlit": [
         {
@@ -27128,6 +27578,34 @@
             "RZ34",
             "400Z",
             "Z Nismo"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "JP"
+          ]
+        },
+        {
+          "code": "RZ34 (Touring)",
+          "year_ranges": [
+            [
+              2023,
+              2023
+            ],
+            [
+              2025,
+              2025
+            ]
+          ],
+          "aliases": [
+            "RZ34",
+            "400Z"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "Touring"
           ]
         }
       ],
@@ -27150,7 +27628,8 @@
       "markets": [
         "US",
         "CA",
-        "JP"
+        "JP",
+        "MX"
       ],
       "mlit": [
         {
@@ -27161,7 +27640,8 @@
             2026
           ]
         }
-      ]
+      ],
+      "notes": "The Mexican Touring has public specifications for 2023 and 2025. Check the exact year and transmission. The two entries do not establish 2024 availability."
     },
     {
       "make": "Nissan",

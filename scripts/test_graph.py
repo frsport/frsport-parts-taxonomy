@@ -282,6 +282,73 @@ class UnifiedGraphTest(unittest.TestCase):
                 _check_vehicles({evo['id']: v}, self.graph['brands_by_id'], {}, {'car'}, errors)
                 self.assertEqual(bool(errors), scope != ['JP'], errors)
 
+    def test_wrx_market_grade_transmissions(self):
+        from query_graph import effective_traits
+
+        wrx = 'FRS-V-0002'
+        cases = [
+            ('CA', '2022 WRX Sport', {'manual', 'cvt'}),
+            ('CA', '23 WRX Sporttech', {'manual', 'cvt'}),
+            ('CA', '23 WRX Sport-tech SPT', {'cvt'}),
+            ('CA', '23 WRX Sport-tech 6MT', {'manual'}),
+            ('CA', 'WRX 2024 Sport-tech', {'manual'}),
+            ('CA', '24 WRX RS', {'manual'}),
+            ('CA', '24 WRX GT', {'cvt'}),
+            ('US', '22 WRX GT', {'cvt'}),
+            ('US', '25 WRX tS', {'manual'}),
+            ('CA', '25 WRX tS', {'manual'}),
+            ('MX', '25 WRX tS', {'cvt'}),
+            ('MX', '25 Subaru WRX High', {'manual'}),
+            ('MX', '2025 WRX Performance', {'manual'}),
+            ('MX', '2025 WRX Performance 6MT', {'manual'}),
+            ('MX', '25 WRX High 6MT', {'manual'}),
+            ('US', '24 WRX TR', {'manual'}),
+            ('US', '24 WRX Premium SPT', {'cvt'}),
+            ('US', '24 WRX Limited 6MT', {'manual'}),
+            ('US', '26 WRX Premium', {'manual'}),
+            ('US', '26 WRX GT SPT', {'cvt'}),
+            ('US', '06 Impreza WRX TR', {'manual'}),
+            ('US', '07 WRX TR 5MT', {'manual'}),
+        ]
+        for market, query, expected in cases:
+            with self.subTest(market=market, query=query):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertEqual(hits[0]['id'], wrx)
+                traits, _ = effective_traits(hits[0], year)
+                self.assertEqual(traits & {'manual', 'cvt', 'automatic'}, expected)
+        for market, query in [
+            ('CA', '2023 WRX GT'), ('CA', '2024 WRX Sport-tech SPT'),
+            ('CA', '2025 WRX tS CVT'), ('CA', '2025 WRX Performance'),
+            ('US', '2025 WRX Sport'), ('MX', '2025 WRX Sport-tech'), ('MX', '2024 WRX'),
+            ('MX', '2025 WRX tS 6MT'), ('MX', '2025 WRX Limited'), ('MX', '2025 WRX GT'),
+            ('MX', '2025 Impreza High'), ('MX', '2025 Impreza'), ('CA', '2024 Impreza GT'),
+            ('MX', 'Impreza tS'), ('MX', '25 WRX Performance CVT'), ('CA', '25 WRX Limited'),
+            ('CA', '2025 WRX Premium'), ('CA', '2024 WRX TR'), ('US', '2024 WRX TR SPT'),
+            ('US', '2025 WRX TR'), ('US', '26 WRX Premium SPT'), ('US', '25 WRX GT 6MT'),
+            ('US', '2005 WRX TR'), ('US', '2008 WRX TR'), ('US', '2015 Impreza WRX TR'),
+        ]:
+            with self.subTest(market=market, query=query):
+                _, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertNotIn(wrx, [h['id'] for h in hits])
+        for query in ('2007 WRX TR', '2007 Impreza WRX TR', '2014 Impreza WRX',
+                      '2016 Subaru WRX Limited', '2022 WRX Premium'):
+            _, hits = resolve_ymm(self.graph, query, market='US')
+            self.assertEqual(hits[0]['id'], wrx)
+
+    def test_z_touring_uses_only_documented_mexican_years(self):
+        z = 'FRS-V-0031'
+        for query in ('Nissan Z Touring', 'RZ34 Touring', 'Touring 400Z'):
+            _, hits = resolve_ymm(self.graph, query)
+            self.assertEqual(hits[0]['id'], z)
+            self.assertEqual(hits[0]['years'], [2023, 2025])
+            self.assertEqual(hits[0]['markets'], ['MX'])
+        for market, query in [('MX', '2024 Nissan Z'), ('MX', '2023 Z Nismo'),
+                              ('US', '2023 Nissan Z Touring'), ('CA', '2025 RZ34 Touring')]:
+            _, hits = resolve_ymm(self.graph, query, market=market)
+            self.assertNotIn(z, [h['id'] for h in hits])
+        _, hits = resolve_ymm(self.graph, '24 Nissan Z', market='US')
+        self.assertEqual(hits[0]['id'], z)
+
     def test_skyline_gt_r_year_and_grade(self):
         skyline = 'FRS-V-0026'
         cases = {
