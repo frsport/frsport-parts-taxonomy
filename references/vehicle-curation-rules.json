@@ -29831,15 +29831,12 @@
       "name": "Evo",
       "synonyms": [
         "Lancer Evolution",
-        "Evo VIII",
-        "Evo IX",
-        "Evo X",
         "Evolution"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2003,
+          1992,
           2006
         ],
         [
@@ -29852,12 +29849,178 @@
         "piston",
         "turbocharged",
         "awd",
-        "manual",
         "rear_disc",
         "hydraulic_ps",
         "coil_spring"
       ],
       "generations": [
+        {
+          "code": "CD9A (Evo I)",
+          "year_ranges": [
+            [
+              1992,
+              1993
+            ]
+          ],
+          "aliases": [
+            "CD9A",
+            "Evo 1",
+            "Evo I",
+            "Evolution I"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "CE9A (Evo II)",
+          "year_ranges": [
+            [
+              1994,
+              1994
+            ]
+          ],
+          "aliases": [
+            "CE9A",
+            "Evo 2",
+            "Evo II",
+            "Evolution II"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "CE9A (Evo III)",
+          "year_ranges": [
+            [
+              1995,
+              1996
+            ]
+          ],
+          "aliases": [
+            "CE9A",
+            "Evo 3",
+            "Evo III",
+            "Evolution III"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "CN9A (Evo IV)",
+          "year_ranges": [
+            [
+              1996,
+              1997
+            ]
+          ],
+          "aliases": [
+            "CN9A",
+            "Evo 4",
+            "Evo IV",
+            "Evolution IV"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "CP9A (Evo V)",
+          "year_ranges": [
+            [
+              1998,
+              1998
+            ]
+          ],
+          "aliases": [
+            "CP9A",
+            "Evo 5",
+            "Evo V",
+            "Evolution V"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "CP9A (Evo VI)",
+          "year_ranges": [
+            [
+              1999,
+              2000
+            ]
+          ],
+          "aliases": [
+            "CP9A",
+            "Evo 6",
+            "Evo VI",
+            "Evolution VI"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "CT9A (Evo VII)",
+          "year_ranges": [
+            [
+              2001,
+              2002
+            ]
+          ],
+          "aliases": [
+            "CT9A",
+            "Evo 7",
+            "Evo VII",
+            "Evolution VII"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "traits": [
+            "manual"
+          ]
+        },
+        {
+          "code": "CT9A (Evo VII GT-A)",
+          "year_ranges": [
+            [
+              2002,
+              2002
+            ]
+          ],
+          "aliases": [
+            "Evo VII GT-A",
+            "Evo 7 GT-A",
+            "Evolution VII GT-A"
+          ],
+          "traits": [
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
         {
           "code": "CT9A (Evo VIII/IX)",
           "year_ranges": [
@@ -29873,6 +30036,9 @@
             "Evo 9",
             "Evo IX",
             "4G63"
+          ],
+          "traits": [
+            "manual"
           ]
         },
         {
@@ -29891,6 +30057,7 @@
             "MR"
           ],
           "traits": [
+            "manual",
             "dct"
           ]
         }
@@ -29914,7 +30081,7 @@
         }
       ],
       "wikipedia": "Mitsubishi Lancer Evolution",
-      "notes": "Colloquial name Evo; NHTSA calls it Lancer Evolution. Evo VIII/IX/X generations stay searchable without splitting the 3-level tree.",
+      "notes": "Japan sold Evo I through VII before the US launch in 2003. For 1996, check the chassis. Evo III uses CE9A and Evo IV uses CN9A. The 2002 GT-A added an automatic option in Japan.",
       "markets": [
         "US",
         "CA",
