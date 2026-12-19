@@ -10,6 +10,117 @@ class UnifiedGraphTest(unittest.TestCase):
     def setUpClass(cls):
         cls.graph = load_graph()
 
+    def test_japanese_grade_chassis_and_market(self):
+        for number, query in (
+            (2, '2014 Subaru WRX S4'),
+            (2, '2020 Subaru WRX VAG S4'),
+            (2, '2019 WRX S4 STI Sport EyeSight'),
+            (2, '2014 WRX S4 2.0GT EyeSight'),
+            (3, '2014 WRX STI VAB Type S'),
+            (3, '2015 VAB S207'),
+            (3, '2015 Subaru WRX STI S207 NBR Challenge Package Yellow Edition'),
+            (3, '2017 VAB S208 NBR Challenge Package Carbon Trunk Lip'),
+            (3, '2018 WRX STI Type RA-R'),
+            (3, '2019 Subaru WRX STI EJ20 Final Edition Full Package'),
+            (4, '2016 Roadster RF NDERC S'),
+            (4, '2024 Roadster RF NDERE S'),
+            (4, '2015 Mazda Roadster ND5RC S'),
+            (4, '2024 Mazda Roadster ND5RE S'),
+            (4, '2024 Roadster ND5RC S'),
+            (6, '1992 Mazda RX-7 FC3S GT Limited'),
+            (6, '1990 Mazda RX-7 GT Limited Special Edition'),
+            (6, '1989 RX-7 GT-X'),
+            (6, '1992 Mazda RX-7 FC3S GT-R'),
+            (21, '2012 Mazda RX-8 Type RS'),
+            (21, '2008 RX-8 SE3P Type RS'),
+            (26, '1970 Skyline GT-R KPGC10'),
+            (26, '1972 Nissan Skyline Hardtop 2000GT-R'),
+            (26, '1970 Hakosuka'),
+            (26, '1992 R32 GT-R'),
+            (47, '1998 Toyota Chaser JZX100 Tourer V Exciting Package'),
+            (47, '1999 Chaser Tourer V Grand Package'),
+            (47, '2000 Toyota Chaser Tourer V Limited'),
+            (175, '2018 Jimny JB64W XG'),
+            (175, '2025 Jimny Sierra JB74W JL'),
+            (175, '2025 Suzuki Jimny Nomade FC'),
+            (175, '2026 Suzuki Jimny JC74W FC'),
+            (192, '2004 Swift ZC21S 1.5XS'),
+            (192, '2005 Swift ZC31S Sport'),
+            (192, '2011 Suzuki Swift Sport ZC32S'),
+            (192, '2017 Swift ZC13S RSt'),
+            (192, '2018 Swift ZC33S Sport'),
+            (192, '2025 Suzuki Swift Sport Final Edition'),
+        ):
+            with self.subTest(query=query):
+                year, hits = resolve_ymm(self.graph, query, market='JP')
+                self.assertEqual([v['id'] for v in hits], [f'FRS-V-{number:04d}'])
+                self.assertEqual(hits[0]['years'], [year])
+                self.assertEqual(hits[0]['markets'], ['JP'])
+                self.assertEqual(resolve_ymm(self.graph, query, market='US')[1], [])
+
+    def test_japanese_grade_boundary_rejections(self):
+        for query in (
+            '2015 Roadster RF', '2025 Roadster RF NDERC',
+            '2023 Roadster RF NDERE', '2024 Roadster RF ND5RE S',
+            '2018 Swift+ RSt', '2025 Swift+ Sport',
+            '2025 Eunos Roadster ND5RE S', '2021 Swift+',
+            '2025 Swift ZCEDS Sport', '2017 Swift ZCEDS ZC33S',
+            '2026 Jimny Samurai JB64W', '2018 Subaru WRX Premium VAG S4',
+            '2018 Subaru WRX TR S4', '2018 Subaru Impreza WRX STI VAB Type RA-R',
+            '2013 WRX S4', '2018 WRX VAB S4',
+            '2014 WRX STI S207', '2015 VAB S208',
+            '2017 S208 NBR Challenge Package Yellow Edition', '2019 Subaru WRX STI S207',
+            '2021 WRX STI VAB', '2025 Mazda Roadster ND5RC',
+            '2023 Mazda Roadster ND5RE', '1988 Mazda RX-7 FC3S GT-X',
+            '1991 Mazda RX-7 FC3C GT-R', '1993 RX-7 FC3S',
+            '2013 RX-8 Type RS', '2007 RX-8 Type RS',
+            '1969 Skyline GT-R KPGC10', '1970 R32 GT-R',
+            '1993 Skyline GT-R KPGC10', '1993 Chaser JZX100',
+            '1998 Chaser JZX90', '1998 Chaser Tourer V Grand Package',
+            '1999 Chaser Tourer V Exciting Package', '2024 Jimny Nomade',
+            '2025 Jimny Sierra JC74W', '2025 Jimny JB74W FC',
+            '2017 Jimny JB64W', '2016 Swift Sport ZC33S',
+            '2018 Swift Sport ZC32S', '2018 Swift ZC33S RSt',
+            '2021 Swift RSt', '2024 Swift Sport Final Edition',
+        ):
+            with self.subTest(query=query):
+                self.assertEqual(resolve_ymm(self.graph, query, market='JP')[1], [])
+
+    def test_japanese_grade_traits_and_transition_months(self):
+        for market, query, required, absent in (
+            ('JP', '2014 Subaru WRX S4', {'cvt'}, {'manual'}),
+            ('JP', '2014 Subaru WRX STI VAB', {'manual'}, {'cvt'}),
+            ('US', '2015 Subaru WRX', {'manual', 'cvt'}, set()),
+            ('US', '2021 Subaru WRX STI VAB', {'manual'}, {'cvt'}),
+            ('JP', '2016 Roadster RF NDERC S', {'manual', 'automatic'}, set()),
+            ('JP', '2016 Mazda Roadster ND5RC', {'automatic', 'manual'}, set()),
+            ('JP', '2024 Mazda Roadster ND5RE', {'automatic', 'manual'}, set()),
+            ('CA', '2005 Suzuki Swift+', {'manual', 'automatic'}, {'hybrid', 'turbocharged'}),
+            ('JP', '2024 Mazda Roadster ND5RE S', {'manual'}, {'automatic'}),
+            ('JP', '1992 Mazda RX-7 GT-X', {'manual', 'automatic', 'turbocharged'}, set()),
+            ('JP', '2012 Mazda RX-8 Type RS', {'manual'}, {'automatic'}),
+            ('JP', '1970 Nissan Skyline GT-R', {'rear_drum', 'rwd'}, {'awd', 'rear_disc', 'turbocharged'}),
+            ('JP', '1992 Nissan Skyline GT-R', {'rear_disc', 'awd', 'turbocharged'}, {'rwd', 'rear_drum'}),
+            ('JP', '1998 Chaser Tourer V Exciting Package', {'turbocharged', 'manual', 'automatic'}, {'naturally_aspirated'}),
+            ('JP', '2001 Chaser Tourer V Limited', {'turbocharged', 'automatic'}, {'naturally_aspirated', 'manual'}),
+            ('JP', '2025 Suzuki Jimny Nomade', {'naturally_aspirated'}, {'turbocharged', 'leaf_spring'}),
+            ('JP', '2025 Jimny JB64W', {'turbocharged'}, {'naturally_aspirated', 'leaf_spring'}),
+            ('JP', '2016 Suzuki Swift Sport', {'cvt', 'manual'}, {'turbocharged'}),
+            ('JP', '2018 Swift RSt', {'automatic', 'turbocharged'}, {'manual', 'cvt', 'hybrid'}),
+        ):
+            with self.subTest(market=market, query=query):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                _, _, traits, _ = evaluate_parts(self.graph, hits[0], year)
+                self.assertTrue(required <= set(traits))
+                self.assertFalse(absent & set(traits))
+        self.assertTrue(resolve_ymm(self.graph, '1991 Eunos Roadster', market='JP')[1])
+        for year in (2004, 2012):
+            self.assertEqual(resolve_ymm(self.graph, f'{year} Swift+', market='CA')[1], [])
+        for query in ('2024 Roadster ND5RC S', '2024 Roadster ND5RE S',
+                      '1996 Chaser JZX90 Tourer V', '1996 Chaser JZX100 Tourer V'):
+            with self.subTest(query=query):
+                self.assertTrue(resolve_ymm(self.graph, query, market='JP')[1])
+
     def test_colloquial_ymm_resolution(self):
         year, hits = resolve_ymm(self.graph, '05 sti')
         self.assertEqual(year, 2005)
@@ -264,6 +375,214 @@ class UnifiedGraphTest(unittest.TestCase):
                   '1998 Carina AT171', '1990 Carina AT210', '1989 AT171 4A-FE',
                   '1990 Carina SE', '1996 AT210 16V'):
             self.assertEqual(resolve_ymm(self.graph, q, market='JP')[1], [], q)
+
+    def test_canadian_model_years_match_the_public_ratings(self):
+        import json
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        source = json.loads((root / 'references/canada-nrcan-2026-12-07.json').read_text())
+        ratings = {(r['make'], r['model']): set(r['years']) for r in source['models']}
+        cross = json.loads((root / 'data/crosswalks/canada-nrcan-vehicles.json').read_text())
+        links = {r['frs_id']: r['spans'] for r in cross['mappings']}
+        for number in range(454, 472):
+            vid = f'FRS-V-{number:04d}'
+            vehicle = self.graph['vehicles_by_id'][vid]
+            with self.subTest(vid=vid):
+                self.assertEqual(vehicle['markets'], ['CA'])
+                matched = set()
+                for span in links[vid]:
+                    start, end = span['years']
+                    years = set(range(start, end + 1))
+                    for model in span['nrcan_models']:
+                        self.assertLessEqual(years, ratings[span['nrcan_make'], model])
+                    matched.update(years)
+                self.assertEqual(vehicle['years'], sorted(matched))
+                for year in vehicle['years']:
+                    query = f"{year} {vehicle['make']['name']} {vehicle['name']}"
+                    _, hits = resolve_ymm(self.graph, query, market='CA')
+                    self.assertEqual([v['id'] for v in hits], [vid], query)
+                    _, hits = resolve_ymm(self.graph, query, market='US')
+                    self.assertNotIn(vid, [v['id'] for v in hits], query)
+
+    def test_canadian_badge_intervals(self):
+        for query, years in [
+            ('SL600', [*range(1995, 2003), *range(2004, 2012)]),
+            ('Mercedes-Benz SL 600', [*range(1995, 2003), *range(2004, 2012)]),
+            ('SL 600 Turbo', [2006, 2007, 2008]),
+            ('SL 65 AMG', [*range(2005, 2012), *range(2014, 2019)]),
+            ('SL65AMG', [*range(2005, 2012), *range(2014, 2019)]),
+            ('AMG SL 65', [*range(2005, 2012), *range(2014, 2019)]),
+            ('AMG SL 63', list(range(2009, 2020))),
+            ('SL63 AMG', list(range(2009, 2020))),
+            ('Mercedes SL 550', list(range(2007, 2021))),
+            ('B250 4MATIC', [2015, 2016, 2018, 2019]),
+            ('A 250 4MATIC Hatchback', [2020, 2021, 2022]),
+        ]:
+            with self.subTest(query=query):
+                _, hits = resolve_ymm(self.graph, query, market='CA')
+                self.assertEqual(len(hits), 1)
+                self.assertEqual(hits[0]['years'], years)
+
+    def test_canadian_gaps_and_equipment(self):
+        for query in ['2023 Chevrolet Trax', '2013 Kia Rondo', '2000 Mazda B2300',
+                      '2001 VW EuroVan', '2003 Chrysler Neon', '2019 Mercedes B250e',
+                      '2008 Pontiac G3 Wave', '2013 SL65 AMG', '2010 SL 65 AMG 600',
+                      '2003 SL600', '2014 B250 4MATIC', '2017 B250 4MATIC', '2019 A250 4MATIC Hatchback',
+                      '2020 AMG SL 63', '2019 Mercedes AMG SL 65', '2023 AMG SL 63 4MATIC+ Roadster',
+                      '2009 Mercedes 63 AMG', '2019 Mercedes 250', '2018 B 250 4MATIC+',
+                      '2020 Mercedes 4MATIC', '2015 Mercedes 4MATIC', '2021 4matic hatchback']:
+            with self.subTest(query=query):
+                self.assertEqual(resolve_ymm(self.graph, query, market='CA')[1], [])
+        self.assertEqual(self.graph['vehicles_by_id']['FRS-V-0467']['traits'], ['ev'])
+        self.assertEqual(self.graph['vehicles_by_id']['FRS-V-0466']['traits'], ['piston'])
+
+    def test_north_american_model_years(self):
+        from query_graph import vehicle_for_market
+
+        for number, name, first, last, excluded_ca, nhtsa in [
+            (446, 'Avalon', 1995, 2022, {2005, 2022}, (448, 2465)),
+            (447, 'Highlander', 2001, 2026, {2001}, (448, 2213)),
+            (448, 'Soul', 2010, 2025, set(), (499, 2460)),
+            (449, 'Cruze', 2011, 2019, set(), (467, 1832)),
+            (450, 'Cruze Limited', 2016, 2016, set(), (467, 34069)),
+        ]:
+            vid = f'FRS-V-{number:04d}'
+            v = self.graph['vehicles_by_id'][vid]
+            self.assertEqual(v['name'], name)
+            self.assertEqual(v['years'], list(range(first, last + 1)))
+            self.assertEqual(vehicle_for_market(v, 'US')['years'], v['years'])
+            self.assertEqual(vehicle_for_market(v, 'CA')['years'], [y for y in v['years'] if y not in excluded_ca])
+            mx = vehicle_for_market(v, 'MX')
+            self.assertEqual(mx and mx['years'], [2018] if name == 'Cruze' else None)
+            spans = self.graph['nhtsa'][vid]
+            self.assertEqual({(s['nhtsa_make_id'], s['nhtsa_model_id']) for s in spans}, {nhtsa})
+            self.assertEqual([y for s in spans for y in range(s['years'][0], s['years'][1]+1)], v['years'])
+            ca = {y for s in self.graph['nrcan'][vid] for y in range(s['years'][0], s['years'][1]+1)}
+            self.assertEqual(ca, set(v['years']) - excluded_ca)
+
+    def test_passenger_vans_and_matrix_by_market(self):
+        from query_graph import vehicle_for_market
+
+        for number, name, public_id, us, ca, ratings in [
+            (451, 'Axxess', (478, 11509), [1990], list(range(1990, 1996)), [1995]),
+            (452, 'Van', (478, 14272), [1987, 1988], [], []),
+            (453, 'Matrix', (448, 2466), list(range(2003, 2014)), list(range(2003, 2015)), list(range(2003, 2015))),
+        ]:
+            vid = f'FRS-V-{number:04d}'
+            v = self.graph['vehicles_by_id'][vid]
+            self.assertEqual(v['name'], name)
+            self.assertEqual(v['years'], sorted(set(us + ca)))
+            for market, expected in [('US', us), ('CA', ca), ('MX', [])]:
+                local = vehicle_for_market(v, market)
+                self.assertEqual(local['years'] if local else [], expected)
+            spans = self.graph['nhtsa'][vid]
+            self.assertEqual({(s['nhtsa_make_id'], s['nhtsa_model_id']) for s in spans}, {public_id})
+            self.assertEqual([y for s in spans for y in range(s['years'][0], s['years'][1] + 1)], us)
+            ca_spans = self.graph['nrcan'].get(vid, [])
+            self.assertEqual([y for s in ca_spans for y in range(s['years'][0], s['years'][1] + 1)], ratings)
+
+    def test_grade_aliases_recover_their_year_and_market(self):
+        for i in range(446, 451):
+            vehicle = self.graph['vehicles_by_id'][f'FRS-V-{i:04d}']
+            for g in vehicle['generations']:
+                for label in g.get('grade_aliases', []):
+                    for market in g['markets']:
+                        for year in g['years']:
+                            q = f"{year} {vehicle['make']['name']} {vehicle['name']} {label}"
+                            with self.subTest(q=q, market=market):
+                                _, hits = resolve_ymm(self.graph, q, market=market)
+                                self.assertEqual([v['id'] for v in hits], [vehicle['id']])
+                                self.assertIn(g, hits[0]['generations'])
+
+    def test_verified_grades_and_body_styles(self):
+        for market, query, vid in [
+            ('US', '2013 Toyota Avalon Hybrid XLE Touring', 446),
+            ('US', '2025 Toyota Highlander Hybrid Limited 25th Edition', 447),
+            ('US', '2019 Soul+', 448),
+            ('CA', '2018 Kia Soul SX Turbo', 448),
+            ('CA', '2014 Cruze 2LS', 449),
+            ('US', '14 Hybrid XLE Premium Avalon', 446),
+            ('US', '2015 Avalon XLE Touring Sport Edition', 446),
+            ('US', '2016 Avalon Hybrid XLE Plus', 446),
+            ('US', '2016 Toyota Avalon XLE+', 446),
+            ('US', '2016 Toyota Highlander LE+', 447),
+            ('US', '2020 Toyota Avalon TRD', 446),
+            ('CA', '2013 Avalon Limited', 446),
+            ('CA', '2010 Toyota Highlander Sport 4WD V6', 447),
+            ('US', '2008 Highlander Hybrid Limited', 447),
+            ('US', '2007 Highlander Sport', 447),
+            ('US', '2007 Highlander Limited', 447),
+            ('US', '2013 Kia Soul +', 448),
+            ('US', '2012 Soul!', 448),
+            ('CA', '2013 Kia Soul 2u ECO', 448),
+            ('CA', '2013 Kia Soul 4u Luxury', 448),
+            ('US', '2016 Chevrolet Cruze LT', 449),
+            ('US', '2015 Cruze L', 449),
+            ('US', '2018 Chevy Cruze Diesel Hatchback', 449),
+            ('CA', '2012 Chevy Cruze LT Turbo', 449),
+            ('MX', '2018 Chevrolet Cruze Premier', 449),
+            ('US', '2016 Chevy Cruze Limited LTZ', 450),
+            ('CA', '2016 Chevrolet Cruze Limited Eco', 450),
+        ]:
+            with self.subTest(query=query, market=market):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertEqual([v['id'] for v in hits], [f'FRS-V-{vid:04d}'])
+                self.assertEqual(hits[0]['years'], [year])
+                self.assertEqual(hits[0]['markets'], [market])
+                self.assertEqual(len(hits[0]['generations']), 1)
+
+        for market, query in [
+            ('US', '2015 Avalon TRD'), ('CA', '2020 Avalon TRD'),
+            ('US', '2013 Avalon Hybrid XLE'), ('CA', '2013 Avalon Hybrid XLE Touring'),
+            ('US', '2016 Avalon Hybrid XLE Touring'), ('US', '2015 Avalon XLE Plus'),
+            ('CA', '2005 Avalon'), ('CA', '2022 Avalon'), ('CA', '2001 Highlander'),
+            ('US', '2010 Highlander Sport Premium'), ('US', '2025 Grand Highlander'),
+            ('US', '2012 Soul 2u'), ('US', '2013 Soul 4u'),
+            ('US', '2018 Soul SX Turbo'), ('US', '2014 Cruze 2LS'),
+            ('US', '2013 Highlander LE Plus'), ('US', '2016 Highlander Hybrid XLE'),
+            ('CA', '2013 Soul +'), ('CA', '2013 Soul!'), ('US', '2013 Soul EV'),
+            ('CA', '2012 Cruze LS+'), ('CA', '2012 Cruze LT Turbo+'),
+            ('US', '2015 Cruze LTZ+'), ('CA', '2016 Soul LX+'),
+            ('CA', '2010 Toyota Highlander TRD'), ('US', '2015 Toyota Avalon XLE+'),
+            ('US', '2016 Cruze 1LT'), ('US', '2016 Cruze Eco'), ('US', '2016 Cruze LTZ'),
+            ('US', '2017 Cruze Limited'), ('US', '2017 Cruze Hatch Diesel'),
+            ('US', '2016 Cruze Hatchback'), ('MX', '2018 Cruze LTZ'),
+            ('MX', '2018 Cruze Hatchback'), ('MX', '2017 Cruze'),
+        ]:
+            with self.subTest(query=query, market=market):
+                self.assertEqual(resolve_ymm(self.graph, query, market=market)[1], [])
+
+    def test_grade_drivetrains_and_fuel(self):
+        from query_graph import effective_traits
+        for market, query, requires, excludes in [
+            ('US', '2013 Avalon XLE Premium', {'fwd'}, {'hybrid', 'awd'}),
+            ('US', '2013 Avalon Hybrid XLE Touring', {'hybrid', 'fwd'}, {'awd'}),
+            ('US', '2021 Avalon XLE AWD', {'awd'}, {'fwd', 'hybrid'}),
+            ('US', '2021 Avalon XLE', {'awd', 'fwd'}, {'hybrid'}),
+            ('US', '2018 Cruze Hatch', {'gasoline', 'diesel'}, set()),
+            ('CA', '2019 Cruze Hatchback', {'gasoline', 'diesel'}, set()),
+            ('US', '2012 Cruze', {'gasoline', 'turbocharged'}, {'diesel'}),
+            ('US', '2025 Highlander XLE', {'turbocharged'}, {'hybrid'}),
+            ('US', '2025 Highlander Hybrid XLE', {'hybrid', 'awd'}, {'turbocharged', 'cvt'}),
+            ('US', '2025 Highlander Hybrid Limited AWD', {'hybrid', 'awd'}, {'turbocharged', 'cvt'}),
+            ('US', '2017 Soul !', {'turbocharged'}, {'diesel'}),
+            ('US', '2016 Soul !', {'gasoline'}, {'turbocharged'}),
+            ('US', '2016 Cruze Limited Eco', {'gasoline', 'turbocharged'}, {'diesel'}),
+            ('US', '2017 Cruze', {'gasoline'}, {'diesel'}),
+            ('CA', '2017 Cruze Diesel', {'diesel'}, {'gasoline'}),
+            ('US', '2018 Cruze Diesel Hatchback', {'diesel'}, {'gasoline'}),
+            ('US', '2019 Cruze LS Hatchback', {'gasoline'}, {'diesel'}),
+        ]:
+            with self.subTest(query=query):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                traits, _ = effective_traits(hits[0], year)
+                self.assertTrue(requires <= traits)
+                self.assertFalse(excludes & traits)
+
+    def test_year_ranges_keep_gaps(self):
+        from build_vehicles import year_runs
+        self.assertEqual(year_runs([2002, 2003, 2005, 2008, 2009]), '2002–2003, 2005, 2008–2009')
 
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')

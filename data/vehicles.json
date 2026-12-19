@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 445,
+  "vehicle_count": 471,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -138,11 +138,7 @@
       },
       "name": "WRX",
       "synonyms": [
-        "Impreza WRX",
-        "Subaru WRX",
-        "WRX TR",
-        "WRX Limited",
-        "WRX Premium"
+        "Subaru WRX"
       ],
       "vehicle_type": "car",
       "years": [
@@ -178,7 +174,6 @@
         "boxer",
         "turbocharged",
         "awd",
-        "manual",
         "rear_disc",
         "coil_spring"
       ],
@@ -198,11 +193,16 @@
             "GDA",
             "Bugeye",
             "Blobeye",
-            "Hawkeye"
+            "Hawkeye",
+            "Impreza WRX",
+            "WRX TR",
+            "WRX Limited",
+            "WRX Premium"
           ],
           "traits": [
             "automatic",
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "manual"
           ]
         },
         {
@@ -219,10 +219,15 @@
           "aliases": [
             "GR",
             "GV",
-            "GH"
+            "GH",
+            "Impreza WRX",
+            "WRX TR",
+            "WRX Limited",
+            "WRX Premium"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "manual"
           ]
         },
         {
@@ -238,11 +243,94 @@
           ],
           "aliases": [
             "VAG",
+            "FA20 WRX",
+            "Impreza WRX",
+            "WRX TR",
+            "WRX Limited",
+            "WRX Premium"
+          ],
+          "traits": [
+            "cvt",
+            "eps",
+            "manual"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "VA",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "aliases": [
+            "VAG",
+            "VA",
             "FA20 WRX"
           ],
           "traits": [
             "cvt",
             "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S4",
+            "S4 2.0GT EyeSight"
+          ]
+        },
+        {
+          "code": "VA",
+          "years": [
+            2018,
+            2019,
+            2020
+          ],
+          "aliases": [
+            "VAG",
+            "VA",
+            "FA20 WRX"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S4",
+            "S4 2.0GT EyeSight",
+            "S4 STI Sport EyeSight"
+          ]
+        },
+        {
+          "code": "VA",
+          "years": [
+            2021
+          ],
+          "aliases": [
+            "VAG",
+            "VA",
+            "FA20 WRX"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S4",
+            "S4 STI Sport EyeSight"
           ]
         },
         {
@@ -256,11 +344,16 @@
           ],
           "aliases": [
             "VB",
-            "FA24 WRX"
+            "FA24 WRX",
+            "Impreza WRX",
+            "WRX TR",
+            "WRX Limited",
+            "WRX Premium"
           ],
           "traits": [
             "cvt",
-            "eps"
+            "eps",
+            "manual"
           ]
         }
       ],
@@ -271,7 +364,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here."
+      "notes": "Japanese WRX S4 uses VAG and a CVT in this series. Verify the chassis in 2014. WRX STI has a separate model record."
     },
     {
       "id": "FRS-V-0003",
@@ -282,7 +375,6 @@
       "name": "STI",
       "synonyms": [
         "WRX STI",
-        "Impreza WRX STI",
         "Subaru STI"
       ],
       "vehicle_type": "car",
@@ -330,7 +422,8 @@
             "GD",
             "GDB",
             "Blobeye",
-            "Hawkeye"
+            "Hawkeye",
+            "Impreza WRX STI"
           ]
         },
         {
@@ -348,7 +441,8 @@
             "GR",
             "GV",
             "GRB",
-            "GVB"
+            "GVB",
+            "Impreza WRX STI"
           ]
         },
         {
@@ -364,7 +458,135 @@
           ],
           "aliases": [
             "VA",
+            "VAB",
+            "Impreza WRX STI"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2014
+          ],
+          "aliases": [
+            "VA",
             "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2015
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "S207",
+            "S207 NBR Challenge Package",
+            "S207 NBR Challenge Package Yellow Edition"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2016
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2017
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "S208",
+            "S208 NBR Challenge Package Carbon Trunk Lip",
+            "S208 NBR Challenge Package Carbon Rear Wing"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2018
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "Type RA-R"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2019
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "EJ20 Final Edition",
+            "EJ20 Final Edition Full Package"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2020
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S"
           ]
         }
       ],
@@ -375,7 +597,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only."
+      "notes": "The Japanese VAB ran from August 2014 through April 2020. Limited editions use their Japanese launch year. Confirm the issue and equipment from the car."
     },
     {
       "id": "FRS-V-0004",
@@ -389,7 +611,6 @@
         "MX-5 Miata",
         "MX5",
         "Roadster",
-        "Eunos Roadster",
         "Mazda Roadster"
       ],
       "vehicle_type": "car",
@@ -437,7 +658,6 @@
         "naturally_aspirated",
         "rwd",
         "manual",
-        "automatic",
         "rear_disc",
         "coil_spring"
       ],
@@ -458,10 +678,12 @@
             "NA6",
             "NA8",
             "NA6CE",
-            "NA8C"
+            "NA8C",
+            "Eunos Roadster"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "automatic"
           ]
         },
         {
@@ -481,7 +703,8 @@
             "NB8C"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "automatic"
           ]
         },
         {
@@ -505,7 +728,8 @@
             "NCEC"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "automatic"
           ]
         },
         {
@@ -527,11 +751,248 @@
             "ND1",
             "ND2",
             "ND3",
-            "ND5RC",
             "RF"
           ],
           "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [
+            "ND1"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "aliases": [
+            "ND2"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND3"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "ND",
+            "RF",
+            "NDERC"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND",
+            "RF",
+            "NDERE"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "ND",
+            "ND5RC"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND",
+            "ND5RE"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "ND",
+            "ND5RC"
+          ],
+          "traits": [
             "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND",
+            "ND5RE"
+          ],
+          "traits": [
+            "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S"
           ]
         }
       ],
@@ -542,7 +1003,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata."
+      "notes": "The Japanese Roadster S changed from ND5RC to ND5RE in January 2024. The RF changed from NDERC to NDERE. Confirm the chassis on 2024 cars. ND production in Japan began in 2015."
     },
     {
       "id": "FRS-V-0005",
@@ -616,6 +1077,7 @@
         1989,
         1990,
         1991,
+        1992,
         1993,
         1994,
         1995
@@ -673,6 +1135,34 @@
           ]
         },
         {
+          "code": "FC",
+          "years": [
+            1989,
+            1990,
+            1991,
+            1992
+          ],
+          "aliases": [
+            "FC",
+            "FC3S"
+          ],
+          "traits": [
+            "turbocharged",
+            "automatic",
+            "rear_disc",
+            "hydraulic_ps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "GT-R",
+            "GT-X",
+            "GT Limited",
+            "GT Limited Special Edition"
+          ]
+        },
+        {
           "code": "FD",
           "years": [
             1993,
@@ -697,7 +1187,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not."
+      "notes": "The Japanese Savanna RX-7 FC3S grade records span April 1989 to October 1992. Verify grade, build date and body separately at each change."
     },
     {
       "id": "FRS-V-0007",
@@ -1754,7 +2244,8 @@
         2008,
         2009,
         2010,
-        2011
+        2011,
+        2012
       ],
       "traits": [
         "gasoline",
@@ -1762,7 +2253,6 @@
         "naturally_aspirated",
         "rwd",
         "manual",
-        "automatic",
         "rear_disc",
         "eps",
         "coil_spring"
@@ -1784,6 +2274,57 @@
             "SE3P",
             "R3",
             "Shinka"
+          ],
+          "traits": [
+            "automatic"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "SE3P",
+          "years": [
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012
+          ],
+          "aliases": [
+            "SE3P"
+          ],
+          "traits": [
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "SE3P",
+          "years": [
+            2008,
+            2009,
+            2010,
+            2011,
+            2012
+          ],
+          "aliases": [
+            "SE3P"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type RS"
           ]
         }
       ],
@@ -1793,7 +2334,8 @@
         "JP",
         "EU",
         "UK"
-      ]
+      ],
+      "notes": "The Japanese Type RS has a six-speed manual. Its March 2008 introduction and the final production year differ from US model years."
     },
     {
       "id": "FRS-V-0022",
@@ -2033,14 +2575,13 @@
       },
       "name": "Skyline GT-R",
       "synonyms": [
-        "Skyline GTR",
-        "R32 GT-R",
-        "R33 GT-R",
-        "R34 GT-R",
-        "Godzilla"
+        "Skyline GTR"
       ],
       "vehicle_type": "car",
       "years": [
+        1970,
+        1971,
+        1972,
         1989,
         1990,
         1991,
@@ -2059,15 +2600,32 @@
       "traits": [
         "gasoline",
         "piston",
-        "turbocharged",
-        "awd",
         "manual",
-        "rear_disc",
-        "hydraulic_ps",
-        "coil_spring",
         "rhd"
       ],
       "generations": [
+        {
+          "code": "KPGC10",
+          "years": [
+            1970,
+            1971,
+            1972
+          ],
+          "aliases": [
+            "KPGC10",
+            "Skyline Hardtop 2000GT-R",
+            "Hakosuka"
+          ],
+          "traits": [
+            "rwd",
+            "naturally_aspirated",
+            "rear_drum",
+            "coil_spring"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
         {
           "code": "R32",
           "years": [
@@ -2080,7 +2638,16 @@
           ],
           "aliases": [
             "BNR32",
-            "R32"
+            "R32",
+            "R32 GT-R",
+            "Godzilla"
+          ],
+          "traits": [
+            "turbocharged",
+            "awd",
+            "rear_disc",
+            "hydraulic_ps",
+            "coil_spring"
           ]
         },
         {
@@ -2093,7 +2660,16 @@
           ],
           "aliases": [
             "BCNR33",
-            "R33"
+            "R33",
+            "R33 GT-R",
+            "Godzilla"
+          ],
+          "traits": [
+            "turbocharged",
+            "awd",
+            "rear_disc",
+            "hydraulic_ps",
+            "coil_spring"
           ]
         },
         {
@@ -2107,7 +2683,16 @@
           "aliases": [
             "BNR34",
             "R34",
-            "V-Spec"
+            "V-Spec",
+            "R34 GT-R",
+            "Godzilla"
+          ],
+          "traits": [
+            "turbocharged",
+            "awd",
+            "rear_disc",
+            "hydraulic_ps",
+            "coil_spring"
           ]
         }
       ],
@@ -2115,7 +2700,7 @@
         "JP",
         "UK"
       ],
-      "notes": "JDM RB26DETT ATTESA AWD GT-R generations sourced from Wikipedia. 25-year US import eligible (R32/R33/R34)."
+      "notes": "KPGC10 identifies the two-door Skyline Hardtop 2000GT-R. Its S20 engine, rear-wheel drive and rear drum brakes differ from the later R32 through R34."
     },
     {
       "id": "FRS-V-0027",
@@ -3517,8 +4102,6 @@
       },
       "name": "Chaser",
       "synonyms": [
-        "JZX100",
-        "JZX90",
         "Toyota Chaser"
       ],
       "vehicle_type": "car",
@@ -3537,11 +4120,7 @@
       "traits": [
         "gasoline",
         "piston",
-        "naturally_aspirated",
-        "turbocharged",
         "rwd",
-        "manual",
-        "automatic",
         "rear_disc",
         "hydraulic_ps",
         "coil_spring",
@@ -3558,7 +4137,39 @@
             1996
           ],
           "aliases": [
-            "JZX90",
+            "JZX90"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "JZX90",
+          "years": [
+            1992,
+            1993,
+            1994,
+            1995,
+            1996
+          ],
+          "aliases": [
+            "JZX90"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
             "Tourer V"
           ]
         },
@@ -3573,15 +4184,108 @@
             2001
           ],
           "aliases": [
-            "JZX100",
+            "JZX100"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "JZX100",
+          "years": [
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001
+          ],
+          "aliases": [
+            "JZX100"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
             "Tourer V"
+          ]
+        },
+        {
+          "code": "JZX100",
+          "years": [
+            1998
+          ],
+          "aliases": [
+            "JZX100"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Tourer V Exciting Package"
+          ]
+        },
+        {
+          "code": "JZX100",
+          "years": [
+            1999
+          ],
+          "aliases": [
+            "JZX100"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Tourer V Grand Package"
+          ]
+        },
+        {
+          "code": "JZX100",
+          "years": [
+            2000,
+            2001
+          ],
+          "aliases": [
+            "JZX100"
+          ],
+          "traits": [
+            "turbocharged",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Tourer V Limited"
           ]
         }
       ],
       "markets": [
         "JP"
       ],
-      "notes": "JDM 1JZ-GTE sport sedan sourced from Wikipedia. 25-year US import eligible (JZX90/JZX100)."
+      "notes": "Check the chassis in 1996. Exciting and Grand packages were sold during short intervals. A year alone cannot identify the package."
     },
     {
       "id": "FRS-V-0048",
@@ -11911,17 +12615,7 @@
         "name": "Suzuki"
       },
       "name": "Jimny",
-      "synonyms": [
-        "JA11",
-        "JA12",
-        "JA22",
-        "JB23",
-        "JB64",
-        "JB74",
-        "Samurai",
-        "Jimny Sierra",
-        "Nomade"
-      ],
+      "synonyms": [],
       "vehicle_type": "light_truck",
       "years": [
         1981,
@@ -11974,15 +12668,10 @@
       "traits": [
         "gasoline",
         "piston",
-        "naturally_aspirated",
-        "turbocharged",
         "4wd",
         "manual",
         "automatic",
-        "rear_drum",
-        "hydraulic_ps",
-        "leaf_spring",
-        "coil_spring"
+        "rear_drum"
       ],
       "generations": [
         {
@@ -12010,10 +12699,15 @@
           "aliases": [
             "Samurai",
             "JA11",
-            "JA22"
+            "JA22",
+            "JA12"
           ],
           "traits": [
-            "leaf_spring"
+            "leaf_spring",
+            "naturally_aspirated",
+            "turbocharged",
+            "hydraulic_ps",
+            "coil_spring"
           ]
         },
         {
@@ -12046,7 +12740,11 @@
             "Jimny Sierra"
           ],
           "traits": [
-            "coil_spring"
+            "coil_spring",
+            "naturally_aspirated",
+            "turbocharged",
+            "hydraulic_ps",
+            "leaf_spring"
           ]
         },
         {
@@ -12063,10 +12761,103 @@
           ],
           "aliases": [
             "JB64",
-            "JB74"
+            "JB74",
+            "Jimny Sierra"
           ],
           "traits": [
+            "coil_spring",
+            "naturally_aspirated",
+            "turbocharged",
+            "hydraulic_ps",
+            "leaf_spring"
+          ],
+          "markets": [
+            "EU",
+            "UK",
+            "MX",
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "JB64W",
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "JB64",
+            "JB64W"
+          ],
+          "traits": [
+            "turbocharged",
             "coil_spring"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "XC",
+            "XG",
+            "XL"
+          ]
+        },
+        {
+          "code": "JB74W",
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "JB74",
+            "JB74W",
+            "Jimny Sierra"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "coil_spring"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "JC",
+            "JL"
+          ]
+        },
+        {
+          "code": "JC74W",
+          "years": [
+            2025,
+            2026
+          ],
+          "aliases": [
+            "JC74W",
+            "Jimny Nomade"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "coil_spring"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "FC"
           ]
         }
       ],
@@ -12078,7 +12869,7 @@
         "US",
         "CA"
       ],
-      "notes": "Compact body-on-frame 4x4 known as Samurai in North America and Jimny worldwide (JA11/JA22/JB23 popular 25-year imports)."
+      "notes": "For Japan, check JB64W, JB74W Sierra and JC74W Nomade separately. The five-door Nomade launched in April 2025 and changed in July 2026."
     },
     {
       "id": "FRS-V-0176",
@@ -13064,15 +13855,7 @@
         "name": "Suzuki"
       },
       "name": "Swift",
-      "synonyms": [
-        "Swift GT",
-        "Swift Sport",
-        "Swift+",
-        "ZC31S",
-        "ZC32S",
-        "ZC33S",
-        "ZCEDS"
-      ],
+      "synonyms": [],
       "vehicle_type": "car",
       "years": [
         1989,
@@ -13116,19 +13899,319 @@
       ],
       "traits": [
         "gasoline",
-        "hybrid",
         "piston",
-        "naturally_aspirated",
-        "turbocharged",
-        "fwd",
-        "awd",
-        "manual",
-        "automatic",
-        "cvt",
-        "rear_disc",
-        "rear_drum",
-        "eps",
         "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "Swift",
+          "years": [
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ZCEDS",
+            "Swift GT"
+          ],
+          "traits": [
+            "hybrid",
+            "naturally_aspirated",
+            "turbocharged",
+            "fwd",
+            "awd",
+            "manual",
+            "automatic",
+            "cvt",
+            "rear_disc",
+            "rear_drum",
+            "eps"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "Swift",
+          "years": [
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ZCEDS",
+            "Swift GT",
+            "Swift Sport"
+          ],
+          "traits": [
+            "hybrid",
+            "naturally_aspirated",
+            "turbocharged",
+            "fwd",
+            "awd",
+            "manual",
+            "automatic",
+            "cvt",
+            "rear_disc",
+            "rear_drum",
+            "eps"
+          ],
+          "markets": [
+            "CA",
+            "US",
+            "EU",
+            "UK",
+            "MX"
+          ]
+        },
+        {
+          "code": "Swift+",
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011
+          ],
+          "aliases": [
+            "Swift Plus"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "fwd",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "ZC21S",
+          "years": [
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009
+          ],
+          "aliases": [
+            "ZC21S"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "fwd",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "1.5XS"
+          ]
+        },
+        {
+          "code": "ZC31S",
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010
+          ],
+          "aliases": [
+            "ZC31S"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "fwd",
+            "manual",
+            "automatic",
+            "rear_disc"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ]
+        },
+        {
+          "code": "ZC32S",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [
+            "ZC32S"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "fwd",
+            "manual",
+            "cvt",
+            "rear_disc"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ]
+        },
+        {
+          "code": "ZC13S",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020
+          ],
+          "aliases": [
+            "ZC13S"
+          ],
+          "traits": [
+            "turbocharged",
+            "fwd",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "RSt"
+          ]
+        },
+        {
+          "code": "ZC33S",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "ZC33S"
+          ],
+          "traits": [
+            "turbocharged",
+            "fwd",
+            "manual",
+            "automatic",
+            "rear_disc"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ]
+        },
+        {
+          "code": "ZC33S",
+          "years": [
+            2025
+          ],
+          "aliases": [
+            "ZC33S"
+          ],
+          "traits": [
+            "turbocharged",
+            "fwd",
+            "manual",
+            "automatic",
+            "rear_disc"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Sport",
+            "Sport Final Edition"
+          ]
+        }
       ],
       "markets": [
         "CA",
@@ -13138,7 +14221,7 @@
         "UK",
         "MX"
       ],
-      "notes": "Covers US GTi/GT, Canadian Swift/Swift+, and global/JDM Swift Sport hot hatches."
+      "notes": "Canada used the Swift+ badge on a different car. Japanese Swift Sport and Swift RSt use different chassis. Dates describe the grade records reviewed. Check the plate and production month before ordering."
     },
     {
       "id": "FRS-V-0193",
@@ -27742,6 +28825,3433 @@
         "JP"
       ],
       "notes": "Japanese AT210 sports sedan with the 20-valve 1.6L 4A-GE. Toyota listed the grade as 1.6 GT from August 1998."
+    },
+    {
+      "id": "FRS-V-0446",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Avalon",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated"
+      ],
+      "generations": [
+        {
+          "code": "Avalon",
+          "years": [
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "Avalon",
+          "years": [
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid"
+          ]
+        },
+        {
+          "code": "Avalon XLE",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE"
+          ]
+        },
+        {
+          "code": "Avalon Limited",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited"
+          ]
+        },
+        {
+          "code": "Avalon XLE Premium",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE Premium"
+          ]
+        },
+        {
+          "code": "Avalon XLE Touring",
+          "years": [
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE Touring"
+          ]
+        },
+        {
+          "code": "Avalon XLE Touring Sport Edition",
+          "years": [
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE Touring Sport Edition"
+          ]
+        },
+        {
+          "code": "Avalon XLE Plus",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE Plus"
+          ]
+        },
+        {
+          "code": "Avalon Touring",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Touring"
+          ]
+        },
+        {
+          "code": "Avalon XSE",
+          "years": [
+            2019,
+            2020
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XSE"
+          ]
+        },
+        {
+          "code": "Avalon TRD",
+          "years": [
+            2020,
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "TRD"
+          ]
+        },
+        {
+          "code": "Avalon XSE Nightshade",
+          "years": [
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XSE Nightshade"
+          ]
+        },
+        {
+          "code": "Avalon XLE AWD",
+          "years": [
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE",
+            "AWD",
+            "XLE AWD"
+          ]
+        },
+        {
+          "code": "Avalon Limited AWD",
+          "years": [
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited",
+            "AWD",
+            "Limited AWD"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XLE Premium",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Premium"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XLE Touring",
+          "years": [
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Touring"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid Limited",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Limited"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XLE Plus",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Plus"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XLE",
+          "years": [
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XSE",
+          "years": [
+            2019,
+            2020,
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XSE"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XSE Nightshade",
+          "years": [
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XSE Nightshade"
+          ]
+        },
+        {
+          "code": "Avalon XLE",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "XLE"
+          ]
+        },
+        {
+          "code": "Avalon Limited",
+          "years": [
+            2013,
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Limited"
+          ]
+        },
+        {
+          "code": "Avalon Touring",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Touring"
+          ]
+        },
+        {
+          "code": "Avalon AWD",
+          "years": [
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "AWD"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Check the market, powertrain and full grade. In the US, Hybrid XLE Premium and Hybrid XLE Touring differ in lighting equipment. Check for factory fog lights and verify the bumper before selecting a lamp. Canadian years follow available fuel ratings."
+    },
+    {
+      "id": "FRS-V-0447",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Highlander",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "Highlander",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "Highlander",
+          "years": [
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Limited",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Limited"
+          ]
+        },
+        {
+          "code": "Highlander Sport",
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ]
+        },
+        {
+          "code": "Highlander Limited",
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited"
+          ]
+        },
+        {
+          "code": "Highlander SE",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "SE"
+          ]
+        },
+        {
+          "code": "Highlander Plus",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Plus"
+          ]
+        },
+        {
+          "code": "Highlander LE",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LE"
+          ]
+        },
+        {
+          "code": "Highlander LE Plus",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LE Plus"
+          ]
+        },
+        {
+          "code": "Highlander XLE",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid LE",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid LE"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid XLE",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE"
+          ]
+        },
+        {
+          "code": "Highlander L",
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Highlander Platinum",
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Platinum"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Platinum",
+          "years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Platinum"
+          ]
+        },
+        {
+          "code": "Highlander XSE",
+          "years": [
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XSE"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Bronze Edition",
+          "years": [
+            2022,
+            2023
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Bronze Edition"
+          ]
+        },
+        {
+          "code": "Highlander L",
+          "years": [
+            2023
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Highlander LE",
+          "years": [
+            2023,
+            2024,
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LE"
+          ]
+        },
+        {
+          "code": "Highlander XLE",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE"
+          ]
+        },
+        {
+          "code": "Highlander XSE",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XSE"
+          ]
+        },
+        {
+          "code": "Highlander Limited",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited"
+          ]
+        },
+        {
+          "code": "Highlander Platinum",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Platinum"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid LE Nightshade",
+          "years": [
+            2024
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid LE Nightshade"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid XLE Nightshade",
+          "years": [
+            2024
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Nightshade"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid XLE",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE",
+            "Hybrid XLE AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid XLE Nightshade",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Nightshade",
+            "Hybrid XLE Nightshade AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Limited",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Limited",
+            "Hybrid Limited AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Limited 25th Edition",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Limited 25th Edition",
+            "Hybrid Limited 25th Edition AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Platinum",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Platinum",
+            "Hybrid Platinum AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid",
+            "Hybrid AWD"
+          ]
+        },
+        {
+          "code": "Highlander 4WD V6 Sport",
+          "years": [
+            2010
+          ],
+          "aliases": [],
+          "traits": [
+            "4wd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Sport",
+            "4WD V6 Sport"
+          ]
+        },
+        {
+          "code": "Highlander 4WD V6 Limited",
+          "years": [
+            2010
+          ],
+          "aliases": [],
+          "traits": [
+            "4wd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Limited",
+            "4WD V6 Limited"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Hybrid"
+          ]
+        },
+        {
+          "code": "Highlander AWD LE",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "AWD LE",
+            "LE"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid AWD LE",
+          "years": [
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Hybrid AWD LE",
+            "Hybrid LE"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Check the powertrain, drive system, bumper and factory equipment. In 2007 to 2010 the US Sport and Limited are distinct grades. Check packages separately. Grand Highlander is a separate model."
+    },
+    {
+      "id": "FRS-V-0448",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Soul",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "Soul",
+          "years": [
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "aliases": [],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "Soul Plus",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Plus"
+          ]
+        },
+        {
+          "code": "Soul Exclaim",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Exclaim"
+          ]
+        },
+        {
+          "code": "Soul Exclaim",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Exclaim"
+          ]
+        },
+        {
+          "code": "Soul LX",
+          "years": [
+            2014,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LX"
+          ]
+        },
+        {
+          "code": "Soul EX",
+          "years": [
+            2014,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "EX"
+          ]
+        },
+        {
+          "code": "Soul SX",
+          "years": [
+            2014,
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "SX"
+          ]
+        },
+        {
+          "code": "Soul SX Turbo",
+          "years": [
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "SX",
+            "SX Turbo"
+          ]
+        },
+        {
+          "code": "Soul 2u",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2u"
+          ]
+        },
+        {
+          "code": "Soul 2u ECO",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2u ECO"
+          ]
+        },
+        {
+          "code": "Soul 4u",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4u"
+          ]
+        },
+        {
+          "code": "Soul 4u Luxury",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4u Luxury"
+          ]
+        },
+        {
+          "code": "Soul Eco",
+          "years": [
+            2012,
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Eco"
+          ]
+        },
+        {
+          "code": "Soul ECO Dynamics",
+          "years": [
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "ECO Dynamics"
+          ]
+        },
+        {
+          "code": "Soul Turbo",
+          "years": [
+            2017
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Turbo"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Gasoline models only. Search for Plus or Exclaim for the US + and ! badges. Check the Canadian 2u and 4u grades separately. Confirm engine and factory lamps. Keep Soul EV separate."
+    },
+    {
+      "id": "FRS-V-0449",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Cruze",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "piston",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "Cruze",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "Cruze",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "Cruze",
+          "years": [
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "MX"
+          ]
+        },
+        {
+          "code": "Cruze Eco",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Eco"
+          ]
+        },
+        {
+          "code": "Cruze LS",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze LS",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze L",
+          "years": [
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Cruze L",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Cruze LTZ",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LTZ"
+          ]
+        },
+        {
+          "code": "Cruze 1LT",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "1LT"
+          ]
+        },
+        {
+          "code": "Cruze 2LT",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "2LT"
+          ]
+        },
+        {
+          "code": "Cruze LT",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LT"
+          ]
+        },
+        {
+          "code": "Cruze Premier",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Premier"
+          ]
+        },
+        {
+          "code": "Cruze 2.0TD",
+          "years": [
+            2014
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "2.0TD",
+            "Diesel"
+          ]
+        },
+        {
+          "code": "Cruze Diesel",
+          "years": [
+            2015,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Diesel"
+          ]
+        },
+        {
+          "code": "Cruze Diesel",
+          "years": [
+            2014,
+            2015,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Diesel"
+          ]
+        },
+        {
+          "code": "Cruze Hatchback",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Hatch",
+            "Hatchback"
+          ]
+        },
+        {
+          "code": "Cruze LT Hatchback",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LT Hatch",
+            "LT Hatchback"
+          ]
+        },
+        {
+          "code": "Cruze Premier Hatchback",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Premier Hatch",
+            "Premier Hatchback"
+          ]
+        },
+        {
+          "code": "Cruze LS Hatchback",
+          "years": [
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LS Hatch",
+            "LS Hatchback"
+          ]
+        },
+        {
+          "code": "Cruze Hatchback Diesel",
+          "years": [
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Diesel Hatchback",
+            "Diesel Hatch",
+            "Hatchback",
+            "Hatch"
+          ]
+        },
+        {
+          "code": "Cruze LS",
+          "years": [
+            2012
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze LT Turbo",
+          "years": [
+            2012
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged",
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LT Turbo"
+          ]
+        },
+        {
+          "code": "Cruze LTZ Turbo",
+          "years": [
+            2012
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged",
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LTZ Turbo"
+          ]
+        },
+        {
+          "code": "Cruze 1LS",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "1LS"
+          ]
+        },
+        {
+          "code": "Cruze 2LS",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2LS"
+          ]
+        },
+        {
+          "code": "Cruze 1LT",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "1LT"
+          ]
+        },
+        {
+          "code": "Cruze 2LT",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2LT"
+          ]
+        },
+        {
+          "code": "Cruze LTZ",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LTZ"
+          ]
+        },
+        {
+          "code": "Cruze 2.0TD",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2.0TD"
+          ]
+        },
+        {
+          "code": "Cruze LS",
+          "years": [
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze LT",
+          "years": [
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "LT"
+          ]
+        },
+        {
+          "code": "Cruze Premier",
+          "years": [
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "Premier"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "For 2016, verify the redesigned Cruze or the carryover Cruze Limited before choosing a component. Gasoline and diesel entries indicate available engines. Check the body, fuel and engine on the car. Mexican grade examples cover 2018 only."
+    },
+    {
+      "id": "FRS-V-0450",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Cruze Limited",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "Cruze Limited",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "Cruze Limited L",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Cruze Limited LS",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze Limited 1LT",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "1LT"
+          ]
+        },
+        {
+          "code": "Cruze Limited 2LT",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "2LT"
+          ]
+        },
+        {
+          "code": "Cruze Limited LTZ",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LTZ"
+          ]
+        },
+        {
+          "code": "Cruze Limited Eco",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Eco"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Carryover sedan sold alongside the redesigned Cruze. Confirm the full model name and body before selecting parts."
+    },
+    {
+      "id": "FRS-V-0451",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Axxess",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "Axxess",
+          "years": [
+            1990
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "Axxess",
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "North American minivan. Check the original market and drive type. The US listing covers 1990. Canadian coverage runs through 1995."
+    },
+    {
+      "id": "FRS-V-0452",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Van",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1987,
+        1988
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "Van",
+          "years": [
+            1987,
+            1988
+          ],
+          "aliases": [
+            "C22"
+          ],
+          "markets": [
+            "US"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "US C22 passenger van with a 2.4L engine. Confirm the model year on the vehicle and check its recall history. Keep this model separate from the later NV200."
+    },
+    {
+      "id": "FRS-V-0453",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Matrix",
+      "synonyms": [
+        "Corolla Matrix"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "Matrix",
+          "years": [
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "Matrix",
+          "years": [
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Toyota hatchback also called Corolla Matrix. For 2014, confirm that the car was originally sold in Canada. Check the engine, drive type and grade before choosing a part."
+    },
+    {
+      "id": "FRS-V-0454",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "Wave",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Check the body style. The later G3 Wave and G3 have separate Canadian model entries."
+    },
+    {
+      "id": "FRS-V-0455",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "G3 Wave",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canada used the combined G3 Wave name in 2009. Verify the body style before selecting parts."
+    },
+    {
+      "id": "FRS-V-0456",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "G3",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian G3 for 2010. Check the full model name and body before using an earlier Wave listing."
+    },
+    {
+      "id": "FRS-V-0457",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "Trans Sport",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian minivan. A Montana badge can identify a version of the Trans Sport. Confirm wheelbase and body generation."
+    },
+    {
+      "id": "FRS-V-0458",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Intrepid",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian Chrysler badge. Verify generation and engine before using any Dodge reference."
+    },
+    {
+      "id": "FRS-V-0459",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Neon",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian Chrysler badge before the switch to the Dodge SX 2.0 name. Check the equipment on the actual car."
+    },
+    {
+      "id": "FRS-V-0460",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "SX 2.0",
+      "synonyms": [
+        "SX2.0"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian compact following the Chrysler Neon. Check the engine and grade before cross-referencing a Neon."
+    },
+    {
+      "id": "FRS-V-0461",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Borrego",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian ratings include a 2009 four-wheel-drive entry. Match the engine and driveline independently."
+    },
+    {
+      "id": "FRS-V-0462",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Rondo",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Verify the generation and seat layout. The Canadian ratings here leave 2013 open."
+    },
+    {
+      "id": "FRS-V-0463",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Trax",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian crossover. Confirm model year and drive type. Keep the Canadian 2023 gap between the two series."
+    },
+    {
+      "id": "FRS-V-0464",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "B2300",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian 2.3-litre pickup. Distinguish the two sets of rated years and verify drive type and cab."
+    },
+    {
+      "id": "FRS-V-0465",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Endeavor",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "The ratings include 2009. Check fleet status and equipment for that year. Confirm the driveline separately."
+    },
+    {
+      "id": "FRS-V-0466",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "EuroVan",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1999,
+        2000,
+        2002,
+        2003
+      ],
+      "traits": [
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian T4 van. Both gasoline and diesel versions appear. Check the engine, body and camper conversion."
+    },
+    {
+      "id": "FRS-V-0467",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "e-Golf",
+      "synonyms": [
+        "eGolf"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Battery electric hatchback. Check the drive battery and build date independently."
+    },
+    {
+      "id": "FRS-V-0468",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "A250",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "A250",
+          "years": [
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4MATIC"
+          ]
+        },
+        {
+          "code": "A250",
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4MATIC",
+            "4MATIC Hatch",
+            "4MATIC Hatchback"
+          ]
+        }
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian A250. For 2020 through 2022 the supporting ratings name the 4MATIC hatchback. Check the body and drive type."
+    },
+    {
+      "id": "FRS-V-0469",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "B250",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "B250",
+          "years": [
+            2013,
+            2014,
+            2017
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "B250",
+          "years": [
+            2015,
+            2016,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4MATIC"
+          ]
+        }
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian gasoline Sports Tourer. Check drive type, especially from 2015. Keep the electric B250e separate."
+    },
+    {
+      "id": "FRS-V-0470",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "CLK63 AMG",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "The 2007 and 2008 Canadian entries name an open body. Confirm the body and Black Series status before selecting parts."
+    },
+    {
+      "id": "FRS-V-0471",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "SL-Class",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "SL-Class",
+          "years": [
+            1995,
+            1996,
+            1997
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "320",
+            "500",
+            "600"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            1998,
+            1999,
+            2000,
+            2001,
+            2002
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "600"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2003
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "55 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2004
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "55 AMG",
+            "600"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2005
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "55 AMG",
+            "600",
+            "65 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2006
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "55 AMG",
+            "600",
+            "600 Turbo",
+            "65 AMG",
+            "65 AMG Turbo"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2007,
+            2008
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "55 AMG",
+            "550",
+            "600",
+            "600 Turbo",
+            "65 AMG",
+            "65 AMG Turbo"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2009,
+            2010,
+            2011
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "550",
+            "600",
+            "63 AMG",
+            "65 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2012,
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "550",
+            "63 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "550",
+            "63 AMG",
+            "65 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "450",
+            "550",
+            "63 AMG",
+            "65 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "450",
+            "550",
+            "63 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2020
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "450",
+            "550"
+          ]
+        }
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian roadster. Badge years follow Canadian ratings. Confirm the chassis and engine before ordering, especially at a model change."
     }
   ]
 }

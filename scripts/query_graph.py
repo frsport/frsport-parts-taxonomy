@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def _norm(text):
-    return re.sub(r'[^a-z0-9]+', ' ', text.casefold()).strip()
+    return re.sub(r'[^a-z0-9]+', ' ', text.casefold().replace('ü', 'u')).strip()
 
 
 def _expand_year(token):
@@ -105,7 +105,8 @@ def evaluate_parts(graph, vehicle, year):
         if e['vehicle_id'] != vehicle['id']:
             continue
         yr = e.get('years')
-        if yr and year is not None and not (yr[0] <= year <= yr[1]):
+        years = [year] if year is not None else vehicle['years']
+        if yr and not any(yr[0] <= y <= yr[1] for y in years):
             continue
         edges[e['term_id']] = e
 
@@ -146,7 +147,49 @@ def evaluate_parts(graph, vehicle, year):
     return included, excluded, sorted(traits), gen_codes
 
 
+def vehicle_for_market(vehicle, market):
+    """Show matching generations and retain years with no generation detail."""
+    if not market:
+        return vehicle
+    if market not in vehicle.get('markets', []):
+        return None
+    generations = vehicle.get('generations', [])
+    visible = [g for g in generations if 'markets' not in g or market in g['markets']]
+    if len(visible) == len(generations):
+        return vehicle
+    covered = {y for g in generations for y in g['years']}
+    allowed = {y for g in visible for y in g['years']}
+    years = [y for y in vehicle['years'] if y not in covered or y in allowed]
+    return dict(vehicle, years=years, generations=visible) if years else None
+
+
+def vehicle_make_aliases(vehicle, make):
+    """Reserve a grade like TRD before filtering years or markets."""
+    grades = {_norm(a) for g in vehicle.get('generations', []) for a in g.get('grade_aliases', [])}
+    if grades and make.get('name') == 'Toyota':
+        # A trim-sensitive Toyota lookup must not discard an unsupported TRD badge.
+        grades.add('trd')
+    # A make synonym can identify one generation of a model (Eunos Roadster).
+    # Reserve its meaning before year and market filtering, as in the NC vehicle proposal.
+    names = {_norm(n) for n in [vehicle['name'], *vehicle['synonyms']]}
+    scoped = {_norm(n) for g in vehicle.get('generations', []) for n in g['aliases']}
+    aliases = [make.get('official_name', ''), *make.get('synonyms', [])]
+    return [s for s in aliases if _norm(s) not in grades
+            and not any(f'{_norm(s)} {model}' in scoped for model in names)]
+
+
 def resolve_ymm(graph, query, market=None):
+    # Keep the family letters attached to a numeric badge. Otherwise "250"
+    # on its own can select either an A250 or a B250.
+    query = re.sub(r'\b[AB][ -]250\b|\bB[ -]2300\b|\bCLK[ -]63\b',
+                   lambda m: re.sub('[ -]', '', m[0]), query, flags=re.I)
+    # A roadster badge includes the model. Keep its number and AMG suffix
+    # together for the year-specific grade check below.
+    query = re.sub(r'\bSL[ -]?([0-9]{2,3})(?:[ -]?(AMG))?\b',
+                   lambda m: 'SL-Class ' + m[1] + (' AMG' if m[2] else ''), query, flags=re.I)
+    # Keep badge and equipment suffixes in the query even when that grade is unavailable.
+    if re.search(r'\b(avalon|highlander|soul|cruze|swift|[ab]250|clk63|sl-class)\b', query, re.I):
+        query = query.replace('+', ' plus ').replace('!', ' exclaim ')
     tokens = _norm(query).split()
     year = None
     rem_tokens = []
@@ -164,37 +207,69 @@ def resolve_ymm(graph, query, market=None):
                 break
     phrase = ' '.join(rem_tokens)
     results = []
-    for v in graph['vehicles']:
-        if market and market not in (v.get('markets') or []):
+    for vehicle in graph['vehicles']:
+        v = vehicle_for_market(vehicle, market)
+        if v is None:
             continue
         if year is not None and year not in v['years']:
             continue
         make = graph['brands_by_id'][v['make']['id']]
-        make_terms = [_norm(make['name']), _norm(make['official_name']), *(_norm(s) for s in make['synonyms'])]
+        make_terms = [_norm(make['name']), *map(_norm, vehicle_make_aliases(vehicle, make))]
         model_name = _norm(v['name'])
         model_syns = [_norm(s) for s in v['synonyms']]
-        gen_aliases = []
+        # All words beyond make and model must agree on one generation.
+        extra = set(rem_tokens) - set(' '.join([*make_terms, model_name, *model_syns]).split())
+        matched = []
+        exact_generation = False
         for g in v.get('generations', []):
-            if year is None or year in g['years']:
-                gen_aliases.extend([_norm(g['code']), *(_norm(a) for a in g['aliases'])])
+            if year is not None and year not in g['years']:
+                continue
+            names = [_norm(g['code']), *(_norm(a) for a in g['aliases'])]
+            if g.get('grade_aliases'):
+                # V-Spec N1 and V-Spec II N1 can share a chassis and a year.
+                grades = [_norm(label) for label in g['grade_aliases']]
+                requested = extra - set(' '.join(names[1:]).split())
+                # A grade alone cannot choose a multi-word model such as Cruze Limited.
+                # Keep explicit chassis and model aliases available for lookup.
+                models = [model_name, *model_syns]
+                # A 4MATIC or hatchback request alone cannot select the model.
+                if requested and not g['aliases'] and (len(model_name.split()) > 1
+                                                        or model_name in ('a250', 'b250')):
+                    if not any(set(m.split()) <= set(rem_tokens) for m in models):
+                        continue
+                if requested and not any(requested == set(label.split()) for label in grades):
+                    continue
+                names.extend(grades)
+            if extra and not extra.issubset(' '.join(names).split()):
+                continue
+            matched.append(g)
+            exact_generation |= phrase in names
+        if extra and not matched:
+            continue
+        if matched and (extra or year is not None):
+            covered = {y for g in matched for y in g['years']}
+            years = [year] if year is not None else [y for y in v['years'] if y in covered]
+            markets = [m for m in v.get('markets', []) if any(m in g.get('markets', v['markets']) for g in matched)]
+            v = dict(v, years=years, markets=markets, generations=matched)
+
+        if market:
+            v = dict(v, markets=[market])
 
         score = 0
         if phrase == model_name:
             score += 120
         elif phrase in model_syns:
             score += 95
-        elif phrase in gen_aliases:
+        elif exact_generation:
             score += 85
         elif any(phrase == f'{mt} {model_name}'.strip() for mt in make_terms if mt):
             score += 115
         elif any(phrase == f'{mt} {ms}'.strip() for mt in make_terms for ms in model_syns if mt and ms):
             score += 90
-        else:
-            all_words = set(' '.join([*make_terms, model_name, *model_syns, *gen_aliases]).split())
-            if rem_tokens and all(t in all_words for t in rem_tokens):
-                score += 60
-                if model_name in rem_tokens:
-                    score += 20
+        elif rem_tokens:
+            score += 60
+            if model_name in rem_tokens:
+                score += 20
         if score:
             results.append((score, v))
     results.sort(key=lambda x: (-x[0], x[1]['id']))
@@ -230,7 +305,9 @@ def main():
             return
         top = hits[0]
         inc, exc, traits, gens = evaluate_parts(graph, top, year)
-        print(f'Match: {year or "All years"} {top["make"]["name"]} {top["name"]} ({top["id"]})')
+        match_years = [year] if year is not None else top['years']
+        year_label = year or ', '.join(map(str, match_years))
+        print(f'Match: {year_label} {top["make"]["name"]} {top["name"]} ({top["id"]})')
         if top.get('markets'):
             print('Markets:', ', '.join(top['markets']))
         if gens:
@@ -239,15 +316,16 @@ def main():
         if top.get('fitment_facets'):
             print('Conditional fitment facets:', ', '.join(top['fitment_facets']))
         print('Traits:', ', '.join(traits))
-        if top['id'] in graph['nhtsa']:
-            spans = [s for s in graph['nhtsa'][top['id']] if year is None or s['years'][0] <= year <= s['years'][1]]
+        markets = top.get('markets') or ['US', 'CA', 'JP']
+        if 'US' in markets and top['id'] in graph['nhtsa']:
+            spans = [s for s in graph['nhtsa'][top['id']] if any(s['years'][0] <= y <= s['years'][1] for y in match_years)]
             for s in spans:
                 print(f'NHTSA ref: Make {s["nhtsa_make_id"]} ({s["nhtsa_make_name"]}) / Model {s["nhtsa_model_id"]} ({s["nhtsa_model_name"]}) trims={s["official_trims"]}')
-        if top['id'] in graph['mlit']:
+        if 'JP' in markets and top['id'] in graph['mlit']:
             for s in graph['mlit'][top['id']]:
                 print(f'MLIT Japan ref: {s["mlit_make_name"]} {s["mlit_model_name"]} katashiki={s["kata_shiki"][:6]}')
-        if top['id'] in graph['nrcan']:
-            spans = [s for s in graph['nrcan'][top['id']] if year is None or s['years'][0] <= year <= s['years'][1]]
+        if 'CA' in markets and top['id'] in graph['nrcan']:
+            spans = [s for s in graph['nrcan'][top['id']] if any(s['years'][0] <= y <= s['years'][1] for y in match_years)]
             for s in spans:
                 print(f'Canada NRCan ref: {s["nrcan_make"]} {s["nrcan_models"]} ({s["years"][0]}-{s["years"][1]})')
         if top['id'] in graph['wiki']:
