@@ -1,4 +1,4 @@
-# North American vehicle sources for FRS-V-0446 through FRS-V-0450
+# North American vehicle sources for FRS-V-0446 through FRS-V-0453
 
 These records help shoppers identify a year, model and grade. Confirm the actual engine, drive system, body and equipment on the vehicle before selecting a part. An unqualified model search can show more than one available configuration. Grade coverage is selective.
 
@@ -14,7 +14,7 @@ Checked each US model year against NHTSA vPIC on December 19, 2026. Each link be
 | FRS-V-0449 | [Chevrolet Cruze](https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Chevrolet/modelyear/2016?format=json) | 2011–2019 | 467 / 1832 |
 | FRS-V-0450 | [Chevrolet Cruze Limited](https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Chevrolet/modelyear/2016?format=json) | 2016 | 467 / 34069 |
 
-Canadian coverage follows the individual labels and recorded years in [Natural Resources Canada's fuel ratings](https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64), using the [December 7 snapshot](../references/canada-nrcan-2026-12-07.json). Keep gaps such as the 2005 Avalon visible. A missing rating leaves availability unresolved. The Mexican Cruze entry covers only the verified 2018 grades.
+For FRS-V-0446 through FRS-V-0450, Canadian coverage follows the individual labels and recorded years in [Natural Resources Canada's fuel ratings](https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64), using the [December 7 snapshot](../references/canada-nrcan-2026-12-07.json). Keep gaps such as the 2005 Avalon visible. A missing rating leaves availability unresolved. The Mexican Cruze entry covers only the verified 2018 grades.
 
 ## Decisions by family
 
@@ -45,3 +45,19 @@ The links go to scanned or digital manufacturer publications hosted by the XR793
 | Cruze Limited, US | [2016, p. 19](https://xr793.com/wp-content/uploads/2018/12/2016-Chevrolet-Cruze-Limited.pdf#page=19) |
 | Cruze, Canada | [2012, p. 8](https://xr793.com/wp-content/uploads/2022/07/2012-Chevrolet-Cruze-CN.pdf#page=8) · [2014, p. 10](https://xr793.com/wp-content/uploads/2022/07/2014-Chevrolet-Cruze-CN.pdf#page=10) · [2015, p. 10](https://xr793.com/wp-content/uploads/2022/07/2015-Chevrolet-Cruze-CN.pdf#page=10) |
 | Cruze, Mexico | [2018, p. 4](https://xr793.com/wp-content/uploads/2024/01/2018-Chevrolet-Cruze-MX.pdf#page=4) |
+
+## Nissan passenger vans and Toyota Matrix
+
+The three records below use model names. A government test or VIN record alone cannot establish the years a manufacturer offered a vehicle for sale in a particular market. Check the original market and equipment before choosing parts.
+
+| Vehicle ID | Name | US model years | Canadian model years | NHTSA make and model IDs |
+| --- | --- | --- | --- | --- |
+| FRS-V-0451 | [Nissan Axxess](https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Nissan/modelyear/1990?format=json) | 1990 | 1990–1995 | 478 / 11509 |
+| FRS-V-0452 | [Nissan Van](https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Nissan/modelyear/1988?format=json) | 1987–1988 | Unverified | 478 / 14272 |
+| FRS-V-0453 | [Toyota Matrix](https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Toyota/modelyear/2013?format=json) | 2003–2013 | 2003–2014 | 448 / 2466 |
+
+- [Nissan Prairie history](https://en.wikipedia.org/w/index.php?title=Nissan_Prairie&oldid=1391949112) identifies the North American Axxess and the differing sales periods. Canadian fuel ratings in the [NRCan reference](../references/canada-nrcan-2026-12-07.json) confirm 1995. The [1991 US VIN data](https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Nissan/modelyear/1991?format=json) and [EPA test files](https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy) include the Axxess. Keep that US retail year open for evidence.
+- [Nissan Vanette history](https://en.wikipedia.org/w/index.php?title=Nissan_Vanette&oldid=1380301975) identifies the US C22 passenger Van. EPA lists test vehicles for 1987, 1988 and 1990. NHTSA also lists the Van in [1989](https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Nissan/modelyear/1989?format=json) and [1990](https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Nissan/modelyear/1990?format=json). The sales history supports 1987 and 1988. The later years remain under review.
+- [Toyota Matrix history](https://en.wikipedia.org/w/index.php?title=Toyota_Matrix&oldid=1386574307) explains the different final model years. NHTSA calls this hatchback Corolla Matrix. Canadian fuel records use Corolla Matrix in 2003–2005 and 2008–2014, and Matrix in 2006–2007. The crosswalk keeps those periods separate. No Corolla sedan year or grade transfers to the hatchback.
+
+The linked historical articles are by Wikipedia contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The links identify the revisions consulted for sales periods and vehicle names. No article text is reproduced.

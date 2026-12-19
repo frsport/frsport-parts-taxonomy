@@ -289,6 +289,27 @@ class UnifiedGraphTest(unittest.TestCase):
             ca = {y for s in self.graph['nrcan'][vid] for y in range(s['years'][0], s['years'][1]+1)}
             self.assertEqual(ca, set(v['years']) - excluded_ca)
 
+    def test_passenger_vans_and_matrix_by_market(self):
+        from query_graph import vehicle_for_market
+
+        for number, name, public_id, us, ca, ratings in [
+            (451, 'Axxess', (478, 11509), [1990], list(range(1990, 1996)), [1995]),
+            (452, 'Van', (478, 14272), [1987, 1988], [], []),
+            (453, 'Matrix', (448, 2466), list(range(2003, 2014)), list(range(2003, 2015)), list(range(2003, 2015))),
+        ]:
+            vid = f'FRS-V-{number:04d}'
+            v = self.graph['vehicles_by_id'][vid]
+            self.assertEqual(v['name'], name)
+            self.assertEqual(v['years'], sorted(set(us + ca)))
+            for market, expected in [('US', us), ('CA', ca), ('MX', [])]:
+                local = vehicle_for_market(v, market)
+                self.assertEqual(local['years'] if local else [], expected)
+            spans = self.graph['nhtsa'][vid]
+            self.assertEqual({(s['nhtsa_make_id'], s['nhtsa_model_id']) for s in spans}, {public_id})
+            self.assertEqual([y for s in spans for y in range(s['years'][0], s['years'][1] + 1)], us)
+            ca_spans = self.graph['nrcan'].get(vid, [])
+            self.assertEqual([y for s in ca_spans for y in range(s['years'][0], s['years'][1] + 1)], ratings)
+
     def test_grade_aliases_recover_their_year_and_market(self):
         for i in range(446, 451):
             vehicle = self.graph['vehicles_by_id'][f'FRS-V-{i:04d}']

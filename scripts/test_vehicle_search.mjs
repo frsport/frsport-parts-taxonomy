@@ -123,3 +123,30 @@ test('market picker, ID lookup and vehicle detail pages retain year gaps', async
   assert.match(built('v/FRS-V-0449/index.html'), /2014–2015, 2017–2019 · CA/);
   assert.match(built('v/FRS-V-0448/index.html'), /4u Luxury/);
 });
+
+test('keep Axxess and Matrix years in their own markets and distinguish the passenger Van', async () => {
+  const { lookup } = await picker();
+  for (const [market, query, label] of [
+    ['US', '1990 Nissan Axxess', 'Axxess'],
+    ['CA', '1991 Nissan Axxess', 'Axxess'],
+    ['CA', '1995 Nissan Axxess', 'Axxess'],
+    ['US', '1987 Nissan Van', 'Nissan Van'],
+    ['US', '1988 Nissan Van', 'Nissan Van'],
+    ['US', '1988 Nissan Van C22', 'Nissan Van'],
+    ['US', '2013 Toyota Matrix', 'Matrix'],
+    ['CA', '2014 Toyota Corolla Matrix', 'Matrix'],
+    ['CA', '2014 Toyota Matrix', 'Matrix'],
+  ]) {
+    const cards = lookup(market, query);
+    assert.equal(cards.length, 1, query);
+    assert.ok(cards[0].includes(label), cards[0]);
+  }
+  for (const [market, query] of [
+    ['US', '1991 Nissan Axxess'], ['CA', '1989 Nissan Axxess'],
+    ['CA', '1996 Nissan Axxess'], ['US', '1989 Nissan Van'],
+    ['US', '1990 Nissan Van'], ['CA', '1987 Nissan Van'], ['US', '1990 Nissan Van C22'],
+    ['US', '2014 Toyota Matrix'], ['CA', '2015 Toyota Matrix'],
+  ]) {
+    assert.equal(lookup(market, query).length, 0, query);
+  }
+});

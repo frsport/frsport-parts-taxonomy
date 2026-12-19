@@ -2313,7 +2313,10 @@
     "Toyota|Highlander": "FRS-V-0447",
     "Kia|Soul": "FRS-V-0448",
     "Chevy|Cruze": "FRS-V-0449",
-    "Chevy|Cruze Limited": "FRS-V-0450"
+    "Chevy|Cruze Limited": "FRS-V-0450",
+    "Nissan|Axxess": "FRS-V-0451",
+    "Nissan|Van": "FRS-V-0452",
+    "Toyota|Matrix": "FRS-V-0453"
   },
   "brands": [
     {
@@ -52827,6 +52830,220 @@
         }
       ],
       "notes": "Carryover sedan sold alongside the redesigned Cruze. Confirm the full model name and body before selecting parts."
+    },
+    {
+      "make": "Nissan",
+      "name": "Axxess",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1990,
+          1995
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "generations": [
+        {
+          "code": "Axxess",
+          "year_ranges": [
+            [
+              1990,
+              1990
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "Axxess",
+          "year_ranges": [
+            [
+              1990,
+              1995
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Nissan",
+          "model": "Axxess",
+          "years": [
+            1990,
+            1990
+          ],
+          "trims": []
+        }
+      ],
+      "nrcan": [
+        {
+          "make": "Nissan",
+          "models": [
+            "Axxess"
+          ],
+          "years": [
+            1995,
+            1995
+          ]
+        }
+      ],
+      "notes": "North American minivan. Check the original market and drive type. The US listing covers 1990. Canadian coverage runs through 1995."
+    },
+    {
+      "make": "Nissan",
+      "name": "Van",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1987,
+          1988
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US"
+      ],
+      "generations": [
+        {
+          "code": "Van",
+          "year_ranges": [
+            [
+              1987,
+              1988
+            ]
+          ],
+          "aliases": [
+            "C22"
+          ],
+          "markets": [
+            "US"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Nissan",
+          "model": "Van",
+          "years": [
+            1987,
+            1988
+          ],
+          "trims": []
+        }
+      ],
+      "notes": "US C22 passenger van with a 2.4L engine. Confirm the model year on the vehicle and check its recall history. Keep this model separate from the later NV200."
+    },
+    {
+      "make": "Toyota",
+      "name": "Matrix",
+      "synonyms": [
+        "Corolla Matrix"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2003,
+          2014
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "generations": [
+        {
+          "code": "Matrix",
+          "year_ranges": [
+            [
+              2003,
+              2013
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "Matrix",
+          "year_ranges": [
+            [
+              2003,
+              2014
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        }
+      ],
+      "nhtsa": [
+        {
+          "make": "Toyota",
+          "model": "Corolla Matrix",
+          "years": [
+            2003,
+            2013
+          ],
+          "trims": []
+        }
+      ],
+      "nrcan": [
+        {
+          "make": "Toyota",
+          "models": [
+            "Corolla Matrix"
+          ],
+          "years": [
+            2003,
+            2005
+          ]
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Matrix"
+          ],
+          "years": [
+            2006,
+            2007
+          ]
+        },
+        {
+          "make": "Toyota",
+          "models": [
+            "Corolla Matrix"
+          ],
+          "years": [
+            2008,
+            2014
+          ]
+        }
+      ],
+      "notes": "Toyota hatchback also called Corolla Matrix. For 2014, confirm that the car was originally sold in Canada. Check the engine, drive type and grade before choosing a part."
     }
   ]
 }
