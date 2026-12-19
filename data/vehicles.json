@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 572,
+  "vehicle_count": 777,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -1296,7 +1296,8 @@
       "synonyms": [
         "Tesla Model 3",
         "Model 3 Performance",
-        "Model 3 Long Range"
+        "Model 3 Long Range",
+        "3"
       ],
       "vehicle_type": "car",
       "years": [
@@ -1812,7 +1813,8 @@
         "Mazda 3",
         "Axela",
         "3 Sport",
-        "Mazda3 Sport"
+        "Mazda3 Sport",
+        "3"
       ],
       "vehicle_type": "car",
       "years": [
@@ -2804,7 +2806,8 @@
       },
       "name": "Leaf",
       "synonyms": [
-        "Nissan Leaf"
+        "Nissan Leaf",
+        "LEAF Car"
       ],
       "vehicle_type": "car",
       "years": [
@@ -7144,10 +7147,20 @@
       },
       "name": "Maverick",
       "synonyms": [
-        "Ford Maverick"
+        "Ford Maverick",
+        "Maverick Truck",
+        "Maverick Car"
       ],
       "vehicle_type": "light_truck",
       "years": [
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
         2022,
         2023,
         2024,
@@ -9354,7 +9367,10 @@
         "235i",
         "230i xDrive",
         "M240i xDrive",
-        "M235 xDrive Gran Coupe"
+        "M235 xDrive Gran Coupe",
+        "228 Gran Coupe",
+        "228 xDrive Gran Coupe",
+        "2 Series Gran Coupe"
       ],
       "vehicle_type": "car",
       "years": [
@@ -10215,7 +10231,13 @@
         "W206",
         "C250",
         "C43 AMG",
-        "C63 AMG S E Performance"
+        "C63 AMG S E Performance",
+        "C180",
+        "C200",
+        "C220",
+        "C240",
+        "C280",
+        "C350"
       ],
       "vehicle_type": "car",
       "years": [
@@ -10289,7 +10311,13 @@
         "W212",
         "W213",
         "E500",
-        "E63 AMG S"
+        "E63 AMG S",
+        "E200",
+        "E250",
+        "E280",
+        "E300",
+        "E400",
+        "E450"
       ],
       "vehicle_type": "car",
       "years": [
@@ -10723,7 +10751,8 @@
       "name": "Model Y",
       "synonyms": [
         "Tesla Model Y",
-        "Model Y Performance"
+        "Model Y Performance",
+        "Y"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -10757,7 +10786,8 @@
       "name": "Model S",
       "synonyms": [
         "Tesla Model S",
-        "Model S Plaid"
+        "Model S Plaid",
+        "S"
       ],
       "vehicle_type": "car",
       "years": [
@@ -10800,7 +10830,8 @@
       "name": "Model X",
       "synonyms": [
         "Tesla Model X",
-        "Model X Plaid"
+        "Model X Plaid",
+        "X"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -10871,7 +10902,10 @@
         "240 Series",
         "242",
         "244",
-        "245"
+        "245",
+        "240 DL",
+        "240 GL",
+        "240 GLE"
       ],
       "vehicle_type": "car",
       "years": [
@@ -13085,7 +13119,8 @@
       "synonyms": [
         "J11 Qashqai",
         "Rogue Sport (US)",
-        "Dualis"
+        "Dualis",
+        "Rogue Sport"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -16527,7 +16562,8 @@
       "synonyms": [
         "EA10",
         "XEAM10",
-        "YEAM15"
+        "YEAM15",
+        "bZ"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -21292,10 +21328,17 @@
         "M600S",
         "M700S",
         "M710S",
-        "Boon X4"
+        "Boon X4",
+        "Storia"
       ],
       "vehicle_type": "car",
       "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
         2004,
         2005,
         2006,
@@ -23045,7 +23088,9 @@
         "530i xDrive",
         "540i xDrive",
         "535i GT xDrive",
-        "5 Series Gran Turismo"
+        "5 Series Gran Turismo",
+        "520i",
+        "523i"
       ],
       "vehicle_type": "car",
       "years": [
@@ -23273,7 +23318,9 @@
         "G11",
         "G12",
         "740i xDrive",
-        "M760Li xDrive"
+        "M760Li xDrive",
+        "M760i xDrive",
+        "760i xDrive"
       ],
       "vehicle_type": "car",
       "years": [
@@ -23896,7 +23943,8 @@
       "synonyms": [
         "Ram 4000",
         "Dodge Ram 4000",
-        "4000 Chassis Cab"
+        "4000 Chassis Cab",
+        "Ram 4000 Chassis Cab"
       ],
       "vehicle_type": "hd_truck",
       "years": [
@@ -24411,7 +24459,8 @@
         "Transit-150",
         "Transit-250",
         "Transit-350",
-        "Transit-350 HD"
+        "Transit-350 HD",
+        "E-Transit"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -26467,7 +26516,9 @@
         "B250e",
         "W245",
         "W246",
-        "W247"
+        "W247",
+        "B180",
+        "B200"
       ],
       "vehicle_type": "car",
       "years": [
@@ -26518,7 +26569,8 @@
         "CLA250",
         "CLA45 AMG",
         "C117",
-        "C118"
+        "C118",
+        "CLA200"
       ],
       "vehicle_type": "car",
       "years": [
@@ -26566,7 +26618,9 @@
         "CLS63 AMG",
         "W219",
         "W218",
-        "C257"
+        "C257",
+        "CLS450",
+        "CLS53 AMG"
       ],
       "vehicle_type": "car",
       "years": [
@@ -26662,7 +26716,8 @@
         "GLA250",
         "GLA45 AMG",
         "X156",
-        "H247"
+        "H247",
+        "GLA200"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -26703,7 +26758,9 @@
       "synonyms": [
         "GLK350",
         "GLK250",
-        "X204"
+        "X204",
+        "GLK280",
+        "GLK300"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -26744,7 +26801,16 @@
         "W163",
         "W164",
         "W166",
-        "V167"
+        "V167",
+        "GLE350d",
+        "GLE400",
+        "GLE450",
+        "GLE450 SUV",
+        "GLE450e",
+        "GLE500",
+        "GLE53 AMG",
+        "GLE53 AMG SUV",
+        "GLE580"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -26907,7 +26973,10 @@
         "W220",
         "W221",
         "W222",
-        "W223"
+        "W223",
+        "S400",
+        "S580",
+        "S580e"
       ],
       "vehicle_type": "car",
       "years": [
@@ -27088,7 +27157,8 @@
         "SLK55 AMG",
         "R170",
         "R171",
-        "R172"
+        "R172",
+        "SLK200"
       ],
       "vehicle_type": "car",
       "years": [
@@ -27894,7 +27964,8 @@
       "synonyms": [
         "Express 1500",
         "Express 2500",
-        "Express 3500"
+        "Express 3500",
+        "Express 4500"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -28300,7 +28371,8 @@
       "synonyms": [
         "Savana 1500",
         "Savana 2500",
-        "Savana 3500"
+        "Savana 3500",
+        "Savana 4500"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -33120,6 +33192,7706 @@
       "traits": [
         "gasoline",
         "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0573",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Town & Country",
+      "synonyms": [
+        "Town & Country Car",
+        "Town & Country Van",
+        "Town and Country"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1941,
+        1942,
+        1946,
+        1947,
+        1948,
+        1949,
+        1950,
+        1951,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Car and wagon name to 1988; minivan 1990-2016."
+    },
+    {
+      "id": "FRS-V-0574",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Pacifica",
+      "synonyms": [
+        "Pacifica Truck",
+        "Pacifica Van",
+        "Pacifica Hybrid"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Crossover 2004-2008; minivan from 2017."
+    },
+    {
+      "id": "FRS-V-0575",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Voyager",
+      "synonyms": [
+        "Chrysler Voyager"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Minivan; earlier years were Plymouth Voyager."
+    },
+    {
+      "id": "FRS-V-0576",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Grand Caravan",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian name of the Voyager minivan from 2021."
+    },
+    {
+      "id": "FRS-V-0577",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Daytona",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0578",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Daytona",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Chrysler-badged Dodge Daytona sold outside the US."
+    },
+    {
+      "id": "FRS-V-0579",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Neon",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA",
+        "MX"
+      ],
+      "notes": "Chrysler-badged Neon outside the US."
+    },
+    {
+      "id": "FRS-V-0580",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Attitude",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican-market small sedan (Hyundai Accent, then Mitsubishi Mirage G4)."
+    },
+    {
+      "id": "FRS-V-0581",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Durango",
+      "synonyms": [
+        "Durango SRT",
+        "Durango SRT Hellcat"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0582",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Ramcharger",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1999,
+        2000,
+        2001
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "1999-2001 was a Mexico-only model."
+    },
+    {
+      "id": "FRS-V-0583",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "2000 GTX",
+      "synonyms": [
+        "2000GTX"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian Dodge-badged Mitsubishi Galant."
+    },
+    {
+      "id": "FRS-V-0584",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Verna",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican Dodge-badged Hyundai Accent."
+    },
+    {
+      "id": "FRS-V-0585",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "H100",
+      "synonyms": [
+        "H-100"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican Dodge-badged Hyundai H100 van and pickup."
+    },
+    {
+      "id": "FRS-V-0586",
+      "make": {
+        "id": "FRS-B-1958",
+        "name": "Mercury"
+      },
+      "name": "Monterey",
+      "synonyms": [
+        "Monterey Car",
+        "Monterey Van"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1950,
+        1951,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Full-size car to 1974; minivan 2004-2007."
+    },
+    {
+      "id": "FRS-V-0587",
+      "make": {
+        "id": "FRS-B-1958",
+        "name": "Mercury"
+      },
+      "name": "Villager",
+      "synonyms": [
+        "Villager Car",
+        "Villager Van"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Station wagon name in the 1960s; minivan 1993-2002."
+    },
+    {
+      "id": "FRS-V-0588",
+      "make": {
+        "id": "FRS-B-1963",
+        "name": "Lincoln"
+      },
+      "name": "Mark LT",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "2010-2014 sold in Mexico only."
+    },
+    {
+      "id": "FRS-V-0589",
+      "make": {
+        "id": "FRS-B-1963",
+        "name": "Lincoln"
+      },
+      "name": "Aviator",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0590",
+      "make": {
+        "id": "FRS-B-1963",
+        "name": "Lincoln"
+      },
+      "name": "Corsair",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0591",
+      "make": {
+        "id": "FRS-B-1963",
+        "name": "Lincoln"
+      },
+      "name": "Navigator",
+      "synonyms": [
+        "Navigator L"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0592",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "BLS",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "ME",
+        "MX"
+      ],
+      "notes": "Saab 9-3 based, sold outside the US."
+    },
+    {
+      "id": "FRS-V-0593",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "CT4",
+      "synonyms": [
+        "CT4-V",
+        "CT4-V Blackwing"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0594",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "XT5",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0595",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "Lyriq",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0596",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "Optiq",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0597",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "Vistiq",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0598",
+      "make": {
+        "id": "FRS-B-1955",
+        "name": "Cadillac"
+      },
+      "name": "Escalade IQ",
+      "synonyms": [
+        "Escalade IQL"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0599",
+      "make": {
+        "id": "FRS-B-0076",
+        "name": "Buick"
+      },
+      "name": "Envista",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0600",
+      "make": {
+        "id": "FRS-B-0076",
+        "name": "Buick"
+      },
+      "name": "Encore GX",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0601",
+      "make": {
+        "id": "FRS-B-0076",
+        "name": "Buick"
+      },
+      "name": "Enclave",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0602",
+      "make": {
+        "id": "FRS-B-0076",
+        "name": "Buick"
+      },
+      "name": "Envision",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0603",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Trax",
+      "synonyms": [
+        "Chevrolet Trax"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Sold in Canada and Mexico from 2013, US from 2015."
+    },
+    {
+      "id": "FRS-V-0604",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Vectra",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Opel Vectra sold as a Chevrolet in Latin America; years follow production."
+    },
+    {
+      "id": "FRS-V-0605",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Astra",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Opel Astra sold as a Chevrolet in Latin America."
+    },
+    {
+      "id": "FRS-V-0606",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Zafira",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Opel Zafira sold as a Chevrolet in Latin America."
+    },
+    {
+      "id": "FRS-V-0607",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Meriva",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Opel Meriva sold as a Chevrolet in Latin America."
+    },
+    {
+      "id": "FRS-V-0608",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Optra",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA",
+        "MX"
+      ],
+      "notes": "Daewoo Lacetti/Nubira based."
+    },
+    {
+      "id": "FRS-V-0609",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Aveo",
+      "synonyms": [
+        "Aveo5"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0610",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Tracker",
+      "synonyms": [
+        "Geo Tracker"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Suzuki Vitara based to 2004; new crossover from 2019 outside the US."
+    },
+    {
+      "id": "FRS-V-0611",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Traverse",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0612",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Trailblazer",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0613",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "LCF",
+      "synonyms": [
+        "LCF 3500",
+        "LCF 4500",
+        "LCF 4500HD",
+        "LCF 4500HG",
+        "LCF 5500XD"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Low cab forward truck built by Isuzu."
+    },
+    {
+      "id": "FRS-V-0614",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "BrightDrop",
+      "synonyms": [
+        "BrightDrop 400",
+        "BrightDrop 600"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Electric van, formerly BrightDrop Zevo."
+    },
+    {
+      "id": "FRS-V-0615",
+      "make": {
+        "id": "FRS-B-1980",
+        "name": "BrightDrop"
+      },
+      "name": "Zevo",
+      "synonyms": [
+        "Zevo 400",
+        "Zevo 600",
+        "EV600"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0616",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Blazer EV",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0617",
+      "make": {
+        "id": "FRS-B-0027",
+        "name": "GMC"
+      },
+      "name": "Terrain",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0618",
+      "make": {
+        "id": "FRS-B-0027",
+        "name": "GMC"
+      },
+      "name": "Acadia",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0619",
+      "make": {
+        "id": "FRS-B-0027",
+        "name": "GMC"
+      },
+      "name": "Hummer EV",
+      "synonyms": [
+        "Hummer EV Pickup",
+        "Hummer EV SUV"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0620",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "GLC",
+      "synonyms": [
+        "GLC250",
+        "GLC300",
+        "GLC350e",
+        "GLC43 AMG",
+        "GLC63 AMG",
+        "GLC Coupe",
+        "X253",
+        "C253",
+        "X254"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0621",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "G-Class",
+      "synonyms": [
+        "G500",
+        "G550",
+        "G580",
+        "G63 AMG",
+        "G-Wagen",
+        "Gelandewagen",
+        "W460",
+        "W461",
+        "W463",
+        "W465"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "ev",
+        "piston",
+        "diesel",
+        "4wd"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "G580 is the electric model from 2025."
+    },
+    {
+      "id": "FRS-V-0622",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "Sprinter",
+      "synonyms": [
+        "Sprinter 1500",
+        "Sprinter 2500",
+        "Sprinter 3500",
+        "Sprinter 3500XD",
+        "Sprinter 4500",
+        "eSprinter",
+        "Dodge Sprinter",
+        "Freightliner Sprinter"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "eSprinter is the electric version."
+    },
+    {
+      "id": "FRS-V-0623",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "CLK",
+      "synonyms": [
+        "CLK320",
+        "CLK350",
+        "CLK430",
+        "CLK500",
+        "CLK55 AMG",
+        "CLK63 AMG",
+        "W208",
+        "C209"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0624",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "AMG GT",
+      "synonyms": [
+        "AMG GT S",
+        "AMG GT C",
+        "AMG GT R",
+        "AMG GT 43",
+        "AMG GT 53",
+        "AMG GT 63",
+        "C190",
+        "X290",
+        "C192"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0625",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "EQE",
+      "synonyms": [
+        "EQE 320",
+        "EQE 320+",
+        "EQE 350",
+        "EQE 500"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0626",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "EQE SUV",
+      "synonyms": [
+        "EQE 320 SUV",
+        "EQE 320+ SUV",
+        "EQE 350 SUV",
+        "EQE 500 SUV"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0627",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "EQS",
+      "synonyms": [
+        "EQS 450",
+        "EQS 450+",
+        "EQS 580"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0628",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "EQS SUV",
+      "synonyms": [
+        "EQS 450 SUV",
+        "EQS 580 SUV"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0629",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "i4",
+      "synonyms": [
+        "i4 eDrive35",
+        "i4 eDrive40",
+        "i4 xDrive40",
+        "i4 M50"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0630",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "i5",
+      "synonyms": [
+        "i5 eDrive40",
+        "i5 xDrive40",
+        "i5 M60"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0631",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "i7",
+      "synonyms": [
+        "i7 xDrive60",
+        "i7 M70"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0632",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "iX3",
+      "synonyms": [
+        "NA5"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "AU",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0633",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "X2",
+      "synonyms": [
+        "X2 M35i",
+        "F39",
+        "U10"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0634",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "X7",
+      "synonyms": [
+        "X7 xDrive40i",
+        "X7 M60i",
+        "Alpina XB7",
+        "G07"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0635",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "Q7",
+      "synonyms": [
+        "Q7 Quattro",
+        "SQ7",
+        "4L",
+        "4M"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0636",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "Q8",
+      "synonyms": [
+        "Q8 Quattro",
+        "SQ8",
+        "RS Q8"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0637",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "e-tron",
+      "synonyms": [
+        "e-tron Quattro",
+        "e-tron Sportback",
+        "Q8 e-tron"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0638",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "A1",
+      "synonyms": [
+        "A1 Sportback",
+        "S1"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "AU",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0639",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "RS6",
+      "synonyms": [
+        "RS6 Avant",
+        "C5 RS6"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2008,
+        2009,
+        2010,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0640",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Bora",
+      "synonyms": [
+        "Volkswagen Bora"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "EU"
+      ],
+      "notes": "Jetta Mk4/Mk5 name in Mexico and Europe."
+    },
+    {
+      "id": "FRS-V-0641",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Crafter",
+      "synonyms": [
+        "Crafter Van",
+        "e-Crafter",
+        "e-Crafter Van"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0642",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Caddy",
+      "synonyms": [
+        "Caddy Maxi"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX",
+        "AU"
+      ]
+    },
+    {
+      "id": "FRS-V-0643",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Teramont",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ],
+      "notes": "Name of the Atlas outside the US and Canada."
+    },
+    {
+      "id": "FRS-V-0644",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Atlas",
+      "synonyms": [
+        "Atlas Cross Sport"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0645",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Touareg",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0646",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Tiguan",
+      "synonyms": [
+        "Tiguan Allspace",
+        "Tiguan Limited"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0647",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Taos",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0648",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "T-Cross",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0649",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Derby",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "EU"
+      ],
+      "notes": "Small sedan; the Mexican Derby was a Polo sedan."
+    },
+    {
+      "id": "FRS-V-0650",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Saveiro",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Small pickup built in Brazil."
+    },
+    {
+      "id": "FRS-V-0651",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Transporter Pickup",
+      "synonyms": [
+        "Type 2 Pickup"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0652",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "V60",
+      "synonyms": [
+        "V60 Cross Country",
+        "V60 Recharge"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0653",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "V90",
+      "synonyms": [
+        "V90 Cross Country"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0654",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "C30",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0655",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "S40",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0656",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "XC60",
+      "synonyms": [
+        "XC60 Recharge"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0657",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "XC90",
+      "synonyms": [
+        "XC90 Recharge"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0658",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "XC40",
+      "synonyms": [
+        "EX40",
+        "XC40 Recharge"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "EX40 is the 2025 name of the electric XC40."
+    },
+    {
+      "id": "FRS-V-0659",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "C40",
+      "synonyms": [
+        "EC40",
+        "C40 Recharge"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "EC40 is the 2025 name."
+    },
+    {
+      "id": "FRS-V-0660",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "EX30",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0661",
+      "make": {
+        "id": "FRS-B-0069",
+        "name": "Land Rover"
+      },
+      "name": "Discovery",
+      "synonyms": [
+        "LR3",
+        "LR4",
+        "Discovery 3",
+        "Discovery 4",
+        "Discovery 5"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0662",
+      "make": {
+        "id": "FRS-B-0069",
+        "name": "Land Rover"
+      },
+      "name": "Discovery Sport",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0663",
+      "make": {
+        "id": "FRS-B-0069",
+        "name": "Land Rover"
+      },
+      "name": "Range Rover",
+      "synonyms": [
+        "L322",
+        "L405",
+        "L460"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0664",
+      "make": {
+        "id": "FRS-B-0069",
+        "name": "Land Rover"
+      },
+      "name": "Range Rover Sport",
+      "synonyms": [
+        "L320",
+        "L494",
+        "L461"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0665",
+      "make": {
+        "id": "FRS-B-0069",
+        "name": "Land Rover"
+      },
+      "name": "Range Rover Velar",
+      "synonyms": [
+        "Velar"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0666",
+      "make": {
+        "id": "FRS-B-0069",
+        "name": "Land Rover"
+      },
+      "name": "Range Rover Evoque",
+      "synonyms": [
+        "Evoque"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0667",
+      "make": {
+        "id": "FRS-B-1956",
+        "name": "Jaguar"
+      },
+      "name": "XJ",
+      "synonyms": [
+        "XJ6",
+        "XJ8",
+        "XJ12",
+        "XJR"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0668",
+      "make": {
+        "id": "FRS-B-1956",
+        "name": "Jaguar"
+      },
+      "name": "F-Pace",
+      "synonyms": [
+        "F-Pace SVR"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0669",
+      "make": {
+        "id": "FRS-B-0021",
+        "name": "Porsche"
+      },
+      "name": "Cayenne",
+      "synonyms": [
+        "Cayenne Coupe",
+        "Cayenne Turbo",
+        "955",
+        "957",
+        "958",
+        "9Y0"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0670",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Ateca",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0671",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Arona",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0672",
+      "make": {
+        "id": "FRS-B-1972",
+        "name": "Cupra"
+      },
+      "name": "Formentor",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX",
+        "AU"
+      ]
+    },
+    {
+      "id": "FRS-V-0673",
+      "make": {
+        "id": "FRS-B-1972",
+        "name": "Cupra"
+      },
+      "name": "Leon",
+      "synonyms": [
+        "Cupra Leon"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX",
+        "AU"
+      ],
+      "notes": "Earlier Cupra Leons were SEAT Leons."
+    },
+    {
+      "id": "FRS-V-0674",
+      "make": {
+        "id": "FRS-B-1972",
+        "name": "Cupra"
+      },
+      "name": "Ateca",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0675",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "Koleos",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "MX",
+        "AU",
+        "ME"
+      ]
+    },
+    {
+      "id": "FRS-V-0676",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "Safrane",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "MX",
+        "ME"
+      ],
+      "notes": "Later Safrane was a Samsung SM5."
+    },
+    {
+      "id": "FRS-V-0677",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Lucino",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "JP"
+      ],
+      "notes": "Sentra/Sunny-based coupe and hatch."
+    },
+    {
+      "id": "FRS-V-0678",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Almera",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX",
+        "AU"
+      ]
+    },
+    {
+      "id": "FRS-V-0679",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "V-Drive",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Earlier-generation Versa sold alongside the new one in Mexico."
+    },
+    {
+      "id": "FRS-V-0680",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Rogue",
+      "synonyms": [
+        "Rogue Select"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0681",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Integra",
+      "synonyms": [
+        "DA6",
+        "DA9",
+        "DC2",
+        "DC5"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold as the Acura Integra in North America."
+    },
+    {
+      "id": "FRS-V-0682",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Orthia",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Civic-based wagon."
+    },
+    {
+      "id": "FRS-V-0683",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Domani",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "JP"
+      ]
+    },
+    {
+      "id": "FRS-V-0684",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Edix",
+      "synonyms": [
+        "FR-V"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0685",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "BR-V",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0686",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Passport",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0687",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Prologue",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0688",
+      "make": {
+        "id": "FRS-B-0014",
+        "name": "Acura"
+      },
+      "name": "RDX",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0689",
+      "make": {
+        "id": "FRS-B-0014",
+        "name": "Acura"
+      },
+      "name": "ADX",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0690",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Paseo",
+      "synonyms": [
+        "Cynos"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "JP",
+        "EU"
+      ]
+    },
+    {
+      "id": "FRS-V-0691",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Highlander",
+      "synonyms": [
+        "Kluger"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0692",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "RZ",
+      "synonyms": [
+        "RZ350e",
+        "RZ450e",
+        "RZ550e"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0693",
+      "make": {
+        "id": "FRS-B-0015",
+        "name": "Lexus"
+      },
+      "name": "TX",
+      "synonyms": [
+        "TX350",
+        "TX500h",
+        "TX550h+"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0694",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Grandis",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "AU",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0695",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Sonata",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0696",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Venue",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0697",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Creta",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0698",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Kona",
+      "synonyms": [
+        "Kona Electric",
+        "Kona N"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0699",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Santa Cruz",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0700",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Palisade",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0701",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Borrego",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0702",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Sorento",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0703",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Sportage",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0704",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Carnival",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Replaced the Sedona name in North America."
+    },
+    {
+      "id": "FRS-V-0705",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Niro",
+      "synonyms": [
+        "Niro EV",
+        "Niro Plug-in Hybrid"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0706",
+      "make": {
+        "id": "FRS-B-0031",
+        "name": "Genesis"
+      },
+      "name": "G80",
+      "synonyms": [
+        "Electrified G80"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0707",
+      "make": {
+        "id": "FRS-B-0031",
+        "name": "Genesis"
+      },
+      "name": "G90",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0708",
+      "make": {
+        "id": "FRS-B-0031",
+        "name": "Genesis"
+      },
+      "name": "GV60",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0709",
+      "make": {
+        "id": "FRS-B-0031",
+        "name": "Genesis"
+      },
+      "name": "GV80",
+      "synonyms": [
+        "GV80 Coupe"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0710",
+      "make": {
+        "id": "FRS-B-0023",
+        "name": "Mini"
+      },
+      "name": "Aceman",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "AU"
+      ]
+    },
+    {
+      "id": "FRS-V-0711",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Police Interceptor Utility",
+      "synonyms": [
+        "PI Utility"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Explorer-based police SUV."
+    },
+    {
+      "id": "FRS-V-0712",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Escape",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0713",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Expedition",
+      "synonyms": [
+        "Expedition Max",
+        "Expedition EL"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0714",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Figo",
+      "synonyms": [
+        "Figo Aspire"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0715",
+      "make": {
+        "id": "FRS-B-0026",
+        "name": "Jeep"
+      },
+      "name": "Compass",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0716",
+      "make": {
+        "id": "FRS-B-0026",
+        "name": "Jeep"
+      },
+      "name": "Renegade",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0717",
+      "make": {
+        "id": "FRS-B-0025",
+        "name": "Ram"
+      },
+      "name": "ProMaster",
+      "synonyms": [
+        "ProMaster 1500",
+        "ProMaster 2500",
+        "ProMaster 3500",
+        "ProMaster EV"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0718",
+      "make": {
+        "id": "FRS-B-0025",
+        "name": "Ram"
+      },
+      "name": "ProMaster City",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Small van based on the Fiat Doblo."
+    },
+    {
+      "id": "FRS-V-0719",
+      "make": {
+        "id": "FRS-B-0025",
+        "name": "Ram"
+      },
+      "name": "4500",
+      "synonyms": [
+        "Ram 4500",
+        "4500 Chassis Cab"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0720",
+      "make": {
+        "id": "FRS-B-0025",
+        "name": "Ram"
+      },
+      "name": "5500",
+      "synonyms": [
+        "Ram 5500",
+        "5500 Chassis Cab"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0721",
+      "make": {
+        "id": "FRS-B-1973",
+        "name": "Rivian"
+      },
+      "name": "R1T",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0722",
+      "make": {
+        "id": "FRS-B-1973",
+        "name": "Rivian"
+      },
+      "name": "R1S",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0723",
+      "make": {
+        "id": "FRS-B-1974",
+        "name": "Maserati"
+      },
+      "name": "Grecale",
+      "synonyms": [
+        "Grecale Folgore"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-0724",
+      "make": {
+        "id": "FRS-B-0016",
+        "name": "Infiniti"
+      },
+      "name": "QX65",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0725",
+      "make": {
+        "id": "FRS-B-1975",
+        "name": "Polaris"
+      },
+      "name": "RZR",
+      "synonyms": [
+        "RZR XP 1000",
+        "RZR XP 4 1000",
+        "RZR XP Turbo",
+        "RZR XP Turbo S",
+        "RZR XP Turbo S Velocity",
+        "RZR XP 4 Turbo S Velocity",
+        "RZR XP 4 1000 EPS High Lifter Edition",
+        "RZR Pro XP",
+        "RZR Pro R",
+        "RZR Turbo R"
+      ],
+      "vehicle_type": "atv_utv",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0726",
+      "make": {
+        "id": "FRS-B-1976",
+        "name": "Can-Am"
+      },
+      "name": "Maverick X3",
+      "synonyms": [
+        "Maverick X3 Max"
+      ],
+      "vehicle_type": "atv_utv",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0727",
+      "make": {
+        "id": "FRS-B-1977",
+        "name": "Arctic Cat"
+      },
+      "name": "Wildcat",
+      "synonyms": [
+        "Wildcat XX",
+        "Wildcat X",
+        "Wildcat Trail"
+      ],
+      "vehicle_type": "atv_utv",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0728",
+      "make": {
+        "id": "FRS-B-1978",
+        "name": "Freightliner"
+      },
+      "name": "Business Class M2",
+      "synonyms": [
+        "M2",
+        "M2 106",
+        "M2 112"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0729",
+      "make": {
+        "id": "FRS-B-1978",
+        "name": "Freightliner"
+      },
+      "name": "FL-Series",
+      "synonyms": [
+        "FL50",
+        "FL60",
+        "FL70",
+        "FL80",
+        "FL106",
+        "FL112"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0730",
+      "make": {
+        "id": "FRS-B-1978",
+        "name": "Freightliner"
+      },
+      "name": "FL360",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican medium-duty truck."
+    },
+    {
+      "id": "FRS-V-0731",
+      "make": {
+        "id": "FRS-B-1979",
+        "name": "International"
+      },
+      "name": "DuraStar",
+      "synonyms": [
+        "4300",
+        "4400"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0732",
+      "make": {
+        "id": "FRS-B-1979",
+        "name": "International"
+      },
+      "name": "MV",
+      "synonyms": [
+        "MV607",
+        "MV60E",
+        "eMV"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-0733",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "Outlaw",
+      "synonyms": [
+        "Outlaw Toy Hauler"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0734",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "Miramar",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0735",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "Challenger",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0736",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "Hurricane",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0737",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "Windsport",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0738",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "A.C.E.",
+      "synonyms": [
+        "ACE"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0739",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "Axis",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0740",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "Daybreak",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0741",
+      "make": {
+        "id": "FRS-B-1981",
+        "name": "Thor Motor Coach"
+      },
+      "name": "Freedom Traveler",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0742",
+      "make": {
+        "id": "FRS-B-1983",
+        "name": "Winnebago"
+      },
+      "name": "Adventurer",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0743",
+      "make": {
+        "id": "FRS-B-1983",
+        "name": "Winnebago"
+      },
+      "name": "Sunstar",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Itasca Sunstar before 2016."
+    },
+    {
+      "id": "FRS-V-0744",
+      "make": {
+        "id": "FRS-B-1983",
+        "name": "Winnebago"
+      },
+      "name": "Suncruiser",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2016,
+        2017
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Itasca Suncruiser before 2016."
+    },
+    {
+      "id": "FRS-V-0745",
+      "make": {
+        "id": "FRS-B-1983",
+        "name": "Winnebago"
+      },
+      "name": "Sunova",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2016,
+        2017
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Itasca Sunova before 2016."
+    },
+    {
+      "id": "FRS-V-0746",
+      "make": {
+        "id": "FRS-B-1983",
+        "name": "Winnebago"
+      },
+      "name": "Sunflyer",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2000,
+        2001
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0747",
+      "make": {
+        "id": "FRS-B-1983",
+        "name": "Winnebago"
+      },
+      "name": "Chieftain",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0748",
+      "make": {
+        "id": "FRS-B-1983",
+        "name": "Winnebago"
+      },
+      "name": "Brave",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0749",
+      "make": {
+        "id": "FRS-B-1984",
+        "name": "Itasca"
+      },
+      "name": "Suncruiser",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Sold as the Winnebago Suncruiser from 2016."
+    },
+    {
+      "id": "FRS-V-0750",
+      "make": {
+        "id": "FRS-B-1984",
+        "name": "Itasca"
+      },
+      "name": "Sunstar",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Sold as the Winnebago Sunstar from 2016."
+    },
+    {
+      "id": "FRS-V-0751",
+      "make": {
+        "id": "FRS-B-1984",
+        "name": "Itasca"
+      },
+      "name": "Sunova",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Sold as the Winnebago Sunova from 2016."
+    },
+    {
+      "id": "FRS-V-0752",
+      "make": {
+        "id": "FRS-B-1984",
+        "name": "Itasca"
+      },
+      "name": "Sunflyer",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2000,
+        2001
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0753",
+      "make": {
+        "id": "FRS-B-1984",
+        "name": "Itasca"
+      },
+      "name": "Tribute",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0754",
+      "make": {
+        "id": "FRS-B-1986",
+        "name": "Jayco"
+      },
+      "name": "Precept",
+      "synonyms": [
+        "Precept Prestige"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0755",
+      "make": {
+        "id": "FRS-B-1986",
+        "name": "Jayco"
+      },
+      "name": "Alante",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0756",
+      "make": {
+        "id": "FRS-B-1982",
+        "name": "Fleetwood"
+      },
+      "name": "Bounder",
+      "synonyms": [
+        "Bounder Diesel",
+        "Bounder Classic"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0757",
+      "make": {
+        "id": "FRS-B-1982",
+        "name": "Fleetwood"
+      },
+      "name": "Southwind",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0758",
+      "make": {
+        "id": "FRS-B-1982",
+        "name": "Fleetwood"
+      },
+      "name": "Flair",
+      "synonyms": [
+        "Flair LXE"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0759",
+      "make": {
+        "id": "FRS-B-1982",
+        "name": "Fleetwood"
+      },
+      "name": "Pace Arrow",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0760",
+      "make": {
+        "id": "FRS-B-1982",
+        "name": "Fleetwood"
+      },
+      "name": "Storm",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0761",
+      "make": {
+        "id": "FRS-B-1982",
+        "name": "Fleetwood"
+      },
+      "name": "Terra",
+      "synonyms": [
+        "Terra SE"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0762",
+      "make": {
+        "id": "FRS-B-1982",
+        "name": "Fleetwood"
+      },
+      "name": "Fortis",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0763",
+      "make": {
+        "id": "FRS-B-1982",
+        "name": "Fleetwood"
+      },
+      "name": "Axon",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0764",
+      "make": {
+        "id": "FRS-B-1985",
+        "name": "Forest River"
+      },
+      "name": "Georgetown",
+      "synonyms": [
+        "Georgetown XL",
+        "Georgetown GT3",
+        "Georgetown GT5",
+        "Georgetown GT7",
+        "Georgetown VE",
+        "Georgetown SE"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0765",
+      "make": {
+        "id": "FRS-B-1985",
+        "name": "Forest River"
+      },
+      "name": "FR3",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0766",
+      "make": {
+        "id": "FRS-B-1989",
+        "name": "Gulf Stream"
+      },
+      "name": "Independence",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0767",
+      "make": {
+        "id": "FRS-B-1989",
+        "name": "Gulf Stream"
+      },
+      "name": "Montaj",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0768",
+      "make": {
+        "id": "FRS-B-1989",
+        "name": "Gulf Stream"
+      },
+      "name": "Crescendo",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0769",
+      "make": {
+        "id": "FRS-B-1987",
+        "name": "Holiday Rambler"
+      },
+      "name": "Vacationer",
+      "synonyms": [
+        "Vacationer SE"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0770",
+      "make": {
+        "id": "FRS-B-1987",
+        "name": "Holiday Rambler"
+      },
+      "name": "Admiral",
+      "synonyms": [
+        "Admiral XE"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0771",
+      "make": {
+        "id": "FRS-B-1988",
+        "name": "Coachmen"
+      },
+      "name": "Mirada",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0772",
+      "make": {
+        "id": "FRS-B-1988",
+        "name": "Coachmen"
+      },
+      "name": "Aurora",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0773",
+      "make": {
+        "id": "FRS-B-1988",
+        "name": "Coachmen"
+      },
+      "name": "Pursuit",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0774",
+      "make": {
+        "id": "FRS-B-1988",
+        "name": "Coachmen"
+      },
+      "name": "Encounter",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0775",
+      "make": {
+        "id": "FRS-B-1990",
+        "name": "American Coach"
+      },
+      "name": "American Patriot",
+      "synonyms": [
+        "American Patriot Cruiser"
+      ],
+      "vehicle_type": "rv",
+      "years": [
+        2019,
+        2020
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic",
+        "air_suspension"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0776",
+      "make": {
+        "id": "FRS-B-1992",
+        "name": "Damon"
+      },
+      "name": "Avanti",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-0777",
+      "make": {
+        "id": "FRS-B-1991",
+        "name": "Monaco Coach"
+      },
+      "name": "Knight",
+      "synonyms": [],
+      "vehicle_type": "rv",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "rwd",
+        "automatic",
+        "air_suspension"
       ],
       "markets": [
         "US",
