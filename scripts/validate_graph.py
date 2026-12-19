@@ -24,7 +24,7 @@ VEHICLE_TRAITS = {
     # Market configuration & platform class
     'rhd', 'lhd', 'kei', 'factory_race_car',
 }
-VEHICLE_MARKETS = {'US', 'CA', 'MX', 'JP', 'EU', 'UK', 'TRACK'}
+VEHICLE_MARKETS = {'US', 'CA', 'MX', 'JP', 'EU', 'UK', 'AU', 'ME', 'KR', 'TRACK'}
 REPO_URL = 'https://github.com/frsport/frsport-parts-taxonomy'
 
 
