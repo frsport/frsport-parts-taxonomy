@@ -265,6 +265,132 @@ class UnifiedGraphTest(unittest.TestCase):
                   '1990 Carina SE', '1996 AT210 16V'):
             self.assertEqual(resolve_ymm(self.graph, q, market='JP')[1], [], q)
 
+    def test_north_american_model_years(self):
+        from query_graph import vehicle_for_market
+
+        for number, name, first, last, excluded_ca, nhtsa in [
+            (446, 'Avalon', 1995, 2022, {2005, 2022}, (448, 2465)),
+            (447, 'Highlander', 2001, 2026, {2001}, (448, 2213)),
+            (448, 'Soul', 2010, 2025, set(), (499, 2460)),
+            (449, 'Cruze', 2011, 2019, set(), (467, 1832)),
+            (450, 'Cruze Limited', 2016, 2016, set(), (467, 34069)),
+        ]:
+            vid = f'FRS-V-{number:04d}'
+            v = self.graph['vehicles_by_id'][vid]
+            self.assertEqual(v['name'], name)
+            self.assertEqual(v['years'], list(range(first, last + 1)))
+            self.assertEqual(vehicle_for_market(v, 'US')['years'], v['years'])
+            self.assertEqual(vehicle_for_market(v, 'CA')['years'], [y for y in v['years'] if y not in excluded_ca])
+            mx = vehicle_for_market(v, 'MX')
+            self.assertEqual(mx and mx['years'], [2018] if name == 'Cruze' else None)
+            spans = self.graph['nhtsa'][vid]
+            self.assertEqual({(s['nhtsa_make_id'], s['nhtsa_model_id']) for s in spans}, {nhtsa})
+            self.assertEqual([y for s in spans for y in range(s['years'][0], s['years'][1]+1)], v['years'])
+            ca = {y for s in self.graph['nrcan'][vid] for y in range(s['years'][0], s['years'][1]+1)}
+            self.assertEqual(ca, set(v['years']) - excluded_ca)
+
+    def test_grade_aliases_recover_their_year_and_market(self):
+        for i in range(446, 451):
+            vehicle = self.graph['vehicles_by_id'][f'FRS-V-{i:04d}']
+            for g in vehicle['generations']:
+                for label in g.get('grade_aliases', []):
+                    for market in g['markets']:
+                        for year in g['years']:
+                            q = f"{year} {vehicle['make']['name']} {vehicle['name']} {label}"
+                            with self.subTest(q=q, market=market):
+                                _, hits = resolve_ymm(self.graph, q, market=market)
+                                self.assertEqual([v['id'] for v in hits], [vehicle['id']])
+                                self.assertIn(g, hits[0]['generations'])
+
+    def test_verified_grades_and_body_styles(self):
+        for market, query, vid in [
+            ('US', '2013 Toyota Avalon Hybrid XLE Touring', 446),
+            ('US', '2025 Toyota Highlander Hybrid Limited 25th Edition', 447),
+            ('US', '2019 Soul+', 448),
+            ('CA', '2018 Kia Soul SX Turbo', 448),
+            ('CA', '2014 Cruze 2LS', 449),
+            ('US', '14 Hybrid XLE Premium Avalon', 446),
+            ('US', '2015 Avalon XLE Touring Sport Edition', 446),
+            ('US', '2016 Avalon Hybrid XLE Plus', 446),
+            ('US', '2016 Toyota Avalon XLE+', 446),
+            ('US', '2016 Toyota Highlander LE+', 447),
+            ('US', '2020 Toyota Avalon TRD', 446),
+            ('CA', '2013 Avalon Limited', 446),
+            ('CA', '2010 Toyota Highlander Sport 4WD V6', 447),
+            ('US', '2008 Highlander Hybrid Limited', 447),
+            ('US', '2007 Highlander Sport', 447),
+            ('US', '2007 Highlander Limited', 447),
+            ('US', '2013 Kia Soul +', 448),
+            ('US', '2012 Soul!', 448),
+            ('CA', '2013 Kia Soul 2u ECO', 448),
+            ('CA', '2013 Kia Soul 4u Luxury', 448),
+            ('US', '2016 Chevrolet Cruze LT', 449),
+            ('US', '2015 Cruze L', 449),
+            ('US', '2018 Chevy Cruze Diesel Hatchback', 449),
+            ('CA', '2012 Chevy Cruze LT Turbo', 449),
+            ('MX', '2018 Chevrolet Cruze Premier', 449),
+            ('US', '2016 Chevy Cruze Limited LTZ', 450),
+            ('CA', '2016 Chevrolet Cruze Limited Eco', 450),
+        ]:
+            with self.subTest(query=query, market=market):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertEqual([v['id'] for v in hits], [f'FRS-V-{vid:04d}'])
+                self.assertEqual(hits[0]['years'], [year])
+                self.assertEqual(hits[0]['markets'], [market])
+                self.assertEqual(len(hits[0]['generations']), 1)
+
+        for market, query in [
+            ('US', '2015 Avalon TRD'), ('CA', '2020 Avalon TRD'),
+            ('US', '2013 Avalon Hybrid XLE'), ('CA', '2013 Avalon Hybrid XLE Touring'),
+            ('US', '2016 Avalon Hybrid XLE Touring'), ('US', '2015 Avalon XLE Plus'),
+            ('CA', '2005 Avalon'), ('CA', '2022 Avalon'), ('CA', '2001 Highlander'),
+            ('US', '2010 Highlander Sport Premium'), ('US', '2025 Grand Highlander'),
+            ('US', '2012 Soul 2u'), ('US', '2013 Soul 4u'),
+            ('US', '2018 Soul SX Turbo'), ('US', '2014 Cruze 2LS'),
+            ('US', '2013 Highlander LE Plus'), ('US', '2016 Highlander Hybrid XLE'),
+            ('CA', '2013 Soul +'), ('CA', '2013 Soul!'), ('US', '2013 Soul EV'),
+            ('CA', '2012 Cruze LS+'), ('CA', '2012 Cruze LT Turbo+'),
+            ('US', '2015 Cruze LTZ+'), ('CA', '2016 Soul LX+'),
+            ('CA', '2010 Toyota Highlander TRD'), ('US', '2015 Toyota Avalon XLE+'),
+            ('US', '2016 Cruze 1LT'), ('US', '2016 Cruze Eco'), ('US', '2016 Cruze LTZ'),
+            ('US', '2017 Cruze Limited'), ('US', '2017 Cruze Hatch Diesel'),
+            ('US', '2016 Cruze Hatchback'), ('MX', '2018 Cruze LTZ'),
+            ('MX', '2018 Cruze Hatchback'), ('MX', '2017 Cruze'),
+        ]:
+            with self.subTest(query=query, market=market):
+                self.assertEqual(resolve_ymm(self.graph, query, market=market)[1], [])
+
+    def test_grade_drivetrains_and_fuel(self):
+        from query_graph import effective_traits
+        for market, query, requires, excludes in [
+            ('US', '2013 Avalon XLE Premium', {'fwd'}, {'hybrid', 'awd'}),
+            ('US', '2013 Avalon Hybrid XLE Touring', {'hybrid', 'fwd'}, {'awd'}),
+            ('US', '2021 Avalon XLE AWD', {'awd'}, {'fwd', 'hybrid'}),
+            ('US', '2021 Avalon XLE', {'awd', 'fwd'}, {'hybrid'}),
+            ('US', '2018 Cruze Hatch', {'gasoline', 'diesel'}, set()),
+            ('CA', '2019 Cruze Hatchback', {'gasoline', 'diesel'}, set()),
+            ('US', '2012 Cruze', {'gasoline', 'turbocharged'}, {'diesel'}),
+            ('US', '2025 Highlander XLE', {'turbocharged'}, {'hybrid'}),
+            ('US', '2025 Highlander Hybrid XLE', {'hybrid', 'awd'}, {'turbocharged', 'cvt'}),
+            ('US', '2025 Highlander Hybrid Limited AWD', {'hybrid', 'awd'}, {'turbocharged', 'cvt'}),
+            ('US', '2017 Soul !', {'turbocharged'}, {'diesel'}),
+            ('US', '2016 Soul !', {'gasoline'}, {'turbocharged'}),
+            ('US', '2016 Cruze Limited Eco', {'gasoline', 'turbocharged'}, {'diesel'}),
+            ('US', '2017 Cruze', {'gasoline'}, {'diesel'}),
+            ('CA', '2017 Cruze Diesel', {'diesel'}, {'gasoline'}),
+            ('US', '2018 Cruze Diesel Hatchback', {'diesel'}, {'gasoline'}),
+            ('US', '2019 Cruze LS Hatchback', {'gasoline'}, {'diesel'}),
+        ]:
+            with self.subTest(query=query):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                traits, _ = effective_traits(hits[0], year)
+                self.assertTrue(requires <= traits)
+                self.assertFalse(excludes & traits)
+
+    def test_year_ranges_keep_gaps(self):
+        from build_vehicles import year_runs
+        self.assertEqual(year_runs([2002, 2003, 2005, 2008, 2009]), '2002–2003, 2005, 2008–2009')
+
     def test_canonical_brands(self):
         self.assertEqual(resolve_brand(self.graph, 'dorman help')[0]['name'], 'Dorman')
         self.assertEqual(resolve_brand(self.graph, 'chevrolet')[0]['name'], 'Chevy')

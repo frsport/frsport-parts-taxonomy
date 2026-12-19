@@ -5,7 +5,7 @@ from html import escape
 import json
 from pathlib import Path
 
-from query_graph import evaluate_parts, vehicle_for_market
+from query_graph import evaluate_parts, vehicle_for_market, vehicle_make_aliases
 from site_content import layout
 
 
@@ -63,7 +63,8 @@ VEHICLE_JS = r"""(() => {
     link.href = `/v/${v.id}/`;
     title.append(link);
     const gens = matched || (v.generations || []).filter(g => g.years.includes(selectedYear));
-    const markets = gens.length ? [...new Set(gens.flatMap(g => g.markets || v.markets || []))] : v.markets;
+    const markets = kSel?.value ? [kSel.value] :
+      (gens.length ? [...new Set(gens.flatMap(g => g.markets || v.markets || []))] : v.markets);
     const mkts = markets?.length ? ` · ${markets.join('/')}` : '';
     const years = selectedYear ? [selectedYear] : v.years.filter(y => !gens.length || gens.some(g => g.years.includes(y)));
     const ranges = [];
@@ -181,7 +182,9 @@ VEHICLE_JS = r"""(() => {
       if (found) out.append(renderCard(vehicle));
       return;
     }
-    const tokens = norm(raw).split(' ').filter(Boolean);
+    const expanded = /\b(avalon|highlander|soul|cruze)\b/i.test(raw)
+      ? raw.replaceAll('+', ' plus ').replaceAll('!', ' exclaim ') : raw;
+    const tokens = norm(expanded).split(' ').filter(Boolean);
     let year = null;
     const rem = [];
     tokens.forEach((tok, idx) => {
@@ -207,6 +210,8 @@ VEHICLE_JS = r"""(() => {
           const chassis = new Set(names.slice(1).join(' ').split(' '));
           const requested = new Set(extra.filter(t => !chassis.has(t)));
           const grades = g.grade_aliases.map(norm);
+          if (requested.size && !g.aliases.length && modelName.includes(' ') &&
+              ![modelName, ...modelSyns].some(m => m.split(' ').every(t => rem.includes(t)))) continue;
           if (requested.size && !grades.some(label => {
             const words = new Set(label.split(' '));
             return words.size === requested.size && [...requested].every(t => words.has(t));
@@ -280,6 +285,17 @@ VEH_STYLE = """
 """
 
 
+def year_runs(years):
+    """Show gaps explicitly for records with nonconsecutive model years."""
+    runs = []
+    for y in sorted(set(years)):
+        if runs and runs[-1][1] + 1 == y:
+            runs[-1][1] = y
+        else:
+            runs.append([y, y])
+    return ', '.join(str(a) if a == b else f'{a}–{b}' for a, b in runs)
+
+
 def _load_json(path):
     return json.loads(path.read_text(encoding='utf-8')) if path.is_file() else None
 
@@ -331,7 +347,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
             'id': v['id'],
             'make': v['make']['name'],
             'make_id': v['make']['id'],
-            'make_synonyms': [mk.get('official_name', ''), *(mk.get('synonyms') or [])],
+            'make_synonyms': vehicle_make_aliases(v, mk),
             'name': v['name'],
             'synonyms': v['synonyms'],
             'vehicle_type': v['vehicle_type'],
@@ -410,16 +426,16 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
         if v.get('generations'):
             gen_rows = ''.join(
                 f'<tr><td><code>{escape(g["code"])}</code></td>'
-                f'<td>{g["years"][0]}–{g["years"][-1]}'
+                f'<td>{year_runs(g["years"])}'
                 f'{escape(" · " + "/".join(g["markets"])) if g.get("markets") else ""}</td>'
-                f'<td>{escape(", ".join(g["aliases"])) or "<span class=mut>—</span>"}</td>'
+                f'<td>{escape(", ".join([*g["aliases"], *g.get("grade_aliases", [])])) or "<span class=mut>—</span>"}</td>'
                 f'<td>{escape(", ".join(g.get("traits", []))) or "<span class=mut>Inherited</span>"}</td></tr>'
                 for g in v['generations']
             )
             gens_html = (
-                '<h2 id="generations">Generations &amp; chassis codes</h2>'
+                '<h2 id="generations">Generations, chassis codes and grades</h2>'
                 '<div class="wide-table" tabindex="0" role="region" aria-labelledby="generations">'
-                '<table><tr><th>Code</th><th>Years</th><th>Aliases</th><th>Additional traits</th></tr>'
+                '<table><tr><th>Code</th><th>Years</th><th>Aliases and grades</th><th>Additional traits</th></tr>'
                 f'{gen_rows}</table></div>'
             )
 
@@ -429,7 +445,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
                 f'<tr><td>NHTSA vPIC</td><td>{sp["years"][0]}–{sp["years"][1]}</td>'
                 f'<td>Make <code>{sp["nhtsa_make_id"]}</code> ({escape(sp["nhtsa_make_name"])}) · '
                 f'Model <code>{sp["nhtsa_model_id"]}</code> ({escape(sp["nhtsa_model_name"])})<br>'
-                f'<span class="mut">Trims: {escape(", ".join(sp["official_trims"]))}</span></td></tr>'
+                f'<span class="mut">US grades · {escape(", ".join(sp["official_trims"])) or "Model only"}</span></td></tr>'
             )
         for sp in mlit.get(vid, []):
             yrs_label = f'{sp["years"][0]}–{sp["years"][1]}' if sp.get('years') else 'Official'
@@ -476,7 +492,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
             ('Make', f'<a href="/b/{escape(mk["id"])}/">{escape(mk["name"])}</a>'),
             ('Also searched as', ''.join(f'<span class="pill">{escape(s)}</span>' for s in v['synonyms']) or '<span class="mut">None</span>'),
             ('Vehicle type', escape(vt_labels.get(v['vehicle_type'], v['vehicle_type']))),
-            ('Model years', f'{v["years"][0]}–{v["years"][-1]} ({len(v["years"])} model years)'),
+            ('Model years', f'{year_runs(v["years"])} ({len(v["years"])} model years)'),
         ]
         if v.get('markets'):
             rows.append(('Markets', ''.join(f'<span class="pill">{escape(m)}</span>' for m in v['markets'])))
@@ -501,7 +517,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
         write(f'v/{vid}/index.html', layout(
             f'{mk["name"]} {v["name"]} | FR SPORT Parts Taxonomy',
             body,
-            f'{mk["name"]} {v["name"]} ({v["years"][0]}–{v["years"][-1]}) in the FR SPORT 3-level vehicle taxonomy.',
+            f'{mk["name"]} {v["name"]} ({year_runs(v["years"])}) in the FR SPORT 3-level vehicle taxonomy.',
             version=version, active='vehicles', main_class='w record-page', browse_url='/explorer/',
         ))
         urls.append(f'v/{vid}/')
@@ -558,7 +574,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
             models_html = (
                 f'<h2>Vehicle models ({len(v_list)})</h2><ul class="terms">'
                 + ''.join(f'<li><a href="/v/{escape(v["id"])}/">{escape(v["name"])}</a> '
-                          f'<span class="mut">({v["years"][0]}–{v["years"][-1]})</span></li>' for v in v_list)
+                          f'<span class="mut">({year_runs(v["years"])})</span></li>' for v in v_list)
                 + '</ul>'
             )
         tagged_html = ''

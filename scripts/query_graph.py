@@ -163,7 +163,20 @@ def vehicle_for_market(vehicle, market):
     return dict(vehicle, years=years, generations=visible) if years else None
 
 
+def vehicle_make_aliases(vehicle, make):
+    """Reserve a grade like TRD before filtering years or markets."""
+    grades = {_norm(a) for g in vehicle.get('generations', []) for a in g.get('grade_aliases', [])}
+    if grades and make.get('name') == 'Toyota':
+        # A trim-sensitive Toyota lookup must not discard an unsupported TRD badge.
+        grades.add('trd')
+    aliases = [make.get('official_name', ''), *make.get('synonyms', [])]
+    return [s for s in aliases if _norm(s) not in grades]
+
+
 def resolve_ymm(graph, query, market=None):
+    # Keep badge and equipment suffixes in the query even when that grade is unavailable.
+    if re.search(r'\b(avalon|highlander|soul|cruze)\b', query, re.I):
+        query = query.replace('+', ' plus ').replace('!', ' exclaim ')
     tokens = _norm(query).split()
     year = None
     rem_tokens = []
@@ -188,7 +201,7 @@ def resolve_ymm(graph, query, market=None):
         if year is not None and year not in v['years']:
             continue
         make = graph['brands_by_id'][v['make']['id']]
-        make_terms = [_norm(make['name']), _norm(make['official_name']), *(_norm(s) for s in make['synonyms'])]
+        make_terms = [_norm(make['name']), *map(_norm, vehicle_make_aliases(vehicle, make))]
         model_name = _norm(v['name'])
         model_syns = [_norm(s) for s in v['synonyms']]
         # All words beyond make and model must agree on one generation.
@@ -203,6 +216,12 @@ def resolve_ymm(graph, query, market=None):
                 # V-Spec N1 and V-Spec II N1 can share a chassis and a year.
                 grades = [_norm(label) for label in g['grade_aliases']]
                 requested = extra - set(' '.join(names[1:]).split())
+                # A grade alone cannot choose a multi-word model such as Cruze Limited.
+                # Keep explicit chassis and model aliases available for lookup.
+                models = [model_name, *model_syns]
+                if requested and not g['aliases'] and len(model_name.split()) > 1:
+                    if not any(set(m.split()) <= set(rem_tokens) for m in models):
+                        continue
                 if requested and not any(requested == set(label.split()) for label in grades):
                     continue
                 names.extend(grades)
@@ -217,6 +236,9 @@ def resolve_ymm(graph, query, market=None):
             years = [year] if year is not None else [y for y in v['years'] if y in covered]
             markets = [m for m in v.get('markets', []) if any(m in g.get('markets', v['markets']) for g in matched)]
             v = dict(v, years=years, markets=markets, generations=matched)
+
+        if market:
+            v = dict(v, markets=[market])
 
         score = 0
         if phrase == model_name:
@@ -279,14 +301,15 @@ def main():
         if top.get('fitment_facets'):
             print('Conditional fitment facets:', ', '.join(top['fitment_facets']))
         print('Traits:', ', '.join(traits))
-        if top['id'] in graph['nhtsa']:
+        markets = top.get('markets') or ['US', 'CA', 'JP']
+        if 'US' in markets and top['id'] in graph['nhtsa']:
             spans = [s for s in graph['nhtsa'][top['id']] if any(s['years'][0] <= y <= s['years'][1] for y in match_years)]
             for s in spans:
                 print(f'NHTSA ref: Make {s["nhtsa_make_id"]} ({s["nhtsa_make_name"]}) / Model {s["nhtsa_model_id"]} ({s["nhtsa_model_name"]}) trims={s["official_trims"]}')
-        if top['id'] in graph['mlit']:
+        if 'JP' in markets and top['id'] in graph['mlit']:
             for s in graph['mlit'][top['id']]:
                 print(f'MLIT Japan ref: {s["mlit_make_name"]} {s["mlit_model_name"]} katashiki={s["kata_shiki"][:6]}')
-        if top['id'] in graph['nrcan']:
+        if 'CA' in markets and top['id'] in graph['nrcan']:
             spans = [s for s in graph['nrcan'][top['id']] if any(s['years'][0] <= y <= s['years'][1] for y in match_years)]
             for s in spans:
                 print(f'Canada NRCan ref: {s["nrcan_make"]} {s["nrcan_models"]} ({s["years"][0]}-{s["years"][1]})')

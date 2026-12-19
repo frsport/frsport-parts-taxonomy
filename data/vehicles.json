@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 445,
+  "vehicle_count": 450,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -27742,6 +27742,2504 @@
         "JP"
       ],
       "notes": "Japanese AT210 sports sedan with the 20-valve 1.6L 4A-GE. Toyota listed the grade as 1.6 GT from August 1998."
+    },
+    {
+      "id": "FRS-V-0446",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Avalon",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated"
+      ],
+      "generations": [
+        {
+          "code": "Avalon",
+          "years": [
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "Avalon",
+          "years": [
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid"
+          ]
+        },
+        {
+          "code": "Avalon XLE",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE"
+          ]
+        },
+        {
+          "code": "Avalon Limited",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited"
+          ]
+        },
+        {
+          "code": "Avalon XLE Premium",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE Premium"
+          ]
+        },
+        {
+          "code": "Avalon XLE Touring",
+          "years": [
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE Touring"
+          ]
+        },
+        {
+          "code": "Avalon XLE Touring Sport Edition",
+          "years": [
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE Touring Sport Edition"
+          ]
+        },
+        {
+          "code": "Avalon XLE Plus",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE Plus"
+          ]
+        },
+        {
+          "code": "Avalon Touring",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Touring"
+          ]
+        },
+        {
+          "code": "Avalon XSE",
+          "years": [
+            2019,
+            2020
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XSE"
+          ]
+        },
+        {
+          "code": "Avalon TRD",
+          "years": [
+            2020,
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "TRD"
+          ]
+        },
+        {
+          "code": "Avalon XSE Nightshade",
+          "years": [
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XSE Nightshade"
+          ]
+        },
+        {
+          "code": "Avalon XLE AWD",
+          "years": [
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE",
+            "AWD",
+            "XLE AWD"
+          ]
+        },
+        {
+          "code": "Avalon Limited AWD",
+          "years": [
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited",
+            "AWD",
+            "Limited AWD"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XLE Premium",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Premium"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XLE Touring",
+          "years": [
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Touring"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid Limited",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Limited"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XLE Plus",
+          "years": [
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Plus"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XLE",
+          "years": [
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XSE",
+          "years": [
+            2019,
+            2020,
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XSE"
+          ]
+        },
+        {
+          "code": "Avalon Hybrid XSE Nightshade",
+          "years": [
+            2022
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt",
+            "fwd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XSE Nightshade"
+          ]
+        },
+        {
+          "code": "Avalon XLE",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "XLE"
+          ]
+        },
+        {
+          "code": "Avalon Limited",
+          "years": [
+            2013,
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Limited"
+          ]
+        },
+        {
+          "code": "Avalon Touring",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Touring"
+          ]
+        },
+        {
+          "code": "Avalon AWD",
+          "years": [
+            2021
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "AWD"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Check the market, powertrain and full grade. In the US, Hybrid XLE Premium and Hybrid XLE Touring differ in lighting equipment. Check for factory fog lights and verify the bumper before selecting a lamp. Canadian years follow available fuel ratings."
+    },
+    {
+      "id": "FRS-V-0447",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Highlander",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "Highlander",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "Highlander",
+          "years": [
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Limited",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Limited"
+          ]
+        },
+        {
+          "code": "Highlander Sport",
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ]
+        },
+        {
+          "code": "Highlander Limited",
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited"
+          ]
+        },
+        {
+          "code": "Highlander SE",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "SE"
+          ]
+        },
+        {
+          "code": "Highlander Plus",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Plus"
+          ]
+        },
+        {
+          "code": "Highlander LE",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LE"
+          ]
+        },
+        {
+          "code": "Highlander LE Plus",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LE Plus"
+          ]
+        },
+        {
+          "code": "Highlander XLE",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid LE",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid LE"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid XLE",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE"
+          ]
+        },
+        {
+          "code": "Highlander L",
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Highlander Platinum",
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Platinum"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Platinum",
+          "years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Platinum"
+          ]
+        },
+        {
+          "code": "Highlander XSE",
+          "years": [
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XSE"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Bronze Edition",
+          "years": [
+            2022,
+            2023
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Bronze Edition"
+          ]
+        },
+        {
+          "code": "Highlander L",
+          "years": [
+            2023
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Highlander LE",
+          "years": [
+            2023,
+            2024,
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LE"
+          ]
+        },
+        {
+          "code": "Highlander XLE",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XLE"
+          ]
+        },
+        {
+          "code": "Highlander XSE",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "XSE"
+          ]
+        },
+        {
+          "code": "Highlander Limited",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Limited"
+          ]
+        },
+        {
+          "code": "Highlander Platinum",
+          "years": [
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Platinum"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid LE Nightshade",
+          "years": [
+            2024
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid LE Nightshade"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid XLE Nightshade",
+          "years": [
+            2024
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Nightshade"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid XLE",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE",
+            "Hybrid XLE AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid XLE Nightshade",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid XLE Nightshade",
+            "Hybrid XLE Nightshade AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Limited",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Limited",
+            "Hybrid Limited AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Limited 25th Edition",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Limited 25th Edition",
+            "Hybrid Limited 25th Edition AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid Platinum",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid Platinum",
+            "Hybrid Platinum AWD"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "cvt"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid",
+          "years": [
+            2025
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Hybrid",
+            "Hybrid AWD"
+          ]
+        },
+        {
+          "code": "Highlander 4WD V6 Sport",
+          "years": [
+            2010
+          ],
+          "aliases": [],
+          "traits": [
+            "4wd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Sport",
+            "4WD V6 Sport"
+          ]
+        },
+        {
+          "code": "Highlander 4WD V6 Limited",
+          "years": [
+            2010
+          ],
+          "aliases": [],
+          "traits": [
+            "4wd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Limited",
+            "4WD V6 Limited"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Hybrid"
+          ]
+        },
+        {
+          "code": "Highlander AWD LE",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "awd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "AWD LE",
+            "LE"
+          ]
+        },
+        {
+          "code": "Highlander Hybrid AWD LE",
+          "years": [
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "hybrid",
+            "awd"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Hybrid AWD LE",
+            "Hybrid LE"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Check the powertrain, drive system, bumper and factory equipment. In 2007 to 2010 the US Sport and Limited are distinct grades. Check packages separately. Grand Highlander is a separate model."
+    },
+    {
+      "id": "FRS-V-0448",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Soul",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "Soul",
+          "years": [
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "aliases": [],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "Soul Plus",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Plus"
+          ]
+        },
+        {
+          "code": "Soul Exclaim",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Exclaim"
+          ]
+        },
+        {
+          "code": "Soul Exclaim",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Exclaim"
+          ]
+        },
+        {
+          "code": "Soul LX",
+          "years": [
+            2014,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LX"
+          ]
+        },
+        {
+          "code": "Soul EX",
+          "years": [
+            2014,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "EX"
+          ]
+        },
+        {
+          "code": "Soul SX",
+          "years": [
+            2014,
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "SX"
+          ]
+        },
+        {
+          "code": "Soul SX Turbo",
+          "years": [
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "SX",
+            "SX Turbo"
+          ]
+        },
+        {
+          "code": "Soul 2u",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2u"
+          ]
+        },
+        {
+          "code": "Soul 2u ECO",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2u ECO"
+          ]
+        },
+        {
+          "code": "Soul 4u",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4u"
+          ]
+        },
+        {
+          "code": "Soul 4u Luxury",
+          "years": [
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4u Luxury"
+          ]
+        },
+        {
+          "code": "Soul Eco",
+          "years": [
+            2012,
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Eco"
+          ]
+        },
+        {
+          "code": "Soul ECO Dynamics",
+          "years": [
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "ECO Dynamics"
+          ]
+        },
+        {
+          "code": "Soul Turbo",
+          "years": [
+            2017
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Turbo"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Gasoline models only. Search for Plus or Exclaim for the US + and ! badges. Check the Canadian 2u and 4u grades separately. Confirm engine and factory lamps. Keep Soul EV separate."
+    },
+    {
+      "id": "FRS-V-0449",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Cruze",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "piston",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "Cruze",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "Cruze",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "Cruze",
+          "years": [
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "MX"
+          ]
+        },
+        {
+          "code": "Cruze Eco",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Eco"
+          ]
+        },
+        {
+          "code": "Cruze LS",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze LS",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze L",
+          "years": [
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Cruze L",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Cruze LTZ",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LTZ"
+          ]
+        },
+        {
+          "code": "Cruze 1LT",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "1LT"
+          ]
+        },
+        {
+          "code": "Cruze 2LT",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "2LT"
+          ]
+        },
+        {
+          "code": "Cruze LT",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LT"
+          ]
+        },
+        {
+          "code": "Cruze Premier",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Premier"
+          ]
+        },
+        {
+          "code": "Cruze 2.0TD",
+          "years": [
+            2014
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "2.0TD",
+            "Diesel"
+          ]
+        },
+        {
+          "code": "Cruze Diesel",
+          "years": [
+            2015,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "Diesel"
+          ]
+        },
+        {
+          "code": "Cruze Diesel",
+          "years": [
+            2014,
+            2015,
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "Diesel"
+          ]
+        },
+        {
+          "code": "Cruze Hatchback",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Hatch",
+            "Hatchback"
+          ]
+        },
+        {
+          "code": "Cruze LT Hatchback",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LT Hatch",
+            "LT Hatchback"
+          ]
+        },
+        {
+          "code": "Cruze Premier Hatchback",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Premier Hatch",
+            "Premier Hatchback"
+          ]
+        },
+        {
+          "code": "Cruze LS Hatchback",
+          "years": [
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LS Hatch",
+            "LS Hatchback"
+          ]
+        },
+        {
+          "code": "Cruze Hatchback Diesel",
+          "years": [
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Diesel Hatchback",
+            "Diesel Hatch",
+            "Hatchback",
+            "Hatch"
+          ]
+        },
+        {
+          "code": "Cruze LS",
+          "years": [
+            2012
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze LT Turbo",
+          "years": [
+            2012
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged",
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LT Turbo"
+          ]
+        },
+        {
+          "code": "Cruze LTZ Turbo",
+          "years": [
+            2012
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged",
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LTZ Turbo"
+          ]
+        },
+        {
+          "code": "Cruze 1LS",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "1LS"
+          ]
+        },
+        {
+          "code": "Cruze 2LS",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2LS"
+          ]
+        },
+        {
+          "code": "Cruze 1LT",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "1LT"
+          ]
+        },
+        {
+          "code": "Cruze 2LT",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2LT"
+          ]
+        },
+        {
+          "code": "Cruze LTZ",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "LTZ"
+          ]
+        },
+        {
+          "code": "Cruze 2.0TD",
+          "years": [
+            2014,
+            2015
+          ],
+          "aliases": [],
+          "traits": [
+            "diesel",
+            "turbocharged"
+          ],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "2.0TD"
+          ]
+        },
+        {
+          "code": "Cruze LS",
+          "years": [
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze LT",
+          "years": [
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "LT"
+          ]
+        },
+        {
+          "code": "Cruze Premier",
+          "years": [
+            2018
+          ],
+          "aliases": [],
+          "traits": [
+            "gasoline",
+            "turbocharged"
+          ],
+          "markets": [
+            "MX"
+          ],
+          "grade_aliases": [
+            "Premier"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "For 2016, verify the redesigned Cruze or the carryover Cruze Limited before choosing a component. Gasoline and diesel entries indicate available engines. Check the body, fuel and engine on the car. Mexican grade examples cover 2018 only."
+    },
+    {
+      "id": "FRS-V-0450",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Cruze Limited",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "Cruze Limited",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "Cruze Limited L",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "L"
+          ]
+        },
+        {
+          "code": "Cruze Limited LS",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LS"
+          ]
+        },
+        {
+          "code": "Cruze Limited 1LT",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "1LT"
+          ]
+        },
+        {
+          "code": "Cruze Limited 2LT",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "2LT"
+          ]
+        },
+        {
+          "code": "Cruze Limited LTZ",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US"
+          ],
+          "grade_aliases": [
+            "LTZ"
+          ]
+        },
+        {
+          "code": "Cruze Limited Eco",
+          "years": [
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ],
+          "grade_aliases": [
+            "Eco"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Carryover sedan sold alongside the redesigned Cruze. Confirm the full model name and body before selecting parts."
     }
   ]
 }
