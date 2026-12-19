@@ -182,8 +182,12 @@ VEHICLE_JS = r"""(() => {
       if (found) out.append(renderCard(vehicle));
       return;
     }
-    const expanded = /\b(avalon|highlander|soul|cruze|swift)\b/i.test(raw)
-      ? raw.replaceAll('+', ' plus ').replaceAll('!', ' exclaim ') : raw;
+    const badges = raw
+      .replace(/\b[AB][ -]250\b|\bB[ -]2300\b|\bCLK[ -]63\b/gi, s => s.replace(/[ -]/, ''))
+      .replace(/\bSL[ -]?([0-9]{2,3})(?:[ -]?(AMG))?\b/gi,
+        (_, number, amg) => 'SL-Class ' + number + (amg ? ' AMG' : ''));
+    const expanded = /\b(avalon|highlander|soul|cruze|swift|[ab]250|clk63|sl-class)\b/i.test(badges)
+      ? badges.replaceAll('+', ' plus ').replaceAll('!', ' exclaim ') : badges;
     const tokens = norm(expanded).split(' ').filter(Boolean);
     let year = null;
     const rem = [];
@@ -210,7 +214,8 @@ VEHICLE_JS = r"""(() => {
           const chassis = new Set(names.slice(1).join(' ').split(' '));
           const requested = new Set(extra.filter(t => !chassis.has(t)));
           const grades = g.grade_aliases.map(norm);
-          if (requested.size && !g.aliases.length && modelName.includes(' ') &&
+          const needsModel = modelName.includes(' ') || ['a250', 'b250'].includes(modelName);
+          if (requested.size && !g.aliases.length && needsModel &&
               ![modelName, ...modelSyns].some(m => m.split(' ').every(t => rem.includes(t)))) continue;
           if (requested.size && !grades.some(label => {
             const words = new Set(label.split(' '));

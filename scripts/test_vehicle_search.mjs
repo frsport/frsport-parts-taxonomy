@@ -190,3 +190,35 @@ test('Japanese cards respect the chassis, grade and equipment at production chan
   assert.equal(lookup('CA', '2005 Suzuki Swift+').length, 1);
   assert.equal(lookup('CA', '2012 Suzuki Swift+').length, 0);
 });
+
+test('distinguish Canadian model names and equipment years', async () => {
+  const { lookup } = await picker();
+  for (const [query, id] of [
+    ['2008 Pontiac Wave', '0454'], ['2009 Pontiac G3 Wave', '0455'], ['2010 Pontiac G3', '0456'],
+    ['1999 Pontiac Trans Sport', '0457'], ['2003 Chrysler Intrepid', '0458'],
+    ['2002 Chrysler Neon', '0459'], ['2003 Dodge SX 2.0', '0460'],
+    ['2011 Kia Borrego', '0461'], ['2014 Kia Rondo', '0462'],
+    ['2024 Chevrolet Trax', '0463'], ['2003 Mazda B2300', '0464'],
+    ['2009 Mitsubishi Endeavor', '0465'], ['1999 Volkswagen EuroVan', '0466'],
+    ['2020 VW e-Golf', '0467'], ['2020 Mercedes-Benz A 250 4MATIC Hatch', '0468'],
+    ['2018 B250 4MATIC', '0469'], ['2007 Mercedes-Benz CLK 63 AMG', '0470'],
+    ['2007 SL 600 Turbo', '0471'], ['2016 Mercedes-Benz AMG SL 65', '0471'],
+    ['2018 SL65AMG', '0471'], ['2019 Mercedes SL 63 AMG', '0471'],
+  ]) {
+    const rows = lookup('CA', query);
+    assert.equal(rows.length, 1, query);
+    assert.ok(rows[0].includes('FRS-V-' + id), rows[0]);
+    assert.ok(!lookup('US', query).some(row => row.includes('FRS-V-' + id)), query);
+  }
+  for (const query of [
+    '2008 Pontiac G3 Wave', '2003 Chrysler Neon', '2002 Dodge SX 2.0',
+    '2013 Kia Rondo', '2023 Chevy Trax', '2000 Mazda B2300', '2001 Volkswagen EuroVan',
+    '2019 B250e', '2017 B250 4MATIC', '2019 A250 4MATIC Hatchback',
+    '2012 SL65 AMG', '2003 SL600', '2019 SL 65 AMG', '2020 AMG SL 63', '2017 SL550 AMG',
+    '2009 Mercedes 63 AMG', '2019 Mercedes 250', '2018 B 250 4MATIC+',
+    '2020 Mercedes 4MATIC', '2015 Mercedes 4MATIC', '2021 4matic hatchback',
+  ]) assert.equal(lookup('CA', query).length, 0, query);
+  assert.match(lookup('CA', 'SL600')[0], /1995–2002, 2004–2011/);
+  assert.match(lookup('CA', 'SL65 AMG')[0], /2005–2011, 2014–2018/);
+  assert.match(lookup('CA', 'B250 4MATIC')[0], /2015–2016, 2018–2019/);
+});

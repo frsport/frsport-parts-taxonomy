@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 453,
+  "vehicle_count": 471,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -31492,6 +31492,766 @@
         "CA"
       ],
       "notes": "Toyota hatchback also called Corolla Matrix. For 2014, confirm that the car was originally sold in Canada. Check the engine, drive type and grade before choosing a part."
+    },
+    {
+      "id": "FRS-V-0454",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "Wave",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Check the body style. The later G3 Wave and G3 have separate Canadian model entries."
+    },
+    {
+      "id": "FRS-V-0455",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "G3 Wave",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canada used the combined G3 Wave name in 2009. Verify the body style before selecting parts."
+    },
+    {
+      "id": "FRS-V-0456",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "G3",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian G3 for 2010. Check the full model name and body before using an earlier Wave listing."
+    },
+    {
+      "id": "FRS-V-0457",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "Trans Sport",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian minivan. A Montana badge can identify a version of the Trans Sport. Confirm wheelbase and body generation."
+    },
+    {
+      "id": "FRS-V-0458",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Intrepid",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian Chrysler badge. Verify generation and engine before using any Dodge reference."
+    },
+    {
+      "id": "FRS-V-0459",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Neon",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian Chrysler badge before the switch to the Dodge SX 2.0 name. Check the equipment on the actual car."
+    },
+    {
+      "id": "FRS-V-0460",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "SX 2.0",
+      "synonyms": [
+        "SX2.0"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian compact following the Chrysler Neon. Check the engine and grade before cross-referencing a Neon."
+    },
+    {
+      "id": "FRS-V-0461",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Borrego",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian ratings include a 2009 four-wheel-drive entry. Match the engine and driveline independently."
+    },
+    {
+      "id": "FRS-V-0462",
+      "make": {
+        "id": "FRS-B-0030",
+        "name": "Kia"
+      },
+      "name": "Rondo",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Verify the generation and seat layout. The Canadian ratings here leave 2013 open."
+    },
+    {
+      "id": "FRS-V-0463",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Trax",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian crossover. Confirm model year and drive type. Keep the Canadian 2023 gap between the two series."
+    },
+    {
+      "id": "FRS-V-0464",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "B2300",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1997,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian 2.3-litre pickup. Distinguish the two sets of rated years and verify drive type and cab."
+    },
+    {
+      "id": "FRS-V-0465",
+      "make": {
+        "id": "FRS-B-0017",
+        "name": "Mitsubishi"
+      },
+      "name": "Endeavor",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "The ratings include 2009. Check fleet status and equipment for that year. Confirm the driveline separately."
+    },
+    {
+      "id": "FRS-V-0466",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "EuroVan",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1995,
+        1996,
+        1999,
+        2000,
+        2002,
+        2003
+      ],
+      "traits": [
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian T4 van. Both gasoline and diesel versions appear. Check the engine, body and camper conversion."
+    },
+    {
+      "id": "FRS-V-0467",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "e-Golf",
+      "synonyms": [
+        "eGolf"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Battery electric hatchback. Check the drive battery and build date independently."
+    },
+    {
+      "id": "FRS-V-0468",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "A250",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "A250",
+          "years": [
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4MATIC"
+          ]
+        },
+        {
+          "code": "A250",
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4MATIC",
+            "4MATIC Hatch",
+            "4MATIC Hatchback"
+          ]
+        }
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian A250. For 2020 through 2022 the supporting ratings name the 4MATIC hatchback. Check the body and drive type."
+    },
+    {
+      "id": "FRS-V-0469",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "B250",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "B250",
+          "years": [
+            2013,
+            2014,
+            2017
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "B250",
+          "years": [
+            2015,
+            2016,
+            2018,
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "4MATIC"
+          ]
+        }
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian gasoline Sports Tourer. Check drive type, especially from 2015. Keep the electric B250e separate."
+    },
+    {
+      "id": "FRS-V-0470",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "CLK63 AMG",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "The 2007 and 2008 Canadian entries name an open body. Confirm the body and Black Series status before selecting parts."
+    },
+    {
+      "id": "FRS-V-0471",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "SL-Class",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "SL-Class",
+          "years": [
+            1995,
+            1996,
+            1997
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "320",
+            "500",
+            "600"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            1998,
+            1999,
+            2000,
+            2001,
+            2002
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "600"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2003
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "55 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2004
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "55 AMG",
+            "600"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2005
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "55 AMG",
+            "600",
+            "65 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2006
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "500",
+            "55 AMG",
+            "600",
+            "600 Turbo",
+            "65 AMG",
+            "65 AMG Turbo"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2007,
+            2008
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "55 AMG",
+            "550",
+            "600",
+            "600 Turbo",
+            "65 AMG",
+            "65 AMG Turbo"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2009,
+            2010,
+            2011
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "550",
+            "600",
+            "63 AMG",
+            "65 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2012,
+            2013
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "550",
+            "63 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "550",
+            "63 AMG",
+            "65 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2017,
+            2018
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "450",
+            "550",
+            "63 AMG",
+            "65 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2019
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "450",
+            "550",
+            "63 AMG"
+          ]
+        },
+        {
+          "code": "SL-Class",
+          "years": [
+            2020
+          ],
+          "aliases": [],
+          "markets": [
+            "CA"
+          ],
+          "grade_aliases": [
+            "450",
+            "550"
+          ]
+        }
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian roadster. Badge years follow Canadian ratings. Confirm the chassis and engine before ordering, especially at a model change."
     }
   ]
 }

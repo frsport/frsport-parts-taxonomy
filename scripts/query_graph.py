@@ -179,8 +179,16 @@ def vehicle_make_aliases(vehicle, make):
 
 
 def resolve_ymm(graph, query, market=None):
+    # Keep the family letters attached to a numeric badge. Otherwise "250"
+    # on its own can select either an A250 or a B250.
+    query = re.sub(r'\b[AB][ -]250\b|\bB[ -]2300\b|\bCLK[ -]63\b',
+                   lambda m: re.sub('[ -]', '', m[0]), query, flags=re.I)
+    # A roadster badge includes the model. Keep its number and AMG suffix
+    # together for the year-specific grade check below.
+    query = re.sub(r'\bSL[ -]?([0-9]{2,3})(?:[ -]?(AMG))?\b',
+                   lambda m: 'SL-Class ' + m[1] + (' AMG' if m[2] else ''), query, flags=re.I)
     # Keep badge and equipment suffixes in the query even when that grade is unavailable.
-    if re.search(r'\b(avalon|highlander|soul|cruze|swift)\b', query, re.I):
+    if re.search(r'\b(avalon|highlander|soul|cruze|swift|[ab]250|clk63|sl-class)\b', query, re.I):
         query = query.replace('+', ' plus ').replace('!', ' exclaim ')
     tokens = _norm(query).split()
     year = None
@@ -224,7 +232,9 @@ def resolve_ymm(graph, query, market=None):
                 # A grade alone cannot choose a multi-word model such as Cruze Limited.
                 # Keep explicit chassis and model aliases available for lookup.
                 models = [model_name, *model_syns]
-                if requested and not g['aliases'] and len(model_name.split()) > 1:
+                # A 4MATIC or hatchback request alone cannot select the model.
+                if requested and not g['aliases'] and (len(model_name.split()) > 1
+                                                        or model_name in ('a250', 'b250')):
                     if not any(set(m.split()) <= set(rem_tokens) for m in models):
                         continue
                 if requested and not any(requested == set(label.split()) for label in grades):

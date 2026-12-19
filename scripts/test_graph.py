@@ -376,6 +376,67 @@ class UnifiedGraphTest(unittest.TestCase):
                   '1990 Carina SE', '1996 AT210 16V'):
             self.assertEqual(resolve_ymm(self.graph, q, market='JP')[1], [], q)
 
+    def test_canadian_model_years_match_the_public_ratings(self):
+        import json
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        source = json.loads((root / 'references/canada-nrcan-2026-12-07.json').read_text())
+        ratings = {(r['make'], r['model']): set(r['years']) for r in source['models']}
+        cross = json.loads((root / 'data/crosswalks/canada-nrcan-vehicles.json').read_text())
+        links = {r['frs_id']: r['spans'] for r in cross['mappings']}
+        for number in range(454, 472):
+            vid = f'FRS-V-{number:04d}'
+            vehicle = self.graph['vehicles_by_id'][vid]
+            with self.subTest(vid=vid):
+                self.assertEqual(vehicle['markets'], ['CA'])
+                matched = set()
+                for span in links[vid]:
+                    start, end = span['years']
+                    years = set(range(start, end + 1))
+                    for model in span['nrcan_models']:
+                        self.assertLessEqual(years, ratings[span['nrcan_make'], model])
+                    matched.update(years)
+                self.assertEqual(vehicle['years'], sorted(matched))
+                for year in vehicle['years']:
+                    query = f"{year} {vehicle['make']['name']} {vehicle['name']}"
+                    _, hits = resolve_ymm(self.graph, query, market='CA')
+                    self.assertEqual([v['id'] for v in hits], [vid], query)
+                    _, hits = resolve_ymm(self.graph, query, market='US')
+                    self.assertNotIn(vid, [v['id'] for v in hits], query)
+
+    def test_canadian_badge_intervals(self):
+        for query, years in [
+            ('SL600', [*range(1995, 2003), *range(2004, 2012)]),
+            ('Mercedes-Benz SL 600', [*range(1995, 2003), *range(2004, 2012)]),
+            ('SL 600 Turbo', [2006, 2007, 2008]),
+            ('SL 65 AMG', [*range(2005, 2012), *range(2014, 2019)]),
+            ('SL65AMG', [*range(2005, 2012), *range(2014, 2019)]),
+            ('AMG SL 65', [*range(2005, 2012), *range(2014, 2019)]),
+            ('AMG SL 63', list(range(2009, 2020))),
+            ('SL63 AMG', list(range(2009, 2020))),
+            ('Mercedes SL 550', list(range(2007, 2021))),
+            ('B250 4MATIC', [2015, 2016, 2018, 2019]),
+            ('A 250 4MATIC Hatchback', [2020, 2021, 2022]),
+        ]:
+            with self.subTest(query=query):
+                _, hits = resolve_ymm(self.graph, query, market='CA')
+                self.assertEqual(len(hits), 1)
+                self.assertEqual(hits[0]['years'], years)
+
+    def test_canadian_gaps_and_equipment(self):
+        for query in ['2023 Chevrolet Trax', '2013 Kia Rondo', '2000 Mazda B2300',
+                      '2001 VW EuroVan', '2003 Chrysler Neon', '2019 Mercedes B250e',
+                      '2008 Pontiac G3 Wave', '2013 SL65 AMG', '2010 SL 65 AMG 600',
+                      '2003 SL600', '2014 B250 4MATIC', '2017 B250 4MATIC', '2019 A250 4MATIC Hatchback',
+                      '2020 AMG SL 63', '2019 Mercedes AMG SL 65', '2023 AMG SL 63 4MATIC+ Roadster',
+                      '2009 Mercedes 63 AMG', '2019 Mercedes 250', '2018 B 250 4MATIC+',
+                      '2020 Mercedes 4MATIC', '2015 Mercedes 4MATIC', '2021 4matic hatchback']:
+            with self.subTest(query=query):
+                self.assertEqual(resolve_ymm(self.graph, query, market='CA')[1], [])
+        self.assertEqual(self.graph['vehicles_by_id']['FRS-V-0467']['traits'], ['ev'])
+        self.assertEqual(self.graph['vehicles_by_id']['FRS-V-0466']['traits'], ['piston'])
+
     def test_north_american_model_years(self):
         from query_graph import vehicle_for_market
 
