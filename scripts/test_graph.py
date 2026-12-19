@@ -10,6 +10,117 @@ class UnifiedGraphTest(unittest.TestCase):
     def setUpClass(cls):
         cls.graph = load_graph()
 
+    def test_japanese_grade_chassis_and_market(self):
+        for number, query in (
+            (2, '2014 Subaru WRX S4'),
+            (2, '2020 Subaru WRX VAG S4'),
+            (2, '2019 WRX S4 STI Sport EyeSight'),
+            (2, '2014 WRX S4 2.0GT EyeSight'),
+            (3, '2014 WRX STI VAB Type S'),
+            (3, '2015 VAB S207'),
+            (3, '2015 Subaru WRX STI S207 NBR Challenge Package Yellow Edition'),
+            (3, '2017 VAB S208 NBR Challenge Package Carbon Trunk Lip'),
+            (3, '2018 WRX STI Type RA-R'),
+            (3, '2019 Subaru WRX STI EJ20 Final Edition Full Package'),
+            (4, '2016 Roadster RF NDERC S'),
+            (4, '2024 Roadster RF NDERE S'),
+            (4, '2015 Mazda Roadster ND5RC S'),
+            (4, '2024 Mazda Roadster ND5RE S'),
+            (4, '2024 Roadster ND5RC S'),
+            (6, '1992 Mazda RX-7 FC3S GT Limited'),
+            (6, '1990 Mazda RX-7 GT Limited Special Edition'),
+            (6, '1989 RX-7 GT-X'),
+            (6, '1992 Mazda RX-7 FC3S GT-R'),
+            (21, '2012 Mazda RX-8 Type RS'),
+            (21, '2008 RX-8 SE3P Type RS'),
+            (26, '1970 Skyline GT-R KPGC10'),
+            (26, '1972 Nissan Skyline Hardtop 2000GT-R'),
+            (26, '1970 Hakosuka'),
+            (26, '1992 R32 GT-R'),
+            (47, '1998 Toyota Chaser JZX100 Tourer V Exciting Package'),
+            (47, '1999 Chaser Tourer V Grand Package'),
+            (47, '2000 Toyota Chaser Tourer V Limited'),
+            (175, '2018 Jimny JB64W XG'),
+            (175, '2025 Jimny Sierra JB74W JL'),
+            (175, '2025 Suzuki Jimny Nomade FC'),
+            (175, '2026 Suzuki Jimny JC74W FC'),
+            (192, '2004 Swift ZC21S 1.5XS'),
+            (192, '2005 Swift ZC31S Sport'),
+            (192, '2011 Suzuki Swift Sport ZC32S'),
+            (192, '2017 Swift ZC13S RSt'),
+            (192, '2018 Swift ZC33S Sport'),
+            (192, '2025 Suzuki Swift Sport Final Edition'),
+        ):
+            with self.subTest(query=query):
+                year, hits = resolve_ymm(self.graph, query, market='JP')
+                self.assertEqual([v['id'] for v in hits], [f'FRS-V-{number:04d}'])
+                self.assertEqual(hits[0]['years'], [year])
+                self.assertEqual(hits[0]['markets'], ['JP'])
+                self.assertEqual(resolve_ymm(self.graph, query, market='US')[1], [])
+
+    def test_japanese_grade_boundary_rejections(self):
+        for query in (
+            '2015 Roadster RF', '2025 Roadster RF NDERC',
+            '2023 Roadster RF NDERE', '2024 Roadster RF ND5RE S',
+            '2018 Swift+ RSt', '2025 Swift+ Sport',
+            '2025 Eunos Roadster ND5RE S', '2021 Swift+',
+            '2025 Swift ZCEDS Sport', '2017 Swift ZCEDS ZC33S',
+            '2026 Jimny Samurai JB64W', '2018 Subaru WRX Premium VAG S4',
+            '2018 Subaru WRX TR S4', '2018 Subaru Impreza WRX STI VAB Type RA-R',
+            '2013 WRX S4', '2018 WRX VAB S4',
+            '2014 WRX STI S207', '2015 VAB S208',
+            '2017 S208 NBR Challenge Package Yellow Edition', '2019 Subaru WRX STI S207',
+            '2021 WRX STI VAB', '2025 Mazda Roadster ND5RC',
+            '2023 Mazda Roadster ND5RE', '1988 Mazda RX-7 FC3S GT-X',
+            '1991 Mazda RX-7 FC3C GT-R', '1993 RX-7 FC3S',
+            '2013 RX-8 Type RS', '2007 RX-8 Type RS',
+            '1969 Skyline GT-R KPGC10', '1970 R32 GT-R',
+            '1993 Skyline GT-R KPGC10', '1993 Chaser JZX100',
+            '1998 Chaser JZX90', '1998 Chaser Tourer V Grand Package',
+            '1999 Chaser Tourer V Exciting Package', '2024 Jimny Nomade',
+            '2025 Jimny Sierra JC74W', '2025 Jimny JB74W FC',
+            '2017 Jimny JB64W', '2016 Swift Sport ZC33S',
+            '2018 Swift Sport ZC32S', '2018 Swift ZC33S RSt',
+            '2021 Swift RSt', '2024 Swift Sport Final Edition',
+        ):
+            with self.subTest(query=query):
+                self.assertEqual(resolve_ymm(self.graph, query, market='JP')[1], [])
+
+    def test_japanese_grade_traits_and_transition_months(self):
+        for market, query, required, absent in (
+            ('JP', '2014 Subaru WRX S4', {'cvt'}, {'manual'}),
+            ('JP', '2014 Subaru WRX STI VAB', {'manual'}, {'cvt'}),
+            ('US', '2015 Subaru WRX', {'manual', 'cvt'}, set()),
+            ('US', '2021 Subaru WRX STI VAB', {'manual'}, {'cvt'}),
+            ('JP', '2016 Roadster RF NDERC S', {'manual', 'automatic'}, set()),
+            ('JP', '2016 Mazda Roadster ND5RC', {'automatic', 'manual'}, set()),
+            ('JP', '2024 Mazda Roadster ND5RE', {'automatic', 'manual'}, set()),
+            ('CA', '2005 Suzuki Swift+', {'manual', 'automatic'}, {'hybrid', 'turbocharged'}),
+            ('JP', '2024 Mazda Roadster ND5RE S', {'manual'}, {'automatic'}),
+            ('JP', '1992 Mazda RX-7 GT-X', {'manual', 'automatic', 'turbocharged'}, set()),
+            ('JP', '2012 Mazda RX-8 Type RS', {'manual'}, {'automatic'}),
+            ('JP', '1970 Nissan Skyline GT-R', {'rear_drum', 'rwd'}, {'awd', 'rear_disc', 'turbocharged'}),
+            ('JP', '1992 Nissan Skyline GT-R', {'rear_disc', 'awd', 'turbocharged'}, {'rwd', 'rear_drum'}),
+            ('JP', '1998 Chaser Tourer V Exciting Package', {'turbocharged', 'manual', 'automatic'}, {'naturally_aspirated'}),
+            ('JP', '2001 Chaser Tourer V Limited', {'turbocharged', 'automatic'}, {'naturally_aspirated', 'manual'}),
+            ('JP', '2025 Suzuki Jimny Nomade', {'naturally_aspirated'}, {'turbocharged', 'leaf_spring'}),
+            ('JP', '2025 Jimny JB64W', {'turbocharged'}, {'naturally_aspirated', 'leaf_spring'}),
+            ('JP', '2016 Suzuki Swift Sport', {'cvt', 'manual'}, {'turbocharged'}),
+            ('JP', '2018 Swift RSt', {'automatic', 'turbocharged'}, {'manual', 'cvt', 'hybrid'}),
+        ):
+            with self.subTest(market=market, query=query):
+                year, hits = resolve_ymm(self.graph, query, market=market)
+                _, _, traits, _ = evaluate_parts(self.graph, hits[0], year)
+                self.assertTrue(required <= set(traits))
+                self.assertFalse(absent & set(traits))
+        self.assertTrue(resolve_ymm(self.graph, '1991 Eunos Roadster', market='JP')[1])
+        for year in (2004, 2012):
+            self.assertEqual(resolve_ymm(self.graph, f'{year} Swift+', market='CA')[1], [])
+        for query in ('2024 Roadster ND5RC S', '2024 Roadster ND5RE S',
+                      '1996 Chaser JZX90 Tourer V', '1996 Chaser JZX100 Tourer V'):
+            with self.subTest(query=query):
+                self.assertTrue(resolve_ymm(self.graph, query, market='JP')[1])
+
     def test_colloquial_ymm_resolution(self):
         year, hits = resolve_ymm(self.graph, '05 sti')
         self.assertEqual(year, 2005)

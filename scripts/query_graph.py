@@ -169,13 +169,18 @@ def vehicle_make_aliases(vehicle, make):
     if grades and make.get('name') == 'Toyota':
         # A trim-sensitive Toyota lookup must not discard an unsupported TRD badge.
         grades.add('trd')
+    # A make synonym can identify one generation of a model (Eunos Roadster).
+    # Reserve its meaning before year and market filtering, as in the NC vehicle proposal.
+    names = {_norm(n) for n in [vehicle['name'], *vehicle['synonyms']]}
+    scoped = {_norm(n) for g in vehicle.get('generations', []) for n in g['aliases']}
     aliases = [make.get('official_name', ''), *make.get('synonyms', [])]
-    return [s for s in aliases if _norm(s) not in grades]
+    return [s for s in aliases if _norm(s) not in grades
+            and not any(f'{_norm(s)} {model}' in scoped for model in names)]
 
 
 def resolve_ymm(graph, query, market=None):
     # Keep badge and equipment suffixes in the query even when that grade is unavailable.
-    if re.search(r'\b(avalon|highlander|soul|cruze)\b', query, re.I):
+    if re.search(r'\b(avalon|highlander|soul|cruze|swift)\b', query, re.I):
         query = query.replace('+', ' plus ').replace('!', ' exclaim ')
     tokens = _norm(query).split()
     year = None

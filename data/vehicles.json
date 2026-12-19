@@ -138,11 +138,7 @@
       },
       "name": "WRX",
       "synonyms": [
-        "Impreza WRX",
-        "Subaru WRX",
-        "WRX TR",
-        "WRX Limited",
-        "WRX Premium"
+        "Subaru WRX"
       ],
       "vehicle_type": "car",
       "years": [
@@ -178,7 +174,6 @@
         "boxer",
         "turbocharged",
         "awd",
-        "manual",
         "rear_disc",
         "coil_spring"
       ],
@@ -198,11 +193,16 @@
             "GDA",
             "Bugeye",
             "Blobeye",
-            "Hawkeye"
+            "Hawkeye",
+            "Impreza WRX",
+            "WRX TR",
+            "WRX Limited",
+            "WRX Premium"
           ],
           "traits": [
             "automatic",
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "manual"
           ]
         },
         {
@@ -219,10 +219,15 @@
           "aliases": [
             "GR",
             "GV",
-            "GH"
+            "GH",
+            "Impreza WRX",
+            "WRX TR",
+            "WRX Limited",
+            "WRX Premium"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "manual"
           ]
         },
         {
@@ -238,11 +243,94 @@
           ],
           "aliases": [
             "VAG",
+            "FA20 WRX",
+            "Impreza WRX",
+            "WRX TR",
+            "WRX Limited",
+            "WRX Premium"
+          ],
+          "traits": [
+            "cvt",
+            "eps",
+            "manual"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "VA",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "aliases": [
+            "VAG",
+            "VA",
             "FA20 WRX"
           ],
           "traits": [
             "cvt",
             "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S4",
+            "S4 2.0GT EyeSight"
+          ]
+        },
+        {
+          "code": "VA",
+          "years": [
+            2018,
+            2019,
+            2020
+          ],
+          "aliases": [
+            "VAG",
+            "VA",
+            "FA20 WRX"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S4",
+            "S4 2.0GT EyeSight",
+            "S4 STI Sport EyeSight"
+          ]
+        },
+        {
+          "code": "VA",
+          "years": [
+            2021
+          ],
+          "aliases": [
+            "VAG",
+            "VA",
+            "FA20 WRX"
+          ],
+          "traits": [
+            "cvt",
+            "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S4",
+            "S4 STI Sport EyeSight"
           ]
         },
         {
@@ -256,11 +344,16 @@
           ],
           "aliases": [
             "VB",
-            "FA24 WRX"
+            "FA24 WRX",
+            "Impreza WRX",
+            "WRX TR",
+            "WRX Limited",
+            "WRX Premium"
           ],
           "traits": [
             "cvt",
-            "eps"
+            "eps",
+            "manual"
           ]
         }
       ],
@@ -271,7 +364,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Promoted to Level 3 across all years even when NHTSA listed it as an Impreza trim (2002-2014). Base, Premium, Limited, and TR trims collapse here."
+      "notes": "Japanese WRX S4 uses VAG and a CVT in this series. Verify the chassis in 2014. WRX STI has a separate model record."
     },
     {
       "id": "FRS-V-0003",
@@ -282,7 +375,6 @@
       "name": "STI",
       "synonyms": [
         "WRX STI",
-        "Impreza WRX STI",
         "Subaru STI"
       ],
       "vehicle_type": "car",
@@ -330,7 +422,8 @@
             "GD",
             "GDB",
             "Blobeye",
-            "Hawkeye"
+            "Hawkeye",
+            "Impreza WRX STI"
           ]
         },
         {
@@ -348,7 +441,8 @@
             "GR",
             "GV",
             "GRB",
-            "GVB"
+            "GVB",
+            "Impreza WRX STI"
           ]
         },
         {
@@ -364,7 +458,135 @@
           ],
           "aliases": [
             "VA",
+            "VAB",
+            "Impreza WRX STI"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2014
+          ],
+          "aliases": [
+            "VA",
             "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2015
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "S207",
+            "S207 NBR Challenge Package",
+            "S207 NBR Challenge Package Yellow Edition"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2016
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2017
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "S208",
+            "S208 NBR Challenge Package Carbon Trunk Lip",
+            "S208 NBR Challenge Package Carbon Rear Wing"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2018
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "Type RA-R"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2019
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S",
+            "EJ20 Final Edition",
+            "EJ20 Final Edition Full Package"
+          ]
+        },
+        {
+          "code": "VAB",
+          "years": [
+            2020
+          ],
+          "aliases": [
+            "VA",
+            "VAB"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type S"
           ]
         }
       ],
@@ -375,7 +597,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Promoted to Level 3 because shoppers ask for an STI directly and 6-speed/DCCD/Brembo/EJ257 fitment differs from WRX. Manual-only."
+      "notes": "The Japanese VAB ran from August 2014 through April 2020. Limited editions use their Japanese launch year. Confirm the issue and equipment from the car."
     },
     {
       "id": "FRS-V-0004",
@@ -389,7 +611,6 @@
         "MX-5 Miata",
         "MX5",
         "Roadster",
-        "Eunos Roadster",
         "Mazda Roadster"
       ],
       "vehicle_type": "car",
@@ -437,7 +658,6 @@
         "naturally_aspirated",
         "rwd",
         "manual",
-        "automatic",
         "rear_disc",
         "coil_spring"
       ],
@@ -458,10 +678,12 @@
             "NA6",
             "NA8",
             "NA6CE",
-            "NA8C"
+            "NA8C",
+            "Eunos Roadster"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "automatic"
           ]
         },
         {
@@ -481,7 +703,8 @@
             "NB8C"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "automatic"
           ]
         },
         {
@@ -505,7 +728,8 @@
             "NCEC"
           ],
           "traits": [
-            "hydraulic_ps"
+            "hydraulic_ps",
+            "automatic"
           ]
         },
         {
@@ -527,11 +751,248 @@
             "ND1",
             "ND2",
             "ND3",
-            "ND5RC",
             "RF"
           ],
           "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018
+          ],
+          "aliases": [
+            "ND1"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "aliases": [
+            "ND2"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND3"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "ND",
+            "RF",
+            "NDERC"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND",
+            "RF",
+            "NDERE"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "ND",
+            "ND5RC"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND",
+            "ND5RE"
+          ],
+          "traits": [
+            "eps",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "ND",
+            "ND5RC"
+          ],
+          "traits": [
             "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S"
+          ]
+        },
+        {
+          "code": "ND",
+          "years": [
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ND",
+            "ND5RE"
+          ],
+          "traits": [
+            "eps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "S"
           ]
         }
       ],
@@ -542,7 +1003,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata."
+      "notes": "The Japanese Roadster S changed from ND5RC to ND5RE in January 2024. The RF changed from NDERC to NDERE. Confirm the chassis on 2024 cars. ND production in Japan began in 2015."
     },
     {
       "id": "FRS-V-0005",
@@ -616,6 +1077,7 @@
         1989,
         1990,
         1991,
+        1992,
         1993,
         1994,
         1995
@@ -673,6 +1135,34 @@
           ]
         },
         {
+          "code": "FC",
+          "years": [
+            1989,
+            1990,
+            1991,
+            1992
+          ],
+          "aliases": [
+            "FC",
+            "FC3S"
+          ],
+          "traits": [
+            "turbocharged",
+            "automatic",
+            "rear_disc",
+            "hydraulic_ps"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "GT-R",
+            "GT-X",
+            "GT Limited",
+            "GT Limited Special Edition"
+          ]
+        },
+        {
           "code": "FD",
           "years": [
             1993,
@@ -697,7 +1187,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Wankel rotary sports car; rotary engine parts apply while piston valvetrain parts do not."
+      "notes": "The Japanese Savanna RX-7 FC3S grade records span April 1989 to October 1992. Verify grade, build date and body separately at each change."
     },
     {
       "id": "FRS-V-0007",
@@ -1754,7 +2244,8 @@
         2008,
         2009,
         2010,
-        2011
+        2011,
+        2012
       ],
       "traits": [
         "gasoline",
@@ -1762,7 +2253,6 @@
         "naturally_aspirated",
         "rwd",
         "manual",
-        "automatic",
         "rear_disc",
         "eps",
         "coil_spring"
@@ -1784,6 +2274,57 @@
             "SE3P",
             "R3",
             "Shinka"
+          ],
+          "traits": [
+            "automatic"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "SE3P",
+          "years": [
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012
+          ],
+          "aliases": [
+            "SE3P"
+          ],
+          "traits": [
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "SE3P",
+          "years": [
+            2008,
+            2009,
+            2010,
+            2011,
+            2012
+          ],
+          "aliases": [
+            "SE3P"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Type RS"
           ]
         }
       ],
@@ -1793,7 +2334,8 @@
         "JP",
         "EU",
         "UK"
-      ]
+      ],
+      "notes": "The Japanese Type RS has a six-speed manual. Its March 2008 introduction and the final production year differ from US model years."
     },
     {
       "id": "FRS-V-0022",
@@ -2033,14 +2575,13 @@
       },
       "name": "Skyline GT-R",
       "synonyms": [
-        "Skyline GTR",
-        "R32 GT-R",
-        "R33 GT-R",
-        "R34 GT-R",
-        "Godzilla"
+        "Skyline GTR"
       ],
       "vehicle_type": "car",
       "years": [
+        1970,
+        1971,
+        1972,
         1989,
         1990,
         1991,
@@ -2059,15 +2600,32 @@
       "traits": [
         "gasoline",
         "piston",
-        "turbocharged",
-        "awd",
         "manual",
-        "rear_disc",
-        "hydraulic_ps",
-        "coil_spring",
         "rhd"
       ],
       "generations": [
+        {
+          "code": "KPGC10",
+          "years": [
+            1970,
+            1971,
+            1972
+          ],
+          "aliases": [
+            "KPGC10",
+            "Skyline Hardtop 2000GT-R",
+            "Hakosuka"
+          ],
+          "traits": [
+            "rwd",
+            "naturally_aspirated",
+            "rear_drum",
+            "coil_spring"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
         {
           "code": "R32",
           "years": [
@@ -2080,7 +2638,16 @@
           ],
           "aliases": [
             "BNR32",
-            "R32"
+            "R32",
+            "R32 GT-R",
+            "Godzilla"
+          ],
+          "traits": [
+            "turbocharged",
+            "awd",
+            "rear_disc",
+            "hydraulic_ps",
+            "coil_spring"
           ]
         },
         {
@@ -2093,7 +2660,16 @@
           ],
           "aliases": [
             "BCNR33",
-            "R33"
+            "R33",
+            "R33 GT-R",
+            "Godzilla"
+          ],
+          "traits": [
+            "turbocharged",
+            "awd",
+            "rear_disc",
+            "hydraulic_ps",
+            "coil_spring"
           ]
         },
         {
@@ -2107,7 +2683,16 @@
           "aliases": [
             "BNR34",
             "R34",
-            "V-Spec"
+            "V-Spec",
+            "R34 GT-R",
+            "Godzilla"
+          ],
+          "traits": [
+            "turbocharged",
+            "awd",
+            "rear_disc",
+            "hydraulic_ps",
+            "coil_spring"
           ]
         }
       ],
@@ -2115,7 +2700,7 @@
         "JP",
         "UK"
       ],
-      "notes": "JDM RB26DETT ATTESA AWD GT-R generations sourced from Wikipedia. 25-year US import eligible (R32/R33/R34)."
+      "notes": "KPGC10 identifies the two-door Skyline Hardtop 2000GT-R. Its S20 engine, rear-wheel drive and rear drum brakes differ from the later R32 through R34."
     },
     {
       "id": "FRS-V-0027",
@@ -3517,8 +4102,6 @@
       },
       "name": "Chaser",
       "synonyms": [
-        "JZX100",
-        "JZX90",
         "Toyota Chaser"
       ],
       "vehicle_type": "car",
@@ -3537,11 +4120,7 @@
       "traits": [
         "gasoline",
         "piston",
-        "naturally_aspirated",
-        "turbocharged",
         "rwd",
-        "manual",
-        "automatic",
         "rear_disc",
         "hydraulic_ps",
         "coil_spring",
@@ -3558,7 +4137,39 @@
             1996
           ],
           "aliases": [
-            "JZX90",
+            "JZX90"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "JZX90",
+          "years": [
+            1992,
+            1993,
+            1994,
+            1995,
+            1996
+          ],
+          "aliases": [
+            "JZX90"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
             "Tourer V"
           ]
         },
@@ -3573,15 +4184,108 @@
             2001
           ],
           "aliases": [
-            "JZX100",
+            "JZX100"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "JZX100",
+          "years": [
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001
+          ],
+          "aliases": [
+            "JZX100"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
             "Tourer V"
+          ]
+        },
+        {
+          "code": "JZX100",
+          "years": [
+            1998
+          ],
+          "aliases": [
+            "JZX100"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Tourer V Exciting Package"
+          ]
+        },
+        {
+          "code": "JZX100",
+          "years": [
+            1999
+          ],
+          "aliases": [
+            "JZX100"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Tourer V Grand Package"
+          ]
+        },
+        {
+          "code": "JZX100",
+          "years": [
+            2000,
+            2001
+          ],
+          "aliases": [
+            "JZX100"
+          ],
+          "traits": [
+            "turbocharged",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Tourer V Limited"
           ]
         }
       ],
       "markets": [
         "JP"
       ],
-      "notes": "JDM 1JZ-GTE sport sedan sourced from Wikipedia. 25-year US import eligible (JZX90/JZX100)."
+      "notes": "Check the chassis in 1996. Exciting and Grand packages were sold during short intervals. A year alone cannot identify the package."
     },
     {
       "id": "FRS-V-0048",
@@ -11911,17 +12615,7 @@
         "name": "Suzuki"
       },
       "name": "Jimny",
-      "synonyms": [
-        "JA11",
-        "JA12",
-        "JA22",
-        "JB23",
-        "JB64",
-        "JB74",
-        "Samurai",
-        "Jimny Sierra",
-        "Nomade"
-      ],
+      "synonyms": [],
       "vehicle_type": "light_truck",
       "years": [
         1981,
@@ -11974,15 +12668,10 @@
       "traits": [
         "gasoline",
         "piston",
-        "naturally_aspirated",
-        "turbocharged",
         "4wd",
         "manual",
         "automatic",
-        "rear_drum",
-        "hydraulic_ps",
-        "leaf_spring",
-        "coil_spring"
+        "rear_drum"
       ],
       "generations": [
         {
@@ -12010,10 +12699,15 @@
           "aliases": [
             "Samurai",
             "JA11",
-            "JA22"
+            "JA22",
+            "JA12"
           ],
           "traits": [
-            "leaf_spring"
+            "leaf_spring",
+            "naturally_aspirated",
+            "turbocharged",
+            "hydraulic_ps",
+            "coil_spring"
           ]
         },
         {
@@ -12046,7 +12740,11 @@
             "Jimny Sierra"
           ],
           "traits": [
-            "coil_spring"
+            "coil_spring",
+            "naturally_aspirated",
+            "turbocharged",
+            "hydraulic_ps",
+            "leaf_spring"
           ]
         },
         {
@@ -12063,10 +12761,103 @@
           ],
           "aliases": [
             "JB64",
-            "JB74"
+            "JB74",
+            "Jimny Sierra"
           ],
           "traits": [
+            "coil_spring",
+            "naturally_aspirated",
+            "turbocharged",
+            "hydraulic_ps",
+            "leaf_spring"
+          ],
+          "markets": [
+            "EU",
+            "UK",
+            "MX",
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "JB64W",
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "JB64",
+            "JB64W"
+          ],
+          "traits": [
+            "turbocharged",
             "coil_spring"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "XC",
+            "XG",
+            "XL"
+          ]
+        },
+        {
+          "code": "JB74W",
+          "years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "JB74",
+            "JB74W",
+            "Jimny Sierra"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "coil_spring"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "JC",
+            "JL"
+          ]
+        },
+        {
+          "code": "JC74W",
+          "years": [
+            2025,
+            2026
+          ],
+          "aliases": [
+            "JC74W",
+            "Jimny Nomade"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "coil_spring"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "FC"
           ]
         }
       ],
@@ -12078,7 +12869,7 @@
         "US",
         "CA"
       ],
-      "notes": "Compact body-on-frame 4x4 known as Samurai in North America and Jimny worldwide (JA11/JA22/JB23 popular 25-year imports)."
+      "notes": "For Japan, check JB64W, JB74W Sierra and JC74W Nomade separately. The five-door Nomade launched in April 2025 and changed in July 2026."
     },
     {
       "id": "FRS-V-0176",
@@ -13064,15 +13855,7 @@
         "name": "Suzuki"
       },
       "name": "Swift",
-      "synonyms": [
-        "Swift GT",
-        "Swift Sport",
-        "Swift+",
-        "ZC31S",
-        "ZC32S",
-        "ZC33S",
-        "ZCEDS"
-      ],
+      "synonyms": [],
       "vehicle_type": "car",
       "years": [
         1989,
@@ -13116,19 +13899,319 @@
       ],
       "traits": [
         "gasoline",
-        "hybrid",
         "piston",
-        "naturally_aspirated",
-        "turbocharged",
-        "fwd",
-        "awd",
-        "manual",
-        "automatic",
-        "cvt",
-        "rear_disc",
-        "rear_drum",
-        "eps",
         "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "Swift",
+          "years": [
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ZCEDS",
+            "Swift GT"
+          ],
+          "traits": [
+            "hybrid",
+            "naturally_aspirated",
+            "turbocharged",
+            "fwd",
+            "awd",
+            "manual",
+            "automatic",
+            "cvt",
+            "rear_disc",
+            "rear_drum",
+            "eps"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "Swift",
+          "years": [
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025,
+            2026
+          ],
+          "aliases": [
+            "ZCEDS",
+            "Swift GT",
+            "Swift Sport"
+          ],
+          "traits": [
+            "hybrid",
+            "naturally_aspirated",
+            "turbocharged",
+            "fwd",
+            "awd",
+            "manual",
+            "automatic",
+            "cvt",
+            "rear_disc",
+            "rear_drum",
+            "eps"
+          ],
+          "markets": [
+            "CA",
+            "US",
+            "EU",
+            "UK",
+            "MX"
+          ]
+        },
+        {
+          "code": "Swift+",
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011
+          ],
+          "aliases": [
+            "Swift Plus"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "fwd",
+            "manual",
+            "automatic"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "ZC21S",
+          "years": [
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009
+          ],
+          "aliases": [
+            "ZC21S"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "fwd",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "1.5XS"
+          ]
+        },
+        {
+          "code": "ZC31S",
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010
+          ],
+          "aliases": [
+            "ZC31S"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "fwd",
+            "manual",
+            "automatic",
+            "rear_disc"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ]
+        },
+        {
+          "code": "ZC32S",
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [
+            "ZC32S"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "fwd",
+            "manual",
+            "cvt",
+            "rear_disc"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ]
+        },
+        {
+          "code": "ZC13S",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020
+          ],
+          "aliases": [
+            "ZC13S"
+          ],
+          "traits": [
+            "turbocharged",
+            "fwd",
+            "automatic"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "RSt"
+          ]
+        },
+        {
+          "code": "ZC33S",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "aliases": [
+            "ZC33S"
+          ],
+          "traits": [
+            "turbocharged",
+            "fwd",
+            "manual",
+            "automatic",
+            "rear_disc"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Sport"
+          ]
+        },
+        {
+          "code": "ZC33S",
+          "years": [
+            2025
+          ],
+          "aliases": [
+            "ZC33S"
+          ],
+          "traits": [
+            "turbocharged",
+            "fwd",
+            "manual",
+            "automatic",
+            "rear_disc"
+          ],
+          "markets": [
+            "JP"
+          ],
+          "grade_aliases": [
+            "Sport",
+            "Sport Final Edition"
+          ]
+        }
       ],
       "markets": [
         "CA",
@@ -13138,7 +14221,7 @@
         "UK",
         "MX"
       ],
-      "notes": "Covers US GTi/GT, Canadian Swift/Swift+, and global/JDM Swift Sport hot hatches."
+      "notes": "Canada used the Swift+ badge on a different car. Japanese Swift Sport and Swift RSt use different chassis. Dates describe the grade records reviewed. Check the plate and production month before ordering."
     },
     {
       "id": "FRS-V-0193",

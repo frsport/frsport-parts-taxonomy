@@ -182,7 +182,7 @@ VEHICLE_JS = r"""(() => {
       if (found) out.append(renderCard(vehicle));
       return;
     }
-    const expanded = /\b(avalon|highlander|soul|cruze)\b/i.test(raw)
+    const expanded = /\b(avalon|highlander|soul|cruze|swift)\b/i.test(raw)
       ? raw.replaceAll('+', ' plus ').replaceAll('!', ' exclaim ') : raw;
     const tokens = norm(expanded).split(' ').filter(Boolean);
     let year = null;

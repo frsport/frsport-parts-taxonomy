@@ -150,3 +150,43 @@ test('keep Axxess and Matrix years in their own markets and distinguish the pass
     assert.equal(lookup(market, query).length, 0, query);
   }
 });
+
+test('Japanese cards respect the chassis, grade and equipment at production changes', async () => {
+  const { lookup } = await picker();
+  for (const [query, id, required, absent] of [
+    ['2014 WRX S4', '0002', 'cvt', 'manual'],
+    ['2015 Subaru WRX STI S207', '0003', 'VAB', 'cvt'],
+    ['2024 Mazda Roadster RF NDERE S', '0004', 'automatic', 'ND5RE'],
+    ['2024 Mazda Roadster ND5RE S', '0004', 'ND5RE', 'ND5RC'],
+    ['1992 Mazda RX-7 GT-X', '0006', 'FC3S', 'FC3C'],
+    ['2012 RX-8 Type RS', '0021', 'manual', 'automatic'],
+    ['1970 Nissan Skyline GT-R', '0026', 'rwd', 'awd'],
+    ['1998 Chaser Tourer V Exciting Package', '0047', 'JZX100', 'JZX90'],
+    ['2025 Jimny Nomade', '0175', 'JC74W', 'turbocharged'],
+    ['2018 Swift RSt', '0192', 'automatic', 'manual'],
+  ]) {
+    const results = lookup('JP', query);
+    assert.equal(results.length, 1, query);
+    assert.ok(results[0].includes('FRS-V-' + id), results[0]);
+    assert.ok(results[0].includes(required), results[0]);
+    assert.ok(!results[0].includes(absent), results[0]);
+    assert.equal(lookup('US', query).length, 0, query);
+  }
+  for (const query of [
+    '2018 Swift+ RSt', '2025 Swift+ Sport', '2025 Eunos Roadster ND5RE S',
+    '2018 Subaru WRX Premium VAG S4', '1998 Chaser Tourer V Limited',
+    '2017 WRX STI S207', '2021 WRX STI VAB', '2014 WRX S4 STI Sport EyeSight',
+    '2015 Roadster RF', '2023 Roadster RF NDERE', '2024 Roadster RF ND5RE S',
+    '2025 Mazda Roadster ND5RC', '1991 RX-7 FC3C GT-X', '2007 RX-8 Type RS',
+    '1970 Skyline GT-R R32', '1998 Chaser Tourer V Grand Package',
+    '2024 Jimny Nomade', '2018 Jimny JB64W JC', '2018 Swift ZC33S RSt',
+  ]) assert.equal(lookup('JP', query).length, 0, query);
+  for (const code of ['ND5RC', 'ND5RE']) {
+    const result = lookup('JP', '2024 Mazda Roadster ' + code)[0];
+    assert.match(result, /automatic/);
+    assert.doesNotMatch(lookup('JP', '2024 Mazda Roadster ' + code + ' S')[0], /automatic/);
+  }
+  assert.equal(lookup('JP', '1991 Eunos Roadster').length, 1);
+  assert.equal(lookup('CA', '2005 Suzuki Swift+').length, 1);
+  assert.equal(lookup('CA', '2012 Suzuki Swift+').length, 0);
+});
