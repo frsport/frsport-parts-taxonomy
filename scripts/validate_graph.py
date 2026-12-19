@@ -210,6 +210,7 @@ def _check_vehicles(vehicles, brands, attr_by_handle, vt_set, errors):
         bad_traits = set(traits) - VEHICLE_TRAITS
         if bad_traits:
             errors.append(f'{vid}: unknown traits {sorted(bad_traits)}')
+        markets = []
         if 'markets' in row:
             markets = _text_list(row, 'markets', vid, errors, allow_empty=False)
             bad_markets = set(markets) - VEHICLE_MARKETS
@@ -233,7 +234,15 @@ def _check_vehicles(vehicles, brands, attr_by_handle, vt_set, errors):
                     if not isinstance(g, dict):
                         errors.append(f'{vid}.generations[{idx}]: expected object')
                         continue
-                    _check_fields(g, {'code', 'years', 'aliases'}, f'{vid}.generations[{idx}]', errors, optional={'traits'})
+                    _check_fields(g, {'code', 'years', 'aliases'}, f'{vid}.generations[{idx}]', errors,
+                                  optional={'traits', 'markets', 'grade_aliases'})
+                    if 'grade_aliases' in g:
+                        _text_list(g, 'grade_aliases', f'{vid}.generations[{idx}]', errors, allow_empty=False)
+                    if 'markets' in g:
+                        path = f'{vid}.generations[{idx}]'
+                        scope = _text_list(g, 'markets', path, errors, allow_empty=False)
+                        if set(scope) - set(markets):
+                            errors.append(f'{path}: generation markets must be a subset of vehicle markets')
                     if not _has_text(g.get('code')):
                         errors.append(f'{vid}.generations[{idx}]: code required')
                     gy = g.get('years')
