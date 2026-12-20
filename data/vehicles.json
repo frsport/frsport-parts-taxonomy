@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 777,
+  "vehicle_count": 780,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -40897,6 +40897,219 @@
         "US",
         "CA"
       ]
+    },
+    {
+      "id": "FRS-V-0778",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Arteon",
+      "synonyms": [
+        "Volkswagen Arteon"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "awd",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "3H",
+          "years": [
+            2019,
+            2020,
+            2021
+          ],
+          "aliases": [
+            "Arteon 3H",
+            "Arteon 8-speed automatic"
+          ],
+          "traits": [
+            "automatic"
+          ]
+        },
+        {
+          "code": "3H",
+          "years": [
+            2022,
+            2023
+          ],
+          "aliases": [
+            "Arteon 3H",
+            "Arteon 7-speed DSG"
+          ],
+          "traits": [
+            "dct"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "Requested from the HPS catalog, 827-577 and 17-128. US model years only. Check the transmission before choosing charge pipes. The US Arteon changed to a seven-speed DSG for 2022."
+    },
+    {
+      "id": "FRS-V-0779",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Eos",
+      "synonyms": [
+        "Volkswagen Eos"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "fwd",
+        "automatic",
+        "dct"
+      ],
+      "generations": [
+        {
+          "code": "1F",
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010,
+            2011
+          ],
+          "aliases": [
+            "Eos 1F"
+          ],
+          "traits": [
+            "turbocharged",
+            "manual"
+          ]
+        },
+        {
+          "code": "1F",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016
+          ],
+          "aliases": [
+            "Eos 1F",
+            "1F8"
+          ],
+          "traits": [
+            "turbocharged"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "Requested from the HPS catalog, 827-564 and 827-565. US years start in 2007. Volkswagen introduced the Eos in Europe in 2006. Confirm the engine and gearbox. The two kits use different pipes. US cars lost the manual option for 2012."
+    },
+    {
+      "id": "FRS-V-0780",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Passat",
+      "synonyms": [
+        "Volkswagen Passat"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "generations": [
+        {
+          "code": "B6",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010
+          ],
+          "aliases": [
+            "3C",
+            "Passat B6",
+            "Passat 3C"
+          ],
+          "traits": [
+            "turbocharged",
+            "naturally_aspirated",
+            "fwd",
+            "awd",
+            "manual",
+            "automatic"
+          ]
+        }
+      ],
+      "markets": [
+        "US"
+      ],
+      "notes": "Requested from the HPS catalog, 827-564 and 827-565. US Passat model years omit 2011. Use the separate CC entry for a Passat CC. Verify the B6 engine and transmission before selecting an intake."
     }
   ]
 }
