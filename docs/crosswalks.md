@@ -13,7 +13,15 @@ Optional sidecar files in `data/mappings/{amazon,ebay,meta,microsoft}` link FR S
 
 - **Microsoft Advertising:** official product taxonomy linked from Microsoft Advertising docs (`Taxonomy.en-US.txt` in the published taxonomy zip). Each mapping stores the official numeric `id` when the official file has one, and the official full `path`. Some official rows have a path but no id; those mappings omit `id` and do not invent one. Version metadata is in the sidecar file. A term with no good official category is left out of the file.
 - **Meta / Facebook:** official U.S. English Facebook product category list (`fb_product_category`). Each mapping stores the official numeric `id` (also as `category_id`) and official `path` under a `facebook` / `meta_commerce` object. Apparel and shop merchandise are not mapped to car parts unless the item is truly a vehicle accessory. A term with no good official category is left out of the file.
-- **eBay:** official US category structure effective June 2026 (public CSV from eBay’s Category Changes page). Each mapping stores the official Cat ID as `id` and `category_id`, plus the official `path`, under an `ebay` object. Test, wholesale, salvage, and “Other …” catch-alls are not used. A term with no unique official leaf, or one Gemini left unsure, is left out of the file rather than mapped to a broad branch parent.
+- **eBay** uses the [June 2026 US structure](https://ir.ebaystatic.com/cr/v/c01/US_New_Structure_Jun2026.csv).
+  Each `ebay` object contains the category number in `id` and `category_id`, plus the official `path`.
+  Test, wholesale, salvage and “Other …” catch-alls are excluded.
+  Four historic targets are parent categories (33683, 33726, 262215 and 33579). They need a more specific match.
+  Check these exceptions again when updating the US structure.
+  For listing fields, resolve the current marketplace tree and verify the category ID, name and leaf status.
+  Read [item specifics](https://developer.ebay.com/api-docs/user-guides/static/trading-user-guide/item-specifics-requirements.html)
+  with `getItemAspectsForCategory`. Use `aspectRequired` before `aspectUsage`.
+  Keep current marketplace rules separate from the open [spec sheet definitions](unified-graph-spec.md).
 - Amazon sidecars will use the same pattern once an official Product Type or browse-node tree can be obtained without inventing ids.
 
 # Supplier crosswalks

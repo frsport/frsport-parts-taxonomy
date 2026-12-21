@@ -1,4 +1,6 @@
 """Regression tests for explorer links and optional release data. Run with python3 scripts/test_explorer.py."""
+import csv
+import io
 import json
 import re
 import shutil
@@ -8,11 +10,50 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from build_explorer import build_explorer, explorer_tree
+from build_explorer import build_explorer, explorer_tree, spec_sheet
+from explorer_details import mapping_html
 from site_content import homepage, release_context
 
 
 class ExplorerBuildTest(unittest.TestCase):
+    def test_category_spec_sheet(self):
+        root = Path(__file__).resolve().parents[1] / 'data'
+        pages = {}
+        terms = json.loads((root / 'terms.json').read_text())
+        fluid = next(t for t in terms['terms'] if t['id'] == 'FRS-T-0176')
+        categories = json.loads((root / 'categories.json').read_text())
+        build_explorer(pages.__setitem__, {**terms, 'terms': [fluid]}, categories, root)
+        page = pages['t/FRS-T-0176/index.html']
+        self.assertIn('href="/t/FRS-T-0176/spec-sheet.csv"', page)
+        self.assertIn('download="FRS-T-0176-spec-sheet.csv"', page)
+        self.assertIn('eBay item specifics', page)
+        self.assertIn('category 175551', page)
+        sheet = pages['t/FRS-T-0176/spec-sheet.csv']
+        rows = list(csv.DictReader(io.StringIO(sheet.lstrip('\ufeff'))))
+        self.assertEqual({r['Part type ID'] for r in rows}, {'FRS-T-0176'})
+        self.assertEqual({r['Key']: r['Unit'] for r in rows}, {
+            'fluid_name': '', 'bottle_volume': 'mL', 'dry_boiling_point': '°C', 'wet_boiling_point': '°C',
+            'fluid_base': '', 'brake_fluid_grade': '', 'intended_use': '',
+        })
+        self.assertTrue(all(r['Value'] == r['Source'] == '' and r['Field ID'] in page for r in rows))
+        self.assertNotIn('175551', sheet)
+
+    def test_worksheet_separates_fitment_and_escapes_cells(self):
+        a = dict(scope='product_spec', handle='paint', name='  =1+1', multi=True, id='FRS-A-0001',
+                 description='test, "quote"', value_type='enum', values=['Blue', 'Red'])
+        sheet = spec_sheet('FRS-T-0001', [a, {'scope': 'fitment_facet'}])
+        rows = list(csv.DictReader(io.StringIO(sheet.lstrip('\ufeff'))))
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]['Specification'], "'  =1+1")
+        self.assertEqual(rows[0]['Options'], 'Blue | Red')
+        self.assertEqual(rows[0]['Guidance'], a['description'])
+
+    def test_ebay_parent_has_no_listing_checklist(self):
+        for number in ('33683', '33726', '262215', '33579'):
+            self.assertIn('under this parent', mapping_html('ebay', {'category_id': number}, {}))
+        self.assertNotIn('eBay item specifics', mapping_html('ebay', {'category_id': '123-abc'}, {}))
+        self.assertNotIn('eBay item specifics', mapping_html('amazon', {'category_id': '175551'}, {}))
+
     def test_homepage_lists_active_categories_and_contributor_paths(self):
         categories = [
             {'id': 'FRS-C-0001', 'name': 'Intake & Boost', 'level': 1},

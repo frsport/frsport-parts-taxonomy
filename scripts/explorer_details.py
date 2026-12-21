@@ -252,6 +252,17 @@ def mapping_html(provider, record, metadata):
                 and isinstance(release, str) and re.fullmatch(r'[0-9]{4}-(?:0[1-9]|1[0-2])', release)):
             url = f'https://shopify.github.io/product-taxonomy/releases/{release}/?categoryId={short_id}'
             parts.append(f'<p class="mapping-link"><a href="{url}">View this category on Shopify</a></p>')
+    if provider == 'ebay' and re.fullmatch('[0-9]+', str(data.get('category_id', ''))):
+        category_id = str(data['category_id'])
+        # Parent nodes in the public US June 2026 crosswalk have no listing form.
+        if category_id in {'33683', '33726', '262215', '33579'}:
+            hint = 'Choose a listing category under this parent before checking item specifics.'
+        else:
+            hint = (f'Check category {category_id} in the current eBay tree before listing. '
+                    'eBay sets the required, recommended and optional fields.')
+        parts.append('<p class="detail-note"><strong>eBay item specifics</strong> · ' + hint + ' '
+                     '<a href="https://developer.ebay.com/api-docs/user-guides/static/trading-user-guide/item-specifics-requirements.html">'
+                     'How to check requirements</a></p>')
     rows = [(label(k), display_value(v, k)) for k, v in data.items() if k not in omit and present(v)]
     if rows:
         parts.append(fields(rows))
@@ -283,6 +294,8 @@ def metafields_html(metafields):
         meta = f'<code>{escape(attr["handle"])}</code> · {escape(attr["value_type"])}'
         if attr.get('unit'):
             meta += f' ({escape(attr["unit"])})'
+        if attr.get('multi'):
+            meta += ' · multiple values'
         if attr.get('scope') == 'fitment_facet':
             meta += ' · <strong>fitment clarifier</strong>'
         desc = escape(attr.get('description', ''))
@@ -342,7 +355,12 @@ def detail_html(node, ancestors, children, *, counts=None, mapping_metadata=None
         body += section('Brand names', synonyms_html(brand, brand_links=brand_links))
     body += section('Attributes', attributes_html(node))
     if term and node.get('metafields'):
-        body += section('Product metafields', metafields_html(node['metafields']))
+        sheet = ''
+        if node.get('spec_sheet'):
+            sheet = (f'<p class="detail-note"><a href="{escape(node["spec_sheet"])}" '
+                     f'download="{escape(node["id"])}-spec-sheet.csv">Download blank spec sheet (CSV)</a>'
+                     ' · Use verified values for one product variant. Leave unknowns blank.</p>')
+        body += section('Product metafields', sheet + metafields_html(node['metafields']))
     if term and (node.get('applicability') or node.get('vehicle_edges')):
         body += section('Vehicle applicability', applicability_html(node.get('applicability'), edges=node.get('vehicle_edges')))
     return body + mappings_html(node, mapping_metadata or {}, sidecar_mappings or {})
