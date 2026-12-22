@@ -113,18 +113,18 @@ class UnifiedGraphTest(unittest.TestCase):
                 'changes': [
                     {
                         'op': 'add_brand',
-                        'name': 'Polestar',
-                        'official_name': 'Polestar Automotive',
+                        'name': 'Example EV Motors',
+                        'official_name': 'Example EV Motors Inc.',
                         'roles': ['vehicle_make', 'part_brand'],
-                        'synonyms': ['Polestar OEM'],
+                        'synonyms': ['Example EV Motors OEM'],
                         'sub_brands': [],
                         'notes': 'Electric performance marque.',
                     },
                     {
                         'op': 'add_vehicle',
                         'make_id': '$last_brand',
-                        'name': 'Polestar 2',
-                        'synonyms': ['PS2'],
+                        'name': 'Example EV 2',
+                        'synonyms': ['EXEV2'],
                         'vehicle_type': 'car',
                         'years': [2021, 2022, 2023, 2024, 2025],
                         'traits': ['ev', 'fwd', 'awd', 'rear_disc', 'eps', 'coil_spring'],
