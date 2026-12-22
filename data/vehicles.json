@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 1125,
+  "vehicle_count": 1173,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -3425,7 +3425,9 @@
         2002,
         2003,
         2004,
-        2005
+        2005,
+        2006,
+        2007
       ],
       "traits": [
         "gasoline",
@@ -3489,7 +3491,10 @@
       "markets": [
         "US",
         "CA",
-        "JP"
+        "JP",
+        "MX",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -8590,6 +8595,8 @@
       ],
       "vehicle_type": "car",
       "years": [
+        2002,
+        2003,
         2004,
         2008
       ],
@@ -8605,7 +8612,9 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "EU",
+        "UK"
       ]
     },
     {
@@ -8690,7 +8699,9 @@
       "name": "Jetta",
       "synonyms": [
         "VW Jetta",
-        "Jetta TDI"
+        "Jetta TDI",
+        "Jetta Clasico",
+        "Clasico"
       ],
       "vehicle_type": "car",
       "years": [
@@ -8756,8 +8767,10 @@
       ],
       "markets": [
         "US",
-        "CA"
-      ]
+        "CA",
+        "MX"
+      ],
+      "notes": "In Mexico the first Jetta was the Atlantic, and the fifth generation was sold as the Bora."
     },
     {
       "id": "FRS-V-0125",
@@ -9480,7 +9493,8 @@
         "M235 xDrive Gran Coupe",
         "228 Gran Coupe",
         "228 xDrive Gran Coupe",
-        "2 Series Gran Coupe"
+        "2 Series Gran Coupe",
+        "220i Gran Coupe"
       ],
       "vehicle_type": "car",
       "years": [
@@ -9512,7 +9526,8 @@
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX"
       ]
     },
     {
@@ -10350,7 +10365,8 @@
         "C220",
         "C240",
         "C280",
-        "C350"
+        "C350",
+        "C55 AMG"
       ],
       "vehicle_type": "car",
       "years": [
@@ -10433,7 +10449,10 @@
         "E400",
         "E450",
         "E53 AMG",
-        "E550"
+        "E550",
+        "E420",
+        "E43 AMG",
+        "E350e"
       ],
       "vehicle_type": "car",
       "years": [
@@ -15404,7 +15423,8 @@
         "NCP91",
         "NCP131",
         "MXPH14",
-        "Yaris RS"
+        "Yaris RS",
+        "Yaris R"
       ],
       "vehicle_type": "car",
       "years": [
@@ -22556,7 +22576,8 @@
         "ELF 500",
         "ELF 600",
         "NPR-HD",
-        "NPR-XD"
+        "NPR-XD",
+        "ELF 600 Bus"
       ],
       "vehicle_type": "hd_truck",
       "years": [
@@ -22612,7 +22633,8 @@
         "JP",
         "US",
         "CA",
-        "EU"
+        "EU",
+        "MX"
       ],
       "notes": "Global light/medium cab-over commercial truck (sold as N-Series in US and Elf/Elf Mio in Japan)."
     },
@@ -23022,7 +23044,8 @@
       },
       "name": "Q2",
       "synonyms": [
-        "SQ2"
+        "SQ2",
+        "Q2 Quattro"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -23126,7 +23149,8 @@
         "M135i xDrive",
         "M140i",
         "1M",
-        "1 Series M Coupe"
+        "1 Series M Coupe",
+        "128ti"
       ],
       "vehicle_type": "car",
       "years": [
@@ -23268,7 +23292,8 @@
         "5 Series Gran Turismo",
         "520i",
         "523i",
-        "550e xDrive"
+        "550e xDrive",
+        "550i xDrive"
       ],
       "vehicle_type": "car",
       "years": [
@@ -23744,7 +23769,8 @@
         "K10 Pickup",
         "K20 Pickup",
         "C3500 HD",
-        "C3500HD"
+        "C3500HD",
+        "C35"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -24197,7 +24223,8 @@
         "E-350 Econoline",
         "E-350 Club Wagon",
         "E-350 Super Duty",
-        "E-150 Econoline"
+        "E-150 Econoline",
+        "Econoline Wagon"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -26012,7 +26039,9 @@
         "W451",
         "W453",
         "Fortwo 450",
-        "Fortwo 451"
+        "Fortwo 451",
+        "City-Coupe",
+        "Smart Cabrio"
       ],
       "vehicle_type": "car",
       "years": [
@@ -26213,7 +26242,8 @@
         "New Beetle",
         "Beetle Convertible",
         "Beetle Turbo",
-        "Beetle TDI"
+        "Beetle TDI",
+        "Beetle Cabrio"
       ],
       "vehicle_type": "car",
       "years": [
@@ -26655,7 +26685,8 @@
         "A45 AMG",
         "W176",
         "W177",
-        "A45 AMG S"
+        "A45 AMG S",
+        "A45"
       ],
       "vehicle_type": "car",
       "years": [
@@ -26771,7 +26802,8 @@
         "C118",
         "CLA200",
         "CLA250+",
-        "CLA350"
+        "CLA350",
+        "CLA180"
       ],
       "vehicle_type": "car",
       "years": [
@@ -26921,7 +26953,8 @@
         "GLA45 AMG",
         "X156",
         "H247",
-        "GLA200"
+        "GLA200",
+        "GLA180"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -27018,7 +27051,11 @@
         "GLE63 AMG S",
         "GLE63 AMG S SUV",
         "ML500",
-        "ML430"
+        "ML430",
+        "GLE450 AMG",
+        "GLE43 AMG",
+        "GLE63 AMG",
+        "GLE500e"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -27080,7 +27117,8 @@
         "GL550",
         "X164",
         "X166",
-        "X167"
+        "X167",
+        "GLS500"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -27186,7 +27224,16 @@
         "S400",
         "S580",
         "S580e",
-        "Maybach S580"
+        "Maybach S580",
+        "S350",
+        "S430",
+        "S400L",
+        "S450L",
+        "S500L",
+        "S560L",
+        "S600L",
+        "S63L AMG",
+        "S65L AMG"
       ],
       "vehicle_type": "car",
       "years": [
@@ -27282,7 +27329,8 @@
         "R231",
         "R232",
         "SL43 AMG",
-        "Maybach SL680"
+        "Maybach SL680",
+        "SL60 AMG"
       ],
       "vehicle_type": "car",
       "years": [
@@ -27373,7 +27421,9 @@
         "R170",
         "R171",
         "R172",
-        "SLK200"
+        "SLK200",
+        "SLC180",
+        "SLC200"
       ],
       "vehicle_type": "car",
       "years": [
@@ -28183,7 +28233,10 @@
         "Express 1500",
         "Express 2500",
         "Express 3500",
-        "Express 4500"
+        "Express 4500",
+        "Express Cargo",
+        "Express Pasajeros",
+        "Express Passenger"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -32471,7 +32524,9 @@
         "Vanagon",
         "EuroVan",
         "Multivan",
-        "Caravelle"
+        "Caravelle",
+        "Combi",
+        "Kombi"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -33585,10 +33640,35 @@
       ],
       "vehicle_type": "light_truck",
       "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
         2000,
         2001,
         2002,
         2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
         2020,
         2021,
         2022,
@@ -33599,13 +33679,17 @@
       ],
       "traits": [
         "gasoline",
+        "diesel",
         "piston"
       ],
       "markets": [
         "US",
-        "CA"
+        "CA",
+        "MX",
+        "EU",
+        "UK"
       ],
-      "notes": "Minivan; earlier years were Plymouth Voyager."
+      "notes": "Minivan. Europe and the UK 1988-2016; Mexico to 2007; US 2000-2003 and from 2020, where earlier years were the Plymouth Voyager."
     },
     {
       "id": "FRS-V-0576",
@@ -33910,7 +33994,8 @@
       },
       "name": "H100",
       "synonyms": [
-        "H-100"
+        "H-100",
+        "H100 Van"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -33921,7 +34006,8 @@
         2007,
         2008,
         2009,
-        2010
+        2010,
+        2011
       ],
       "traits": [
         "gasoline",
@@ -33931,7 +34017,7 @@
       "markets": [
         "MX"
       ],
-      "notes": "Mexican Dodge-badged Hyundai H100 van and pickup."
+      "notes": "Mexican Dodge-badged Hyundai H100 pickup, with a van from 2010."
     },
     {
       "id": "FRS-V-0586",
@@ -35079,7 +35165,8 @@
         "X253",
         "C253",
         "X254",
-        "GLC63 AMG S E Performance"
+        "GLC63 AMG S E Performance",
+        "GLC300e"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -35126,7 +35213,8 @@
         "W460",
         "W461",
         "W463",
-        "W465"
+        "W465",
+        "G65 AMG"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -35283,6 +35371,7 @@
       ],
       "vehicle_type": "car",
       "years": [
+        1997,
         1998,
         1999,
         2000,
@@ -36047,7 +36136,9 @@
         "name": "VW"
       },
       "name": "Teramont",
-      "synonyms": [],
+      "synonyms": [
+        "Teramont Cross Sport"
+      ],
       "vehicle_type": "light_truck",
       "years": [
         2017,
@@ -36079,7 +36170,8 @@
       },
       "name": "Atlas",
       "synonyms": [
-        "Atlas Cross Sport"
+        "Atlas Cross Sport",
+        "Cross Sport"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -41184,6 +41276,9 @@
       ],
       "vehicle_type": "light_truck",
       "years": [
+        1995,
+        1996,
+        1997,
         1998,
         1999,
         2000,
@@ -42254,7 +42349,9 @@
         "name": "Chevy"
       },
       "name": "Spark",
-      "synonyms": [],
+      "synonyms": [
+        "Spark Classic"
+      ],
       "vehicle_type": "car",
       "years": [
         2011,
@@ -45692,7 +45789,6 @@
       ],
       "vehicle_type": "car",
       "years": [
-        2021,
         2022,
         2023,
         2024,
@@ -45706,7 +45802,7 @@
       "markets": [
         "MX"
       ],
-      "notes": "Name of the MG5 sedan in Mexico."
+      "notes": "Second-generation Chinese MG5, sold in Mexico as the MG GT. Not the Mexican MG5."
     },
     {
       "id": "FRS-V-0908",
@@ -53374,6 +53470,1473 @@
         "US",
         "CA"
       ]
+    },
+    {
+      "id": "FRS-V-1126",
+      "make": {
+        "id": "FRS-B-1994",
+        "name": "Asuna"
+      },
+      "name": "GT",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1993
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Daewoo-built hatchback."
+    },
+    {
+      "id": "FRS-V-1127",
+      "make": {
+        "id": "FRS-B-1994",
+        "name": "Asuna"
+      },
+      "name": "SE",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1993
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Daewoo-built sedan and hatchback."
+    },
+    {
+      "id": "FRS-V-1128",
+      "make": {
+        "id": "FRS-B-0020",
+        "name": "Audi"
+      },
+      "name": "Quattro",
+      "synonyms": [
+        "Ur-Quattro",
+        "Sport Quattro"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "awd",
+        "turbocharged"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "The coupe, sold in the US and Canada 1983-1986. Other Audis use quattro as a drive name."
+    },
+    {
+      "id": "FRS-V-1129",
+      "make": {
+        "id": "FRS-B-1996",
+        "name": "Bentley"
+      },
+      "name": "Flying Spur",
+      "synonyms": [
+        "Continental Flying Spur"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1130",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Cruze",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold in the US 2011-2019."
+    },
+    {
+      "id": "FRS-V-1131",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Metro",
+      "synonyms": [
+        "Geo Metro"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Sold as the Geo Metro to 1997. Canada also sold it as the Chevrolet Sprint to 1991."
+    },
+    {
+      "id": "FRS-V-1132",
+      "make": {
+        "id": "FRS-B-0005",
+        "name": "Chevy"
+      },
+      "name": "Montana",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Unibody pickup built in Brazil."
+    },
+    {
+      "id": "FRS-V-1133",
+      "make": {
+        "id": "FRS-B-1998",
+        "name": "Chirey"
+      },
+      "name": "Arrizo 8",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1134",
+      "make": {
+        "id": "FRS-B-1998",
+        "name": "Chirey"
+      },
+      "name": "Omoda 5",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Moved to the Omoda make as the C5."
+    },
+    {
+      "id": "FRS-V-1135",
+      "make": {
+        "id": "FRS-B-1998",
+        "name": "Chirey"
+      },
+      "name": "Tiggo 2 Pro",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1136",
+      "make": {
+        "id": "FRS-B-1998",
+        "name": "Chirey"
+      },
+      "name": "Tiggo 4 Pro",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1137",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "300M",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1138",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Phantom",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican name of the J-body LeBaron coupe."
+    },
+    {
+      "id": "FRS-V-1139",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Spirit",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Dodge Spirit sold as a Chrysler in Mexico."
+    },
+    {
+      "id": "FRS-V-1140",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Stratus",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "EU"
+      ],
+      "notes": "Dodge Stratus sold as a Chrysler in Europe. In Mexico only the convertible was a Chrysler."
+    },
+    {
+      "id": "FRS-V-1141",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Valiant",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1142",
+      "make": {
+        "id": "FRS-B-1960",
+        "name": "Chrysler"
+      },
+      "name": "Volare",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican name; K-car based from 1982."
+    },
+    {
+      "id": "FRS-V-1143",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Dart",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "US sales ended in 1976; Mexico kept the name to 1989. New sedan 2013-2016."
+    },
+    {
+      "id": "FRS-V-1144",
+      "make": {
+        "id": "FRS-B-0024",
+        "name": "Dodge"
+      },
+      "name": "Magnum",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1978,
+        1979,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Mexico sold two other coupes under this name in 1981-1988. The 2005-2008 car is a wagon."
+    },
+    {
+      "id": "FRS-V-1145",
+      "make": {
+        "id": "FRS-B-2001",
+        "name": "Fargo"
+      },
+      "name": "B-Series Van",
+      "synonyms": [
+        "B200 Van",
+        "B300 Van"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1971,
+        1972
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian Dodge B-Series van."
+    },
+    {
+      "id": "FRS-V-1146",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Grand Marquis",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1982,
+        1983,
+        1984,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mercury Grand Marquis sold as a Ford in Mexico."
+    },
+    {
+      "id": "FRS-V-1147",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Sable",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mercury Sable sold as a Ford in Mexico."
+    },
+    {
+      "id": "FRS-V-1148",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Topaz",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mercury Topaz sold as a Ford in Mexico."
+    },
+    {
+      "id": "FRS-V-1149",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Creta Grand",
+      "synonyms": [
+        "Grand Creta"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Three-row Creta."
+    },
+    {
+      "id": "FRS-V-1150",
+      "make": {
+        "id": "FRS-B-1956",
+        "name": "Jaguar"
+      },
+      "name": "X-Type",
+      "synonyms": [
+        "X Type",
+        "X400"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1151",
+      "make": {
+        "id": "FRS-B-1967",
+        "name": "Lamborghini"
+      },
+      "name": "Urus",
+      "synonyms": [
+        "Urus S",
+        "Urus Performante",
+        "Urus SE"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1152",
+      "make": {
+        "id": "FRS-B-0069",
+        "name": "Land Rover"
+      },
+      "name": "Freelander",
+      "synonyms": [
+        "Freelander 2",
+        "LR2"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold as the LR2 in the US from 2008."
+    },
+    {
+      "id": "FRS-V-1153",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "V-Class",
+      "synonyms": [
+        "V220d",
+        "V250",
+        "V300d"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "AU"
+      ],
+      "notes": "Passenger version of the Vito."
+    },
+    {
+      "id": "FRS-V-1154",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "GLB",
+      "synonyms": [
+        "GLB200",
+        "GLB250",
+        "GLB35 AMG",
+        "X247"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1155",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "EQA",
+      "synonyms": [
+        "EQA 250",
+        "EQA300"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX",
+        "AU"
+      ]
+    },
+    {
+      "id": "FRS-V-1156",
+      "make": {
+        "id": "FRS-B-2013",
+        "name": "MG"
+      },
+      "name": "MG5",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "1.5L sedan. The MG GT is a different car."
+    },
+    {
+      "id": "FRS-V-1157",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Hikari",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Coupe of the Tsuru II (B12)."
+    },
+    {
+      "id": "FRS-V-1158",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Multi",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1986,
+        1987,
+        1988
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian name of the Stanza Wagon (Prairie)."
+    },
+    {
+      "id": "FRS-V-1159",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Tsubame",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican name of the Y10 AD wagon."
+    },
+    {
+      "id": "FRS-V-1160",
+      "make": {
+        "id": "FRS-B-2025",
+        "name": "Omoda"
+      },
+      "name": "C5",
+      "synonyms": [
+        "Omoda 5"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1161",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "Sunrunner",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1994,
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Geo Tracker."
+    },
+    {
+      "id": "FRS-V-1162",
+      "make": {
+        "id": "FRS-B-0021",
+        "name": "Porsche"
+      },
+      "name": "Carrera GT",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1163",
+      "make": {
+        "id": "FRS-B-0025",
+        "name": "Ram"
+      },
+      "name": "H100",
+      "synonyms": [
+        "H100 Van"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Hyundai H100 van; sold as a Dodge before."
+    },
+    {
+      "id": "FRS-V-1164",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Altea",
+      "synonyms": [
+        "Altea XL",
+        "Freetrack",
+        "Altea Freetrack"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1165",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Exeo",
+      "synonyms": [
+        "Exeo ST"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Audi A4 B7 based."
+    },
+    {
+      "id": "FRS-V-1166",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Tarraco",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1167",
+      "make": {
+        "id": "FRS-B-1959",
+        "name": "Smart"
+      },
+      "name": "Crossblade",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2002,
+        2003
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1168",
+      "make": {
+        "id": "FRS-B-1959",
+        "name": "Smart"
+      },
+      "name": "Roadster",
+      "synonyms": [
+        "Roadster Coupe"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1169",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "V40",
+      "synonyms": [
+        "V40 Cross Country"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Wagon to 2004; hatchback 2012-2019, not sold in the US."
+    },
+    {
+      "id": "FRS-V-1170",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Atlantic",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican name of the first Jetta."
+    },
+    {
+      "id": "FRS-V-1171",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Caribe",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican name of the first Golf."
+    },
+    {
+      "id": "FRS-V-1172",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Corsar",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican name of the B2 Passat."
+    },
+    {
+      "id": "FRS-V-1173",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "SportVan",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican name of the SpaceFox (Fox wagon)."
     }
   ]
 }
