@@ -25483,6 +25483,61 @@
       "synonyms": [],
       "sub_brands": [],
       "notes": "Chery export make, sold in Mexico from 2023."
+    },
+    {
+      "name": "Haval",
+      "official_name": "Haval",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "GWM SUV make, sold in Mexico from 2023."
+    },
+    {
+      "name": "Lada",
+      "official_name": "Lada",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "AvtoVAZ export make, sold in Canada 1978-1998."
+    },
+    {
+      "name": "MAN",
+      "official_name": "MAN Truck & Bus",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "German truck make, also sold in Mexico."
+    },
+    {
+      "name": "Peterbilt",
+      "official_name": "Peterbilt Motors Company",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "PACCAR heavy truck make."
+    },
+    {
+      "name": "VAM",
+      "official_name": "Vehiculos Automotores Mexicanos",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Built AMC and Jeep vehicles in Mexico to 1987."
     }
   ],
   "vehicles": [
@@ -42104,7 +42159,8 @@
         "P16",
         "RP15",
         "SNP15",
-        "SNP16"
+        "SNP16",
+        "Kicks e-Power"
       ],
       "vehicle_type": "light_truck",
       "year_ranges": [
@@ -56537,7 +56593,8 @@
       "synonyms": [
         "M2",
         "M2 106",
-        "M2 112"
+        "M2 112",
+        "M2 100"
       ],
       "vehicle_type": "hd_truck",
       "year_ranges": [
@@ -58047,7 +58104,9 @@
       "make": "Fargo",
       "name": "A100",
       "synonyms": [
-        "A100 Van"
+        "A100 Van",
+        "A108",
+        "A108 Van"
       ],
       "vehicle_type": "light_truck",
       "year_ranges": [
@@ -61384,7 +61443,8 @@
       "make": "Renault",
       "name": "Scenic",
       "synonyms": [
-        "Megane Scenic"
+        "Megane Scenic",
+        "Scenic II"
       ],
       "vehicle_type": "light_truck",
       "year_ranges": [
@@ -64648,7 +64708,9 @@
     {
       "make": "Volvo",
       "name": "9700",
-      "synonyms": [],
+      "synonyms": [
+        "9700 Grand"
+      ],
       "vehicle_type": "hd_truck",
       "year_ranges": [
         [
@@ -66690,6 +66752,1497 @@
         "MX"
       ],
       "notes": "Mexican name of the SpaceFox (Fox wagon)."
+    },
+    {
+      "make": "Alfa Romeo",
+      "name": "Brera",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2005,
+          2010
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Alfa Romeo",
+      "name": "Giulietta",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1954,
+          1965
+        ],
+        [
+          1977,
+          1985
+        ],
+        [
+          2010,
+          2020
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Three different cars: 1954-1965, the 1977-1985 sedan and the 2010-2020 hatchback."
+    },
+    {
+      "make": "Alfa Romeo",
+      "name": "GT",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2003,
+          2010
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Coupe based on the 156."
+    },
+    {
+      "make": "Alfa Romeo",
+      "name": "GTV",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1995,
+          2005
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Front-wheel-drive coupe (916). Older Alfetta GTV cars are not covered."
+    },
+    {
+      "make": "Alfa Romeo",
+      "name": "Spider",
+      "synonyms": [
+        "Duetto",
+        "Spider Veloce"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1966,
+          2010
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "US sales ended in 1994."
+    },
+    {
+      "make": "BAIC",
+      "name": "BJ20",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2018,
+          2020
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "make": "BAIC",
+      "name": "D20",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2016,
+          2020
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "make": "BAIC",
+      "name": "X65",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2018,
+          2020
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "make": "BMW",
+      "name": "i3",
+      "synonyms": [
+        "i3s"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2013,
+          2022
+        ]
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Hatchback, also sold with a small petrol range extender."
+    },
+    {
+      "make": "BMW",
+      "name": "iX1",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2023,
+          2026
+        ]
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Electric X1."
+    },
+    {
+      "make": "Ferrari",
+      "name": "360",
+      "synonyms": [
+        "360 Modena",
+        "360 Spider",
+        "Challenge Stradale"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1999,
+          2005
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Ferrari",
+      "name": "599",
+      "synonyms": [
+        "599 GTB",
+        "599 GTB Fiorano",
+        "599 GTO"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2006,
+          2012
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Ferrari",
+      "name": "612 Scaglietti",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2004,
+          2011
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Fiat",
+      "name": "Albea",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2002,
+          2012
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "MX"
+      ],
+      "notes": "The Albea sold in Mexico from 2009 is a renamed Siena."
+    },
+    {
+      "make": "Fiat",
+      "name": "Argo",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2021,
+          2025
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Built in Brazil."
+    },
+    {
+      "make": "Fiat",
+      "name": "Bravo",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1995,
+          2001
+        ],
+        [
+          2007,
+          2014
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "make": "Fiat",
+      "name": "Idea",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2003,
+          2016
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "make": "Fargo",
+      "name": "B-Series Pickup",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1948,
+          1953
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Dodge B Series pickup."
+    },
+    {
+      "make": "Fargo",
+      "name": "C-Series Pickup",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1954,
+          1960
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Dodge C Series pickup."
+    },
+    {
+      "make": "Fargo",
+      "name": "D/W Series",
+      "synonyms": [
+        "D100",
+        "D200",
+        "D300",
+        "W100",
+        "W200",
+        "W300"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1961,
+          1972
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Dodge D/W Series pickup."
+    },
+    {
+      "make": "Ford",
+      "name": "Territory",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2023,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "turbocharged"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ],
+      "notes": "Chinese-built SUV. The Australian Territory of 2004-2016 is a different vehicle."
+    },
+    {
+      "make": "Freightliner",
+      "name": "FLD",
+      "synonyms": [
+        "FLD112",
+        "FLD120"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          1989,
+          2006
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Haval",
+      "name": "Jolion",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2021,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "MX",
+        "AU",
+        "ME"
+      ]
+    },
+    {
+      "make": "Hyundai",
+      "name": "H350",
+      "synonyms": [
+        "Solati"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2015,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "MX",
+        "KR"
+      ]
+    },
+    {
+      "make": "International",
+      "name": "9000 Series",
+      "synonyms": [
+        "9200i",
+        "9400i",
+        "9900i"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          1971,
+          2017
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Highway tractors. The ProStar replaced the 9200i and 9400i; the 9900i ran to 2017."
+    },
+    {
+      "make": "International",
+      "name": "HV",
+      "synonyms": [
+        "HV Series"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          2018,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Replaced the WorkStar."
+    },
+    {
+      "make": "Kenworth",
+      "name": "C500",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          1972,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Kenworth",
+      "name": "T600",
+      "synonyms": [
+        "T600A",
+        "T600B"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          1985,
+          2007
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Lada",
+      "name": "Niva",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1977,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Lada",
+      "name": "Samara",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1984,
+          2013
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Lada",
+      "name": "Signet",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1984,
+          1994
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian name of the Lada 2105 and 2107 sedans and the 2104 wagon."
+    },
+    {
+      "make": "MAN",
+      "name": "TGS",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          2007,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "MAN",
+      "name": "TGX",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          2007,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "make": "Maserati",
+      "name": "3200 GT",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1998,
+          2002
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Maserati",
+      "name": "Quattroporte",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1963,
+          1969
+        ],
+        [
+          1974,
+          1990
+        ],
+        [
+          1994,
+          2001
+        ],
+        [
+          2003,
+          2023
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Mercedes",
+      "name": "Viano",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2003,
+          2014
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Passenger version of the Vito between the two V-Class generations."
+    },
+    {
+      "make": "Mercury",
+      "name": "M-Series Pickup",
+      "synonyms": [
+        "M-47",
+        "M-68",
+        "M-100"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          1948,
+          1968
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Ford F-Series pickup."
+    },
+    {
+      "make": "MG",
+      "name": "MGB",
+      "synonyms": [
+        "MGB GT"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1962,
+          1980
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "MG",
+      "name": "ONE",
+      "synonyms": [
+        "MG One"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2024,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ]
+    },
+    {
+      "make": "MG",
+      "name": "RX5",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2018,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ]
+    },
+    {
+      "make": "MG",
+      "name": "TF",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1953,
+          1955
+        ],
+        [
+          2002,
+          2011
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Two different roadsters: TF Midget 1953-1955 and the mid-engine TF of 2002-2011, not sold in the US or Canada."
+    },
+    {
+      "make": "MG",
+      "name": "ZR",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2001,
+          2005
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Rover 25 based."
+    },
+    {
+      "make": "MG",
+      "name": "ZT",
+      "synonyms": [
+        "ZT-T"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2001,
+          2005
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Rover 75 based."
+    },
+    {
+      "make": "Peterbilt",
+      "name": "372",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          1988,
+          1993
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Cab-over tractor."
+    },
+    {
+      "make": "Peugeot",
+      "name": "405",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1987,
+          1997
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "name": "Grand Raid",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2010,
+          2012
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Partner van with raised trim."
+    },
+    {
+      "make": "Pontiac",
+      "name": "Pathfinder",
+      "synonyms": [
+        "Pathfinder Deluxe"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1953,
+          1958
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ]
+    },
+    {
+      "make": "Renault",
+      "name": "Duster",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2012,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ],
+      "notes": "Dacia Duster based."
+    },
+    {
+      "make": "Renault",
+      "name": "Kwid",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2019,
+          2027
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "make": "Renault",
+      "name": "Oroch",
+      "synonyms": [
+        "Duster Oroch"
+      ],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2018,
+          2026
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Pickup based on the Duster."
+    },
+    {
+      "make": "Renault",
+      "name": "12",
+      "synonyms": [
+        "R12"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1969,
+          1980
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "make": "Smart",
+      "name": "Forfour",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          2004,
+          2006
+        ],
+        [
+          2014,
+          2021
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "make": "Toyota",
+      "name": "Rush",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "year_ranges": [
+        [
+          2006,
+          2016
+        ],
+        [
+          2018,
+          2023
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "JP",
+        "MX",
+        "ME"
+      ],
+      "notes": "Twin of the Daihatsu Terios. A small batch reached Mexico in 2009; the Gulf had it 2018-2023."
+    },
+    {
+      "make": "VAM",
+      "name": "American",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1963,
+          1983
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "AMC Rambler American, Hornet and Concord based."
+    },
+    {
+      "make": "VAM",
+      "name": "Classic",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1963,
+          1976
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Rambler Classic and AMC Matador based."
+    },
+    {
+      "make": "VAM",
+      "name": "Gremlin",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1974,
+          1983
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "AMC Gremlin and Spirit based."
+    },
+    {
+      "make": "VAM",
+      "name": "Javelin",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1968,
+          1973
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "make": "VAM",
+      "name": "Lerma",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1981,
+          1983
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican design on AMC Concord and Spirit parts."
+    },
+    {
+      "make": "VAM",
+      "name": "Pacer",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1976,
+          1979
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "make": "Volvo",
+      "name": "9800",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          2016,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Coach bus."
+    },
+    {
+      "make": "Volvo",
+      "name": "VAH",
+      "synonyms": [
+        "VAH 200",
+        "VAH 300",
+        "VAH 400",
+        "VAH 430",
+        "VAH 600",
+        "VAH 630"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          2011,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Auto hauler tractor."
+    },
+    {
+      "make": "Volvo",
+      "name": "VNL",
+      "synonyms": [
+        "VNL 300",
+        "VNL 400",
+        "VNL 430",
+        "VNL 630",
+        "VNL 670",
+        "VNL 740",
+        "VNL 760",
+        "VNL 780",
+        "VNL 860"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          1996,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Volvo",
+      "name": "VNR",
+      "synonyms": [
+        "VNR 300",
+        "VNR 400",
+        "VNR 640",
+        "VNR Electric"
+      ],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          2017,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "make": "Volvo",
+      "name": "VNX",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "year_ranges": [
+        [
+          2013,
+          2026
+        ]
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Heavy-haul tractor."
+    },
+    {
+      "make": "VW",
+      "name": "Thing",
+      "synonyms": [
+        "Safari",
+        "Type 181"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1968,
+          1983
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold in the US 1973-1974 as the Thing and in Mexico as the Safari."
     }
   ]
 }

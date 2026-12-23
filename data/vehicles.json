@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 1173,
+  "vehicle_count": 1238,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -17820,7 +17820,8 @@
         "P16",
         "RP15",
         "SNP15",
-        "SNP16"
+        "SNP16",
+        "Kicks e-Power"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -39314,7 +39315,8 @@
       "synonyms": [
         "M2",
         "M2 106",
-        "M2 112"
+        "M2 112",
+        "M2 100"
       ],
       "vehicle_type": "hd_truck",
       "years": [
@@ -41727,7 +41729,9 @@
       },
       "name": "A100",
       "synonyms": [
-        "A100 Van"
+        "A100 Van",
+        "A108",
+        "A108 Van"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -46769,7 +46773,8 @@
       },
       "name": "Scenic",
       "synonyms": [
-        "Megane Scenic"
+        "Megane Scenic",
+        "Scenic II"
       ],
       "vehicle_type": "light_truck",
       "years": [
@@ -51824,7 +51829,9 @@
         "name": "Volvo"
       },
       "name": "9700",
-      "synonyms": [],
+      "synonyms": [
+        "9700 Grand"
+      ],
       "vehicle_type": "hd_truck",
       "years": [
         2001,
@@ -54937,6 +54944,2385 @@
         "MX"
       ],
       "notes": "Mexican name of the SpaceFox (Fox wagon)."
+    },
+    {
+      "id": "FRS-V-1174",
+      "make": {
+        "id": "FRS-B-0071",
+        "name": "Alfa Romeo"
+      },
+      "name": "Brera",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1175",
+      "make": {
+        "id": "FRS-B-0071",
+        "name": "Alfa Romeo"
+      },
+      "name": "Giulietta",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Three different cars: 1954-1965, the 1977-1985 sedan and the 2010-2020 hatchback."
+    },
+    {
+      "id": "FRS-V-1176",
+      "make": {
+        "id": "FRS-B-0071",
+        "name": "Alfa Romeo"
+      },
+      "name": "GT",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Coupe based on the 156."
+    },
+    {
+      "id": "FRS-V-1177",
+      "make": {
+        "id": "FRS-B-0071",
+        "name": "Alfa Romeo"
+      },
+      "name": "GTV",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Front-wheel-drive coupe (916). Older Alfetta GTV cars are not covered."
+    },
+    {
+      "id": "FRS-V-1178",
+      "make": {
+        "id": "FRS-B-0071",
+        "name": "Alfa Romeo"
+      },
+      "name": "Spider",
+      "synonyms": [
+        "Duetto",
+        "Spider Veloce"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "US sales ended in 1994."
+    },
+    {
+      "id": "FRS-V-1179",
+      "make": {
+        "id": "FRS-B-1995",
+        "name": "BAIC"
+      },
+      "name": "BJ20",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1180",
+      "make": {
+        "id": "FRS-B-1995",
+        "name": "BAIC"
+      },
+      "name": "D20",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1181",
+      "make": {
+        "id": "FRS-B-1995",
+        "name": "BAIC"
+      },
+      "name": "X65",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1182",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "i3",
+      "synonyms": [
+        "i3s"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Hatchback, also sold with a small petrol range extender."
+    },
+    {
+      "id": "FRS-V-1183",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "iX1",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "ev"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Electric X1."
+    },
+    {
+      "id": "FRS-V-1184",
+      "make": {
+        "id": "FRS-B-2003",
+        "name": "Ferrari"
+      },
+      "name": "360",
+      "synonyms": [
+        "360 Modena",
+        "360 Spider",
+        "Challenge Stradale"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1185",
+      "make": {
+        "id": "FRS-B-2003",
+        "name": "Ferrari"
+      },
+      "name": "599",
+      "synonyms": [
+        "599 GTB",
+        "599 GTB Fiorano",
+        "599 GTO"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1186",
+      "make": {
+        "id": "FRS-B-2003",
+        "name": "Ferrari"
+      },
+      "name": "612 Scaglietti",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1187",
+      "make": {
+        "id": "FRS-B-0072",
+        "name": "Fiat"
+      },
+      "name": "Albea",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "MX"
+      ],
+      "notes": "The Albea sold in Mexico from 2009 is a renamed Siena."
+    },
+    {
+      "id": "FRS-V-1188",
+      "make": {
+        "id": "FRS-B-0072",
+        "name": "Fiat"
+      },
+      "name": "Argo",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Built in Brazil."
+    },
+    {
+      "id": "FRS-V-1189",
+      "make": {
+        "id": "FRS-B-0072",
+        "name": "Fiat"
+      },
+      "name": "Bravo",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1190",
+      "make": {
+        "id": "FRS-B-0072",
+        "name": "Fiat"
+      },
+      "name": "Idea",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1191",
+      "make": {
+        "id": "FRS-B-2001",
+        "name": "Fargo"
+      },
+      "name": "B-Series Pickup",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1948,
+        1949,
+        1950,
+        1951,
+        1952,
+        1953
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Dodge B Series pickup."
+    },
+    {
+      "id": "FRS-V-1192",
+      "make": {
+        "id": "FRS-B-2001",
+        "name": "Fargo"
+      },
+      "name": "C-Series Pickup",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Dodge C Series pickup."
+    },
+    {
+      "id": "FRS-V-1193",
+      "make": {
+        "id": "FRS-B-2001",
+        "name": "Fargo"
+      },
+      "name": "D/W Series",
+      "synonyms": [
+        "D100",
+        "D200",
+        "D300",
+        "W100",
+        "W200",
+        "W300"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Dodge D/W Series pickup."
+    },
+    {
+      "id": "FRS-V-1194",
+      "make": {
+        "id": "FRS-B-0004",
+        "name": "Ford"
+      },
+      "name": "Territory",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "hybrid",
+        "piston",
+        "turbocharged"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ],
+      "notes": "Chinese-built SUV. The Australian Territory of 2004-2016 is a different vehicle."
+    },
+    {
+      "id": "FRS-V-1195",
+      "make": {
+        "id": "FRS-B-1978",
+        "name": "Freightliner"
+      },
+      "name": "FLD",
+      "synonyms": [
+        "FLD112",
+        "FLD120"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1196",
+      "make": {
+        "id": "FRS-B-2026",
+        "name": "Haval"
+      },
+      "name": "Jolion",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "hybrid"
+      ],
+      "markets": [
+        "MX",
+        "AU",
+        "ME"
+      ]
+    },
+    {
+      "id": "FRS-V-1197",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "H350",
+      "synonyms": [
+        "Solati"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "MX",
+        "KR"
+      ]
+    },
+    {
+      "id": "FRS-V-1198",
+      "make": {
+        "id": "FRS-B-1979",
+        "name": "International"
+      },
+      "name": "9000 Series",
+      "synonyms": [
+        "9200i",
+        "9400i",
+        "9900i"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Highway tractors. The ProStar replaced the 9200i and 9400i; the 9900i ran to 2017."
+    },
+    {
+      "id": "FRS-V-1199",
+      "make": {
+        "id": "FRS-B-1979",
+        "name": "International"
+      },
+      "name": "HV",
+      "synonyms": [
+        "HV Series"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Replaced the WorkStar."
+    },
+    {
+      "id": "FRS-V-1200",
+      "make": {
+        "id": "FRS-B-2009",
+        "name": "Kenworth"
+      },
+      "name": "C500",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1201",
+      "make": {
+        "id": "FRS-B-2009",
+        "name": "Kenworth"
+      },
+      "name": "T600",
+      "synonyms": [
+        "T600A",
+        "T600B"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1202",
+      "make": {
+        "id": "FRS-B-2027",
+        "name": "Lada"
+      },
+      "name": "Niva",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1203",
+      "make": {
+        "id": "FRS-B-2027",
+        "name": "Lada"
+      },
+      "name": "Samara",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1204",
+      "make": {
+        "id": "FRS-B-2027",
+        "name": "Lada"
+      },
+      "name": "Signet",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian name of the Lada 2105 and 2107 sedans and the 2104 wagon."
+    },
+    {
+      "id": "FRS-V-1205",
+      "make": {
+        "id": "FRS-B-2028",
+        "name": "MAN"
+      },
+      "name": "TGS",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1206",
+      "make": {
+        "id": "FRS-B-2028",
+        "name": "MAN"
+      },
+      "name": "TGX",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1207",
+      "make": {
+        "id": "FRS-B-1974",
+        "name": "Maserati"
+      },
+      "name": "3200 GT",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1208",
+      "make": {
+        "id": "FRS-B-1974",
+        "name": "Maserati"
+      },
+      "name": "Quattroporte",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1209",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "Viano",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Passenger version of the Vito between the two V-Class generations."
+    },
+    {
+      "id": "FRS-V-1210",
+      "make": {
+        "id": "FRS-B-1958",
+        "name": "Mercury"
+      },
+      "name": "M-Series Pickup",
+      "synonyms": [
+        "M-47",
+        "M-68",
+        "M-100"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        1948,
+        1949,
+        1950,
+        1951,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ],
+      "notes": "Canadian twin of the Ford F-Series pickup."
+    },
+    {
+      "id": "FRS-V-1211",
+      "make": {
+        "id": "FRS-B-2013",
+        "name": "MG"
+      },
+      "name": "MGB",
+      "synonyms": [
+        "MGB GT"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1212",
+      "make": {
+        "id": "FRS-B-2013",
+        "name": "MG"
+      },
+      "name": "ONE",
+      "synonyms": [
+        "MG One"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ]
+    },
+    {
+      "id": "FRS-V-1213",
+      "make": {
+        "id": "FRS-B-2013",
+        "name": "MG"
+      },
+      "name": "RX5",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ]
+    },
+    {
+      "id": "FRS-V-1214",
+      "make": {
+        "id": "FRS-B-2013",
+        "name": "MG"
+      },
+      "name": "TF",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1953,
+        1954,
+        1955,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Two different roadsters: TF Midget 1953-1955 and the mid-engine TF of 2002-2011, not sold in the US or Canada."
+    },
+    {
+      "id": "FRS-V-1215",
+      "make": {
+        "id": "FRS-B-2013",
+        "name": "MG"
+      },
+      "name": "ZR",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Rover 25 based."
+    },
+    {
+      "id": "FRS-V-1216",
+      "make": {
+        "id": "FRS-B-2013",
+        "name": "MG"
+      },
+      "name": "ZT",
+      "synonyms": [
+        "ZT-T"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ],
+      "notes": "Rover 75 based."
+    },
+    {
+      "id": "FRS-V-1217",
+      "make": {
+        "id": "FRS-B-2029",
+        "name": "Peterbilt"
+      },
+      "name": "372",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Cab-over tractor."
+    },
+    {
+      "id": "FRS-V-1218",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "405",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1219",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "Grand Raid",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2010,
+        2011,
+        2012
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Partner van with raised trim."
+    },
+    {
+      "id": "FRS-V-1220",
+      "make": {
+        "id": "FRS-B-0028",
+        "name": "Pontiac"
+      },
+      "name": "Pathfinder",
+      "synonyms": [
+        "Pathfinder Deluxe"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "CA"
+      ]
+    },
+    {
+      "id": "FRS-V-1221",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "Duster",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX",
+        "ME"
+      ],
+      "notes": "Dacia Duster based."
+    },
+    {
+      "id": "FRS-V-1222",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "Kwid",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1223",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "Oroch",
+      "synonyms": [
+        "Duster Oroch"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Pickup based on the Duster."
+    },
+    {
+      "id": "FRS-V-1224",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "12",
+      "synonyms": [
+        "R12"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ]
+    },
+    {
+      "id": "FRS-V-1225",
+      "make": {
+        "id": "FRS-B-1959",
+        "name": "Smart"
+      },
+      "name": "Forfour",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "traits": [
+        "gasoline",
+        "diesel",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1226",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Rush",
+      "synonyms": [],
+      "vehicle_type": "light_truck",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "JP",
+        "MX",
+        "ME"
+      ],
+      "notes": "Twin of the Daihatsu Terios. A small batch reached Mexico in 2009; the Gulf had it 2018-2023."
+    },
+    {
+      "id": "FRS-V-1227",
+      "make": {
+        "id": "FRS-B-2030",
+        "name": "VAM"
+      },
+      "name": "American",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "AMC Rambler American, Hornet and Concord based."
+    },
+    {
+      "id": "FRS-V-1228",
+      "make": {
+        "id": "FRS-B-2030",
+        "name": "VAM"
+      },
+      "name": "Classic",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Rambler Classic and AMC Matador based."
+    },
+    {
+      "id": "FRS-V-1229",
+      "make": {
+        "id": "FRS-B-2030",
+        "name": "VAM"
+      },
+      "name": "Gremlin",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "AMC Gremlin and Spirit based."
+    },
+    {
+      "id": "FRS-V-1230",
+      "make": {
+        "id": "FRS-B-2030",
+        "name": "VAM"
+      },
+      "name": "Javelin",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1231",
+      "make": {
+        "id": "FRS-B-2030",
+        "name": "VAM"
+      },
+      "name": "Lerma",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1981,
+        1982,
+        1983
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Mexican design on AMC Concord and Spirit parts."
+    },
+    {
+      "id": "FRS-V-1232",
+      "make": {
+        "id": "FRS-B-2030",
+        "name": "VAM"
+      },
+      "name": "Pacer",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "years": [
+        1976,
+        1977,
+        1978,
+        1979
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1233",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "9800",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "MX"
+      ],
+      "notes": "Coach bus."
+    },
+    {
+      "id": "FRS-V-1234",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "VAH",
+      "synonyms": [
+        "VAH 200",
+        "VAH 300",
+        "VAH 400",
+        "VAH 430",
+        "VAH 600",
+        "VAH 630"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ],
+      "notes": "Auto hauler tractor."
+    },
+    {
+      "id": "FRS-V-1235",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "VNL",
+      "synonyms": [
+        "VNL 300",
+        "VNL 400",
+        "VNL 430",
+        "VNL 630",
+        "VNL 670",
+        "VNL 740",
+        "VNL 760",
+        "VNL 780",
+        "VNL 860"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1236",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "VNR",
+      "synonyms": [
+        "VNR 300",
+        "VNR 400",
+        "VNR 640",
+        "VNR Electric"
+      ],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston",
+        "ev"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "FRS-V-1237",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "VNX",
+      "synonyms": [],
+      "vehicle_type": "hd_truck",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "traits": [
+        "diesel",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA"
+      ],
+      "notes": "Heavy-haul tractor."
+    },
+    {
+      "id": "FRS-V-1238",
+      "make": {
+        "id": "FRS-B-0006",
+        "name": "VW"
+      },
+      "name": "Thing",
+      "synonyms": [
+        "Safari",
+        "Type 181"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983
+      ],
+      "traits": [
+        "gasoline",
+        "piston"
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "MX",
+        "EU",
+        "UK"
+      ],
+      "notes": "Sold in the US 1973-1974 as the Thing and in Mexico as the Safari."
     }
   ]
 }
