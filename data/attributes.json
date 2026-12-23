@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "attribute_count": 52,
+  "attribute_count": 53,
   "attributes": [
     {
       "id": "FRS-A-0001",
@@ -515,6 +515,16 @@
       "scope": "product_spec",
       "values": ["Right hand", "Left hand"],
       "description": "Direction the thread tightens."
+    },
+    {
+      "id": "FRS-A-0053",
+      "handle": "stud_install_type",
+      "name": "Stud Install Type",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Press-in", "Screw-in"],
+      "description": "How a wheel stud is held in the hub. A press-in stud has a knurl. A screw-in stud has a second thread or a bolt head."
     }
   ]
 }
