@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "attribute_count": 53,
+  "attribute_count": 54,
   "attributes": [
     {
       "id": "FRS-A-0001",
@@ -525,6 +525,16 @@
       "scope": "product_spec",
       "values": ["Press-in", "Screw-in"],
       "description": "How a wheel stud is held in the hub. A press-in stud has a knurl. A screw-in stud has a second thread or a bolt head."
+    },
+    {
+      "id": "FRS-A-0054",
+      "handle": "lug_package_type",
+      "name": "Lug Nut Package Type",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Single lug nut", "Lug nut set", "Lug nut set with locks", "Single wheel lock", "Wheel lock set", "Locking lug nut set", "Stud and nut kit"],
+      "description": "What the package holds. A wheel lock set replaces one nut on each wheel. In a locking lug nut set, every nut needs the key."
     }
   ]
 }
