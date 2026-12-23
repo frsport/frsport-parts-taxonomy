@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "attribute_count": 39,
+  "attribute_count": 52,
   "attributes": [
     {
       "id": "FRS-A-0001",
@@ -23,7 +23,7 @@
       "value_type": "enum",
       "multi": false,
       "scope": "product_spec",
-      "values": ["Aluminum", "Carbon Fiber", "Chromoly Steel", "Stainless Steel", "Steel", "Polyurethane", "Rubber", "Silicone", "ABS Plastic", "Vinyl"],
+      "values": ["Aluminum", "Carbon Fiber", "Chromoly Steel", "Stainless Steel", "Steel", "Polyurethane", "Rubber", "Silicone", "ABS Plastic", "Vinyl", "Titanium"],
       "description": "Primary construction material of the part."
     },
     {
@@ -33,7 +33,7 @@
       "value_type": "enum",
       "multi": false,
       "scope": "product_spec",
-      "values": ["Anodized", "Powder Coated", "Polished", "Zinc Plated", "Black Oxide", "Raw", "Matte", "Gloss"],
+      "values": ["Anodized", "Powder Coated", "Polished", "Zinc Plated", "Black Oxide", "Raw", "Matte", "Gloss", "Chrome Plated"],
       "description": "Surface coating or finish."
     },
     {
@@ -43,7 +43,7 @@
       "value_type": "enum",
       "multi": false,
       "scope": "product_spec",
-      "values": ["Black", "Red", "Blue", "Silver", "Gold", "Gray", "White", "Wrinkle Red", "Wrinkle Black"],
+      "values": ["Black", "Red", "Blue", "Silver", "Gold", "Gray", "White", "Wrinkle Red", "Wrinkle Black", "Chrome", "Neo Chrome"],
       "description": "Primary visible color."
     },
     {
@@ -73,7 +73,7 @@
       "unit": "mm",
       "multi": false,
       "scope": "product_spec",
-      "description": "Stud or bolt usable length measured below the head in millimeters."
+      "description": "Stud or bolt usable length measured below the head in millimeters. On a lug bolt, this is the shank length below the seat."
     },
     {
       "id": "FRS-A-0008",
@@ -309,8 +309,8 @@
       "value_type": "enum",
       "multi": false,
       "scope": "product_spec",
-      "values": ["60-Degree Conical / Acorn", "Ball / Radius", "Mag / Shank Washer"],
-      "description": "Taper or seat profile matched to the wheel mounting pocket."
+      "values": ["Conical", "Ball", "Mag", "Flat"],
+      "description": "Shape of the seat that touches the wheel. Conical is also called acorn or taper. Ball is also called radius. Mag has a straight shank and a washer. Flat has no taper. Record the angle or radius separately."
     },
     {
       "id": "FRS-A-0032",
@@ -387,6 +387,134 @@
       "multi": true,
       "scope": "product_spec",
       "description": "Uses the manufacturer specifies for this product. Check vehicle compatibility separately."
+    },
+    {
+      "id": "FRS-A-0040",
+      "handle": "hex_size",
+      "name": "Hex Size",
+      "value_type": "text",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Wrench size of the nut or bolt head, such as 17 mm or 3/4 in. Leave blank when a key or spline tool drives it."
+    },
+    {
+      "id": "FRS-A-0041",
+      "handle": "seat_angle_deg",
+      "name": "Seat Angle",
+      "value_type": "number",
+      "unit": "°",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Angle of a conical seat, most often 60. Record it only when the maker states it."
+    },
+    {
+      "id": "FRS-A-0042",
+      "handle": "seat_radius_mm",
+      "name": "Seat Radius",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Radius of a ball seat in millimeters, such as 12, 13 or 14. It must match the wheel."
+    },
+    {
+      "id": "FRS-A-0043",
+      "handle": "thread_length_mm",
+      "name": "Thread Length",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Length of the threaded part in millimeters. A fully threaded bolt has the same thread and shank length."
+    },
+    {
+      "id": "FRS-A-0044",
+      "handle": "overall_length_mm",
+      "name": "Overall Length",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Length from end to end in millimeters, head included."
+    },
+    {
+      "id": "FRS-A-0045",
+      "handle": "lug_drive_type",
+      "name": "Lug Drive Type",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Outside hex", "Inside hex", "Spline", "Key pattern"],
+      "description": "What turns the lug nut or lug bolt."
+    },
+    {
+      "id": "FRS-A-0046",
+      "handle": "package_quantity",
+      "name": "Package Quantity",
+      "value_type": "number",
+      "unit": "pieces",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Number of pieces in the package. For lug hardware, count the locking pieces too."
+    },
+    {
+      "id": "FRS-A-0047",
+      "handle": "lock_quantity",
+      "name": "Locking Pieces Included",
+      "value_type": "number",
+      "unit": "pieces",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "How many of the lug nuts or lug bolts in the package are locks."
+    },
+    {
+      "id": "FRS-A-0048",
+      "handle": "key_included",
+      "name": "Key Included",
+      "value_type": "boolean",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Whether the matching key or spline tool comes in the package."
+    },
+    {
+      "id": "FRS-A-0049",
+      "handle": "lug_end_type",
+      "name": "Lug Nut End Type",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Open", "Closed"],
+      "description": "Whether the outer end of a lug nut is open or closed."
+    },
+    {
+      "id": "FRS-A-0050",
+      "handle": "shank_length_mm",
+      "name": "Lug Nut Shank Length",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Length of the straight shank on a lug nut, below the seat, in millimeters."
+    },
+    {
+      "id": "FRS-A-0051",
+      "handle": "shank_diameter_mm",
+      "name": "Lug Nut Shank Diameter",
+      "value_type": "number",
+      "unit": "mm",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Outside diameter of the straight shank on a lug nut in millimeters."
+    },
+    {
+      "id": "FRS-A-0052",
+      "handle": "thread_direction",
+      "name": "Thread Direction",
+      "value_type": "enum",
+      "multi": false,
+      "scope": "product_spec",
+      "values": ["Right hand", "Left hand"],
+      "description": "Direction the thread tightens."
     }
   ]
 }

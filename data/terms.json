@@ -4441,9 +4441,9 @@
         "atv_utv"
       ],
       "shopify": {
-        "id": "vp-1-4-20-4",
-        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-20-4",
-        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Wheel Systems > Motor Vehicle Wheel Parts"
+        "id": "vp-1-4-20-4-2",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-20-4-2",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Wheel Systems > Motor Vehicle Wheel Parts > Wheel Fasteners & Locks"
       },
       "google": {
         "id": "2556",
@@ -111906,12 +111906,16 @@
     {
       "id": "FRS-T-3280",
       "name": "Lug Bolts",
-      "definition": "Threaded fasteners secure the wheel lug assembly, excluding the part they attach.",
+      "definition": "A lug bolt passes through the wheel and threads into the hub to clamp the wheel on. It is used where the hub has threaded holes instead of studs, and excludes lug nuts, wheel studs and bolts that hold a wheel together.",
       "synonyms": [
         "Wheel Lug Bolts",
         "Extended Lug Bolts",
         "Ball Seat & Cone Seat Lug Bolts",
-        "Titanium Wheel Bolts"
+        "Titanium Wheel Bolts",
+        "Wheel Bolts",
+        "Wheel Lug Bolt",
+        "Locking Lug Bolts",
+        "Wheel Lock Bolts"
       ],
       "category": {
         "id": "FRS-C-0074",
@@ -111927,9 +111931,9 @@
         "atv_utv"
       ],
       "shopify": {
-        "id": "vp-1-4-20-4",
-        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-20-4",
-        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Wheel Systems > Motor Vehicle Wheel Parts"
+        "id": "vp-1-4-20-4-2",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-20-4-2",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Wheel Systems > Motor Vehicle Wheel Parts > Wheel Fasteners & Locks"
       },
       "google": {
         "id": "2556",
@@ -234448,7 +234452,16 @@
       "vehicle_types": [
         "car",
         "light_truck"
-      ]
+      ],
+      "shopify": {
+        "id": "vp-1-4-20-4-2",
+        "gid": "gid://shopify/TaxonomyCategory/vp-1-4-20-4-2",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Wheel Systems > Motor Vehicle Wheel Parts > Wheel Fasteners & Locks"
+      },
+      "google": {
+        "id": "2556",
+        "path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > Motor Vehicle Wheel Systems > Motor Vehicle Wheel Parts"
+      }
     },
     {
       "id": "FRS-T-7542",

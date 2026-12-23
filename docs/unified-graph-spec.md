@@ -85,7 +85,7 @@ Check the live listing category before mapping an attribute to a marketplace fie
 Every `FRS-T-####` part type can declare typed attributes modeled like Shopify metafields without altering `data/terms.json` compatibility:
 
 - **Definitions (`data/attributes.json`)**: Permanent `FRS-A-####` IDs with `handle`, `name`, `value_type` (`enum`, `boolean`, `number`, `text`), optional `unit`, allowed `values`, and `scope` (`product_spec` vs `fitment_facet`). Covers wheel dimensions & bolt pattern (`PCD`), rotor size & surface style, spring rate & damping adjustment, injector flow (`cc/min`), clutch disc diameter, AN line sizing, sensor pin count, bulb size & Kelvin temperature, trailer hitch class, safety homologation (`FIA`/`SFI`/`DOT`), and conditional truck bed/cab fitment facets.
-- **Term bindings (`data/term-attributes.json`)**: Lists which `FRS-A-####` attributes apply to each `FRS-T-####` term (for example: `Brake Pads` carries `position`, `brake_pad_compound`, `wear_sensor_included`; `Wheel Stud` carries `position`, `material`, `finish`, `thread_size`, `knurl_diameter_mm`, `under_head_length_mm`; `Tonneau Cover` carries `material`, `color`, and the conditional facet `bed_length`).
+- **Term bindings (`data/term-attributes.json`)**: Lists which `FRS-A-####` attributes apply to each `FRS-T-####` term (for example: `Brake Pads` carries `position`, `brake_pad_compound`, `wear_sensor_included`; `Wheel Stud` carries `position`, `material`, `finish`, `thread_size`, `knurl_diameter_mm`, `under_head_length_mm`; `Lug Bolts` carries `thread_size`, `wheel_lug_seat_type`, `under_head_length_mm` and more; `Tonneau Cover` carries `material`, `color`, and the conditional facet `bed_length`).
 
 ---
 
