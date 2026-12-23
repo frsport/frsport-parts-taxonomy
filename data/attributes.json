@@ -1,10 +1,10 @@
 {
   "name": "FR SPORT Product Attributes",
-  "version": "2026.12.07",
+  "version": "2026.12.21",
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "attribute_count": 32,
+  "attribute_count": 39,
   "attributes": [
     {
       "id": "FRS-A-0001",
@@ -321,6 +321,72 @@
       "multi": false,
       "scope": "product_spec",
       "description": "Nominal exhaust, intake, or charge pipe tubing outer diameter in inches."
+    },
+    {
+      "id": "FRS-A-0033",
+      "handle": "fluid_name",
+      "name": "Brake Fluid",
+      "value_type": "text",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Manufacturer and fluid name on the bottle."
+    },
+    {
+      "id": "FRS-A-0034",
+      "handle": "bottle_volume",
+      "name": "Bottle Volume",
+      "value_type": "number",
+      "unit": "mL",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Net fluid volume in one bottle. Record the number of bottles separately."
+    },
+    {
+      "id": "FRS-A-0035",
+      "handle": "dry_boiling_point",
+      "name": "Dry Boiling Point",
+      "value_type": "number",
+      "unit": "°C",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Boiling point of fresh fluid. Keep any test method or minimum stated by the manufacturer."
+    },
+    {
+      "id": "FRS-A-0036",
+      "handle": "wet_boiling_point",
+      "name": "Wet Boiling Point",
+      "value_type": "number",
+      "unit": "°C",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Boiling point after moisture conditioning. Keep the manufacturer's stated test conditions."
+    },
+    {
+      "id": "FRS-A-0037",
+      "handle": "fluid_base",
+      "name": "Fluid Base",
+      "value_type": "text",
+      "multi": false,
+      "scope": "product_spec",
+      "description": "Base chemistry identified by the manufacturer."
+    },
+    {
+      "id": "FRS-A-0038",
+      "handle": "brake_fluid_grade",
+      "name": "Brake Fluid Grade",
+      "value_type": "text",
+      "multi": true,
+      "scope": "product_spec",
+      "description": "Record only grades explicitly claimed for this fluid. Boiling points alone cannot establish a grade."
+    },
+    {
+      "id": "FRS-A-0039",
+      "handle": "intended_use",
+      "name": "Intended Use",
+      "value_type": "text",
+      "multi": true,
+      "scope": "product_spec",
+      "description": "Uses the manufacturer specifies for this product. Check vehicle compatibility separately."
     }
   ]
 }

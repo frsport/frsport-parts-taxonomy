@@ -304,7 +304,11 @@ class UnifiedGraphTest(unittest.TestCase):
             'data/crosswalks/wikipedia-vehicles.json',
         ):
             doc = json.loads((root / rel).read_text(encoding='utf-8'))
-            expected = '2026.12.18' if rel == 'data/brands.json' else '2026.12.07'
+            expected = {
+                'data/brands.json': '2026.12.18',
+                'data/attributes.json': '2026.12.21',
+                'data/term-attributes.json': '2026.12.21',
+            }.get(rel, '2026.12.07')
             self.assertEqual(doc.get('version'), expected, rel)
             self.assertNotIn('proto', str(doc.get('version')), rel)
 

@@ -1,4 +1,6 @@
 """Build the explorer as static node pages with a small shared navigation index."""
+import csv
+import io
 import json
 from collections import Counter, defaultdict
 from html import escape
@@ -199,6 +201,22 @@ def optional_graph_sidecars(data_dir):
     return term_attrs, app_rules, brand_links, term_edges
 
 
+def spec_sheet(term_id, attributes):
+    """Only FR SPORT product fields belong in the blank worksheet."""
+    out = io.StringIO(newline='')
+    writer = csv.writer(out)
+    writer.writerow(['Part type ID', 'Field ID', 'Key', 'Specification', 'Value', 'Unit', 'Type',
+                     'Multiple values', 'Options', 'Guidance', 'Source'])
+    for attr in attributes:
+        if attr.get('scope') != 'product_spec':
+            continue
+        cells = [term_id, attr['id'], attr['handle'], attr['name'], '', attr.get('unit', ''), attr['value_type'],
+                 'Yes' if attr['multi'] else 'No', ' | '.join(attr.get('values', [])), attr['description'], '']
+        # Reviewed contributions can still start with a spreadsheet operator.
+        writer.writerow(["'" + c if c.lstrip().startswith(('=', '+', '-', '@')) else c for c in cells])
+    return '\ufeff' + out.getvalue()
+
+
 def build_explorer(write, terms_data, categories_data, data_dir):
     terms, categories = terms_data['terms'], categories_data['categories']
     sidecar = public_mapping_rows(data_dir)
@@ -245,6 +263,10 @@ def build_explorer(write, terms_data, categories_data, data_dir):
                 display['synonyms'] = annotate_synonyms(node, synonym_sources)
             if term_attrs.get(key):
                 display['metafields'] = term_attrs[key]
+                if key.startswith('FRS-T-') and any(a['scope'] == 'product_spec' for a in term_attrs[key]):
+                    sheet = node_href(node) + 'spec-sheet.csv'
+                    write(sheet.lstrip('/'), spec_sheet(key, term_attrs[key]))
+                    display['spec_sheet'] = sheet
             if app_rules.get(key):
                 display['applicability'] = app_rules[key]
             if term_edges.get(key):

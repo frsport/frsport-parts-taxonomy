@@ -67,6 +67,21 @@ Year (e.g. 2005)  ──▶  Make (FRS-B-####, e.g. Subaru)  ──▶  Model (F
 
 ## 4. Product Attributes / Metafields (`data/attributes.json`, `FRS-A-####` & `data/term-attributes.json`)
 
+Open a part type and select **Download blank spec sheet (CSV)** under **Product metafields**.
+The sheet lists the part's `product_spec` fields in binding order. Vehicle filters stay separate.
+Record one variant per sheet. Keep its evidence with each value. Leave unknown values blank.
+Use the part ID and attribute ID for joins. Keep the stable handle when a display label changes.
+The unit gives the collection target. Preserve original units, test conditions and qualifiers with the evidence.
+Do not infer unit conversions, product claims or comparison eligibility from a label.
+
+[Brake Fluid](https://taxonomy.frsport.com/t/FRS-T-0176/) distinguishes bottle volume from package quantity and dry from wet boiling points.
+Manufacturer references include [ENDLESS](https://endless-sport.co.jp/products/chemical/index_rf650_series.html)
+and [Motul](https://azupim01.motul.com/media/motulData/DO/base/rbf_600_factory_line_en_fr_motul.pdf).
+These definitions contain no product values.
+Marketplace applications can join the same term to its [eBay mapping](crosswalks.md).
+Check the live listing category before mapping an attribute to a marketplace field.
+
+
 Every `FRS-T-####` part type can declare typed attributes modeled like Shopify metafields without altering `data/terms.json` compatibility:
 
 - **Definitions (`data/attributes.json`)**: Permanent `FRS-A-####` IDs with `handle`, `name`, `value_type` (`enum`, `boolean`, `number`, `text`), optional `unit`, allowed `values`, and `scope` (`product_spec` vs `fitment_facet`). Covers wheel dimensions & bolt pattern (`PCD`), rotor size & surface style, spring rate & damping adjustment, injector flow (`cc/min`), clutch disc diameter, AN line sizing, sensor pin count, bulb size & Kelvin temperature, trailer hitch class, safety homologation (`FIA`/`SFI`/`DOT`), and conditional truck bed/cab fitment facets.
