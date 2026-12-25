@@ -57,11 +57,19 @@ Year (e.g. 2005)  ──▶  Make (FRS-B-####, e.g. Subaru)  ──▶  Model (F
    - Optional `fitment_facets` on the model (`["bed_length", "cab_style"]`) tell storefront filters which clarifiers *can* matter when a selected part requires them.
 
 ### Markets & Official Vehicle Crosswalks
-- **`markets` tag on `vehicles.json`**: Optional array of market/class codes (`US`, `CA`, `MX`, `JP`, `EU`, `UK`, `AU`, `ME`, `KR`, `TRACK`) so 25-year JDM imports (`JP`), Canada/Mexico models (`CA`, `MX`), European/UK platforms (`EU`, `UK`), Australia and New Zealand (`AU`), Gulf and Middle East (`ME`) and Korea (`KR`) models, and factory race cars (`TRACK`) stay searchable cleanly without polluting everyday domestic YMM pickers.
+- **`markets` tag on `vehicles.json`**: Optional array of market/class codes (`US`, `CA`, `MX`, `JP`, `EU`, `UK`, `AU`, `ME`, `KR`, `TRACK`) so 25-year JDM imports (`JP`), Canada/Mexico models (`CA`, `MX`), European/UK platforms (`EU`, `UK`), Australia and New Zealand (`AU`), Gulf and Middle East (`ME`) and Korea (`KR`) models, and race cars (`TRACK`) stay searchable cleanly without polluting everyday domestic YMM pickers.
 - **`data/crosswalks/nhtsa-vehicles.json`**: Maps each US `FRS-V-####` by year span to NHTSA vPIC `make_id`, `make_name`, `model_id`, `model_name`, and `official_trims`. Handles upstream shifts automatically (for example, NHTSA places `WRX STI` under `Impreza` in 2004–2014 and under `WRX` in 2015–2021, while FR SPORT keeps `STI` continuous).
 - **`data/crosswalks/mlit-vehicles.json`**: Maps both current Japanese domestic models (kei cars/trucks, passenger cars, MPVs, commercials) and 25-year-importable models back to official **MLIT Japan (国土交通省)** type-designation sheets (`車名`, `通称名`, `型式` katashiki, and `原動機` engines under PDL 1.0), covering 100% of Japanese-automaker MLIT entries in the cached snapshot.
 - **`data/crosswalks/canada-nrcan-vehicles.json`**: Maps Canada-market models back to **Natural Resources Canada (NRCan)** Fuel Consumption Ratings model records under the Open Government Licence - Canada.
 - **`data/crosswalks/wikipedia-vehicles.json`**: Stores Wikipedia `title`, `url`, `pageid`, `revid`, and `CC BY-SA 4.0` attribution for non-US / JDM / European / Mexican vehicles, factory race cars, pre-1981 classics, and enthusiast chassis codes.
+- **`data/crosswalks/maker-vehicles.json`**: Links kit cars, low-volume cars and race classes to a public page of the maker or sanctioning body (`title`, `url`, `retrieved`). Links only, no copied text.
+
+### Race cars and kit cars
+- **Race classes** that many chassis shops build (`Sprint Car`, `Midget Car`, `Dirt Late Model`, `Dragster`) use the make `Race Car` and the class as the model. The make is not a company; its brand record says so.
+- **Race cars from a named maker** stay under that maker (`Porsche 911 GT3 Cup`, `Mazda Global MX-5 Cup`, `Radical SR3`).
+- Race classes have no model year, so every `Race Car` model carries every year the taxonomy covers (now 1920-2027). Extend them together with the newest model year; `test_graph.py` checks this.
+- **Kit cars** use the kit maker as the make and the years the maker sold the kit. A finished car can be titled under another year, such as the donor car or the car it copies. Use the kit years, not the title year.
+- **`factory_race_car`** means built or fully rebuilt for racing: cage and harness, no airbags. It covers race classes made from street cars, such as `Street Stock`. On race cars `gasoline` also covers spark-ignition engines on methanol or nitro.
 
 ---
 

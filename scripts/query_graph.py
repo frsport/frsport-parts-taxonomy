@@ -43,6 +43,8 @@ def load_graph(data_dir=ROOT / 'data'):
     nhtsa = {r['frs_id']: r['spans'] for r in json.loads(nhtsa_p.read_text(encoding='utf-8'))['mappings']} if nhtsa_p.is_file() else {}
     wiki_p = data_dir / 'crosswalks/wikipedia-vehicles.json'
     wiki = {r['frs_id']: r for r in json.loads(wiki_p.read_text(encoding='utf-8'))['mappings']} if wiki_p.is_file() else {}
+    maker_p = data_dir / 'crosswalks/maker-vehicles.json'
+    maker = {r['frs_id']: r for r in json.loads(maker_p.read_text(encoding='utf-8'))['mappings']} if maker_p.is_file() else {}
     mlit_p = data_dir / 'crosswalks/mlit-vehicles.json'
     mlit = {r['frs_id']: r['spans'] for r in json.loads(mlit_p.read_text(encoding='utf-8'))['mappings']} if mlit_p.is_file() else {}
     nrcan_p = data_dir / 'crosswalks/canada-nrcan-vehicles.json'
@@ -59,6 +61,7 @@ def load_graph(data_dir=ROOT / 'data'):
         'edges': edges,
         'nhtsa': nhtsa,
         'wiki': wiki,
+        'maker': maker,
         'mlit': mlit,
         'nrcan': nrcan,
     }
@@ -253,6 +256,8 @@ def main():
         if top['id'] in graph['wiki']:
             w = graph['wiki'][top['id']]
             print(f'Wikipedia ref: {w["url"]} (revid {w["revid"]})')
+        if top['id'] in graph['maker']:
+            print(f'Maker or sanctioning body ref: {graph["maker"][top["id"]]["url"]}')
         print(f'Applicable ({len(inc)}):', ', '.join(x['term_name'] + (f' [asks: {",".join(x["fitment_facets"])}]' if x['fitment_facets'] else '') for x in inc))
         print(f'Excluded ({len(exc)}):', ', '.join(x['term_name'] for x in exc))
         if len(hits) > 1:
