@@ -400,6 +400,28 @@ def _check_vehicle_crosswalks(data_dir, vehicles, errors, walk_keys):
             if not isinstance(row.get('url'), str) or not row['url'].startswith('https://en.wikipedia.org/wiki/'):
                 errors.append(f'{path}: url must point to en.wikipedia.org')
 
+    maker_path = data_dir / 'crosswalks/maker-vehicles.json'
+    if maker_path.is_file():
+        maker = json.loads(maker_path.read_text(encoding='utf-8'))
+        walk_keys(maker, 'maker-vehicles.json', errors)
+        seen = set()
+        for idx, row in enumerate(maker.get('mappings', [])):
+            path = f'maker-vehicles.json[{idx}]'
+            fid = row.get('frs_id')
+            veh = vehicles.get(fid, {})
+            if not veh or 'merged_into' in veh:
+                errors.append(f'{path}: unknown or retired frs_id {fid}')
+            if fid in seen:
+                errors.append(f'{path}: duplicate frs_id {fid}')
+            seen.add(fid)
+            _check_fields(row, {'frs_id', 'title', 'url', 'retrieved'}, path, errors)
+            if not _has_text(row.get('title')):
+                errors.append(f'{path}: title must be a nonempty string')
+            if not isinstance(row.get('url'), str) or not row['url'].startswith('https://'):
+                errors.append(f'{path}: url must be an https link')
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(row.get('retrieved'))):
+                errors.append(f'{path}: retrieved must be a YYYY-MM-DD date')
+
     mlit_path = data_dir / 'crosswalks/mlit-vehicles.json'
     if mlit_path.is_file():
         mlit = json.loads(mlit_path.read_text(encoding='utf-8'))

@@ -112,6 +112,7 @@ def main():
     mlit_mappings = []
     nrcan_mappings = []
     wiki_mappings = []
+    maker_mappings = []
 
     for v in rules['vehicles']:
         make_brand = brands_by_name.get(v['make'])
@@ -219,11 +220,15 @@ def main():
                 w_rec['note'] = v['notes']
             wiki_mappings.append(w_rec)
 
+        if v.get('maker_page'):
+            maker_mappings.append({'frs_id': vid, **v['maker_page']})
+
     vehicles_out.sort(key=lambda r: int(r['id'].split('-')[-1]))
     nhtsa_mappings.sort(key=lambda r: int(r['frs_id'].split('-')[-1]))
     mlit_mappings.sort(key=lambda r: int(r['frs_id'].split('-')[-1]))
     nrcan_mappings.sort(key=lambda r: int(r['frs_id'].split('-')[-1]))
     wiki_mappings.sort(key=lambda r: int(r['frs_id'].split('-')[-1]))
+    maker_mappings.sort(key=lambda r: int(r['frs_id'].split('-')[-1]))
 
     (DATA / 'brands.json').write_text(json.dumps({
         'name': 'FR SPORT Canonical Brands', **META, 'brand_count': len(brands_out), 'brands': brands_out,
@@ -268,10 +273,18 @@ def main():
         'mappings': wiki_mappings,
     }, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
+    (DATA / 'crosswalks/maker-vehicles.json').write_text(json.dumps({
+        'name': 'Maker and Sanctioning Body Vehicle Crosswalk',
+        'version': VERSION,
+        'source': 'Public pages of vehicle makers and race sanctioning bodies',
+        'attribution': 'Links only. Names and years were checked against the public pages listed below; no page text is copied.',
+        'mappings': maker_mappings,
+    }, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+
     print(
         f'Seeded {len(brands_out)} brands, {len(vehicles_out)} vehicles, '
         f'{len(nhtsa_mappings)} NHTSA links, {len(mlit_mappings)} MLIT links, '
-        f'{len(nrcan_mappings)} NRCan links, {len(wiki_mappings)} Wikipedia links'
+        f'{len(nrcan_mappings)} NRCan links, {len(wiki_mappings)} Wikipedia links, {len(maker_mappings)} maker links'
     )
 
 

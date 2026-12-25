@@ -279,6 +279,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
     mlit = {r['frs_id']: r['spans'] for r in (_load_json(data_dir / 'crosswalks/mlit-vehicles.json') or {}).get('mappings', [])}
     nrcan = {r['frs_id']: r['spans'] for r in (_load_json(data_dir / 'crosswalks/canada-nrcan-vehicles.json') or {}).get('mappings', [])}
     wiki = {r['frs_id']: r for r in (_load_json(data_dir / 'crosswalks/wikipedia-vehicles.json') or {}).get('mappings', [])}
+    maker = {r['frs_id']: r for r in (_load_json(data_dir / 'crosswalks/maker-vehicles.json') or {}).get('mappings', [])}
     src_doc = (_load_json(data_dir / 'synonym-sources.json') or {}).get('sources', {})
 
     terms = {t['id']: t for t in terms_data['terms'] if 'merged_into' not in t}
@@ -348,7 +349,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
         '<option value="JP">JP — Japan Domestic &amp; 25-yr JDM</option>'
         '<option value="EU">EU — Europe</option>'
         '<option value="UK">UK — United Kingdom</option>'
-        '<option value="TRACK">TRACK — Factory Race Cars</option>'
+        '<option value="TRACK">TRACK — Race Cars</option>'
         '</select></div>'
         '<div class="ymm-field"><label for="ymm-year">1. Year</label><select id="ymm-year"><option value="">Loading…</option></select></div>'
         '<div class="ymm-field"><label for="ymm-make">2. Make</label><select id="ymm-make"><option value="">All makes</option></select></div>'
@@ -420,6 +421,13 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
                 f'<tr><td>Wikipedia (CC BY-SA 4.0)</td><td>Lineage</td>'
                 f'<td><a href="{escape(w["url"])}">{escape(w["title"])}</a> · '
                 f'pageid <code>{w["pageid"]}</code> · revid <code>{w["revid"]}</code></td></tr>'
+            )
+        if vid in maker:
+            m = maker[vid]
+            prov_rows.append(
+                f'<tr><td>Maker or sanctioning body</td><td>Reference</td>'
+                f'<td><a href="{escape(m["url"])}">{escape(m["title"])}</a> · '
+                f'<span class="mut">checked {escape(m["retrieved"])}</span></td></tr>'
             )
         prov_html = (
             '<h2 id="sources">Official source crosswalks</h2>'

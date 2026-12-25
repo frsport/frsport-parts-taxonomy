@@ -38,4 +38,5 @@ Sidecar files under `data/crosswalks/` map `FRS-V-####` models back to public-do
 - **`nhtsa-vehicles.json`** (`Public Domain`, US NHTSA vPIC): year spans to official `make_id`, `make_name`, `model_id`, `model_name`, and collapsed `official_trims`.
 - **`mlit-vehicles.json`** (`Public Data License 1.0`, MLIT Japan 国土交通省): current Japanese domestic models and 25-year imports linked to official `車名`, `通称名`, `型式`, and engine codes.
 - **`canada-nrcan-vehicles.json`** (`Open Government Licence - Canada`, Natural Resources Canada): Canada-market models matched to NRCan fuel consumption model lists.
-- **`wikipedia-vehicles.json`** (`CC BY-SA 4.0`, Wikipedia): attribution links (`title`, `url`, `pageid`, `revid`) for global platforms, chassis codes, pre-1981 classics, and factory race cars.
+- **`wikipedia-vehicles.json`** (`CC BY-SA 4.0`, Wikipedia): attribution links (`title`, `url`, `pageid`, `revid`) for global platforms, chassis codes, pre-1981 classics, race cars and kit cars.
+- **`maker-vehicles.json`** (links only): the public page of the maker or race sanctioning body (`title`, `url`, `retrieved`), for kit cars, low-volume cars and race classes that Wikipedia does not cover well. No page text is copied.

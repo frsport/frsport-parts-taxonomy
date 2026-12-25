@@ -213,6 +213,44 @@ class UnifiedGraphTest(unittest.TestCase):
         sti_inc, _, _, _ = evaluate_parts(self.graph, sti, 2005)
         self.assertIn('FRS-T-10998', {x['term_id'] for x in sti_inc})  # Street car keeps Passenger Dash Airbags
 
+    def test_race_classes_and_kit_cars(self):
+        race = [v for v in self.graph['vehicles'] if v['make']['name'] == 'Race Car']
+        others = [y for v in self.graph['vehicles'] if v['make']['name'] != 'Race Car' for y in v['years']]
+        every_year = list(range(min(others), max(others) + 1))
+        self.assertGreaterEqual(len(race), 30)
+        for v in race:
+            self.assertEqual(v['years'], every_year, v['name'])
+            self.assertEqual(v['markets'], ['TRACK'], v['name'])
+            self.assertTrue(v['id'] in self.graph['wiki'] or v['id'] in self.graph['maker'], v['name'])
+
+        for query, expected in [
+            ('1985 sprint car', ('Race Car', 'Sprint Car')),
+            ('2024 imca modified', ('Race Car', 'Dirt Modified')),
+            ('big block modified', ('Race Car', 'Northeast Dirt Modified')),
+            ('jr dragster', ('Race Car', 'Junior Dragster')),
+            ('class 11', ('Race Car', 'Class 11 Beetle')),
+            ('exocet', ('Exomotive', 'Exocet')),
+            ('2020 caterham 7', ('Caterham', 'Seven')),
+            ('1965 lotus seven', ('Lotus', 'Seven')),
+            ('ffr 818', ('Factory Five', '818')),
+            ('2015 mk4 roadster', ('Factory Five', 'Mk1-Mk5 Roadster')),
+            ('df goblin', ('DF Kit Car', 'Goblin')),
+            # Street cars keep first place on shared words
+            ('2009 gtr', ('Nissan', 'GT-R')),
+            ('2015 evolution', ('Mitsubishi', 'Evo')),
+            ('2023 gt3 cup', ('Porsche', '911 GT3 Cup')),
+        ]:
+            _, hits = resolve_ymm(self.graph, query)
+            self.assertTrue(hits, f'Missing match for {query!r}')
+            self.assertEqual((hits[0]['make']['name'], hits[0]['name']), expected, query)
+        self.assertEqual(resolve_ymm(self.graph, '2009 exocet')[1], [])
+
+        sprint = resolve_ymm(self.graph, 'sprint car', market='TRACK')[1][0]
+        inc, exc, _, _ = evaluate_parts(self.graph, sprint, 2024)
+        self.assertIn('FRS-T-0147', {x['term_id'] for x in inc})   # Roll Cage
+        self.assertIn('FRS-T-0156', {x['term_id'] for x in inc})   # Spark Plugs
+        self.assertIn('FRS-T-10998', {x['term_id'] for x in exc})  # Passenger Dash Airbags excluded
+
     def test_full_japan_mlit_catalog_coverage(self):
         import json
         from pathlib import Path
@@ -302,6 +340,7 @@ class UnifiedGraphTest(unittest.TestCase):
             'data/crosswalks/mlit-vehicles.json',
             'data/crosswalks/canada-nrcan-vehicles.json',
             'data/crosswalks/wikipedia-vehicles.json',
+            'data/crosswalks/maker-vehicles.json',
         ):
             doc = json.loads((root / rel).read_text(encoding='utf-8'))
             expected = {

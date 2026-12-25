@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 2068,
+  "brand_count": 2086,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -25877,6 +25877,262 @@
       "synonyms": [],
       "sub_brands": [],
       "notes": "Mexican electric car make."
+    },
+    {
+      "id": "FRS-B-2069",
+      "name": "Race Car",
+      "official_name": "Race Car (no single maker)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Racecar",
+        "Race Cars",
+        "Racing Car"
+      ],
+      "sub_brands": [],
+      "notes": "Not a company. A make for race classes that many chassis shops build, such as sprint cars and late models. Race cars from a named maker stay under that maker."
+    },
+    {
+      "id": "FRS-B-2070",
+      "name": "Exomotive",
+      "official_name": "Exomotive",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "American kit car maker of the Miata-based Exocet."
+    },
+    {
+      "id": "FRS-B-2071",
+      "name": "Caterham",
+      "official_name": "Caterham Cars",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Caterham Cars"
+      ],
+      "sub_brands": [],
+      "notes": "British maker of the Seven, sold as a kit or built. Took over the design from Lotus in 1973."
+    },
+    {
+      "id": "FRS-B-2072",
+      "name": "Factory Five",
+      "official_name": "Factory Five Racing, Inc.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Factory Five Racing",
+        "FFR",
+        "Factory 5"
+      ],
+      "sub_brands": [],
+      "notes": "American kit car maker."
+    },
+    {
+      "id": "FRS-B-2073",
+      "name": "Superformance",
+      "official_name": "Superformance LLC",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "American seller of licensed Cobra, GT40 and Daytona Coupe replicas, delivered without engine and transmission."
+    },
+    {
+      "id": "FRS-B-2074",
+      "name": "Superlite",
+      "official_name": "Superlite Cars",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Superlite Cars",
+        "Race Car Replicas",
+        "RCR"
+      ],
+      "sub_brands": [],
+      "notes": "American kit car maker of the SL-C. Not the Wilwood Superlite brake caliper."
+    },
+    {
+      "id": "FRS-B-2075",
+      "name": "Ultima",
+      "official_name": "Ultima Sports Ltd.",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ultima Sports"
+      ],
+      "sub_brands": [],
+      "notes": "British mid-engine sports car maker, sold as a kit or built."
+    },
+    {
+      "id": "FRS-B-2076",
+      "name": "Ariel",
+      "official_name": "Ariel Motor Company",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Ariel Motor",
+        "Ariel Motor Company"
+      ],
+      "sub_brands": [],
+      "notes": "British maker of the Atom and Nomad."
+    },
+    {
+      "id": "FRS-B-2077",
+      "name": "Westfield",
+      "official_name": "Westfield Sportscars",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Westfield Sportscars",
+        "Westfield Sports Cars"
+      ],
+      "sub_brands": [],
+      "notes": "British maker of Seven-style cars, sold as a kit or built."
+    },
+    {
+      "id": "FRS-B-2078",
+      "name": "Donkervoort",
+      "official_name": "Donkervoort Automobielen BV",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Dutch maker of lightweight sports cars."
+    },
+    {
+      "id": "FRS-B-2079",
+      "name": "DF Kit Car",
+      "official_name": "DF Kit Car",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "DFKC",
+        "DF Kitcar"
+      ],
+      "sub_brands": [],
+      "notes": "American kit car maker of the Goblin."
+    },
+    {
+      "id": "FRS-B-2080",
+      "name": "K-1",
+      "official_name": "K-1 Engineering",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "K1 Engineering",
+        "K-1 Engineering",
+        "K1 Styling"
+      ],
+      "sub_brands": [],
+      "notes": "Slovak kit car maker of the Attack. Not K1 Technologies or K1 RaceGear."
+    },
+    {
+      "id": "FRS-B-2081",
+      "name": "Locost",
+      "official_name": "Locost (home-built)",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [],
+      "sub_brands": [],
+      "notes": "Not a company. A make for home-built Seven-style cars made from the published Locost plans."
+    },
+    {
+      "id": "FRS-B-2082",
+      "name": "Meyers Manx",
+      "official_name": "Meyers Manx",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "B. F. Meyers & Co.",
+        "Manx Dune Buggy"
+      ],
+      "sub_brands": [],
+      "notes": "American maker of the original fiberglass dune buggy on a VW Beetle chassis."
+    },
+    {
+      "id": "FRS-B-2083",
+      "name": "Noble",
+      "official_name": "Noble Automotive",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Noble Automotive"
+      ],
+      "sub_brands": [],
+      "notes": "British low-volume sports car maker."
+    },
+    {
+      "id": "FRS-B-2084",
+      "name": "BAC",
+      "official_name": "Briggs Automotive Company",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Briggs Automotive Company"
+      ],
+      "sub_brands": [],
+      "notes": "British maker of the single-seat Mono."
+    },
+    {
+      "id": "FRS-B-2085",
+      "name": "Radical",
+      "official_name": "Radical Motorsport Limited",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Radical Sportscars",
+        "Radical Motorsport"
+      ],
+      "sub_brands": [],
+      "notes": "British maker of track and race cars."
+    },
+    {
+      "id": "FRS-B-2086",
+      "name": "Shelby",
+      "official_name": "Shelby American",
+      "roles": [
+        "vehicle_make",
+        "part_brand"
+      ],
+      "synonyms": [
+        "Shelby American",
+        "AC Shelby"
+      ],
+      "sub_brands": [],
+      "notes": "Maker of the original Cobra. Shelby Mustangs are listed under Ford."
     }
   ]
 }
