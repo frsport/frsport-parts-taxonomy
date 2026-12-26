@@ -10,6 +10,64 @@ class UnifiedGraphTest(unittest.TestCase):
     def setUpClass(cls):
         cls.graph = load_graph()
 
+    def test_japanese_grades_and_model_boundaries(self):
+        for market, query, make, model, first, last in [
+            ('JP', 'Alfa Romeo 145 Quadrifoglio E-930A5', 'Alfa Romeo', '145', 1996, 1998),
+            ('JP', 'Alfa Romeo 145 GF-930A534', 'Alfa Romeo', '145', 1999, 2001),
+            ('JP', 'Alfa Romeo 155 2.5 V6 E-167A1E', 'Alfa Romeo', '155', 1995, 1998),
+            ('JP', '155 2.0 Twin Spark 16V 167A2G', 'Alfa Romeo', '155', 1995, 1998),
+            ('JP', '156 E-932A2 2.0 Twin Spark', 'Alfa Romeo', '156', 1998, 1999),
+            ('JP', '156 GF-932A1 2.5 V6 24V', 'Alfa Romeo', '156', 1999, 2002),
+            ('JP', 'GTV E-916C1 3.0 V6 24V', 'Alfa Romeo', 'GTV', 1997, 1999),
+            ('JP', 'Mazda Lantis Type R E-CBAEP', 'Mazda', 'Lantis', 1993, 1997),
+            ('US', 'Toyota Celica', 'Toyota', 'Celica', 1976, 2005),
+            ('CA', 'Toyota Celica', 'Toyota', 'Celica', 1976, 2005),
+            ('JP', 'Toyota Celica', 'Toyota', 'Celica', 1976, 2006),
+            ('JP', 'ST202 SS-II', 'Toyota', 'Celica', 1993, 1999),
+            ('JP', 'Celica GT-Four', 'Toyota', 'Celica', 1986, 1999),
+            ('US', 'Celica All-Trac', 'Toyota', 'Celica', 1988, 1993),
+            ('CA', 'Celica Turbo 4WD', 'Toyota', 'Celica', 1988, 1993),
+            ('JP', 'Toyota Celica ZZT231 SS-II', 'Toyota', 'Celica', 1999, 2006),
+            ('US', 'Celica GT ZZT230', 'Toyota', 'Celica', 2000, 2005),
+            ('CA', 'Celica GT-S ZZT231', 'Toyota', 'Celica', 2000, 2005),
+            ('US', 'ZZT231', 'Toyota', 'Celica', 2000, 2005),
+            ('CA', 'ZZT231', 'Toyota', 'Celica', 2000, 2005),
+            ('JP', 'Alfa Romeo 156', 'Alfa Romeo', '156', 1998, 2006),
+            ('MX', 'Alfa Romeo 156', 'Alfa Romeo', '156', 1997, 2007),
+            ('JP', 'Alfa Romeo GTV', 'Alfa Romeo', 'GTV', 1996, 2006),
+            ('UK', 'Alfa Romeo GTV', 'Alfa Romeo', 'GTV', 1995, 2005),
+            ('US', 'Hino 155', 'Hino', '155', 2012, 2020),
+        ]:
+            with self.subTest(market=market, query=query):
+                _, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertTrue(hits)
+                self.assertEqual((hits[0]['make']['name'], hits[0]['name']), (make, model))
+                self.assertEqual(hits[0]['years'], list(range(first, last + 1)))
+        for market, query, model in [
+            ('US', '2006 Toyota Celica', 'Celica'),
+            ('CA', '2006 Toyota Celica', 'Celica'),
+            ('JP', '2006 Celica GT-Four', 'Celica'),
+            ('JP', '2006 ST205', 'Celica'),
+            ('JP', '1998 Celica ZZT231 SS-II', 'Celica'),
+            ('US', '1986 All-Trac', 'Celica'),
+            ('US', '1989 ST185', 'Celica'),
+            ('JP', '1992 All-Trac', 'Celica'),
+            ('JP', '2001 ST202', 'Celica'),
+            ('US', '2005 Celica GT-S ZZT230', 'Celica'),
+            ('US', '2005 SS-II', 'Celica'),
+            ('UK', '2006 Alfa Romeo GTV', 'GTV'),
+            ('JP', '1995 GTV', 'GTV'),
+            ('JP', '2001 GTV E-916C1', 'GTV'),
+            ('JP', '1999 E-930A5', '145'),
+            ('JP', '2001 E-932A2', '156'),
+            ('JP', '1996 155 2.5 Twin Spark', '155'),
+            ('JP', '1998 Lantis', 'Lantis'),
+            ('US', '1995 Mazda Lantis', 'Lantis'),
+        ]:
+            with self.subTest(market=market, query=query):
+                _, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertNotIn(model, [v['name'] for v in hits])
+
     def test_first_generation_mini_chassis_and_japanese_supra_years(self):
         for market, query, model in [
             ('UK', '2001 Mini One R50', 'One'),
