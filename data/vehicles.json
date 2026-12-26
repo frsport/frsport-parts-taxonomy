@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 1551,
+  "vehicle_count": 1554,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -70850,6 +70850,152 @@
         "CA"
       ],
       "notes": "Not the Wolverine 350 and 450 ATVs."
+    },
+    {
+      "id": "FRS-V-1552",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "CX-7",
+      "synonyms": [
+        "CX7",
+        "Mazda CX-7"
+      ],
+      "vehicle_type": "light_truck",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "turbocharged",
+        "fwd",
+        "4wd",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "ER3P",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011
+          ],
+          "aliases": [
+            "CBA-ER3P"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Requested from the HKS Super SQV IV manual, 71008-AZ008. Japan launched the ER3P in December 2006. Coverage here stops at the 2011 manual year. The English application table limits the L3-VDT CX-7 to 2007 and 2008. Confirm fitment with the dealer for registrations from March 2011 onward."
+    },
+    {
+      "id": "FRS-V-1553",
+      "make": {
+        "id": "FRS-B-0002",
+        "name": "Mazda"
+      },
+      "name": "MPV",
+      "synonyms": [
+        "Mazda MPV"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "fwd",
+        "4wd",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "LY3P",
+          "years": [
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011
+          ],
+          "aliases": [
+            "DBA-LY3P"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Requested from the HKS Super SQV IV manual, 71008-AZ008. Japanese LY3P through the 2011 manual year. Mazda launched the MPV in February 2006 and began turbo sales in March for front-wheel drive and April for four-wheel drive. Only the Japanese application table lists this model, with the L3-VDT turbo engine. Confirm fitment with the dealer for registrations from March 2011 onward."
+    },
+    {
+      "id": "FRS-V-1554",
+      "make": {
+        "id": "FRS-B-0012",
+        "name": "Toyota"
+      },
+      "name": "Verossa",
+      "synonyms": [
+        "Toyota Verossa",
+        "Verossa VR25",
+        "GX110",
+        "GX115"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "turbocharged",
+        "rwd",
+        "4wd"
+      ],
+      "generations": [
+        {
+          "code": "JZX110",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "aliases": [
+            "GH-JZX110",
+            "TA-JZX110"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese sedan sold from July 2001 to April 2004. Requested from the HKS Super Fire Racing Coil Pro manual, 43005-AT002. The Mark II also uses JZX110. Check the badge and engine. The Verossa VR25 has the required 1JZ-GTE VVT-i, while the V25 uses the excluded 1JZ-FSE."
     }
   ]
 }
