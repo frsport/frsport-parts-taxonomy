@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 1622,
+  "vehicle_count": 1623,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -3257,9 +3257,7 @@
       "name": "Supra",
       "synonyms": [
         "GR Supra",
-        "MK4 Supra",
         "MK5 Supra",
-        "A80",
         "A90",
         "Celica XX"
       ],
@@ -3352,17 +3350,64 @@
             1993,
             1994,
             1995,
-            1996,
+            1996
+          ],
+          "aliases": [
+            "MK4",
+            "JZA80",
+            "2JZ",
+            "MK4 Supra"
+          ],
+          "traits": [
+            "hydraulic_ps"
+          ],
+          "markets": [
+            "US",
+            "CA",
+            "JP",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "A80",
+          "years": [
             1997,
             1998
           ],
           "aliases": [
             "MK4",
             "JZA80",
-            "2JZ"
+            "2JZ",
+            "MK4 Supra"
           ],
           "traits": [
             "hydraulic_ps"
+          ],
+          "markets": [
+            "US",
+            "JP"
+          ]
+        },
+        {
+          "code": "A80",
+          "years": [
+            1999,
+            2000,
+            2001,
+            2002
+          ],
+          "aliases": [
+            "MK4",
+            "JZA80",
+            "2JZ",
+            "MK4 Supra"
+          ],
+          "traits": [
+            "hydraulic_ps"
+          ],
+          "markets": [
+            "JP"
           ]
         },
         {
@@ -3394,7 +3439,8 @@
         "EU",
         "UK",
         "MX"
-      ]
+      ],
+      "notes": "The Japanese A80 (JZA80) ran from May 1993 to 2002. The launch grades were SZ, RZ and GZ. The SZ-R arrived in August 1994 and the RZ-S in May 1995. UK and Canadian A80 sales ended in 1996 and US sales in 1998."
     },
     {
       "id": "FRS-V-0045",
@@ -10537,15 +10583,10 @@
         "name": "Mini"
       },
       "name": "Cooper",
-      "synonyms": [
-        "Mini Cooper S",
-        "R53",
-        "R56",
-        "F56",
-        "JCW"
-      ],
+      "synonyms": [],
       "vehicle_type": "car",
       "years": [
+        2001,
         2002,
         2003,
         2004,
@@ -10588,7 +10629,24 @@
       ],
       "generations": [
         {
-          "code": "R50/R53",
+          "code": "R50",
+          "years": [
+            2001
+          ],
+          "aliases": [
+            "R50 Cooper",
+            "Cooper Hatch R50"
+          ],
+          "traits": [
+            "naturally_aspirated"
+          ],
+          "markets": [
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "R50",
           "years": [
             2002,
             2003,
@@ -10597,8 +10655,69 @@
             2006
           ],
           "aliases": [
-            "R50",
-            "R53"
+            "R50 Cooper",
+            "Cooper Hatch R50"
+          ],
+          "traits": [
+            "naturally_aspirated"
+          ]
+        },
+        {
+          "code": "R53",
+          "years": [
+            2002,
+            2003,
+            2004,
+            2005,
+            2006
+          ],
+          "aliases": [
+            "R53 Cooper S",
+            "Cooper S Hatch R53",
+            "Mini Cooper S",
+            "JCW"
+          ],
+          "traits": [
+            "supercharged"
+          ]
+        },
+        {
+          "code": "R52",
+          "years": [
+            2004
+          ],
+          "aliases": [
+            "R52 Cooper",
+            "R52 Cooper S",
+            "Cooper Convertible R52",
+            "Cooper S Convertible R52",
+            "Mini Cooper S",
+            "JCW"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "supercharged"
+          ],
+          "markets": [
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "R52",
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008
+          ],
+          "aliases": [
+            "R52 Cooper",
+            "R52 Cooper S",
+            "Cooper Convertible R52",
+            "Cooper S Convertible R52",
+            "Mini Cooper S",
+            "JCW"
           ],
           "traits": [
             "naturally_aspirated",
@@ -10617,7 +10736,9 @@
             2013
           ],
           "aliases": [
-            "R56"
+            "R56",
+            "Mini Cooper S",
+            "JCW"
           ],
           "traits": [
             "naturally_aspirated",
@@ -10640,11 +10761,28 @@
             2024
           ],
           "aliases": [
-            "F56"
+            "F56",
+            "Mini Cooper S",
+            "JCW"
           ],
           "traits": [
             "turbocharged",
             "eps"
+          ]
+        },
+        {
+          "code": "F66",
+          "years": [
+            2025,
+            2026
+          ],
+          "aliases": [
+            "F66 Cooper",
+            "Mini Cooper S",
+            "JCW"
+          ],
+          "traits": [
+            "turbocharged"
           ]
         }
       ],
@@ -10653,7 +10791,8 @@
         "CA",
         "EU",
         "UK"
-      ]
+      ],
+      "notes": "The R50 Cooper went on sale in the UK in July 2001. US models start in 2002. The supercharged R53 Cooper S hatch followed in the UK in June 2002. The R52 convertible reached Europe in 2004 and North America for model year 2005. It ran through 2008."
     },
     {
       "id": "FRS-V-0147",
@@ -77553,6 +77692,79 @@
         "UK"
       ],
       "notes": "Original car only. Replicas are under their maker, and Mustang Cobras are under Ford."
+    },
+    {
+      "id": "FRS-V-1623",
+      "make": {
+        "id": "FRS-B-0023",
+        "name": "Mini"
+      },
+      "name": "One",
+      "synonyms": [
+        "MINI One"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "fwd",
+        "manual",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "R50",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006
+          ],
+          "aliases": [
+            "R50 One",
+            "One Hatch R50"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "automatic",
+            "cvt"
+          ]
+        },
+        {
+          "code": "R52",
+          "years": [
+            2004,
+            2005,
+            2006,
+            2007,
+            2008
+          ],
+          "aliases": [
+            "R52 One",
+            "One Convertible R52"
+          ],
+          "traits": [
+            "naturally_aspirated"
+          ]
+        }
+      ],
+      "markets": [
+        "UK"
+      ],
+      "notes": "First-generation UK 1.6-litre petrol One. The R50 hatch was on sale from July 2001 through September 2006. The R52 convertible ran from June 2004 through August 2008. Later hatchbacks use a different chassis."
     }
   ]
 }
