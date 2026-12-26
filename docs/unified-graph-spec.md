@@ -52,6 +52,10 @@ Year (e.g. 2005)  ──▶  Make (FRS-B-####, e.g. Subaru)  ──▶  Model (F
 3. **Year-scoped `generations` (not a 4th dropdown level):**
    - Each model stores `years` (explicit integers, accurately omitting skipped years such as no 1998 US `Miata`) and optional `generations` (`code`, `years`, `aliases`, and generation-specific `traits`).
    - Searches like `"05 sti"`, `"gdb sti"`, `"blobeye"`, `"na miata"`, or `"s14 240sx"` resolve directly to the exact year span without adding a 4th picker level.
+   - A generation can narrow coverage to a nonempty subset of the model's `markets`. Omit this field to inherit the model markets.
+     With a market selected, keep each year covered by at least one visible generation. Years with no generation detail stay available.
+     Put regional nicknames on the generation. Model synonyms apply to all years and markets.
+     For example, the A80 Supra was still on sale in Japan in 2002. A US search for that year excludes the Supra.
 4. **Anti-bloat truck rule:**
    - `F-150` and `Silverado` remain single Model entries per year (aside from distinct performance models like `F-150 Raptor`).
    - Optional `fitment_facets` on the model (`["bed_length", "cab_style"]`) tell storefront filters which clarifiers *can* matter when a selected part requires them.

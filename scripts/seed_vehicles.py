@@ -139,6 +139,8 @@ def main():
                 }
                 if g.get('traits'):
                     gr['traits'] = list(g['traits'])
+                if 'markets' in g:
+                    gr['markets'] = list(g['markets'])
                 gens.append(gr)
             rec['generations'] = gens
         if v.get('fitment_facets'):
