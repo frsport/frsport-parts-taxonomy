@@ -29350,18 +29350,12 @@
     {
       "make": "Toyota",
       "name": "Celica",
-      "synonyms": [
-        "Celica GT-Four",
-        "All-Trac",
-        "ST185",
-        "ST205",
-        "ZZT231"
-      ],
+      "synonyms": [],
       "vehicle_type": "car",
       "year_ranges": [
         [
           1976,
-          2005
+          2006
         ]
       ],
       "traits": [
@@ -29397,7 +29391,208 @@
         "US",
         "CA",
         "JP"
-      ]
+      ],
+      "generations": [
+        {
+          "code": "T160",
+          "year_ranges": [
+            [
+              1986,
+              1989
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "ST165",
+          "year_ranges": [
+            [
+              1986,
+              1989
+            ]
+          ],
+          "aliases": [
+            "Celica GT-Four"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ST165",
+          "year_ranges": [
+            [
+              1988,
+              1989
+            ]
+          ],
+          "aliases": [
+            "All-Trac"
+          ],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "ST165",
+          "year_ranges": [
+            [
+              1988,
+              1989
+            ]
+          ],
+          "aliases": [
+            "Turbo 4WD"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "ST185",
+          "year_ranges": [
+            [
+              1989,
+              1993
+            ]
+          ],
+          "aliases": [
+            "Celica GT-Four"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ST185",
+          "year_ranges": [
+            [
+              1990,
+              1993
+            ]
+          ],
+          "aliases": [
+            "All-Trac"
+          ],
+          "markets": [
+            "US"
+          ]
+        },
+        {
+          "code": "ST185",
+          "year_ranges": [
+            [
+              1990,
+              1993
+            ]
+          ],
+          "aliases": [
+            "Turbo 4WD"
+          ],
+          "markets": [
+            "CA"
+          ]
+        },
+        {
+          "code": "ST202",
+          "year_ranges": [
+            [
+              1993,
+              1999
+            ]
+          ],
+          "aliases": [
+            "SS-II",
+            "SSII"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "ST205",
+          "year_ranges": [
+            [
+              1994,
+              1999
+            ]
+          ],
+          "aliases": [
+            "Celica GT-Four"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "T200",
+          "year_ranges": [
+            [
+              1994,
+              1999
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "ZZT230",
+          "year_ranges": [
+            [
+              2000,
+              2005
+            ]
+          ],
+          "aliases": [
+            "GT"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "ZZT231",
+          "year_ranges": [
+            [
+              2000,
+              2005
+            ]
+          ],
+          "aliases": [
+            "GT-S",
+            "GTS"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "ZZT231",
+          "year_ranges": [
+            [
+              1999,
+              2006
+            ]
+          ],
+          "aliases": [
+            "SS-II",
+            "SSII"
+          ],
+          "markets": [
+            "JP"
+          ]
+        }
+      ],
+      "notes": "The Japanese ZZT231 SS-II ran from September 1999 to April 2006. The ST202 also had an SS-II grade. Check chassis and transmission separately."
     },
     {
       "make": "Toyota",
@@ -60798,8 +60993,88 @@
       "markets": [
         "EU",
         "UK",
-        "MX"
-      ]
+        "MX",
+        "JP"
+      ],
+      "generations": [
+        {
+          "code": "932",
+          "year_ranges": [
+            [
+              1997,
+              2007
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "EU",
+            "UK",
+            "MX"
+          ]
+        },
+        {
+          "code": "932",
+          "year_ranges": [
+            [
+              1998,
+              2006
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "932A2",
+          "year_ranges": [
+            [
+              1998,
+              1999
+            ]
+          ],
+          "aliases": [
+            "E-932A2",
+            "2.0 Twin Spark"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "932A2",
+          "year_ranges": [
+            [
+              1999,
+              2002
+            ]
+          ],
+          "aliases": [
+            "GF-932A2",
+            "2.0 Twin Spark"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "932A1",
+          "year_ranges": [
+            [
+              1999,
+              2002
+            ]
+          ],
+          "aliases": [
+            "GF-932A1",
+            "2.5 V6 24V"
+          ],
+          "markets": [
+            "JP"
+          ]
+        }
+      ],
+      "notes": "Japanese sedan sold from May 1998 to April 2006. Check the gearbox on V6 cars as Q-System is automatic."
     },
     {
       "make": "Alfa Romeo",
@@ -67742,7 +68017,7 @@
       "year_ranges": [
         [
           1995,
-          2005
+          2006
         ]
       ],
       "traits": [
@@ -67752,9 +68027,103 @@
       ],
       "markets": [
         "EU",
-        "UK"
+        "UK",
+        "JP"
       ],
-      "notes": "Front-wheel-drive coupe (916). Older Alfetta GTV cars are not covered."
+      "notes": "Front-wheel-drive coupe (916). Older Alfetta GTV cars are not covered. In Japan the 3.0 V6 24V changed from five to six speeds in October 1998.",
+      "generations": [
+        {
+          "code": "916",
+          "year_ranges": [
+            [
+              1995,
+              2005
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "916",
+          "year_ranges": [
+            [
+              1996,
+              2006
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "916C1",
+          "year_ranges": [
+            [
+              1997,
+              1999
+            ]
+          ],
+          "aliases": [
+            "E-916C1",
+            "3.0 V6 24V"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "916C1",
+          "year_ranges": [
+            [
+              1999,
+              2001
+            ]
+          ],
+          "aliases": [
+            "GF-916C1",
+            "3.0 V6 24V"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "916C1B",
+          "year_ranges": [
+            [
+              2001,
+              2003
+            ]
+          ],
+          "aliases": [
+            "GF-916C1B",
+            "3.0 V6 24V"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "916C1B",
+          "year_ranges": [
+            [
+              2003,
+              2003
+            ]
+          ],
+          "aliases": [
+            "GH-916C1B",
+            "3.0 V6 24V"
+          ],
+          "markets": [
+            "JP"
+          ]
+        }
+      ]
     },
     {
       "make": "Alfa Romeo",
@@ -79864,6 +80233,162 @@
         "UK"
       ],
       "notes": "First-generation UK 1.6-litre petrol One. The R50 hatch was on sale from July 2001 through September 2006. The R52 convertible ran from June 2004 through August 2008. Later hatchbacks use a different chassis."
+    },
+    {
+      "make": "Alfa Romeo",
+      "name": "145",
+      "synonyms": [
+        "Alfa 145"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1996,
+          2001
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "manual",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "930A5",
+          "year_ranges": [
+            [
+              1996,
+              1998
+            ]
+          ],
+          "aliases": [
+            "E-930A5",
+            "Quadrifoglio"
+          ]
+        },
+        {
+          "code": "930A534",
+          "year_ranges": [
+            [
+              1999,
+              1999
+            ]
+          ],
+          "aliases": [
+            "E-930A534",
+            "Quadrifoglio"
+          ]
+        },
+        {
+          "code": "930A534",
+          "year_ranges": [
+            [
+              1999,
+              2001
+            ]
+          ],
+          "aliases": [
+            "GF-930A534",
+            "Quadrifoglio"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese Quadrifoglio. Verify the chassis plate on 1999 cars because catalog changeover dates differ."
+    },
+    {
+      "make": "Alfa Romeo",
+      "name": "155",
+      "synonyms": [
+        "Alfa 155"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1992,
+          1998
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "manual",
+        "fwd"
+      ],
+      "generations": [
+        {
+          "code": "167A1E",
+          "year_ranges": [
+            [
+              1995,
+              1998
+            ]
+          ],
+          "aliases": [
+            "E-167A1E",
+            "2.5 V6"
+          ]
+        },
+        {
+          "code": "167A2G",
+          "year_ranges": [
+            [
+              1995,
+              1998
+            ]
+          ],
+          "aliases": [
+            "E-167A2G",
+            "2.0 Twin Spark 16V"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese sedan. The V6 and 16-valve Twin Spark grades listed here arrived in 1995."
+    },
+    {
+      "make": "Mazda",
+      "name": "Lantis",
+      "synonyms": [],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1993,
+          1997
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "manual",
+        "fwd",
+        "automatic"
+      ],
+      "generations": [
+        {
+          "code": "CBAEP",
+          "year_ranges": [
+            [
+              1993,
+              1997
+            ]
+          ],
+          "aliases": [
+            "E-CBAEP",
+            "Type R",
+            "2.0 V6"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese sedan and coupe. Check the grade and gearbox separately because other grades also use CBAEP."
     }
   ]
 }
