@@ -77124,6 +77124,70 @@
         "CA"
       ],
       "notes": "Not the Wolverine 350 and 450 ATVs."
+    },
+    {
+      "make": "Alfa Romeo",
+      "name": "Giulia 105 Series",
+      "synonyms": [
+        "105 Series",
+        "Giulia 105",
+        "Alfa 105"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1962,
+          1978
+        ]
+      ],
+      "traits": [
+        "piston",
+        "rwd",
+        "manual"
+      ],
+      "markets": [
+        "EU"
+      ],
+      "notes": "European Giulia family. The Spider and the modern Tipo 952 Giulia have separate entries. Requested from the OS Giken 105 Series close-ratio gear set manual. Check the actual 1750 cc type transmission and case before selecting parts."
+    },
+    {
+      "make": "Datsun",
+      "name": "Fairlady SR311",
+      "synonyms": [
+        "Fairlady 2000",
+        "Nissan Fairlady 2000"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1967,
+          1969
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "manual",
+        "rear_drum"
+      ],
+      "generations": [
+        {
+          "code": "SR311",
+          "year_ranges": [
+            [
+              1967,
+              1969
+            ]
+          ],
+          "aliases": [
+            "Nissan Fairlady SR311"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese U20 roadster through the 1969 introduction of the Fairlady Z. Requested from the OS Giken Nissan release sleeve chart, Fairlady SR311 row. Check the SP311, export SRL311 and S30 Fairlady Z separately."
     }
   ]
 }

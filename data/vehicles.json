@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 1551,
+  "vehicle_count": 1553,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -70850,6 +70850,89 @@
         "CA"
       ],
       "notes": "Not the Wolverine 350 and 450 ATVs."
+    },
+    {
+      "id": "FRS-V-1552",
+      "make": {
+        "id": "FRS-B-0071",
+        "name": "Alfa Romeo"
+      },
+      "name": "Giulia 105 Series",
+      "synonyms": [
+        "105 Series",
+        "Giulia 105",
+        "Alfa 105"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978
+      ],
+      "traits": [
+        "piston",
+        "rwd",
+        "manual"
+      ],
+      "markets": [
+        "EU"
+      ],
+      "notes": "European Giulia family. The Spider and the modern Tipo 952 Giulia have separate entries. Requested from the OS Giken 105 Series close-ratio gear set manual. Check the actual 1750 cc type transmission and case before selecting parts."
+    },
+    {
+      "id": "FRS-V-1553",
+      "make": {
+        "id": "FRS-B-0018",
+        "name": "Datsun"
+      },
+      "name": "Fairlady SR311",
+      "synonyms": [
+        "Fairlady 2000",
+        "Nissan Fairlady 2000"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1967,
+        1968,
+        1969
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "manual",
+        "rear_drum"
+      ],
+      "generations": [
+        {
+          "code": "SR311",
+          "years": [
+            1967,
+            1968,
+            1969
+          ],
+          "aliases": [
+            "Nissan Fairlady SR311"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese U20 roadster through the 1969 introduction of the Fairlady Z. Requested from the OS Giken Nissan release sleeve chart, Fairlady SR311 row. Check the SP311, export SRL311 and S30 Fairlady Z separately."
     }
   ]
 }
