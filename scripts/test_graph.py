@@ -10,6 +10,61 @@ class UnifiedGraphTest(unittest.TestCase):
     def setUpClass(cls):
         cls.graph = load_graph()
 
+    def test_first_generation_mini_chassis_and_japanese_supra_years(self):
+        for market, query, model in [
+            ('UK', '2001 Mini One R50', 'One'),
+            ('UK', '2001 Mini Cooper R50', 'Cooper'),
+            ('UK', '2002 R53', 'Cooper'),
+            ('US', '2002 Mini Cooper S', 'Cooper'),
+            ('US', '2005 Mini R52', 'Cooper'),
+            ('UK', '2004 R52 Cooper S', 'Cooper'),
+            ('US', '2012 R56 Cooper S', 'Cooper'),
+            ('US', '2015 F56 Cooper S', 'Cooper'),
+            ('US', '2025 Mini Cooper S', 'Cooper'),
+            ('UK', '1996 JZA80', 'Supra'),
+            ('US', '1998 JZA80', 'Supra'),
+            ('UK', '2008 R52 One', 'One'),
+            ('UK', '2008 R52 Cooper S', 'Cooper'),
+            ('JP', '1993 JZA80', 'Supra'),
+            ('JP', '2002 MK4 Supra', 'Supra'),
+        ]:
+            with self.subTest(market=market, query=query):
+                _, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertTrue(hits)
+                self.assertEqual(hits[0]['name'], model)
+        for market, query, model in [
+            ('UK', '2001 R53', 'Cooper'),
+            ('UK', '2001 Mini Cooper S', 'Cooper'),
+            ('UK', '2001 Mini R56', 'Cooper'),
+            ('UK', '2001 Mini F56', 'Cooper'),
+            ('UK', '2003 R50 Cooper S', 'Cooper'),
+            ('US', '2001 Mini Cooper', 'Cooper'),
+            ('CA', '2001 R50 Cooper', 'Cooper'),
+            ('US', '2004 R52 Cooper', 'Cooper'),
+            ('UK', '1997 JZA80', 'Supra'),
+            ('CA', '1997 Toyota Supra', 'Supra'),
+            ('US', '1999 JZA80', 'Supra'),
+            ('US', '2002 Toyota Supra', 'Supra'),
+            ('UK', '2002 JZA80', 'Supra'),
+            ('UK', '2003 R52', 'Cooper'),
+            ('UK', '2007 Mini One R50', 'One'),
+            ('UK', '2009 R52', 'Cooper'),
+            ('US', '2005 Mini One', 'One'),
+            ('JP', '1992 A80', 'Supra'),
+            ('JP', '2020 MK4 Supra', 'Supra'),
+        ]:
+            with self.subTest(market=market, query=query):
+                _, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertNotIn(model, {v['name'] for v in hits})
+
+    def test_first_mini_one_transmissions(self):
+        hatch = resolve_ymm(self.graph, '2005 Mini One R50', market='UK')[1][0]
+        cabrio = resolve_ymm(self.graph, '2005 Mini One R52', market='UK')[1][0]
+        self.assertEqual([g['code'] for g in hatch['generations']], ['R50'])
+        self.assertEqual([g['code'] for g in cabrio['generations']], ['R52'])
+        self.assertTrue({'cvt', 'automatic'} <= set(hatch['generations'][0]['traits']))
+        self.assertNotIn('cvt', cabrio['generations'][0]['traits'])
+
     def test_colloquial_ymm_resolution(self):
         year, hits = resolve_ymm(self.graph, '05 sti')
         self.assertEqual(year, 2005)
