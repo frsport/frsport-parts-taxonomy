@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 1626,
+  "vehicle_count": 1627,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -78336,6 +78336,83 @@
         "JP"
       ],
       "notes": "Japanese sedan and coupe. Check the grade and gearbox separately because other grades also use CBAEP."
+    },
+    {
+      "id": "FRS-V-1627",
+      "make": {
+        "id": "FRS-B-0007",
+        "name": "Honda"
+      },
+      "name": "Today",
+      "synonyms": [
+        "トゥデイ"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "manual",
+        "automatic",
+        "kei",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "JA4",
+          "years": [
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
+          ],
+          "aliases": [
+            "E-JA4"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "JA5",
+          "years": [
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
+          ],
+          "aliases": [
+            "E-JA5"
+          ],
+          "traits": [
+            "4wd"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese kei car. The early commercial models and later passenger cars share the Today name. For the 1993–1998 cars, check the body style and drive type. JA4 is front-wheel drive and JA5 is four-wheel drive."
     }
   ]
 }

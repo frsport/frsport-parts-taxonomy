@@ -80389,6 +80389,65 @@
         "JP"
       ],
       "notes": "Japanese sedan and coupe. Check the grade and gearbox separately because other grades also use CBAEP."
+    },
+    {
+      "make": "Honda",
+      "name": "Today",
+      "synonyms": [
+        "トゥデイ"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1985,
+          1998
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "manual",
+        "automatic",
+        "kei",
+        "rhd"
+      ],
+      "generations": [
+        {
+          "code": "JA4",
+          "year_ranges": [
+            [
+              1993,
+              1998
+            ]
+          ],
+          "aliases": [
+            "E-JA4"
+          ],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "JA5",
+          "year_ranges": [
+            [
+              1993,
+              1998
+            ]
+          ],
+          "aliases": [
+            "E-JA5"
+          ],
+          "traits": [
+            "4wd"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese kei car. The early commercial models and later passenger cars share the Today name. For the 1993–1998 cars, check the body style and drive type. JA4 is front-wheel drive and JA5 is four-wheel drive."
     }
   ]
 }

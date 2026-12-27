@@ -12,3 +12,10 @@ Catalogs checked December 26, 2026. GAZOO gives model periods and dates for indi
 ## Distinguishing Celica generations
 
 Earlier [Japanese Celicas](https://gazoo.com/catalog/maker/TOYOTA/CELICA/199310/) also use the SS-II name. Separate ST202 from ZZT231, especially in 1999. The [1989 Japanese lineup](https://gazoo.com/catalog/maker/TOYOTA/CELICA/198909/), [GT-Four history](https://en.wikipedia.org/wiki/Toyota_Celica_GT-Four), [All-Trac model list](https://en.wikipedia.org/wiki/All-Trac) and [Celica by generation](https://en.wikipedia.org/wiki/Toyota_Celica) distinguish Japanese GT-Four from US All-Trac and Canadian Turbo 4WD. These names identify earlier cars. The seventh generation ran through model year 2005 in North America. US Toyota brochures for [2000](https://www.auto-brochures.com/makes/Toyota/Celica/Toyota_US%20Celica_2000.pdf) and [2005](https://www.auto-brochures.com/makes/Toyota/Celica/Toyota_US%20Celica_2005.pdf) distinguish the GT-S engine from the GT. [Natural Resources Canada](https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64) also lists the Canadian model years.
+
+## Honda Today
+
+[Honda’s model archive](https://www.honda.co.jp/auto-archive/today/) covers the Today from September 1985 through 1998, including the commercial version through 1995. From 1993, Honda lists front-wheel-drive JA4 and four-wheel-drive JA5 versions. Check the chassis code and body separately. A match on the model name alone does not establish parts compatibility.
+
+- Honda lists the [two-door Today](https://www.honda.co.jp/auto-archive/today/2door1996/syogen.html) and [four-door Today Associe](https://www.honda.co.jp/auto-archive/today/4door1996/syogen.html) from 1993 into early 1996.
+- Honda introduced the [three-door hatchback](https://www.honda.co.jp/auto-archive/today/3door1998/syogen.html) in February 1996 and the [five-door hatchback](https://www.honda.co.jp/auto-archive/today/5door1998/syogen.html) in March 1996. Both continued through 1998.
