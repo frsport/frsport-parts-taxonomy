@@ -27052,10 +27052,6 @@
       "year_ranges": [
         [
           1990,
-          1997
-        ],
-        [
-          1999,
           2026
         ]
       ],
@@ -27086,6 +27082,26 @@
           ],
           "traits": [
             "hydraulic_ps"
+          ]
+        },
+        {
+          "code": "NB",
+          "year_ranges": [
+            [
+              1998,
+              1998
+            ]
+          ],
+          "aliases": [
+            "NB1",
+            "NB6C",
+            "NB8C"
+          ],
+          "traits": [
+            "rhd"
+          ],
+          "markets": [
+            "JP"
           ]
         },
         {
@@ -27164,7 +27180,7 @@
         }
       ],
       "wikipedia": "Mazda MX-5",
-      "notes": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata.",
+      "notes": "Mazda launched the second-generation Roadster in Japan in January 1998. Check the chassis code for the 1.6 L NB6C and 1.8 L NB8C. The US skipped the 1998 model year. NHTSA uses MX-5. See Mazdaspeed Miata for the factory turbo model sold in 2004 and 2005.",
       "markets": [
         "US",
         "CA",
@@ -27203,7 +27219,12 @@
             2026
           ]
         }
-      ]
+      ],
+      "maker_page": {
+        "title": "Mazda Japan announcement of the second-generation Roadster",
+        "url": "https://newsroom.mazda.com/ja/publicity/release/1998/9801/980108.html",
+        "retrieved": "2026-12-27"
+      }
     },
     {
       "make": "Mazda",
@@ -30543,19 +30564,20 @@
       "name": "Civic Type R",
       "synonyms": [
         "Type R",
-        "CTR",
-        "FK8",
-        "FL5",
-        "EK9"
+        "CTR"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
           1997,
-          2000
+          2005
         ],
         [
-          2017,
+          2007,
+          2011
+        ],
+        [
+          2015,
           2026
         ]
       ],
@@ -30573,7 +30595,7 @@
           "year_ranges": [
             [
               1997,
-              2000
+              2001
             ]
           ],
           "aliases": [
@@ -30582,6 +30604,102 @@
           "traits": [
             "naturally_aspirated",
             "hydraulic_ps"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "EP3",
+          "year_ranges": [
+            [
+              2001,
+              2005
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated",
+            "eps"
+          ],
+          "markets": [
+            "JP",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "FD2",
+          "year_ranges": [
+            [
+              2007,
+              2010
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated",
+            "rhd"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "FN2",
+          "year_ranges": [
+            [
+              2007,
+              2011
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated",
+            "eps"
+          ],
+          "markets": [
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "FN2",
+          "year_ranges": [
+            [
+              2009,
+              2010
+            ]
+          ],
+          "aliases": [
+            "Type R Euro"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "eps",
+            "rhd"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "FK2",
+          "year_ranges": [
+            [
+              2015,
+              2016
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged",
+            "eps"
+          ],
+          "markets": [
+            "JP",
+            "EU",
+            "UK"
           ]
         },
         {
@@ -30645,7 +30763,7 @@
         }
       ],
       "wikipedia": "Honda Civic Type R",
-      "notes": "Promoted Brembo/widebody/K20C1 track trim; includes JDM EK9 lineage via Wikipedia.",
+      "notes": "Check the chassis and market before selecting parts. Japan had both the EK9 and EP3 in 2001. The FD2 is a four-door sedan. The FN2 is a three-door hatchback, sold in Japan as the Type R Euro for the 2009 and 2010 model years. The five-door FK2 introduced turbocharging.",
       "markets": [
         "US",
         "CA",
@@ -30674,7 +30792,12 @@
             2026
           ]
         }
-      ]
+      ],
+      "maker_page": {
+        "title": "Honda Japan archive of Civic Type R models",
+        "url": "https://www.honda.co.jp/auto-archive/civic/type-r/",
+        "retrieved": "2026-12-26"
+      }
     },
     {
       "make": "Honda",

@@ -68,6 +68,54 @@ class UnifiedGraphTest(unittest.TestCase):
                 _, hits = resolve_ymm(self.graph, query, market=market)
                 self.assertNotIn(model, [v['name'] for v in hits])
 
+    def test_japanese_roadster_launch(self):
+        for query in ('1998 Miata', '1998 Mazda Roadster NB6C', '1998 MX-5 NB8C'):
+            with self.subTest(query=query):
+                year, hits = resolve_ymm(self.graph, query)
+                self.assertEqual(year, 1998)
+                self.assertEqual(hits[0]['id'], 'FRS-V-0004')
+                self.assertEqual(hits[0]['markets'], ['JP'])
+                self.assertEqual([g['code'] for g in hits[0]['generations']], ['NB'])
+                for market in ('US', 'CA', 'MX', 'EU', 'UK'):
+                    _, hits = resolve_ymm(self.graph, query, market=market)
+                    self.assertNotIn('FRS-V-0004', [v['id'] for v in hits])
+        for year, code in [(1997, 'NA'), (1999, 'NB')]:
+            _, hits = resolve_ymm(self.graph, f'{year} Miata', market='US')
+            self.assertEqual([g['code'] for g in hits[0]['generations']], [code])
+
+    def test_type_r_chassis_by_market(self):
+        def matches(market, query):
+            _, hits = resolve_ymm(self.graph, query, market=market)
+            return [g['code'] for v in hits if v['id'] == 'FRS-V-0060' for g in v['generations']]
+
+        for market, query, codes in [
+            ('JP', '2001 Civic Type R', ['EK9', 'EP3']),
+            ('UK', '2001 Civic Type R', ['EP3']),
+            ('JP', '2005 Honda Civic Type R EP3', ['EP3']),
+            ('EU', '2007 Honda Civic Type R', ['FN2']),
+            ('JP', '2007 Civic Type R', ['FD2']),
+            ('JP', '2009 Civic Type R', ['FD2', 'FN2']),
+            ('JP', '2010 Civic Type R Euro', ['FN2']),
+            ('UK', '2011 FN2', ['FN2']),
+            ('JP', '2015 FK2', ['FK2']),
+            ('EU', '2016 Civic Type R', ['FK2']),
+            ('US', '2017 FK8', ['FK8']),
+            ('US', '2023 FL5', ['FL5']),
+        ]:
+            with self.subTest(market=market, query=query):
+                self.assertEqual(matches(market, query), codes)
+        for market, query in [
+            ('US', '1999 EK9'), ('US', '2003 EP3'), ('CA', '2009 Civic Type R'),
+            ('UK', '2003 EK9'), ('JP', '2006 Civic Type R'), ('JP', '2007 FN2'),
+            ('UK', '2009 FD2'), ('UK', '2010 Civic Type R Euro'), ('JP', '2011 FD2'),
+            ('JP', '2011 FN2'), ('UK', '2012 FN2'), ('UK', '2015 FK8'),
+            ('US', '2016 FK2'), ('CA', '2016 Civic Type R'), ('JP', '2017 FL5'),
+        ]:
+            with self.subTest(market=market, query=query):
+                self.assertFalse(matches(market, query))
+        _, hits = resolve_ymm(self.graph, '2003 Civic Si EP3', market='US')
+        self.assertEqual(hits[0]['name'], 'Civic Si')
+
     def test_first_generation_mini_chassis_and_japanese_supra_years(self):
         for market, query, model in [
             ('UK', '2001 Mini One R50', 'One'),
@@ -138,7 +186,7 @@ class UnifiedGraphTest(unittest.TestCase):
         self.assertEqual(hits[0]['id'], 'FRS-V-0004')
         self.assertEqual(hits[0]['name'], 'Miata')
 
-        year, hits = resolve_ymm(self.graph, '1998 miata')
+        year, hits = resolve_ymm(self.graph, '1998 miata', market='US')
         self.assertEqual(year, 1998)
         self.assertEqual(hits, [])  # No 1998 US Miata
 
