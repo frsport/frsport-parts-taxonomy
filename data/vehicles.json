@@ -408,6 +408,7 @@
         1995,
         1996,
         1997,
+        1998,
         1999,
         2000,
         2001,
@@ -468,6 +469,23 @@
           ],
           "traits": [
             "hydraulic_ps"
+          ]
+        },
+        {
+          "code": "NB",
+          "years": [
+            1998
+          ],
+          "aliases": [
+            "NB1",
+            "NB6C",
+            "NB8C"
+          ],
+          "traits": [
+            "rhd"
+          ],
+          "markets": [
+            "JP"
           ]
         },
         {
@@ -549,7 +567,7 @@
         "UK",
         "MX"
       ],
-      "notes": "Colloquial counter name; NHTSA uses MX-5. No 1998 US model year. Factory turbo 2004-2005 model is promoted as Mazdaspeed Miata."
+      "notes": "Mazda launched the second-generation Roadster in Japan in January 1998. Check the chassis code for the 1.6 L NB6C and 1.8 L NB8C. The US skipped the 1998 model year. NHTSA uses MX-5. See Mazdaspeed Miata for the factory turbo model sold in 2004 and 2005."
     },
     {
       "id": "FRS-V-0005",
@@ -4855,10 +4873,7 @@
       "name": "Civic Type R",
       "synonyms": [
         "Type R",
-        "CTR",
-        "FK8",
-        "FL5",
-        "EK9"
+        "CTR"
       ],
       "vehicle_type": "car",
       "years": [
@@ -4866,6 +4881,18 @@
         1998,
         1999,
         2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2015,
+        2016,
         2017,
         2018,
         2019,
@@ -4892,7 +4919,8 @@
             1997,
             1998,
             1999,
-            2000
+            2000,
+            2001
           ],
           "aliases": [
             "EK9"
@@ -4900,6 +4928,100 @@
           "traits": [
             "naturally_aspirated",
             "hydraulic_ps"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "EP3",
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated",
+            "eps"
+          ],
+          "markets": [
+            "JP",
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "FD2",
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated",
+            "rhd"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "FN2",
+          "years": [
+            2007,
+            2008,
+            2009,
+            2010,
+            2011
+          ],
+          "aliases": [],
+          "traits": [
+            "naturally_aspirated",
+            "eps"
+          ],
+          "markets": [
+            "EU",
+            "UK"
+          ]
+        },
+        {
+          "code": "FN2",
+          "years": [
+            2009,
+            2010
+          ],
+          "aliases": [
+            "Type R Euro"
+          ],
+          "traits": [
+            "naturally_aspirated",
+            "eps",
+            "rhd"
+          ],
+          "markets": [
+            "JP"
+          ]
+        },
+        {
+          "code": "FK2",
+          "years": [
+            2015,
+            2016
+          ],
+          "aliases": [],
+          "traits": [
+            "turbocharged",
+            "eps"
+          ],
+          "markets": [
+            "JP",
+            "EU",
+            "UK"
           ]
         },
         {
@@ -4945,7 +5067,7 @@
         "EU",
         "UK"
       ],
-      "notes": "Promoted Brembo/widebody/K20C1 track trim; includes JDM EK9 lineage via Wikipedia."
+      "notes": "Check the chassis and market before selecting parts. Japan had both the EK9 and EP3 in 2001. The FD2 is a four-door sedan. The FN2 is a three-door hatchback, sold in Japan as the Type R Euro for the 2009 and 2010 model years. The five-door FK2 introduced turbocharging."
     },
     {
       "id": "FRS-V-0061",
