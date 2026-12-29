@@ -28602,8 +28602,7 @@
       "make": "Datsun",
       "name": "280ZX",
       "synonyms": [
-        "S130",
-        "Fairlady 280Z"
+        "S130"
       ],
       "vehicle_type": "car",
       "year_ranges": [
@@ -28638,7 +28637,8 @@
             "Turbo"
           ]
         }
-      ]
+      ],
+      "notes": "North American S130. Japan used the Fairlady 280Z name on the S130. In North America the 280Z badge belongs to the earlier S30."
     },
     {
       "make": "Datsun",
@@ -80571,6 +80571,172 @@
         "JP"
       ],
       "notes": "Japanese kei car. The early commercial models and later passenger cars share the Today name. For the 1993–1998 cars, check the body style and drive type. JA4 is front-wheel drive and JA5 is four-wheel drive."
+    },
+    {
+      "make": "Datsun",
+      "name": "240Z",
+      "synonyms": [
+        "240 Z"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1970,
+          1974
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "S30",
+          "year_ranges": [
+            [
+              1970,
+              1970
+            ]
+          ],
+          "aliases": []
+        },
+        {
+          "code": "S30",
+          "year_ranges": [
+            [
+              1971,
+              1973
+            ]
+          ],
+          "aliases": [],
+          "traits": [
+            "automatic"
+          ]
+        },
+        {
+          "code": "S30",
+          "year_ranges": [
+            [
+              1974,
+              1974
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "AU"
+          ],
+          "traits": [
+            "automatic"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Fairlady Z (S30)",
+      "markets": [
+        "US",
+        "AU"
+      ],
+      "notes": "The 2.4-litre S30 ran through the 1973 US model year. Australian listings also cover the 240Z in 1974, when the 260Z arrived."
+    },
+    {
+      "make": "Datsun",
+      "name": "260Z",
+      "synonyms": [
+        "260 Z"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1974,
+          1978
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "S30",
+          "year_ranges": [
+            [
+              1974,
+              1974
+            ]
+          ],
+          "aliases": []
+        },
+        {
+          "code": "S30",
+          "year_ranges": [
+            [
+              1975,
+              1978
+            ]
+          ],
+          "aliases": [],
+          "markets": [
+            "AU"
+          ]
+        }
+      ],
+      "wikipedia": "Nissan Fairlady Z (S30)",
+      "markets": [
+        "US",
+        "AU"
+      ],
+      "notes": "The 2.6-litre S30 was sold for one US model year, 1974. Australia kept the 260Z through 1978."
+    },
+    {
+      "make": "Datsun",
+      "name": "280Z",
+      "synonyms": [
+        "280 Z"
+      ],
+      "vehicle_type": "car",
+      "year_ranges": [
+        [
+          1975,
+          1978
+        ]
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "naturally_aspirated",
+        "rwd",
+        "manual",
+        "automatic",
+        "rear_drum",
+        "coil_spring"
+      ],
+      "generations": [
+        {
+          "code": "S30",
+          "year_ranges": [
+            [
+              1975,
+              1978
+            ]
+          ],
+          "aliases": []
+        }
+      ],
+      "wikipedia": "Nissan Fairlady Z (S30)",
+      "markets": [
+        "US"
+      ],
+      "notes": "US S30 with a fuel-injected 2.8-litre engine. The S130 replaced it as the 280ZX for 1979."
     }
   ]
 }
