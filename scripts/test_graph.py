@@ -10,6 +10,39 @@ class UnifiedGraphTest(unittest.TestCase):
     def setUpClass(cls):
         cls.graph = load_graph()
 
+    def test_datsun_s30_years_and_badges(self):
+        for market, model, first, last in [
+            ('US', '240Z', 1970, 1973),
+            ('AU', '240Z', 1970, 1974),
+            ('US', '260Z', 1974, 1974),
+            ('AU', '260Z', 1974, 1978),
+            ('US', '280Z', 1975, 1978),
+        ]:
+            with self.subTest(market=market, model=model):
+                _, hits = resolve_ymm(self.graph, f'Datsun {model}', market=market)
+                self.assertEqual([h['name'] for h in hits], [model])
+                self.assertEqual(hits[0]['years'], list(range(first, last + 1)))
+                for year in (first - 1, first, last, last + 1):
+                    _, hits = resolve_ymm(self.graph, f'{year} {model}', market=market)
+                    expected = [model] if first <= year <= last else []
+                    self.assertEqual([h['name'] for h in hits], expected)
+        for market, query, expected in [
+            ('US', '74 S30', {'260Z'}),
+            ('AU', '1974 S30', {'240Z', '260Z'}),
+            ('AU', '75 Datsun S30', {'260Z'}),
+            ('US', '1975 S30', {'280Z'}),
+            ('AU', '1975 Datsun 280Z', set()),
+            ('US', '1978 280 Z', {'280Z'}),
+            ('US', '1978 280ZX', set()),
+            ('US', '1979 Datsun 280Z', set()),
+            ('US', '1979 S130', {'280ZX'}),
+            ('US', '1981 Datsun 280ZX', {'280ZX'}),
+            ('CA', '1982 S130', {'280ZX'}),
+        ]:
+            with self.subTest(market=market, query=query):
+                _, hits = resolve_ymm(self.graph, query, market=market)
+                self.assertEqual({h['name'] for h in hits}, expected)
+
     def test_japanese_grades_and_model_boundaries(self):
         for market, query, make, model, first, last in [
             ('JP', 'Alfa Romeo 145 Quadrifoglio E-930A5', 'Alfa Romeo', '145', 1996, 1998),
