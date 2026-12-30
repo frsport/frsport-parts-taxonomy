@@ -10,6 +10,44 @@ class UnifiedGraphTest(unittest.TestCase):
     def setUpClass(cls):
         cls.graph = load_graph()
 
+    def test_japan_kei_model_names_and_codes(self):
+        for model, vid, start, end, generations in [
+            ('Daihatsu Mira Gino', 'FRS-V-1631', 1999, 2009, [
+                ('L700S', 1999, 2004), ('L710S', 1999, 2004),
+                ('L650S', 2004, 2009), ('L660S', 2004, 2009)]),
+            ('Suzuki Wagon R Stingray', 'FRS-V-1632', 2007, 2025, [
+                ('MH22S', 2007, 2008), ('MH23S', 2008, 2012),
+                ('MH34S', 2012, 2015), ('MH44S', 2014, 2017),
+                ('MH35S', 2017, 2019), ('MH55S', 2017, 2025),
+                ('MH95S', 2020, 2022)]),
+        ]:
+            with self.subTest(model=model):
+                _, hits = resolve_ymm(self.graph, model, market='JP')
+                self.assertEqual([h['id'] for h in hits], [vid])
+                self.assertEqual(hits[0]['years'], list(range(start, end + 1)))
+                for market in ['US', 'CA']:
+                    self.assertFalse(resolve_ymm(self.graph, model, market=market)[1])
+                for year in [start - 1, end + 1]:
+                    self.assertFalse(resolve_ymm(self.graph, f'{year} {model}')[1])
+            for code, first, last in generations:
+                with self.subTest(model=model, code=code):
+                    _, match = resolve_ymm(self.graph, f'{model} {code}', market='JP')
+                    self.assertEqual([h['id'] for h in match], [vid])
+                    self.assertEqual(match[0]['years'], list(range(first, last + 1)))
+                    self.assertEqual([g['code'] for g in match[0]['generations']], [code])
+                    for year in [first - 1, last + 1]:
+                        self.assertFalse(resolve_ymm(self.graph, f'{year} {model} {code}')[1])
+        _, hits = resolve_ymm(self.graph, '2004 Daihatsu Mira Gino', market='JP')
+        self.assertEqual({g['code'] for g in hits[0]['generations']},
+                         {'L700S', 'L710S', 'L650S', 'L660S'})
+        for code, drive in [('L700S', 'fwd'), ('L710S', '4wd'),
+                            ('L650S', 'fwd'), ('L660S', '4wd')]:
+            _, hits = resolve_ymm(self.graph, f'2004 Mira Gino {code}', market='JP')
+            self.assertEqual(hits[0]['generations'][0]['traits'], [drive])
+        for model, vid in [('Suzuki Wagon R', 'FRS-V-0316'), ('Daihatsu Mira', 'FRS-V-0329')]:
+            self.assertEqual(resolve_ymm(self.graph, model, market='JP')[1][0]['id'], vid)
+        self.assertFalse(resolve_ymm(self.graph, 'Daihatsu Mira Gino 1000')[1])
+
     def test_genesis_coupe_by_market(self):
         for market, first, last_original, first_facelift in [
             ('KR', 2008, 2011, 2011),

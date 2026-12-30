@@ -19,3 +19,24 @@ Earlier [Japanese Celicas](https://gazoo.com/catalog/maker/TOYOTA/CELICA/199310/
 
 - Honda lists the [two-door Today](https://www.honda.co.jp/auto-archive/today/2door1996/syogen.html) and [four-door Today Associe](https://www.honda.co.jp/auto-archive/today/4door1996/syogen.html) from 1993 into early 1996.
 - Honda introduced the [three-door hatchback](https://www.honda.co.jp/auto-archive/today/3door1998/syogen.html) in February 1996 and the [five-door hatchback](https://www.honda.co.jp/auto-archive/today/5door1998/syogen.html) in March 1996. Both continued through 1998.
+
+## Daihatsu Mira Gino and Suzuki Wagon R Stingray
+
+Checked December 30, 2026. Years below follow the Japanese catalogs. The release month matters when a buyer has a car from a changeover year.
+
+### Daihatsu Mira Gino
+
+The [first generation](https://gazoo.com/catalog/maker/DAIHATSU/MIRA_GINO/199903/) ran from March 1999 to November 2004. The [second generation](https://gazoo.com/catalog/maker/DAIHATSU/MIRA_GINO/200411/) ran from November 2004 to April 2009. The [Japanese grade list](https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-MIRA_GINO/) distinguishes four chassis codes.
+
+| Period | Front-wheel drive | Four-wheel drive |
+| --- | --- | --- |
+| March 1999 to November 2004 | L700S | L710S |
+| November 2004 to April 2009 | L650S | L660S |
+
+Check both the chassis and the transmission. Daihatsu offered a [five-speed manual Gino Turbo](https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-MIRA_GINO/199903/5001310/) and later a [four-speed automatic L](https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-MIRA_GINO/200411/10024868/). This record covers the kei model only. The Mira Gino 1000 has a separate name.
+
+### Suzuki Wagon R Stingray
+
+[Suzuki introduced the Stingray in February 2007](https://www.suzuki.co.jp/release/a/a070205.htm). The early MH22S appears in the [Wagon R grade list](https://gazoo.com/catalog/maker/SUZUKI/WAGON_R/200309/). GAZOO lists later releases under Wagon R Stingray from [September 2008](https://gazoo.com/catalog/maker/SUZUKI/WAGON_R_STINGRAY/200809/), [September 2012](https://gazoo.com/catalog/maker/SUZUKI/WAGON_R_STINGRAY/201209/) and [February 2017](https://gazoo.com/catalog/maker/SUZUKI/WAGON_R_STINGRAY/201702/).
+
+The [individual grade periods](https://toyota.jp/ucar/catalog/brand-SUZUKI/car-WAGON_R_STINGRAY/) show why the codes overlap. MH44S appears from August 2014 while MH34S continues into August 2015. MH35S ends in September 2019. MH95S runs from January 2020 to August 2022. MH55S continues through December 2025. Verify the Stingray badge, build date, drive type and equipment before assigning a part. The standard Wagon R uses some of these same codes.
