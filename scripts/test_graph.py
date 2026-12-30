@@ -10,6 +10,43 @@ class UnifiedGraphTest(unittest.TestCase):
     def setUpClass(cls):
         cls.graph = load_graph()
 
+    def test_genesis_coupe_by_market(self):
+        for market, first, last_original, first_facelift in [
+            ('KR', 2008, 2011, 2011),
+            ('US', 2010, 2012, 2013),
+            ('CA', 2010, 2012, 2013),
+        ]:
+            with self.subTest(market=market):
+                _, hits = resolve_ymm(self.graph, 'Hyundai Genesis Coupe', market=market)
+                # A search without a year also returns the newer Genesis GV80 Coupe.
+                self.assertEqual(hits[0]['id'], 'FRS-V-0147')
+                self.assertEqual(hits[0]['years'], list(range(first, 2017)))
+                for year in range(2007, 2018):
+                    for badge, expected in [
+                        ('Genesis Coupe', first <= year <= 2016),
+                        ('Gen Coupe', first <= year <= 2016),
+                        ('BK1', first <= year <= last_original),
+                        ('BK2', first_facelift <= year <= 2016),
+                        ('200 Turbo', market == 'KR' and first <= year <= 2016),
+                        ('380 GT', market == 'KR' and first <= year <= 2016),
+                        ('380 Turbo', False),
+                        ('200 GT', False),
+                    ]:
+                        q = f'{year} Hyundai {badge}'
+                        _, hits = resolve_ymm(self.graph, q, market=market)
+                        self.assertEqual([h['id'] for h in hits], ['FRS-V-0147'] if expected else [], q)
+        _, hits = resolve_ymm(self.graph, '2011 Genesis Coupe', market='KR')
+        self.assertEqual({g['code'] for g in hits[0]['generations']}, {'BK1', 'BK2'})
+        for q, badge in [('2009 BK1 200Turbo', '200 Turbo'), ('2012 BK2 380GT', '380 GT')]:
+            _, hits = resolve_ymm(self.graph, q, market='KR')
+            self.assertEqual([h['id'] for h in hits], ['FRS-V-0147'])
+            self.assertEqual(len(hits[0]['generations']), 1)
+            self.assertIn(badge, hits[0]['generations'][0]['aliases'])
+        _, hits = resolve_ymm(self.graph, '2009 Genesis Coupe')
+        self.assertEqual(hits[0]['markets'], ['KR'])
+        _, hits = resolve_ymm(self.graph, '2009 Genesis Coupe', market='JP')
+        self.assertFalse(hits)
+
     def test_datsun_s30_years_and_badges(self):
         for market, model, first, last in [
             ('US', '240Z', 1970, 1973),

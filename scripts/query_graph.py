@@ -249,7 +249,7 @@ def main():
     sub = p.add_subparsers(dest='cmd', required=True)
     p_ymm = sub.add_parser('ymm', help='Resolve a Year/Make/Model query and inspect applicable parts.')
     p_ymm.add_argument('query')
-    p_ymm.add_argument('--market', help='Optional market filter (US, CA, MX, JP, EU, UK, TRACK)')
+    p_ymm.add_argument('--market', help='Optional market filter (US, CA, MX, JP, KR, EU, UK, AU, ME, TRACK)')
     p_brand = sub.add_parser('brand', help='Resolve a canonical brand.')
     p_brand.add_argument('query')
     p_part = sub.add_parser('part', help='Inspect a part term, its metafields, and applicability rules.')

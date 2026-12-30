@@ -368,6 +368,7 @@ def build_vehicles_and_brands(write, data_dir, terms_data, vt_labels):
         '<option value="CA">CA — Canada</option>'
         '<option value="MX">MX — Mexico</option>'
         '<option value="JP">JP — Japan Domestic &amp; 25-yr JDM</option>'
+        '<option value="KR">KR — South Korea</option>'
         '<option value="EU">EU — Europe</option>'
         '<option value="UK">UK — United Kingdom</option>'
         '<option value="TRACK">TRACK — Race Cars</option>'
