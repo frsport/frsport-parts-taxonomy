@@ -36844,14 +36844,12 @@
       "make": "Hyundai",
       "name": "Genesis Coupe",
       "synonyms": [
-        "Gen Coupe",
-        "BK1",
-        "BK2"
+        "Gen Coupe"
       ],
       "vehicle_type": "car",
       "year_ranges": [
         [
-          2010,
+          2008,
           2016
         ]
       ],
@@ -36882,7 +36880,116 @@
             "Track"
           ]
         }
-      ]
+      ],
+      "generations": [
+        {
+          "code": "BK1",
+          "year_ranges": [
+            [
+              2008,
+              2011
+            ]
+          ],
+          "aliases": [
+            "BK",
+            "200 Turbo",
+            "200Turbo"
+          ],
+          "markets": [
+            "KR"
+          ]
+        },
+        {
+          "code": "BK1",
+          "year_ranges": [
+            [
+              2008,
+              2011
+            ]
+          ],
+          "aliases": [
+            "BK",
+            "380 GT",
+            "380GT"
+          ],
+          "markets": [
+            "KR"
+          ]
+        },
+        {
+          "code": "BK2",
+          "year_ranges": [
+            [
+              2011,
+              2016
+            ]
+          ],
+          "aliases": [
+            "BK",
+            "200 Turbo",
+            "200Turbo"
+          ],
+          "markets": [
+            "KR"
+          ]
+        },
+        {
+          "code": "BK2",
+          "year_ranges": [
+            [
+              2011,
+              2016
+            ]
+          ],
+          "aliases": [
+            "BK",
+            "380 GT",
+            "380GT"
+          ],
+          "markets": [
+            "KR"
+          ]
+        },
+        {
+          "code": "BK1",
+          "year_ranges": [
+            [
+              2010,
+              2012
+            ]
+          ],
+          "aliases": [
+            "BK"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        },
+        {
+          "code": "BK2",
+          "year_ranges": [
+            [
+              2013,
+              2016
+            ]
+          ],
+          "aliases": [
+            "BK"
+          ],
+          "markets": [
+            "US",
+            "CA"
+          ]
+        }
+      ],
+      "markets": [
+        "US",
+        "CA",
+        "KR"
+      ],
+      "wikipedia": "Hyundai Genesis Coupe",
+      "notes": "South Korean sales began in October 2008. Both versions appear in Korea in 2011 because the facelift arrived in November. Check the build date on a 2011 Korean car. US and Canadian model years start in 2010, with the facelift for 2013."
     },
     {
       "make": "Hyundai",
