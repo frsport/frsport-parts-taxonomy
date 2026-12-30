@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 1630,
+  "vehicle_count": 1632,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -78809,6 +78809,220 @@
         "US"
       ],
       "notes": "US S30 with a fuel-injected 2.8-litre engine. The S130 replaced it as the 280ZX for 1979."
+    },
+    {
+      "id": "FRS-V-1631",
+      "make": {
+        "id": "FRS-B-0067",
+        "name": "Daihatsu"
+      },
+      "name": "Mira Gino",
+      "synonyms": [
+        "Miragino",
+        "ミラジーノ"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "kei"
+      ],
+      "generations": [
+        {
+          "code": "L700S",
+          "years": [
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "L710S",
+          "years": [
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004
+          ],
+          "aliases": [],
+          "traits": [
+            "4wd"
+          ]
+        },
+        {
+          "code": "L650S",
+          "years": [
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009
+          ],
+          "aliases": [],
+          "traits": [
+            "fwd"
+          ]
+        },
+        {
+          "code": "L660S",
+          "years": [
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009
+          ],
+          "aliases": [],
+          "traits": [
+            "4wd"
+          ]
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Japanese kei hatchback. Both generations appear in November 2004. Check the chassis code and drive type. The Mira Gino 1000 is a separate model."
+    },
+    {
+      "id": "FRS-V-1632",
+      "make": {
+        "id": "FRS-B-0066",
+        "name": "Suzuki"
+      },
+      "name": "Wagon R Stingray",
+      "synonyms": [
+        "WagonR Stingray",
+        "ワゴンRスティングレー"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "gasoline",
+        "piston",
+        "kei"
+      ],
+      "generations": [
+        {
+          "code": "MH22S",
+          "years": [
+            2007,
+            2008
+          ],
+          "aliases": []
+        },
+        {
+          "code": "MH23S",
+          "years": [
+            2008,
+            2009,
+            2010,
+            2011,
+            2012
+          ],
+          "aliases": []
+        },
+        {
+          "code": "MH34S",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015
+          ],
+          "aliases": []
+        },
+        {
+          "code": "MH44S",
+          "years": [
+            2014,
+            2015,
+            2016,
+            2017
+          ],
+          "aliases": []
+        },
+        {
+          "code": "MH35S",
+          "years": [
+            2017,
+            2018,
+            2019
+          ],
+          "aliases": []
+        },
+        {
+          "code": "MH55S",
+          "years": [
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "aliases": []
+        },
+        {
+          "code": "MH95S",
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "aliases": []
+        }
+      ],
+      "markets": [
+        "JP"
+      ],
+      "notes": "Suzuki launched the Stingray as a Wagon R grade in February 2007. Some chassis codes also appear on the standard Wagon R. Check the badge, build date and drive type."
     }
   ]
 }
